@@ -58,3 +58,8 @@ TMPD oxidation. MR/VP graphs retain their distinct chemical endpoints.
 
 Review the edge evidence and conditions individually: a complete graph count
 or passing schema is not by itself proof of scientific support.
+
+The [independent re-review](../reviews/structured/20261210T084811Z-independent-assay-causal-rereview/review.md)
+assesses all nine records and 24 edges. Its predecessor preserves the initial
+minor source-locator finding; the successor records the correction and its
+resolution without rewriting the earlier review.
