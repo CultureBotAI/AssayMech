@@ -120,6 +120,8 @@ def json_pointer(value: str) -> None:
 def validate_record(record: dict) -> None:
     validator().validate(record)
     _nonempty(record)
+    if "causal_graph" in record:
+        validate_causal_graph(record["causal_graph"])
     if len(record["categories"]) != len(set(record["categories"])):
         raise ValueError("duplicate assay category")
     groundings = record.get("ontology_groundings", [])
@@ -166,6 +168,62 @@ def validate_record(record: dict) -> None:
         if event["history_file"] in seen_history:
             raise ValueError("duplicate curation history sidecar")
         seen_history.add(event["history_file"])
+
+
+def validate_causal_graph(graph: dict) -> None:
+    """Check graph integrity, not the scientific truth of the attached evidence."""
+    nodes = {node["node_id"]: node for node in graph["nodes"]}
+    if len(nodes) != len(graph["nodes"]):
+        raise ValueError("duplicate causal node ID")
+    edge_ids = set()
+    pairs = set()
+    outgoing = {key: set() for key in nodes}
+    for edge in graph["edges"]:
+        if edge["edge_id"] in edge_ids:
+            raise ValueError("duplicate causal edge ID")
+        edge_ids.add(edge["edge_id"])
+        source, target = edge["source"], edge["target"]
+        if source not in nodes or target not in nodes:
+            raise ValueError("causal edge references an absent node")
+        if source == target:
+            raise ValueError("causal self-edge")
+        if (source, target) in pairs:
+            raise ValueError("duplicate causal node pair; combine evidence on one edge")
+        pairs.add((source, target))
+        outgoing[source].add(target)
+        if nodes[source]["kind"] == "READOUT":
+            raise ValueError("causal readout must be terminal, not reverse inference")
+        if ((edge["relation"] == "DETECTED_AS") != (nodes[target]["kind"] == "READOUT")):
+            raise ValueError("DETECTED_AS must connect a cause to a readout")
+    if not any(node["kind"] == "PROCESS" for node in nodes.values()):
+        raise ValueError("causal graph needs a process")
+    readouts = {key for key, node in nodes.items() if node["kind"] == "READOUT"}
+    if not readouts:
+        raise ValueError("causal graph needs a readout")
+    visiting, finished = set(), set()
+
+    def visit(key):
+        if key in visiting:
+            raise ValueError("causal graph must be acyclic")
+        if key in finished:
+            return
+        visiting.add(key)
+        for target in outgoing[key]:
+            visit(target)
+        visiting.remove(key)
+        finished.add(key)
+
+    for key in nodes:
+        visit(key)
+    reachable = set(readouts)
+    while True:
+        expanded = reachable | {key for key, targets in outgoing.items() if targets & reachable}
+        if expanded == reachable:
+            break
+        reachable = expanded
+    if reachable != set(nodes) or any(not any(r in targets for targets in outgoing.values())
+                                     for r in readouts):
+        raise ValueError("every causal node must participate in a path to a readout")
 
 
 def validate_path_components(root: Path, relative: str) -> None:
