@@ -1,0 +1,141 @@
+{
+  "id": "AssayMech:inorganic-phosphate-solubilization-assay",
+  "name": "Pikovskaya hydroxyapatite molybdenum-blue inorganic phosphate solubilization assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify microbial mobilization of insoluble inorganic calcium phosphate by cultivating biological triplicates in HEPES-buffered Pikovskaya broth containing 5 g/L hydroxyapatite (Ca5(PO4)3(OH)) compared against soluble 3.2 g/L NaH2PO4 controls, measuring net dissolved free orthophosphate (mM) in clarified supernatants (and cell lysates) by the Murphy-Riley molybdenum-blue spectrophotometric assay alongside culture pH monitoring.",
+  "limitations": [
+    "Net supernatant orthophosphate increase reflects the balance between mineral dissolution and concurrent microbial cellular Pi uptake (the cited study observed rapid cell-lysate Pi depletion alongside a ~1 mM net supernatant Pi increase, representing ~3.4% hydroxyapatite solubilization).",
+    "Inorganic phosphate solubilization is strongly repressed by exogenous soluble phosphate via feedback inhibition and is often driven by medium acidification (pH dropped from 7 to 4 in hydroxyapatite broth vs 7 to 6 in soluble Pi broth even with 12 g/L HEPES buffer).",
+    "Inorganic Ca-phosphate solubilization in Pikovskaya medium is distinct from organic phosphate mineralization (mediated by acid/alkaline phosphatases and phytases) and does not prove solubilization of Al- or Fe-phosphates.",
+    "This record defines an operational liquid phosphate-solubilization assay and assigns no solubilization capacity to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7793946/",
+      "title": "Inorganic Phosphate Solubilization by Rhizosphere Bacterium Paenibacillus sonchi: Gene Expression and Physiological Functions",
+      "claim": "Biological triplicates are grown in 50 mL HEPES-buffered (12 g/L, pH 7.0) Pikovskaya broth containing 5 g/L insoluble hydroxyapatite (IPi) vs 3.2 g/L NaH2PO4 soluble control (SPi) at 30 C and 120 rpm.",
+      "locator": "xml:#S2.SS1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7793946/",
+      "title": "Inorganic Phosphate Solubilization by Rhizosphere Bacterium Paenibacillus sonchi: Gene Expression and Physiological Functions",
+      "claim": "Free inorganic orthophosphate in supernatants and ultrasonicated cell lysates is quantified using the Murphy-Riley (1958) molybdenum-blue spectrophotometric method.",
+      "locator": "xml:#S2.SS6",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7793946/",
+      "title": "Inorganic Phosphate Solubilization by Rhizosphere Bacterium Paenibacillus sonchi: Gene Expression and Physiological Functions",
+      "claim": "Reports orthophosphate in mM (~1 mM initial to ~2 mM at 24 h in IPi vs ~22 mM in SPi) alongside medium pH drop from 7 to 4 in IPi vs 7 to 6 in SPi.",
+      "locator": "xml:#S3.SS2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7793946/",
+      "title": "Inorganic Phosphate Solubilization by Rhizosphere Bacterium Paenibacillus sonchi: Gene Expression and Physiological Functions",
+      "claim": "Discussion highlights feedback repression of phosphate solubilization by soluble Pi, low fractional hydroxyapatite dissolution (~3.4%), and distinction from enzymatic organic-P mineralization.",
+      "locator": "xml:#S4",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Inoculate 1 mL preculture into 50 mL Pikovskaya broth (pH 7.0, buffered with 12 g/L HEPES) containing 5 g/L insoluble hydroxyapatite (IPi) vs parallel soluble-phosphate control broth containing 3.2 g/L NaH2PO4 (SPi) in biological triplicates, incubate at 30 C and 120 rpm, monitor OD600 and pH, clarify supernatants (4,000 rpm 10 min; lysed pellets ultrasonicated 6 min and centrifuged 13,200 rpm 30 min at 4 C), and quantify free inorganic orthophosphate (mM) by the Murphy-Riley molybdenum-blue method.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7793946/",
+        "title": "Inorganic Phosphate Solubilization by Rhizosphere Bacterium Paenibacillus sonchi: Gene Expression and Physiological Functions",
+        "claim": "Biological triplicates are grown in 50 mL HEPES-buffered (12 g/L, pH 7.0) Pikovskaya broth containing 5 g/L insoluble hydroxyapatite (IPi) vs 3.2 g/L NaH2PO4 soluble control (SPi) at 30 C and 120 rpm.",
+        "locator": "xml:#S2.SS1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7793946/",
+        "title": "Inorganic Phosphate Solubilization by Rhizosphere Bacterium Paenibacillus sonchi: Gene Expression and Physiological Functions",
+        "claim": "Free inorganic orthophosphate in supernatants and ultrasonicated cell lysates is quantified using the Murphy-Riley (1958) molybdenum-blue spectrophotometric method.",
+        "locator": "xml:#S2.SS6",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Net dissolved free inorganic orthophosphate (Pi) mobilized from insoluble hydroxyapatite into culture supernatant (plus intracellular lysate Pi).",
+    "readout": "Free orthophosphate concentration (mmol/L, mM) quantified by Murphy-Riley molybdenum-blue spectrophotometry over cultivation time (e.g., 0-24 h) alongside broth pH and OD600.",
+    "unit": "mmol/L",
+    "interpretation": "Net positive delta-Pi (final minus initial supernatant orthophosphate in IPi medium) quantifies inorganic hydroxyapatite solubilization after accounting for cellular uptake and medium acidification; interpret separately from soluble-Pi uptake controls (SPi).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7793946/",
+        "title": "Inorganic Phosphate Solubilization by Rhizosphere Bacterium Paenibacillus sonchi: Gene Expression and Physiological Functions",
+        "claim": "Free inorganic orthophosphate in supernatants and ultrasonicated cell lysates is quantified using the Murphy-Riley (1958) molybdenum-blue spectrophotometric method.",
+        "locator": "xml:#S2.SS6",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7793946/",
+        "title": "Inorganic Phosphate Solubilization by Rhizosphere Bacterium Paenibacillus sonchi: Gene Expression and Physiological Functions",
+        "claim": "Reports orthophosphate in mM (~1 mM initial to ~2 mM at 24 h in IPi vs ~22 mM in SPi) alongside medium pH drop from 7 to 4 in IPi vs 7 to 6 in SPi.",
+        "locator": "xml:#S3.SS2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7793946/",
+        "title": "Inorganic Phosphate Solubilization by Rhizosphere Bacterium Paenibacillus sonchi: Gene Expression and Physiological Functions",
+        "claim": "Discussion highlights feedback repression of phosphate solubilization by soluble Pi, low fractional hydroxyapatite dissolution (~3.4%), and distinction from enzymatic organic-P mineralization.",
+        "locator": "xml:#S4",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Parallel soluble-phosphate reference medium (Pikovskaya broth with 3.2 g/L NaH2PO4 instead of hydroxyapatite, biological triplicates) and Pi-depleted precultures.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7793946/",
+          "title": "Inorganic Phosphate Solubilization by Rhizosphere Bacterium Paenibacillus sonchi: Gene Expression and Physiological Functions",
+          "claim": "Biological triplicates are grown in 50 mL HEPES-buffered (12 g/L, pH 7.0) Pikovskaya broth containing 5 g/L insoluble hydroxyapatite (IPi) vs 3.2 g/L NaH2PO4 soluble control (SPi) at 30 C and 120 rpm.",
+          "locator": "xml:#S2.SS1",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7793946/",
+          "title": "Inorganic Phosphate Solubilization by Rhizosphere Bacterium Paenibacillus sonchi: Gene Expression and Physiological Functions",
+          "claim": "Reports orthophosphate in mM (~1 mM initial to ~2 mM at 24 h in IPi vs ~22 mM in SPi) alongside medium pH drop from 7 to 4 in IPi vs 7 to 6 in SPi.",
+          "locator": "xml:#S3.SS2",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO commit 800c9d27913158efdf466edf2cd710dbf1ce893f has no inorganic phosphate solubilization phenotype or predicate class."
+    },
+    {
+      "scope": "controls",
+      "reason": "Section S2.SS1 reports soluble-Pi growth controls but does not explicitly report an uninoculated abiotic hydroxyapatite control flask to quantify baseline spontaneous dissolution (~1 mM initial Pi observed in Fig. 3B)."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact Murphy-Riley molybdenum-blue reagent concentrations, detection wavelength (classically 880-882 nm), and Pi standard curve range are deferred to Murphy & Riley (1958)."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:38:53Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/inorganic-phosphate-solubilization-assay/2026-12-10T063853Z-assay-microbio-curation-ae84f7.yaml"
+    }
+  ]
+}

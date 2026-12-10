@@ -1,0 +1,185 @@
+{
+  "id": "AssayMech:broth-microdilution-mic-assay",
+  "name": "Broth microdilution minimum inhibitory concentration (MIC) and MBC assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Determine quantitative antimicrobial Minimum Inhibitory Concentrations (MIC, ug/mL) by inoculating ~5 x 10^5 CFU/mL (50 uL/well) into 96-well cation-adjusted Mueller-Hinton broth trays containing twofold serial antimicrobial dilutions, incubating at 35 C for 18-24 h alongside growth, sterility, and inoculum-count verification controls, with optional subculturing of clear wells on charcoal/MgSO4 agar to determine Minimum Bactericidal Concentration (MBC, >=99.9% kill).",
+  "limitations": [
+    "Antimicrobials can chemically degrade in Mueller-Hinton broth at 35-37 C during the 18-24 h incubation (Lallemand et al., 2016 measured 44.7% cefotaxime degradation at 24 h and half-lives of 27.4 h for amoxicillin and 14.2 h for clarithromycin in MHB at 37 C), artificially elevating measured MIC and MBC values.",
+    "MIC reflects visible growth inhibition (>=2 mm pellet button counted as growth per CLSI M07-A9) and does NOT distinguish bacteriostatic arrest from bactericidal killing without downstream MBC subculturing (>=99.9% initial-inoculum kill on antibiotic-carryover-neutralizing charcoal agar).",
+    "Inoculum accuracy strongly alters MIC; spread-plating inoculum dilutions to verify 10^5-10^6 CFU/mL loading is mandatory.",
+    "This record defines an operational broth microdilution MIC/MBC assay and assigns no resistance phenotype to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8939351/",
+      "title": "Comparative Analysis of Bacillus cereus Group Isolates' Resistance Using Disk Diffusion and Broth Microdilution and the Correlation between Antimicrobial Resistance Phenotypes and Genotypes",
+      "claim": "CLSI M45 broth microdilution loads 50 uL/well of ~5 x 10^5 CFU/mL (verified by spread plating to 10^5-10^6 CFU/mL) into 96-well trays with growth and sterility controls, incubating 18-24 h at 35 C and scoring pellets >=2 mm as growth to read MIC in ug/mL.",
+      "locator": "xml:#s3-3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5175475/",
+      "title": "In vitro Degradation of Antimicrobials during Use of Broth Microdilution Method Can Increase the Measured Minimal Inhibitory and Minimal Bactericidal Concentrations",
+      "claim": "Defines standardized broth microdilution MIC (twofold dilutions, 16-20 h at 35 +/- 2 C) and highlights that antimicrobial degradation during incubation can distort measured MIC and MBC.",
+      "locator": "xml:#s1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5175475/",
+      "title": "In vitro Degradation of Antimicrobials during Use of Broth Microdilution Method Can Increase the Measured Minimal Inhibitory and Minimal Bactericidal Concentrations",
+      "claim": "Defines MBC determination by subculturing non-turbid wells in triplicate onto TSA supplemented with MgSO4 and activated charcoal to neutralize drug carryover, defining MBC as >=99.9% killing of the initial inoculum.",
+      "locator": "xml:#s2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5175475/",
+      "title": "In vitro Degradation of Antimicrobials during Use of Broth Microdilution Method Can Increase the Measured Minimal Inhibitory and Minimal Bactericidal Concentrations",
+      "claim": "Documents rapid thermal degradation of beta-lactams and macrolides in MHB at 37 C (e.g., 44.7% cefotaxime loss at 24 h; half-lives 27.4 h amoxicillin, 14.2 h clarithromycin).",
+      "locator": "xml:#s4",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000064",
+      "term_name": "tolerates",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO tolerates is an object property quantified operationally as bacterial growth at antimicrobial concentrations below the MIC (ug/mL).",
+          "locator": "/graphs/0/nodes/1513",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000065",
+      "term_name": "does not tolerate",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO does not tolerate is an object property quantified operationally by growth inhibition at or above the MIC (and >=99.9% killing at the MBC).",
+          "locator": "/graphs/0/nodes/1514",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Standardize overnight bacterial culture to 1-2 x 10^8 CFU/mL via OD-CFU curve, dilute to ~5 x 10^5 CFU/mL, dispense 50 uL/well into 96-well broth microdilution trays containing twofold serial antimicrobial dilutions in cation-adjusted Mueller-Hinton broth alongside no-antibiotic growth and uninoculated MHB sterility controls (verifying loaded inoculum is 10^5-10^6 CFU/mL by agar spread plating), seal and incubate at 35 C for 18-24 h, read lowest concentration inhibiting visible growth (pellet <2 mm) as MIC (ug/mL), and optionally subculture clear wells in triplicate onto TSA with MgSO4 and activated charcoal to determine MBC (>=99.9% kill).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8939351/",
+        "title": "Comparative Analysis of Bacillus cereus Group Isolates' Resistance Using Disk Diffusion and Broth Microdilution and the Correlation between Antimicrobial Resistance Phenotypes and Genotypes",
+        "claim": "CLSI M45 broth microdilution loads 50 uL/well of ~5 x 10^5 CFU/mL (verified by spread plating to 10^5-10^6 CFU/mL) into 96-well trays with growth and sterility controls, incubating 18-24 h at 35 C and scoring pellets >=2 mm as growth to read MIC in ug/mL.",
+        "locator": "xml:#s3-3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5175475/",
+        "title": "In vitro Degradation of Antimicrobials during Use of Broth Microdilution Method Can Increase the Measured Minimal Inhibitory and Minimal Bactericidal Concentrations",
+        "claim": "Defines standardized broth microdilution MIC (twofold dilutions, 16-20 h at 35 +/- 2 C) and highlights that antimicrobial degradation during incubation can distort measured MIC and MBC.",
+        "locator": "xml:#s1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5175475/",
+        "title": "In vitro Degradation of Antimicrobials during Use of Broth Microdilution Method Can Increase the Measured Minimal Inhibitory and Minimal Bactericidal Concentrations",
+        "claim": "Defines MBC determination by subculturing non-turbid wells in triplicate onto TSA supplemented with MgSO4 and activated charcoal to neutralize drug carryover, defining MBC as >=99.9% killing of the initial inoculum.",
+        "locator": "xml:#s2",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Lowest antimicrobial concentration inhibiting visible planktonic microbial growth in broth (MIC) and optionally killing >=99.9% of the starting inoculum (MBC).",
+    "readout": "Minimum Inhibitory Concentration (MIC) in ug/mL across twofold serial dilution steps (and optional MBC in ug/mL from post-incubation CFU subculture on carryover-neutralizing agar).",
+    "unit": "ug/mL",
+    "interpretation": "MIC (ug/mL) is the lowest twofold step preventing visible growth (well pellet <2 mm per CLSI M07-A9) when growth, sterility, and 10^5-10^6 CFU/mL inoculum-count checks pass; account for potential thermal drug instability in MHB for labile agents.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8939351/",
+        "title": "Comparative Analysis of Bacillus cereus Group Isolates' Resistance Using Disk Diffusion and Broth Microdilution and the Correlation between Antimicrobial Resistance Phenotypes and Genotypes",
+        "claim": "CLSI M45 broth microdilution loads 50 uL/well of ~5 x 10^5 CFU/mL (verified by spread plating to 10^5-10^6 CFU/mL) into 96-well trays with growth and sterility controls, incubating 18-24 h at 35 C and scoring pellets >=2 mm as growth to read MIC in ug/mL.",
+        "locator": "xml:#s3-3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5175475/",
+        "title": "In vitro Degradation of Antimicrobials during Use of Broth Microdilution Method Can Increase the Measured Minimal Inhibitory and Minimal Bactericidal Concentrations",
+        "claim": "Defines standardized broth microdilution MIC (twofold dilutions, 16-20 h at 35 +/- 2 C) and highlights that antimicrobial degradation during incubation can distort measured MIC and MBC.",
+        "locator": "xml:#s1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5175475/",
+        "title": "In vitro Degradation of Antimicrobials during Use of Broth Microdilution Method Can Increase the Measured Minimal Inhibitory and Minimal Bactericidal Concentrations",
+        "claim": "Defines MBC determination by subculturing non-turbid wells in triplicate onto TSA supplemented with MgSO4 and activated charcoal to neutralize drug carryover, defining MBC as >=99.9% killing of the initial inoculum.",
+        "locator": "xml:#s2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5175475/",
+        "title": "In vitro Degradation of Antimicrobials during Use of Broth Microdilution Method Can Increase the Measured Minimal Inhibitory and Minimal Bactericidal Concentrations",
+        "claim": "Documents rapid thermal degradation of beta-lactams and macrolides in MHB at 37 C (e.g., 44.7% cefotaxime loss at 24 h; half-lives 27.4 h amoxicillin, 14.2 h clarithromycin).",
+        "locator": "xml:#s4",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Positive growth control wells (broth plus inoculum, no antibiotic), negative sterility control wells (Mueller-Hinton broth only, no inoculum), spread-plate inoculum-density verification (confirming 10^5-10^6 CFU/mL), and CLSI reference QC strains (e.g., E. coli ATCC 25922 in Lallemand et al., 2016).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8939351/",
+          "title": "Comparative Analysis of Bacillus cereus Group Isolates' Resistance Using Disk Diffusion and Broth Microdilution and the Correlation between Antimicrobial Resistance Phenotypes and Genotypes",
+          "claim": "CLSI M45 broth microdilution loads 50 uL/well of ~5 x 10^5 CFU/mL (verified by spread plating to 10^5-10^6 CFU/mL) into 96-well trays with growth and sterility controls, incubating 18-24 h at 35 C and scoring pellets >=2 mm as growth to read MIC in ug/mL.",
+          "locator": "xml:#s3-3",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5175475/",
+          "title": "In vitro Degradation of Antimicrobials during Use of Broth Microdilution Method Can Increase the Measured Minimal Inhibitory and Minimal Bactericidal Concentrations",
+          "claim": "Defines MBC determination by subculturing non-turbid wells in triplicate onto TSA supplemented with MgSO4 and activated charcoal to neutralize drug carryover, defining MBC as >=99.9% killing of the initial inoculum.",
+          "locator": "xml:#s2",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact cation concentrations (Ca2+/Mg2+) in cation-adjusted MHB and exact activated-charcoal/MgSO4 concentrations in TSA for MBC carryover neutralization are deferred to CLSI M07/M45 and cited analytical standards."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:36:32Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/broth-microdilution-mic-assay/2026-12-10T063632Z-assay-microbio-curation-1d8474.yaml"
+    }
+  ]
+}

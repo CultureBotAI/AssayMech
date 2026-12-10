@@ -1,0 +1,19 @@
+{
+  "source_id": "krongdang2017",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5415181/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec008": {
+      "section_title": "Phenotypic characterizations of P. larvae",
+      "facts": [
+        "Colonies are suspended in 3 mL sterile saline to McFarland 5-6 turbidity, dispensed at 3-4 drops per well into API 50 CHB, API ZYM, and API 20E strips per manufacturer instructions, and clustered by Pearson UPGMA."
+      ]
+    },
+    "xml:#sec014": {
+      "section_title": "Biochemical characteristics of P. larvae",
+      "facts": [
+        "Results profile 49 carbohydrates (API 50 CH), hydrolytic enzymes (API ZYM), and gelatin/pyruvate biochemical reactions (API 20E) alongside four reference strains."
+      ]
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "id": "AssayMech:gram-stain-microscopy",
+  "name": "Standardized automated Gram stain microscopy assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Differentiate bacterial cell-envelope staining types in heat-fixed monolayer smears using a standardized four-step crystal violet, iodide mordant, acetone-ethanol decolorizer, and safranin O automated staining sequence followed by brightfield oil-immersion microscopy.",
+  "limitations": [
+    "Tinctorial accuracy is highly sensitive to staining time, mordanting duration, decolorant volume, and smear monolayer uniformity; excessive decolorant volume (0.5-0.9 mL in the cited instrument) increases over-decolorization.",
+    "Crystal violet-mordant precipitate deposition depends on peptidoglycan mesh thickness and integrity, so damaged or aged cells can produce Gram-variable staining.",
+    "The primary study optimized reagent timings and volumes on purulent clinical sputum smears using a specific automated stainer (KS-S100); manual staining or pure broth cultures may require re-optimization.",
+    "This record defines an operational staining assay and assigns no Gram-stain outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7520987/",
+      "title": "Development of a standardized Gram stain procedure for bacteria and inflammatory cells using an automated staining instrument",
+      "claim": "Smears are standardized to a ~19 mm diameter uniform monolayer on glass slides prior to staining optimization.",
+      "locator": "xml:#mbo31099-sec-0003",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7520987/",
+      "title": "Development of a standardized Gram stain procedure for bacteria and inflammatory cells using an automated staining instrument",
+      "claim": "Heat-fixed smears undergo sequential automated crystal violet, iodine-iodide mordant, acetone-ethanol decolorant, and safranin O staining with water washes and 2 min spin drying.",
+      "locator": "xml:#mbo31099-sec-0004",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7520987/",
+      "title": "Development of a standardized Gram stain procedure for bacteria and inflammatory cells using an automated staining instrument",
+      "claim": "Stained smears are interpreted by light microscopy at 10x10 and 10x100 oil immersion for tinctorial contrast and preserved morphotypes.",
+      "locator": "xml:#mbo31099-sec-0005",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7520987/",
+      "title": "Development of a standardized Gram stain procedure for bacteria and inflammatory cells using an automated staining instrument",
+      "claim": "Systematic timing optimization established 15 s crystal violet, 105 s iodide mordant, 1 s decolorizer, and 25 s safranin O as optimal on the cited automated instrument.",
+      "locator": "xml:#mbo31099-sec-0008",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7520987/",
+      "title": "Development of a standardized Gram stain procedure for bacteria and inflammatory cells using an automated staining instrument",
+      "claim": "Reagent volume optimization established 1.1 mL crystal violet, 1.4 mL iodide, 0.3 mL decolorizer, and 0.7 mL safranin O, noting over-decolorization at 0.5-0.9 mL decolorant.",
+      "locator": "xml:#mbo31099-sec-0009",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7520987/",
+      "title": "Development of a standardized Gram stain procedure for bacteria and inflammatory cells using an automated staining instrument",
+      "claim": "Discussion explains Gram differentiation via peptidoglycan mesh retention of crystal violet-mordant precipitates and outer-membrane disruption during decolorization.",
+      "locator": "xml:#mbo31099-sec-0014",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1000697",
+      "term_name": "gram stain",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO gram stain is a microbial phenotype class assessed by this operational staining protocol, distinct from outcome classes such as gram positive or gram negative.",
+          "locator": "/graphs/0/nodes/1207",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Prepare a uniform monolayer smear (~19 mm diameter) on a glass slide, heat-fix, and run sequential crystal violet in ethanol (1.1 mL, 15 s), iodine-iodide mordant (1.4 mL, 105 s), acetone-ethanol decolorizer (0.3 mL, 1 s), and safranin O in ethanol (0.7 mL, 25 s) with deionized water rinses after each step, followed by 2 min spin drying and brightfield microscopy at 100x and 1000x oil immersion.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7520987/",
+        "title": "Development of a standardized Gram stain procedure for bacteria and inflammatory cells using an automated staining instrument",
+        "claim": "Smears are standardized to a ~19 mm diameter uniform monolayer on glass slides prior to staining optimization.",
+        "locator": "xml:#mbo31099-sec-0003",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7520987/",
+        "title": "Development of a standardized Gram stain procedure for bacteria and inflammatory cells using an automated staining instrument",
+        "claim": "Heat-fixed smears undergo sequential automated crystal violet, iodine-iodide mordant, acetone-ethanol decolorant, and safranin O staining with water washes and 2 min spin drying.",
+        "locator": "xml:#mbo31099-sec-0004",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7520987/",
+        "title": "Development of a standardized Gram stain procedure for bacteria and inflammatory cells using an automated staining instrument",
+        "claim": "Systematic timing optimization established 15 s crystal violet, 105 s iodide mordant, 1 s decolorizer, and 25 s safranin O as optimal on the cited automated instrument.",
+        "locator": "xml:#mbo31099-sec-0008",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7520987/",
+        "title": "Development of a standardized Gram stain procedure for bacteria and inflammatory cells using an automated staining instrument",
+        "claim": "Reagent volume optimization established 1.1 mL crystal violet, 1.4 mL iodide, 0.3 mL decolorizer, and 0.7 mL safranin O, noting over-decolorization at 0.5-0.9 mL decolorant.",
+        "locator": "xml:#mbo31099-sec-0009",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Bacterial cell-envelope crystal violet-iodine precipitate retention after solvent decolorization and safranin counterstaining.",
+    "readout": "Qualitative microscopic tinctorial appearance (purple Gram-positive retention vs pink safranin counterstain) and cellular morphology under 1000x oil-immersion light microscopy.",
+    "interpretation": "Purple cells retaining crystal violet-mordant precipitates are scored Gram-positive and pink decolorized cells counterstained with safranin O are scored Gram-negative only when smear thickness, decolorization, and counterstain contrast are verified.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7520987/",
+        "title": "Development of a standardized Gram stain procedure for bacteria and inflammatory cells using an automated staining instrument",
+        "claim": "Stained smears are interpreted by light microscopy at 10x10 and 10x100 oil immersion for tinctorial contrast and preserved morphotypes.",
+        "locator": "xml:#mbo31099-sec-0005",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7520987/",
+        "title": "Development of a standardized Gram stain procedure for bacteria and inflammatory cells using an automated staining instrument",
+        "claim": "Discussion explains Gram differentiation via peptidoglycan mesh retention of crystal violet-mordant precipitates and outer-membrane disruption during decolorization.",
+        "locator": "xml:#mbo31099-sec-0014",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "The primary optimization study compared parameter settings across clinical smears and verified on blood and purulent fluids without specifying paired reference Gram-positive and Gram-negative quality-control strains on each slide."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact dye concentrations and acetone:ethanol ratio in the commercial KS-S100 reagent solutions are not reported in the cited primary article."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:38:14Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/gram-stain-microscopy/2026-12-10T063814Z-assay-microbio-curation-5c08ad.yaml"
+    }
+  ]
+}

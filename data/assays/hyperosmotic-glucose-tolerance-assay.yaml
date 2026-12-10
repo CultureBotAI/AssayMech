@@ -1,0 +1,108 @@
+{
+  "id": "AssayMech:hyperosmotic-glucose-tolerance-assay",
+  "name": "Hyperosmotic high-glucose broth dry-mass growth tolerance assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Evaluate microbial (yeast) hyperosmotic sugar tolerance by inoculating standardized suspensions (10^8 CFU/mL) into YPD broth adjusted to pH 4.5 containing 60%, 70%, and 80% (w/w) glucose, incubating at 30 C for 72 h, and assessing growth qualitatively by turbidity and quantitatively by harvested cell dry mass (mg).",
+  "limitations": [
+    "Very high glucose concentrations (60%-80% w/w) create extreme viscosity and hyperosmotic pressure that can impede oxygen mass transfer and complicate washing cells free of residual sugar before dry-mass weighing.",
+    "The cited study evaluated ethanologenic yeasts at pH 4.5 and 30 C without specifying a low-sugar (e.g., 2% glucose) baseline control tube inside Section 2.3.6 or an exact drying temperature/duration for cell dry mass.",
+    "Non-ionic high-glucose osmotolerance measures solute-specific sugar tolerance and cannot be equated directly with ionic NaCl halotolerance.",
+    "This record defines an operational hyperosmotic sugar-tolerance assay and assigns no osmotolerance rating to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10590766/",
+      "title": "Isolation, screening and identification of ethanol producing yeasts from Ethiopian fermented beverages",
+      "claim": "5 mL YPD broth containing 60%, 70%, or 80% (w/w) glucose (pH 4.5) in screw-cap tubes is inoculated with 1 mL of 10^8 CFU/mL culture, incubated 72 h at 30 C, and assessed by turbidity and dry mass.",
+      "locator": "xml:#sec0011",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10590766/",
+      "title": "Isolation, screening and identification of ethanol producing yeasts from Ethiopian fermented beverages",
+      "claim": "Results report quantitative yeast dry-mass yields in mg across 60%, 70%, and 80% (w/w) glucose concentrations.",
+      "locator": "xml:#sec0030",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1007073",
+      "term_name": "osmotic tolerance",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO osmotic tolerance is the phenotype class quantified operationally by dry-mass accumulation in 60%-80% (w/w) non-NaCl hyperosmotic glucose broth.",
+          "locator": "/graphs/0/nodes/1436",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Prepare 5 mL YPD broth tubes supplemented with 60%, 70%, and 80% (w/w) glucose adjusted to pH 4.5, sterilize, inoculate each screw-cap tube with 1 mL of yeast culture standardized to 10^8 CFU/mL, incubate at 30 C for 72 h, and evaluate growth both qualitatively by visual turbidity and quantitatively by biomass dry mass (mg).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10590766/",
+        "title": "Isolation, screening and identification of ethanol producing yeasts from Ethiopian fermented beverages",
+        "claim": "5 mL YPD broth containing 60%, 70%, or 80% (w/w) glucose (pH 4.5) in screw-cap tubes is inoculated with 1 mL of 10^8 CFU/mL culture, incubated 72 h at 30 C, and assessed by turbidity and dry mass.",
+        "locator": "xml:#sec0011",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Microbial biomass proliferation under severe non-ionic hyperosmotic sugar stress (60%-80% w/w glucose).",
+    "readout": "Qualitative broth turbidity and quantitative harvested cell dry weight in milligrams (mg) after 72 h at 30 C.",
+    "unit": "mg",
+    "interpretation": "Higher dry-mass yield across 60%, 70%, and 80% (w/w) glucose indicates stronger hyperosmotic tolerance; note that dry mass declines progressively with rising osmotic pressure even in osmotolerant yeasts.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10590766/",
+        "title": "Isolation, screening and identification of ethanol producing yeasts from Ethiopian fermented beverages",
+        "claim": "5 mL YPD broth containing 60%, 70%, or 80% (w/w) glucose (pH 4.5) in screw-cap tubes is inoculated with 1 mL of 10^8 CFU/mL culture, incubated 72 h at 30 C, and assessed by turbidity and dry mass.",
+        "locator": "xml:#sec0011",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10590766/",
+        "title": "Isolation, screening and identification of ethanol producing yeasts from Ethiopian fermented beverages",
+        "claim": "Results report quantitative yeast dry-mass yields in mg across 60%, 70%, and 80% (w/w) glucose concentrations.",
+        "locator": "xml:#sec0030",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "Section 2.3.6 does not report an uninoculated 60%-80% glucose blank or an unstressed 2% glucose YPD reference control for dry-mass comparison."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact sterilization method preventing 60%-80% glucose caramelization, cell-washing protocol to remove viscous sugar before weighing, drying oven temperature/time, and replicate count are not detailed in Section 2.3.6."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:38:42Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/hyperosmotic-glucose-tolerance-assay/2026-12-10T063842Z-assay-microbio-curation-30d1b1.yaml"
+    }
+  ]
+}

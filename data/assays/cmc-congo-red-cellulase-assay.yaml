@@ -1,0 +1,126 @@
+{
+  "id": "AssayMech:cmc-congo-red-cellulase-assay",
+  "name": "Carboxymethyl cellulose (CMC) Congo-red cellulase plate assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Screen bacteria for extracellular endoglucanase (CMCase/cellulase) activity by spot-inoculating isolates onto 0.2% carboxymethyl cellulose mineral-salts agar, incubating (48 h at 15 C for cold-tolerant isolates in the cited study), staining with 0.1% Congo red for 15-20 min, destaining with 1 M NaCl for 15-20 min, and measuring yellow hydrolysis halo diameters against the red background.",
+  "limitations": [
+    "CMC is a soluble amorphous cellulose derivative that detects endo-beta-1,4-glucanase (CMCase) activity rather than complete degradation of crystalline insoluble cellulose (which requires exoglucanases and beta-glucosidases).",
+    "Congo red binding is pH-sensitive (acid production from non-cellulolytic growth on peptone can shift dye color toward blue/purple), and halo diameter depends on agar thickness, diffusion time, and incubation temperature.",
+    "The cited study evaluated psychrophilic digestate isolates at 15 C without reporting concurrent cellulase-positive and cellulase-negative reference control strains.",
+    "This record defines an operational CMCase screening assay and assigns no cellulolytic phenotype to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12043392/",
+      "title": "Bioprospecting Bacteria From Psychrophilic Anaerobic Digestate for Potential Plant Growth-Promoting Attributes",
+      "claim": "Colonies are spot-inoculated on agar containing 0.2% CMC, 0.02% peptone, mineral salts, and 1.7% agar, incubated 48 h at 15 C, flooded with 0.1% Congo red (15-20 min) and 1 M NaCl (15-20 min); yellow halos against red indicate cellulase activity.",
+      "locator": "xml:#sec2.4.5",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12043392/",
+      "title": "Bioprospecting Bacteria From Psychrophilic Anaerobic Digestate for Potential Plant Growth-Promoting Attributes",
+      "claim": "Results quantify cellulase plate activity diameters in millimetres (3.3-15.3 mm across tested isolates).",
+      "locator": "xml:#sec3.1",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000013",
+      "term_name": "hydrolyzes",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO hydrolyzes is an object property screened operationally for cleavage of soluble carboxymethyl cellulose polymers.",
+          "locator": "/graphs/0/nodes/1468",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000302",
+      "term_name": "shows activity of",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO shows activity of is an object property tested operationally for extracellular endoglucanase/cellulase activity.",
+          "locator": "/graphs/0/nodes/1561",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Prepare CMC mineral-salts agar (0.05% KH2PO4, 0.1% K2HPO4, 0.05% MgSO4, 0.05% KCl, 0.2% CMC, 0.02% peptone, 1.7% agar), spot-inoculate single colonies, incubate (48 h at 15 C in the cited psychrophile study), flood plates with 0.1% Congo red for 15-20 min, destain with 1 M NaCl for 15-20 min, and measure yellow clearing halo diameters (mm) against the red background.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12043392/",
+        "title": "Bioprospecting Bacteria From Psychrophilic Anaerobic Digestate for Potential Plant Growth-Promoting Attributes",
+        "claim": "Colonies are spot-inoculated on agar containing 0.2% CMC, 0.02% peptone, mineral salts, and 1.7% agar, incubated 48 h at 15 C, flooded with 0.1% Congo red (15-20 min) and 1 M NaCl (15-20 min); yellow halos against red indicate cellulase activity.",
+        "locator": "xml:#sec2.4.5",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Extracellular enzymatic hydrolysis of beta-1,4-linked carboxymethyl cellulose in solid agar.",
+    "readout": "Yellow hydrolysis halo against a red Congo-red-stained background quantified as activity halo diameter (mm).",
+    "unit": "mm",
+    "interpretation": "A yellow halo after 0.1% Congo red staining and 1 M NaCl destaining indicates CMC hydrolysis (endoglucanase activity); larger halo diameter reflects greater diffusion-zone clearance under matched incubation conditions but does not prove crystalline cellulose degradation.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12043392/",
+        "title": "Bioprospecting Bacteria From Psychrophilic Anaerobic Digestate for Potential Plant Growth-Promoting Attributes",
+        "claim": "Colonies are spot-inoculated on agar containing 0.2% CMC, 0.02% peptone, mineral salts, and 1.7% agar, incubated 48 h at 15 C, flooded with 0.1% Congo red (15-20 min) and 1 M NaCl (15-20 min); yellow halos against red indicate cellulase activity.",
+        "locator": "xml:#sec2.4.5",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12043392/",
+        "title": "Bioprospecting Bacteria From Psychrophilic Anaerobic Digestate for Potential Plant Growth-Promoting Attributes",
+        "claim": "Results quantify cellulase plate activity diameters in millimetres (3.3-15.3 mm across tested isolates).",
+        "locator": "xml:#sec3.1",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "The cited study did not specify uninoculated CMC agar controls or known cellulase-positive and cellulase-negative reference control strains."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Medium pH, inoculum volume/density, and whether reported activity diameters include or subtract colony diameter are not explicitly specified in Section 2.4.5."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:37:13Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/cmc-congo-red-cellulase-assay/2026-12-10T063713Z-assay-microbio-curation-5d5666.yaml"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # AssayMech
 
-AssayMech curates evidence-backed assay concepts and measurement methods for microbial characterization and critical-materials bioprocessing, biotransformation and bioaccumulation. The initial seed contains six named METPO assay concepts and three scoped operational assays, with four CMM mechanism links.
+AssayMech curates evidence-backed assay concepts and measurement methods for microbial characterization and critical-materials bioprocessing, biotransformation and bioaccumulation. The reviewed corpus contains 85 records: six named METPO assay concepts, three scoped CMM operational assays (with four CMM mechanism links), and 76 operational microbiology characterization assays drawn from verified open-access primary literature.
 
 METPO is the ontology seed source. Each mapping names the exact METPO term, entity type, source commit and file. Named tests, measured phenotypes and tested object properties have different relationships to an assay. A catalase-test definition does not establish a positive result for an organism, and an accumulation predicate is not an assay identity.
 
@@ -37,7 +37,7 @@ Each PR receives independent review, issue fixes, re-review and green checks bef
 
 Original code and schemas are CC0. Scientific records are CC-BY-4.0 with source attribution; imported and governed files retain their own licences and notices. The native history command writes deterministic JSON, a strict subset of YAML. Shared `kg_microbe_write.dump_record` intentionally refuses the unverified fleet serialization profile; the native writer owns this representation and does not authorize general cross-corpus reserialization.
 
-See [seed provenance](docs/seed-provenance.md) for exact source pins, method limits and the bounded 21-term inventory. Run `just audit-seed` for the offline source-binding checks. Scientific data attribution is in [LICENSE-DATA](LICENSE-DATA).
+See [seed provenance](docs/seed-provenance.md) for exact source pins, method limits and the reviewed 72-term METPO inventory. Run `just audit-seed` for the offline source-binding checks. Scientific data attribution is in [LICENSE-DATA](LICENSE-DATA).
 
 ## Static catalogue
 

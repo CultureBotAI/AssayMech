@@ -1,0 +1,19 @@
+{
+  "source_id": "liu2023",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10714938/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s2-4": {
+      "section_title": "Capsule staining",
+      "facts": [
+        "Colony biomass is mixed with a drop of India ink on a glass slide, spread thinly, air-dried, stained with 1% crystal violet for 2 min, gently rinsed with deionized water, air-dried naturally, and examined by light microscopy."
+      ]
+    },
+    "xml:#s3-3": {
+      "section_title": "Deletion of G148_RS04320 gene leads to capsule deficiency in R. anatipestifer",
+      "facts": [
+        "Encapsulated wild-type and complemented strains display a clear transparent halo surrounding stained cells, whereas a capsule-biosynthesis deletion mutant displays a smaller or absent halo, corroborated by phosphotungstic-acid TEM."
+      ]
+    }
+  }
+}

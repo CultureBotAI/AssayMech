@@ -1,0 +1,61 @@
+{
+  "source_id": "jui2024",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s3-2": {
+      "section_title": "Biochemical characterization of bacteria",
+      "facts": [
+        "Filter paper is saturated with tetramethyl-p-phenylenediamine dihydrochloride and smeared with fresh bacterial culture; color change to indophenol blue within 10-30 s indicates cytochrome c oxidase activity.",
+        "Colonies from a 24 h culture are incubated aerobically in broth for 18-24 h at 37 +/- 2 C; a 2 mL aliquot is mixed sequentially with 5% alpha-naphthol (reagent A) and 40% KOH (reagent B), where pink-to-red surface color indicates acetoin production.",
+        "Simmons citrate agar vials are inoculated and incubated at 37 C for 24-48 h; a positive reaction is indicated by medium pH elevation shifting bromothymol blue from green to blue."
+      ]
+    },
+    "xml:#s3-4": {
+      "section_title": "Screening for biosurfactant production",
+      "facts": [
+        "Isolates grown 3 days at 37 C/120 rpm in MSM (5% glucose, 2% crude oil) are centrifuged at 9,000 rpm for 10 min to prepare cell-free supernatant for biosurfactant screening.",
+        "Cell-free supernatant is obtained from 3-day MSM (5% glucose, 2% crude oil) cultures centrifuged at 9,000 rpm for 10 min.",
+        "Cell-free culture supernatant is prepared by centrifuging 3-day MSM (5% glucose, 2% crude oil) cultures at 9,000 rpm for 10 min."
+      ]
+    },
+    "xml:#s3-5": {
+      "section_title": "Oil spreading test",
+      "facts": [
+        "200 uL cell-free supernatant is placed onto a thin oil film over ~20 mL distilled water in a 90 mm Petri dish and clearing diameter is measured after 30 s with distilled water (-) and SDS (+) controls."
+      ]
+    },
+    "xml:#s3-6": {
+      "section_title": "Drop collapse test",
+      "facts": [
+        "2 uL petrol oil per 96-well plate well is equilibrated 1 h at 37 C, topped with 5 uL supernatant, and scored at 1 min vs distilled water control: collapsed drops are positive, beaded drops are negative."
+      ]
+    },
+    "xml:#s3-7": {
+      "section_title": "Emulsification activity",
+      "facts": [
+        "2 mL cell-free supernatant and 2 mL hydrocarbon oil are vortexed for 2 min and left standing 24 h at room temperature; E24 (%) = (height of emulsion layer / total height) x 100."
+      ]
+    },
+    "xml:#s3-9": {
+      "section_title": "Bacterial adhesion to hydrocarbon assay",
+      "facts": [
+        "Washed cells in PUM buffer (6 mL) are mixed with 3 mL petrol, pre-incubated 10 min at 37 C, vortexed 5 min, separated 60 min, and quantified at 400 nm as %BATH = (1 - ODb/ODa) x 100 relative to a hydrocarbon-free suspension control."
+      ]
+    },
+    "xml:#s4-1": {
+      "section_title": "Isolation of biosurfactant-producing isolate",
+      "facts": [
+        "Results note that BATH serves as an indirect screening assay for surface hydrophobicity and biosurfactant-associated hydrocarbon adherence.",
+        "Results report triplicate oil-spreading diameters across petrol, kerosene, and diesel and note oil spreading sensitively detects lower biosurfactant concentrations.",
+        "Results score drop collapse across petrol, kerosene, and diesel in parallel with oil spreading and explain drop destabilization by interfacial-tension reduction."
+      ]
+    },
+    "xml:#s4-6": {
+      "section_title": "Characterization of biosurfactant",
+      "facts": [
+        "Discussion pairs emulsification index with Du Nouy ring surface tension and critical micelle concentration (CMC) to characterize biosurfactant physicochemical function."
+      ]
+    }
+  }
+}

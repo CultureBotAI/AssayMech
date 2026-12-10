@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/onpg-beta-galactosidase-assay.yaml",
+    "slug": "onpg-beta-galactosidase-assay"
+  },
+  "session": {
+    "id": "2026-12-10T064026Z-assay-microbio-curation-8bc668",
+    "timestamp": "2026-12-10T06:40:26Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "details": "Author operational microbiology characterization assay AssayMech:onpg-beta-galactosidase-assay (o-Nitrophenyl-beta-D-galactopyranoside (ONPG) colorimetric beta-galactosidase assay) grounded in verified primary method source https://pmc.ncbi.nlm.nih.gov/articles/PMC7710787/ and pinned METPO metadata."
+    }
+  ]
+}

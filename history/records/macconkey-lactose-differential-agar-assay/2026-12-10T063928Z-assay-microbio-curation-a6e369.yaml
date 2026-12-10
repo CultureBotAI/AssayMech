@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/macconkey-lactose-differential-agar-assay.yaml",
+    "slug": "macconkey-lactose-differential-agar-assay"
+  },
+  "session": {
+    "id": "2026-12-10T063928Z-assay-microbio-curation-a6e369",
+    "timestamp": "2026-12-10T06:39:28Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "details": "Author operational microbiology characterization assay AssayMech:macconkey-lactose-differential-agar-assay (MacConkey agar selective-differential lactose fermentation plate assay) grounded in verified primary method source https://pmc.ncbi.nlm.nih.gov/articles/PMC13110482/ and pinned METPO metadata."
+    }
+  ]
+}

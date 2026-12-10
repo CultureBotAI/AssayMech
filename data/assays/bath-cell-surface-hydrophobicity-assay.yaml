@@ -1,0 +1,102 @@
+{
+  "id": "AssayMech:bath-cell-surface-hydrophobicity-assay",
+  "name": "Bacterial adhesion to hydrocarbons (BATH) cell-surface hydrophobicity assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify microbial cell-surface hydrophobicity by partitioning washed logarithmic-phase cells suspended in phosphate-urea-magnesium (PUM) buffer against a liquid hydrocarbon phase and calculating the percentage reduction in aqueous-phase optical density at 400 nm.",
+  "limitations": [
+    "Percentage partitioning depends on hydrocarbon identity (petrol in the cited protocol vs hexadecane/octane in variants), ionic strength/pH of PUM buffer, vortexing energy and duration, and settling time.",
+    "BATH provides an indirect measure of surface hydrophobicity and interfacial partitioning rather than direct chemical identification of biosurfactants or surface polymers.",
+    "Residual hydrocarbon microdroplets or cell clumping in the aqueous phase can distort OD400 readings.",
+    "This record defines an operational partitioning assay and assigns no hydrophobicity score to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+      "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+      "claim": "Washed cells in PUM buffer (6 mL) are mixed with 3 mL petrol, pre-incubated 10 min at 37 C, vortexed 5 min, separated 60 min, and quantified at 400 nm as %BATH = (1 - ODb/ODa) x 100 relative to a hydrocarbon-free suspension control.",
+      "locator": "xml:#s3-9",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+      "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+      "claim": "Results note that BATH serves as an indirect screening assay for surface hydrophobicity and biosurfactant-associated hydrocarbon adherence.",
+      "locator": "xml:#s4-1",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Grow cells to logarithmic phase (3 days, 37 C, 150 rpm in LB from 1% seed culture), harvest at 9,000 rpm and 4 C for 30 min, resuspend in 25 mL PUM buffer (16.948 g/L K2HPO4, 1.8 g/L urea, 7.26 g/L KH2PO4, 0.2 g/L MgSO4.7H2O), combine 6 mL cell suspension with 3 mL petrol in a test tube, pre-incubate at 37 C for 10 min, vortex for 5 min, allow 60 min phase separation, and measure aqueous-phase OD400 before (ODa) and after (ODb) hydrocarbon treatment.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+        "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+        "claim": "Washed cells in PUM buffer (6 mL) are mixed with 3 mL petrol, pre-incubated 10 min at 37 C, vortexed 5 min, separated 60 min, and quantified at 400 nm as %BATH = (1 - ODb/ODa) x 100 relative to a hydrocarbon-free suspension control.",
+        "locator": "xml:#s3-9",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Fraction of suspended bacterial cells partitioning from aqueous PUM buffer to the hydrocarbon interface.",
+    "readout": "Percentage bacterial adhesion to hydrocarbon calculated as %BATH = (1 - (ODb / ODa)) x 100 from 400 nm optical densities before and after phase separation.",
+    "unit": "%",
+    "interpretation": "Higher %BATH values indicate stronger cell-surface affinity for the tested hydrocarbon relative to the untreated aqueous suspension control; compare only across matched buffer, hydrocarbon, and mixing parameters.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+        "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+        "claim": "Washed cells in PUM buffer (6 mL) are mixed with 3 mL petrol, pre-incubated 10 min at 37 C, vortexed 5 min, separated 60 min, and quantified at 400 nm as %BATH = (1 - ODb/ODa) x 100 relative to a hydrocarbon-free suspension control.",
+        "locator": "xml:#s3-9",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+        "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+        "claim": "Results note that BATH serves as an indirect screening assay for surface hydrophobicity and biosurfactant-associated hydrocarbon adherence.",
+        "locator": "xml:#s4-1",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Matched bacterial cell suspension in PUM buffer without petrol hydrocarbon addition.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+          "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+          "claim": "Washed cells in PUM buffer (6 mL) are mixed with 3 mL petrol, pre-incubated 10 min at 37 C, vortexed 5 min, separated 60 min, and quantified at 400 nm as %BATH = (1 - ODb/ODa) x 100 relative to a hydrocarbon-free suspension control.",
+          "locator": "xml:#s3-9",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO commit 800c9d27913158efdf466edf2cd710dbf1ce893f has no cell-surface hydrophobicity or hydrocarbon-adhesion phenotype class."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Target initial ODa standardization range and exact PUM buffer pH verification are not stated in the cited section."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:36:08Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/bath-cell-surface-hydrophobicity-assay/2026-12-10T063608Z-assay-microbio-curation-ca6b75.yaml"
+    }
+  ]
+}

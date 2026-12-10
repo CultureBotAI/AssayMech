@@ -1,0 +1,187 @@
+{
+  "id": "AssayMech:sem-cell-and-colony-morphometry",
+  "name": "Scanning electron microscopy (SEM) cellular morphometry and agar colony morphology assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Characterize macroscopic microbial colony morphology on solid agar (shape, diameter, color/pigmentation, margin, elevation, surface) alongside microscopic cellular shape, length, and width using glutaraldehyde-fixed, ethanol/HMDS-dehydrated, gold-palladium sputter-coated scanning electron microscopy.",
+  "limitations": [
+    "Chemical fixation (2.5% glutaraldehyde), graded ethanol dehydration, HMDS drying, and vacuum sputter coating can induce cell shrinkage or surface artifacts relative to hydrated living cells.",
+    "Colony size, pigmentation, margin, and elevation depend strongly on agar medium formulation, incubation temperature, moisture, and incubation duration.",
+    "The cited study evaluated a single dairy isolate grown on MRS agar and broth; dimensions and colony traits cannot be generalized across different growth media without re-measurement.",
+    "This record defines an operational morphometric assay and asserts no morphological result for any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12700380/",
+      "title": "Whole-genome analysis of Lysinibacillus boronitolerans MSR1: A dairy-isolated multidrug-resistant and non-pathogenic strain",
+      "claim": "Cells from 3 mL broth are centrifuged at 16,000 rpm, suspended in PBS (pH 7.2), fixed in 2.5% glutaraldehyde for 2 h, dehydrated in 50%-100% ethanol and 33%-100% HMDS, air-dried overnight, sputter-coated with gold-palladium, and imaged on a Carl Zeiss Sigma 300 SEM.",
+      "locator": "xml:#sec004",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12700380/",
+      "title": "Whole-genome analysis of Lysinibacillus boronitolerans MSR1: A dairy-isolated multidrug-resistant and non-pathogenic strain",
+      "claim": "Results record macroscopic agar colony diameter (mm), shape, color, margin, elevation, and surface alongside SEM-measured rod shape, average cell length (um), and cell width (um) at 10,000x-40,000x.",
+      "locator": "xml:#sec018",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1000666",
+      "term_name": "cell shape",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO cell shape is directly observed by SEM imaging.",
+          "locator": "/graphs/0/nodes/1176",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:1000881",
+      "term_name": "cell length",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO cell length is quantified in micrometres from calibrated SEM micrographs.",
+          "locator": "/graphs/0/nodes/1293",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:1000882",
+      "term_name": "cell width",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO cell width is quantified in micrometres from calibrated SEM micrographs.",
+          "locator": "/graphs/0/nodes/1294",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:1007062",
+      "term_name": "colony morphology",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO colony morphology captures macroscopic agar colony shape, margin, elevation, size, and surface traits.",
+          "locator": "/graphs/0/nodes/1425",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:1003021",
+      "term_name": "pigmentation",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO pigmentation captures macroscopic colony color on solid growth agar.",
+          "locator": "/graphs/0/nodes/1383",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Inspect single purified colonies grown overnight at 37 C on agar plates for colony shape, diameter (mm), color, margin, elevation, and surface texture; for cellular morphometry, pellet 3 mL broth culture at 16,000 rpm, resuspend in PBS (pH 7.2), fix in 2.5% glutaraldehyde for 2 h, dehydrate through 50%-100% graded ethanol and 33%-100% hexamethyldisilazane (HMDS), air-dry overnight, sputter-coat with gold-palladium, and image by SEM at 10,000x-40,000x magnification.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12700380/",
+        "title": "Whole-genome analysis of Lysinibacillus boronitolerans MSR1: A dairy-isolated multidrug-resistant and non-pathogenic strain",
+        "claim": "Cells from 3 mL broth are centrifuged at 16,000 rpm, suspended in PBS (pH 7.2), fixed in 2.5% glutaraldehyde for 2 h, dehydrated in 50%-100% ethanol and 33%-100% HMDS, air-dried overnight, sputter-coated with gold-palladium, and imaged on a Carl Zeiss Sigma 300 SEM.",
+        "locator": "xml:#sec004",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12700380/",
+        "title": "Whole-genome analysis of Lysinibacillus boronitolerans MSR1: A dairy-isolated multidrug-resistant and non-pathogenic strain",
+        "claim": "Results record macroscopic agar colony diameter (mm), shape, color, margin, elevation, and surface alongside SEM-measured rod shape, average cell length (um), and cell width (um) at 10,000x-40,000x.",
+        "locator": "xml:#sec018",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Macroscopic agar colony architecture/pigmentation and microscopic bacterial cell shape, length, and width.",
+    "readout": "Quantitative cell length and width (micrometres) from SEM images and colony diameter (mm) plus categorical shape, color, margin, elevation, and surface descriptors.",
+    "unit": "um",
+    "interpretation": "Report cell dimensions in micrometres alongside exact fixation/drying chemistry and report colony descriptors together with exact agar medium, temperature, and incubation time.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12700380/",
+        "title": "Whole-genome analysis of Lysinibacillus boronitolerans MSR1: A dairy-isolated multidrug-resistant and non-pathogenic strain",
+        "claim": "Cells from 3 mL broth are centrifuged at 16,000 rpm, suspended in PBS (pH 7.2), fixed in 2.5% glutaraldehyde for 2 h, dehydrated in 50%-100% ethanol and 33%-100% HMDS, air-dried overnight, sputter-coated with gold-palladium, and imaged on a Carl Zeiss Sigma 300 SEM.",
+        "locator": "xml:#sec004",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12700380/",
+        "title": "Whole-genome analysis of Lysinibacillus boronitolerans MSR1: A dairy-isolated multidrug-resistant and non-pathogenic strain",
+        "claim": "Results record macroscopic agar colony diameter (mm), shape, color, margin, elevation, and surface alongside SEM-measured rod shape, average cell length (um), and cell width (um) at 10,000x-40,000x.",
+        "locator": "xml:#sec018",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No calibration bead/grid standard or reference morphological control strain was specified for SEM dimensional verification."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Accelerating voltage, working distance, dehydration step durations, and sample size (number of cells measured per mean length/width) are not specified in the cited sections."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:41:16Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/sem-cell-and-colony-morphometry/2026-12-10T064116Z-assay-microbio-curation-b9612e.yaml"
+    }
+  ]
+}

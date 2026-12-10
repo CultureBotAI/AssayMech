@@ -1,0 +1,154 @@
+{
+  "id": "AssayMech:acetylene-reduction-nitrogenase-assay",
+  "name": "Acetylene reduction gas-chromatography (ARA) nitrogenase activity assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Measure microbial nitrogenase activity indirectly by incubating samples in argon-flushed sealed glass vials injected with acetylene (C2H2) for 7 h, quantifying enzymatically reduced ethylene (C2H4) in the headspace by gas chromatography with flame ionization detection (GC-FID, Porapak N column), and converting ethylene production to estimated N2 fixation via the theoretical 3:1 molar ratio.",
+  "limitations": [
+    "Acetylene is NOT a physiologically inert tracer: it inhibits or differentially up-/down-regulates specific sulfate-reducing bacteria, aerobic methanotrophs (e.g., Methylomicrobium), and nitrous-oxide reductase (denitrification), introducing species-specific unknown directional bias in complex microbial communities.",
+    "The theoretical 3:1 molar conversion factor (3 mol C2H4 reduced per 1 mol N2 fixed) is an approximation that varies with H2 evolution and alternative nitrogenases (V/Fe-only) unless calibrated independently against 15N2 incorporation.",
+    "Evacuating headspace and replacing air with argon measures anaerobic/microoxic nitrogenase activity under artificial headspace conditions and may perturb aerobic diazotrophs.",
+    "This record defines an operational nitrogenase activity proxy assay and assigns no nitrogen-fixation rate to any organism or sediment."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4428210/",
+      "title": "Examining the impact of acetylene on N-fixation and the active sediment microbial community",
+      "claim": "ARA exploits nitrogenase reduction of C2H2 to C2H4 using a theoretical 3:1 molar conversion to N2 fixed, but exhibits experimental artifacts in active communities.",
+      "locator": "xml:#sec1"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4428210/",
+      "title": "Examining the impact of acetylene on N-fixation and the active sediment microbial community",
+      "claim": "Duplicate sediment halves in 40 mL sealed vials (with seawater-alone and 40 mM Na2MoO4 controls) are evacuated, Ar-flushed, injected with 10 mL C2H2, incubated 7 h, and quantified on a Shimadzu GC-FID with an 80/100-mesh Porapak N column using a 3:1 conversion.",
+      "locator": "xml:#sec5"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4428210/",
+      "title": "Examining the impact of acetylene on N-fixation and the active sediment microbial community",
+      "claim": "Demonstrates species-specific acetylene up-/down-regulation of sulfate-reducing bacteria, introducing uncorrectable bias into sediment N-fixation estimates.",
+      "locator": "xml:#sec12"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4428210/",
+      "title": "Examining the impact of acetylene on N-fixation and the active sediment microbial community",
+      "claim": "Documents significant 7 h acetylene-induced shifts in active microbial communities including repression of strictly aerobic methanotrophs (Methylomicrobium).",
+      "locator": "xml:#sec13"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1005039",
+      "term_name": "nitrogen fixation",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO nitrogen fixation is the biological process/phenotype estimated indirectly via nitrogenase-catalyzed acetylene reduction.",
+          "locator": "/graphs/0/nodes/1421",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000017",
+      "term_name": "reduces",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO reduces is an object property directly measured operationally as enzymatic reduction of acetylene (C2H2) to ethylene (C2H4).",
+          "locator": "/graphs/0/nodes/1472",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Place sample aliquots (halved sediment sub-cores in 40 mL sealed glass vials in the cited study) into parallel treatments (acetylene + filtered seawater, acetylene + 40 mM Na2MoO4 sulfate-reducer inhibitor, seawater alone, and 40 mM Na2MoO4 alone), evacuate air headspace, flush with argon gas, inject 10 mL C2H2 into acetylene treatments, incubate 7 h, analyze headspace ethylene (C2H4) by GC-FID equipped with an 80/100-mesh Porapak N column, and convert ethylene rate to estimated N2 fixed using a 3:1 molar ratio.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4428210/",
+        "title": "Examining the impact of acetylene on N-fixation and the active sediment microbial community",
+        "claim": "Duplicate sediment halves in 40 mL sealed vials (with seawater-alone and 40 mM Na2MoO4 controls) are evacuated, Ar-flushed, injected with 10 mL C2H2, incubated 7 h, and quantified on a Shimadzu GC-FID with an 80/100-mesh Porapak N column using a 3:1 conversion.",
+        "locator": "xml:#sec5"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Nitrogenase-catalyzed reduction of headspace acetylene (C2H2) to ethylene (C2H4) as a proxy for dinitrogen fixation.",
+    "readout": "GC-FID headspace ethylene (C2H4) production rate extrapolated to sample area/biomass and converted to theoretical N2-fixation rate via the 3:1 molar ratio.",
+    "unit": "umol N2-N m^-2 h^-1 (via C2H4 GC-FID)",
+    "interpretation": "Ethylene accumulation above no-acetylene controls demonstrates nitrogenase activity, while molybdate-inhibited attenuation implicates sulfate-reducing diazotrophs; interpret absolute N2-fixation rates cautiously due to 3:1 ratio uncertainty and acetylene inhibition artifacts.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4428210/",
+        "title": "Examining the impact of acetylene on N-fixation and the active sediment microbial community",
+        "claim": "ARA exploits nitrogenase reduction of C2H2 to C2H4 using a theoretical 3:1 molar conversion to N2 fixed, but exhibits experimental artifacts in active communities.",
+        "locator": "xml:#sec1"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4428210/",
+        "title": "Examining the impact of acetylene on N-fixation and the active sediment microbial community",
+        "claim": "Duplicate sediment halves in 40 mL sealed vials (with seawater-alone and 40 mM Na2MoO4 controls) are evacuated, Ar-flushed, injected with 10 mL C2H2, incubated 7 h, and quantified on a Shimadzu GC-FID with an 80/100-mesh Porapak N column using a 3:1 conversion.",
+        "locator": "xml:#sec5"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4428210/",
+        "title": "Examining the impact of acetylene on N-fixation and the active sediment microbial community",
+        "claim": "Demonstrates species-specific acetylene up-/down-regulation of sulfate-reducing bacteria, introducing uncorrectable bias into sediment N-fixation estimates.",
+        "locator": "xml:#sec12"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4428210/",
+        "title": "Examining the impact of acetylene on N-fixation and the active sediment microbial community",
+        "claim": "Documents significant 7 h acetylene-induced shifts in active microbial communities including repression of strictly aerobic methanotrophs (Methylomicrobium).",
+        "locator": "xml:#sec13"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Matched no-acetylene controls (filtered seawater alone and 40 mM sodium molybdate alone) and sulfate-reducer-inhibited controls (acetylene + 40 mM Na2MoO4) incubated identically in argon-flushed sealed 40 mL vials.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4428210/",
+          "title": "Examining the impact of acetylene on N-fixation and the active sediment microbial community",
+          "claim": "Duplicate sediment halves in 40 mL sealed vials (with seawater-alone and 40 mM Na2MoO4 controls) are evacuated, Ar-flushed, injected with 10 mL C2H2, incubated 7 h, and quantified on a Shimadzu GC-FID with an 80/100-mesh Porapak N column using a 3:1 conversion.",
+          "locator": "xml:#sec5"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "GC-FID oven/detector temperatures, carrier gas flow rate, injected headspace aliquot volume, ethylene calibration gas standards, and incubation temperature are not detailed in Section sec5 (note Section sec5 also writes '0-2m' where '0-2 cm' is clearly intended next to '2-4 cm')."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:35:31Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/acetylene-reduction-nitrogenase-assay/2026-12-10T063531Z-assay-microbio-curation-c4781a.yaml"
+    }
+  ]
+}

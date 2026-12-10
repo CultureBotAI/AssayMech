@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/temperature-growth-range-assay.yaml",
+    "slug": "temperature-growth-range-assay"
+  },
+  "session": {
+    "id": "2026-12-10T064159Z-assay-microbio-curation-06910a",
+    "timestamp": "2026-12-10T06:41:59Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "details": "Author operational microbiology characterization assay AssayMech:temperature-growth-range-assay (Multi-temperature microbial growth range assay) grounded in verified primary method source https://pmc.ncbi.nlm.nih.gov/articles/PMC12654729/ and pinned METPO metadata."
+    }
+  ]
+}

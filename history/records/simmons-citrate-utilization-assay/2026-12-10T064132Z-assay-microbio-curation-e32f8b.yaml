@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/simmons-citrate-utilization-assay.yaml",
+    "slug": "simmons-citrate-utilization-assay"
+  },
+  "session": {
+    "id": "2026-12-10T064132Z-assay-microbio-curation-e32f8b",
+    "timestamp": "2026-12-10T06:41:32Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "details": "Author operational microbiology characterization assay AssayMech:simmons-citrate-utilization-assay (Simmons citrate agar sole-carbon-source utilization assay) grounded in verified primary method source https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/ and pinned METPO metadata."
+    }
+  ]
+}

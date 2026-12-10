@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/chrome-azurol-s-siderophore-assay.yaml",
+    "slug": "chrome-azurol-s-siderophore-assay"
+  },
+  "session": {
+    "id": "2026-12-10T063708Z-assay-microbio-curation-aea707",
+    "timestamp": "2026-12-10T06:37:08Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "details": "Author operational microbiology characterization assay AssayMech:chrome-azurol-s-siderophore-assay (Chrome Azurol S (CAS) blue-agar siderophore iron-chelation halo assay) grounded in verified primary method source https://pmc.ncbi.nlm.nih.gov/articles/PMC13834732/ and pinned METPO metadata."
+    }
+  ]
+}

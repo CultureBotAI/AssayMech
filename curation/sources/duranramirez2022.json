@@ -1,0 +1,25 @@
+{
+  "source_id": "duranramirez2022",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8980526/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s2_1": {
+      "section_title": "Bacterial Strains and Growth Conditions",
+      "facts": [
+        "Christensen urea agar plates and slants supplemented with filter-sterilized 40% urea solution are inoculated with a single colony from BHI agar and incubated at 37 C for 50 h."
+      ]
+    },
+    "xml:#s3_2": {
+      "section_title": "Christensen Urea Agar Assay",
+      "facts": [
+        "Proteus spp. positive control turns the plate pink by 6 h, E. coli negative control and S. aureus ureC mutants remain unchanged over 50 h, and slower urease producers require 24-50 h for complete color change."
+      ]
+    },
+    "xml:#s4": {
+      "section_title": "Discussion",
+      "facts": [
+        "Discussion emphasizes that Christensen urea agar is inherently qualitative and favors rapid urease producers over slower or lower-activity taxa."
+      ]
+    }
+  }
+}

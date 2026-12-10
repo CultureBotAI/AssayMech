@@ -1,0 +1,139 @@
+{
+  "id": "AssayMech:dnase-agar-hydrolysis-assay",
+  "name": "DNase agar hydrochloric-acid precipitation hydrolysis assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Detect extracellular microbial deoxyribonuclease (DNase) activity by growing isolates on DNA-containing agar (2 g/L DNA, pH 7.5), flooding the incubated plate with 1 N HCl to precipitate intact polymeric DNA, and inspecting for a clear zone of DNA hydrolysis surrounding colonies.",
+  "limitations": [
+    "Flooding plates with 1 N HCl is bactericidal and destructive to colonies, preventing subculturing from the flooded plate after scoring, and precipitates fade over time so plates must be read promptly.",
+    "Unlike thermonuclease assays (which heat-inactivate heat-labile nucleases), standard unheated DNase agar detects any extracellular DNase active under the incubation conditions.",
+    "The cited primary method does not specify incubation temperature/duration, flooding wait time, or concurrent DNase-positive and DNase-negative reference control strains.",
+    "This record defines an operational DNase hydrolysis assay and assigns no nuclease outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417121/",
+      "title": "Targeted inhibition of mecA and agrA genes in clinical MRSA isolates by natural bioactive compounds",
+      "claim": "Isolates are tested on DNase medium (10 g casein digest, 10 g yeast extract, 2 g DNA, 5 g NaCl, 15 g agar, pH 7.5) and flooded with 1 N HCl to visualize zones of DNA clearance.",
+      "locator": "xml:#s2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417121/",
+      "title": "Targeted inhibition of mecA and agrA genes in clinical MRSA isolates by natural bioactive compounds",
+      "claim": "Zone of clearance on DNase agar is recorded as a positive DNase reaction (53/150 nasal swab isolates positive).",
+      "locator": "xml:#s3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417121/",
+      "title": "Targeted inhibition of mecA and agrA genes in clinical MRSA isolates by natural bioactive compounds",
+      "claim": "Discussion identifies the DNase agar test as a confirmatory enzyme-hydrolysis screen alongside coagulase and catalase.",
+      "locator": "xml:#s4",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000013",
+      "term_name": "hydrolyzes",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO hydrolyzes is an object property tested operationally for extracellular enzymatic hydrolysis of polymerized DNA.",
+          "locator": "/graphs/0/nodes/1468",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000302",
+      "term_name": "shows activity of",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO shows activity of is an object property assessed operationally for extracellular DNase enzyme activity.",
+          "locator": "/graphs/0/nodes/1561",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Inoculate isolated colonies onto DNase agar medium (per liter: 10 g pancreatic digest of casein, 10 g yeast extract, 2 g deoxyribonucleic acid, 5 g NaCl, 15 g agar, pH 7.5), incubate to permit colony growth and enzyme secretion, flood the agar surface with 1 N HCl to precipitate unhydrolyzed DNA, and inspect visually for a transparent clearance zone surrounding growth.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417121/",
+        "title": "Targeted inhibition of mecA and agrA genes in clinical MRSA isolates by natural bioactive compounds",
+        "claim": "Isolates are tested on DNase medium (10 g casein digest, 10 g yeast extract, 2 g DNA, 5 g NaCl, 15 g agar, pH 7.5) and flooded with 1 N HCl to visualize zones of DNA clearance.",
+        "locator": "xml:#s2",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Extracellular enzymatic depolymerization of intact high-molecular-weight DNA in solid agar.",
+    "readout": "Qualitative transparent clearing zone surrounding bacterial growth against a cloudy white HCl-precipitated DNA background.",
+    "interpretation": "A clear zone around colonies after 1 N HCl flooding indicates DNA hydrolysis by secreted DNase (degraded oligonucleotides remain acid-soluble); uniformly opaque white agar up to colony margins indicates no detectable DNase activity.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417121/",
+        "title": "Targeted inhibition of mecA and agrA genes in clinical MRSA isolates by natural bioactive compounds",
+        "claim": "Isolates are tested on DNase medium (10 g casein digest, 10 g yeast extract, 2 g DNA, 5 g NaCl, 15 g agar, pH 7.5) and flooded with 1 N HCl to visualize zones of DNA clearance.",
+        "locator": "xml:#s2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417121/",
+        "title": "Targeted inhibition of mecA and agrA genes in clinical MRSA isolates by natural bioactive compounds",
+        "claim": "Zone of clearance on DNase agar is recorded as a positive DNase reaction (53/150 nasal swab isolates positive).",
+        "locator": "xml:#s3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417121/",
+        "title": "Targeted inhibition of mecA and agrA genes in clinical MRSA isolates by natural bioactive compounds",
+        "claim": "Discussion identifies the DNase agar test as a confirmatory enzyme-hydrolysis screen alongside coagulase and catalase.",
+        "locator": "xml:#s4",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "The cited study did not report parallel DNase-positive (e.g., S. aureus ATCC 25923) and DNase-negative (e.g., S. epidermidis) control strains on the DNase plates."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Incubation duration and temperature before 1 N HCl flooding, exact HCl volume, and post-flood reading delay are not specified in Section 2.2 (note the text also writes 'Deoxyribose production' in one phrase when introducing the DNase agar assay)."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:37:25Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/dnase-agar-hydrolysis-assay/2026-12-10T063725Z-assay-microbio-curation-bdcce3.yaml"
+    }
+  ]
+}

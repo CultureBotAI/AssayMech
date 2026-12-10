@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/kovacs-reagent-indole-assay.yaml",
+    "slug": "kovacs-reagent-indole-assay"
+  },
+  "session": {
+    "id": "2026-12-10T063911Z-assay-microbio-curation-486ec0",
+    "timestamp": "2026-12-10T06:39:11Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "details": "Author operational microbiology characterization assay AssayMech:kovacs-reagent-indole-assay (Kovacs reagent spectrophotometric supernatant indole assay) grounded in verified primary method source https://pmc.ncbi.nlm.nih.gov/articles/PMC12719787/ and pinned METPO metadata."
+    }
+  ]
+}

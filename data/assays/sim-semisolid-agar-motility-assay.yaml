@@ -1,0 +1,107 @@
+{
+  "id": "AssayMech:sim-semisolid-agar-motility-assay",
+  "name": "SIM semisolid agar stab bacterial motility assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Detect active bacterial motility by vertically stab-inoculating a straight needle into semisolid sulfide-indole-motility (SIM) agar (3.5 g/L agar) and observing diffuse turbidity spreading outward from the stab line after incubation.",
+  "limitations": [
+    "Lateral needle movement during stabbing or withdrawal can mechanically distribute non-motile cells and generate false-positive motility.",
+    "Strictly aerobic motile bacteria may grow only near the top surface of deep stabs, making subsurface motility difficult to discern.",
+    "The cited study incubated psychrotolerant isolates at 15 C for 48 h without reporting known motile and non-motile control strains; optimal temperature and agar concentration vary across taxa.",
+    "This record defines an operational motility assay and assigns no motility outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12043392/",
+      "title": "Bioprospecting Bacteria From Psychrophilic Anaerobic Digestate for Potential Plant Growth-Promoting Attributes",
+      "claim": "SIM medium (20 g/L tryptone, 6.1 g/L peptone, 0.2 g/L ferrous ammonium sulfate, 0.2 g/L sodium thiosulfate, 3.5 g/L agar) is vertically stab-inoculated without touching the bottom and withdrawn along the same track; diffuse spread beyond the stab line confirms motility.",
+      "locator": "xml:#sec2.4.8",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12043392/",
+      "title": "Bioprospecting Bacteria From Psychrophilic Anaerobic Digestate for Potential Plant Growth-Promoting Attributes",
+      "claim": "Results classify isolates as motile or non-motile based on diffuse growth in SIM medium at 15 C.",
+      "locator": "xml:#sec3.3",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1000701",
+      "term_name": "motility",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO motility is the phenotype class tested operationally by semisolid SIM stab diffusion, distinct from motile and non motile outcome classes.",
+          "locator": "/graphs/0/nodes/1211",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Prepare sterile SIM semisolid medium in tubes (20 g/L tryptone, 6.1 g/L peptone, 0.2 g/L ferrous ammonium sulfate, 0.2 g/L sodium thiosulfate, 3.5 g/L agar), pick a well-isolated colony with a sterile straight needle, stab vertically without touching the tube bottom, withdraw strictly along the original stab line, incubate (48 h at 15 C for psychrotolerant isolates in the cited study), and inspect visually for outward growth.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12043392/",
+        "title": "Bioprospecting Bacteria From Psychrophilic Anaerobic Digestate for Potential Plant Growth-Promoting Attributes",
+        "claim": "SIM medium (20 g/L tryptone, 6.1 g/L peptone, 0.2 g/L ferrous ammonium sulfate, 0.2 g/L sodium thiosulfate, 3.5 g/L agar) is vertically stab-inoculated without touching the bottom and withdrawn along the same track; diffuse spread beyond the stab line confirms motility.",
+        "locator": "xml:#sec2.4.8",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Active microbial locomotion through a low-percentage (0.35% w/v) semisolid agar matrix.",
+    "readout": "Qualitative visual pattern of growth in semisolid SIM medium: diffuse turbidity radiating away from the stab line (motile) vs growth strictly confined to the inoculation track with clear surrounding agar (non-motile).",
+    "interpretation": "Diffuse outward cloudiness beyond a cleanly executed vertical stab indicates motility under the tested medium and temperature; absence of diffusion does not exclude motility under alternative conditions or surface swarming.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12043392/",
+        "title": "Bioprospecting Bacteria From Psychrophilic Anaerobic Digestate for Potential Plant Growth-Promoting Attributes",
+        "claim": "SIM medium (20 g/L tryptone, 6.1 g/L peptone, 0.2 g/L ferrous ammonium sulfate, 0.2 g/L sodium thiosulfate, 3.5 g/L agar) is vertically stab-inoculated without touching the bottom and withdrawn along the same track; diffuse spread beyond the stab line confirms motility.",
+        "locator": "xml:#sec2.4.8",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12043392/",
+        "title": "Bioprospecting Bacteria From Psychrophilic Anaerobic Digestate for Potential Plant Growth-Promoting Attributes",
+        "claim": "Results classify isolates as motile or non-motile based on diffuse growth in SIM medium at 15 C.",
+        "locator": "xml:#sec3.3",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "The cited study did not report parallel known motile positive and non-motile negative control strains or uninoculated SIM control tubes."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Incubation temperature (15 C in the cited psychrophile study) must be adapted to the target organism's growth temperature; exact medium pH and tube fill depth are deferred to the manufacturer instructions."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:41:27Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/sim-semisolid-agar-motility-assay/2026-12-10T064127Z-assay-microbio-curation-ed8c1e.yaml"
+    }
+  ]
+}

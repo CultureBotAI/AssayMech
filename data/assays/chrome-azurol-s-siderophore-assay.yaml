@@ -1,0 +1,146 @@
+{
+  "id": "AssayMech:chrome-azurol-s-siderophore-assay",
+  "name": "Chrome Azurol S (CAS) blue-agar siderophore iron-chelation halo assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Detect and semi-quantitatively score extracellular microbial siderophore production by growing bacterial strains on blue Chrome Azurol S (CAS)-Fe(III) indicator agar (incubated 48 h at 37 C in triplicate), observing iron-removal color conversion to a yellow-to-orange halo, and calculating the siderophore production coefficient k = halo diameter / colony diameter standardized against reference strain Klebsiella pneumoniae ATCC 700603.",
+  "limitations": [
+    "CAS agar detects non-specific Fe(III) chelation from the blue CAS-Fe(III)-HDTMA/CTAB complex; organic acids or non-siderophore chelators can also generate halos, and the cationic detergent HDTMA/CTAB in universal CAS agar is toxic to many Gram-positive bacteria and fungi unless modified (e.g., overlay CAS).",
+    "The siderophore production coefficient k (halo diameter / colony diameter) and quartile high-producer cutoff (k >= 2.00 in the cited K. pneumoniae study) depend on agar composition, carbon source (glucose), incubation time, and strain collection distribution, and do not identify siderophore chemical class (catecholate, hydroxamate, carboxylate).",
+    "Kuznetsova et al. (2026) standardized against K. pneumoniae ATCC 700603 at 37 C for 48 h, while Akindolire et al. (2025) additionally specified a non-inoculated CAS agar control plate; combine both control practices.",
+    "This record defines an operational CAS siderophore assay and assigns no siderophore phenotype to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13834732/",
+      "title": "Siderophore Production and Receptor Diversity in Nosocomial Klebsiella pneumoniae: Associations With Hypervirulence, Antibiotic Resistance, and Biofilm Formation",
+      "claim": "Strains are grown on glucose-supplemented CAS agar at 37 C for 48 h alongside K. pneumoniae ATCC 700603; yellow-to-orange halos yield siderophore coefficient k = halo diameter (mm) / colony diameter (mm), with k >= 2.00 corresponding to Q3 high producers in that cohort.",
+      "locator": "xml:#sec-0004",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13834732/",
+      "title": "Siderophore Production and Receptor Diversity in Nosocomial Klebsiella pneumoniae: Associations With Hypervirulence, Antibiotic Resistance, and Biofilm Formation",
+      "claim": "CAS-agar assays are performed in triplicate per strain and summarized as medians and interquartile ranges.",
+      "locator": "xml:#sec-0009",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12043392/",
+      "title": "Bioprospecting Bacteria From Psychrophilic Anaerobic Digestate for Potential Plant Growth-Promoting Attributes",
+      "claim": "Triplicate spot-inoculated CAS agar plates include a non-inoculated CAS control plate to verify dye background stability.",
+      "locator": "xml:#sec2.4.4",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000202",
+      "term_name": "produces",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO produces is an object property screened operationally for extracellular iron-chelating siderophore production on CAS blue agar.",
+          "locator": "/graphs/0/nodes/1522",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Spot-inoculate bacterial strains in triplicate onto blue Chrome Azurol S (CAS) agar supplemented with glucose as sole carbon source (alongside K. pneumoniae ATCC 700603 reference strain and an uninoculated CAS control plate), incubate at 37 C for 48 h, observe yellow-to-orange halo development around colonies, measure halo and colony diameters (mm), and calculate siderophore production coefficient k = halo diameter / colony diameter.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13834732/",
+        "title": "Siderophore Production and Receptor Diversity in Nosocomial Klebsiella pneumoniae: Associations With Hypervirulence, Antibiotic Resistance, and Biofilm Formation",
+        "claim": "Strains are grown on glucose-supplemented CAS agar at 37 C for 48 h alongside K. pneumoniae ATCC 700603; yellow-to-orange halos yield siderophore coefficient k = halo diameter (mm) / colony diameter (mm), with k >= 2.00 corresponding to Q3 high producers in that cohort.",
+        "locator": "xml:#sec-0004",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13834732/",
+        "title": "Siderophore Production and Receptor Diversity in Nosocomial Klebsiella pneumoniae: Associations With Hypervirulence, Antibiotic Resistance, and Biofilm Formation",
+        "claim": "CAS-agar assays are performed in triplicate per strain and summarized as medians and interquartile ranges.",
+        "locator": "xml:#sec-0009",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12043392/",
+        "title": "Bioprospecting Bacteria From Psychrophilic Anaerobic Digestate for Potential Plant Growth-Promoting Attributes",
+        "claim": "Triplicate spot-inoculated CAS agar plates include a non-inoculated CAS control plate to verify dye background stability.",
+        "locator": "xml:#sec2.4.4",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Extracellular Fe(III)-chelating activity stripping iron from the blue CAS-Fe(III)-detergent indicator complex.",
+    "readout": "Yellow-to-orange halo diameter (mm), colony diameter (mm), and dimensionless siderophore production coefficient k = halo diameter / colony diameter across triplicate plates.",
+    "unit": "ratio (mm/mm)",
+    "interpretation": "Yellow-to-orange halo formation around colonies indicates Fe(III)-chelating siderophore production (k > 1); compare k quantitatively against reference strain ATCC 700603 and verify chemical class separately (e.g., Arnow or Csaky assays).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13834732/",
+        "title": "Siderophore Production and Receptor Diversity in Nosocomial Klebsiella pneumoniae: Associations With Hypervirulence, Antibiotic Resistance, and Biofilm Formation",
+        "claim": "Strains are grown on glucose-supplemented CAS agar at 37 C for 48 h alongside K. pneumoniae ATCC 700603; yellow-to-orange halos yield siderophore coefficient k = halo diameter (mm) / colony diameter (mm), with k >= 2.00 corresponding to Q3 high producers in that cohort.",
+        "locator": "xml:#sec-0004",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13834732/",
+        "title": "Siderophore Production and Receptor Diversity in Nosocomial Klebsiella pneumoniae: Associations With Hypervirulence, Antibiotic Resistance, and Biofilm Formation",
+        "claim": "CAS-agar assays are performed in triplicate per strain and summarized as medians and interquartile ranges.",
+        "locator": "xml:#sec-0009",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Reference siderophore-producing standard strain Klebsiella pneumoniae ATCC 700603 in triplicate (Kuznetsova et al., 2026) and uninoculated CAS agar plate negative control (Akindolire et al., 2025).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13834732/",
+          "title": "Siderophore Production and Receptor Diversity in Nosocomial Klebsiella pneumoniae: Associations With Hypervirulence, Antibiotic Resistance, and Biofilm Formation",
+          "claim": "Strains are grown on glucose-supplemented CAS agar at 37 C for 48 h alongside K. pneumoniae ATCC 700603; yellow-to-orange halos yield siderophore coefficient k = halo diameter (mm) / colony diameter (mm), with k >= 2.00 corresponding to Q3 high producers in that cohort.",
+          "locator": "xml:#sec-0004",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12043392/",
+          "title": "Bioprospecting Bacteria From Psychrophilic Anaerobic Digestate for Potential Plant Growth-Promoting Attributes",
+          "claim": "Triplicate spot-inoculated CAS agar plates include a non-inoculated CAS control plate to verify dye background stability.",
+          "locator": "xml:#sec2.4.4",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact CAS dye, FeCl3, and CTAB/HDTMA masses and basal glucose concentration are referenced to Schwyn & Neilands / Louden protocols rather than printed in Section sec-0004."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:37:08Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/chrome-azurol-s-siderophore-assay/2026-12-10T063708Z-assay-microbio-curation-aea707.yaml"
+    }
+  ]
+}

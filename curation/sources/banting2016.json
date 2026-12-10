@@ -1,0 +1,25 @@
+{
+  "source_id": "banting2016",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4984289/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec2-5": {
+      "section_title": "Matrix spikes.",
+      "facts": [
+        "Known C. jejuni ATCC 29428 suspensions (~100 to 10^5 CFU, concomitantly plate-counted) are spiked into water samples before centrifugation to measure assay recovery."
+      ]
+    },
+    "xml:#sec2-6": {
+      "section_title": "Miniaturized MPN-qPCR assay for irrigation water.",
+      "facts": [
+        "Samples are split into three 1 mL aliquots in deep-well 96-well plates, serially diluted to 10^-3 in Bolton broth, incubated 42-44 h microaerobically at 37 C or 42 C (optionally transferred 1:3 to 150 ug/mL TTC secondary plates)."
+      ]
+    },
+    "xml:#sec3-1": {
+      "section_title": "Campylobacter MPN-qPCR method validation using matrix spikes.",
+      "facts": [
+        "Validation across 16 sampling dates demonstrates detection down to ~1 CFU after enrichment, with recovery 0.5%-71% at 37 C vs 9%-171% at 42 C due to reduced competing microbiota."
+      ]
+    }
+  }
+}

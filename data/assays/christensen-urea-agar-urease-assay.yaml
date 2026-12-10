@@ -1,0 +1,149 @@
+{
+  "id": "AssayMech:christensen-urea-agar-urease-assay",
+  "name": "Christensen urea agar phenol-red urease hydrolysis assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Detect bacterial urea hydrolysis operationally by inoculating a single colony onto Christensen urea agar plates or slants supplemented with filter-sterilized 40% urea solution, incubating at 37 C for up to 50 h, and monitoring phenol-red alkalinization from yellow/orange to bright pink.",
+  "limitations": [
+    "Christensen urea agar provides a qualitative visual readout whose detection kinetics vary dramatically across taxa (6 h for rapid producers such as Proteus spp. vs 24-50 h for slower producers such as clinical Staphylococcus aureus strains); stopping inspection too early (e.g., at 6-24 h) causes false negatives for low-activity urease producers.",
+    "Phenol-red alkalinization is an indirect pH readout that can be confounded if prolonged incubation permits non-urease peptone alkalinization; genetic ureC deletion controls verified specificity in the cited study.",
+    "Quantitative comparison of regulation or reaction rate requires a complementary liquid kinetic assay rather than solid Christensen agar.",
+    "This record defines an operational urease assay distinct from the conceptual METPO urease test class and assigns no organism-level outcome."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8980526/",
+      "title": "Semi-Quantitative Assay to Measure Urease Activity by Urinary Catheter-Associated Uropathogens",
+      "claim": "Christensen urea agar plates and slants supplemented with filter-sterilized 40% urea solution are inoculated with a single colony from BHI agar and incubated at 37 C for 50 h.",
+      "locator": "xml:#s2_1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8980526/",
+      "title": "Semi-Quantitative Assay to Measure Urease Activity by Urinary Catheter-Associated Uropathogens",
+      "claim": "Proteus spp. positive control turns the plate pink by 6 h, E. coli negative control and S. aureus ureC mutants remain unchanged over 50 h, and slower urease producers require 24-50 h for complete color change.",
+      "locator": "xml:#s3_2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8980526/",
+      "title": "Semi-Quantitative Assay to Measure Urease Activity by Urinary Catheter-Associated Uropathogens",
+      "claim": "Discussion emphasizes that Christensen urea agar is inherently qualitative and favors rapid urease producers over slower or lower-activity taxa.",
+      "locator": "xml:#s4",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1007082",
+      "term_name": "urease test",
+      "entity_type": "CLASS",
+      "relation": "ASSAY_IDENTITY",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO urease test is the named assay class realized operationally by Christensen urea agar testing, distinct from urease positive and urease negative outcome classes.",
+          "locator": "/graphs/0/nodes/1442",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000013",
+      "term_name": "hydrolyzes",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO hydrolyzes is an object property tested operationally for urea hydrolysis via ammonia-driven alkalinization on Christensen urea agar.",
+          "locator": "/graphs/0/nodes/1468",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Prepare Christensen urea agar plates or slants supplemented with filter-sterilized 40% urea solution per manufacturer instructions, inoculate with a single isolated colony from BHI agar, incubate at 37 C for up to 50 h, and monitor periodically (e.g., 6, 24, 34, and 50 h) for pink color change of the phenol-red medium.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8980526/",
+        "title": "Semi-Quantitative Assay to Measure Urease Activity by Urinary Catheter-Associated Uropathogens",
+        "claim": "Christensen urea agar plates and slants supplemented with filter-sterilized 40% urea solution are inoculated with a single colony from BHI agar and incubated at 37 C for 50 h.",
+        "locator": "xml:#s2_1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8980526/",
+        "title": "Semi-Quantitative Assay to Measure Urease Activity by Urinary Catheter-Associated Uropathogens",
+        "claim": "Proteus spp. positive control turns the plate pink by 6 h, E. coli negative control and S. aureus ureC mutants remain unchanged over 50 h, and slower urease producers require 24-50 h for complete color change.",
+        "locator": "xml:#s3_2",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Urease-catalyzed hydrolysis of urea releasing alkaline ammonia in buffered Christensen urea agar.",
+    "readout": "Qualitative pink color shift of phenol-red indicator across the agar slant or plate over 6-50 h incubation at 37 C.",
+    "interpretation": "Conversion of the agar to pink indicates urease-mediated alkalinization relative to the non-urease negative control and ureC-deficient mutant controls; record time to color change because slow producers require 24-50 h.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8980526/",
+        "title": "Semi-Quantitative Assay to Measure Urease Activity by Urinary Catheter-Associated Uropathogens",
+        "claim": "Proteus spp. positive control turns the plate pink by 6 h, E. coli negative control and S. aureus ureC mutants remain unchanged over 50 h, and slower urease producers require 24-50 h for complete color change.",
+        "locator": "xml:#s3_2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8980526/",
+        "title": "Semi-Quantitative Assay to Measure Urease Activity by Urinary Catheter-Associated Uropathogens",
+        "claim": "Discussion emphasizes that Christensen urea agar is inherently qualitative and favors rapid urease producers over slower or lower-activity taxa.",
+        "locator": "xml:#s4",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Rapid urease-positive control (Proteus spp.), non-urease-producing negative control (Escherichia coli), and isogenic S. aureus ureC clean-deletion and transposon mutants showing no color change across 50 h.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8980526/",
+          "title": "Semi-Quantitative Assay to Measure Urease Activity by Urinary Catheter-Associated Uropathogens",
+          "claim": "Proteus spp. positive control turns the plate pink by 6 h, E. coli negative control and S. aureus ureC mutants remain unchanged over 50 h, and slower urease producers require 24-50 h for complete color change.",
+          "locator": "xml:#s3_2",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact final urea concentration after supplementing the Sigma Christensen Urea Agar base with 40% filter-sterilized urea solution is deferred to the manufacturer protocol."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:37:02Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/christensen-urea-agar-urease-assay/2026-12-10T063702Z-assay-microbio-curation-544f87.yaml"
+    }
+  ]
+}

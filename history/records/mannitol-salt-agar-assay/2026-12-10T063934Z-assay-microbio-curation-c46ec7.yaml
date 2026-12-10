@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/mannitol-salt-agar-assay.yaml",
+    "slug": "mannitol-salt-agar-assay"
+  },
+  "session": {
+    "id": "2026-12-10T063934Z-assay-microbio-curation-c46ec7",
+    "timestamp": "2026-12-10T06:39:34Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "details": "Author operational microbiology characterization assay AssayMech:mannitol-salt-agar-assay (Mannitol Salt Agar (MSA) selective-differential halotolerance and mannitol fermentation assay) grounded in verified primary method source https://pmc.ncbi.nlm.nih.gov/articles/PMC12417121/ and pinned METPO metadata."
+    }
+  ]
+}

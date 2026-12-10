@@ -1,0 +1,19 @@
+{
+  "source_id": "rahman2025",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12700380/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec004": {
+      "section_title": "Physiological, morphological and biochemical characterization of isolate",
+      "facts": [
+        "Cells from 3 mL broth are centrifuged at 16,000 rpm, suspended in PBS (pH 7.2), fixed in 2.5% glutaraldehyde for 2 h, dehydrated in 50%-100% ethanol and 33%-100% HMDS, air-dried overnight, sputter-coated with gold-palladium, and imaged on a Carl Zeiss Sigma 300 SEM."
+      ]
+    },
+    "xml:#sec018": {
+      "section_title": "Characteristics of the isolated strain",
+      "facts": [
+        "Results record macroscopic agar colony diameter (mm), shape, color, margin, elevation, and surface alongside SEM-measured rod shape, average cell length (um), and cell width (um) at 10,000x-40,000x."
+      ]
+    }
+  }
+}

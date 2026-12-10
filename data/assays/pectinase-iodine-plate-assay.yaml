@@ -1,0 +1,143 @@
+{
+  "id": "AssayMech:pectinase-iodine-plate-assay",
+  "name": "Citrus-pectin iodine halo plate and DNS reducing-sugar pectinase assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Screen bacteria for extracellular pectinase activity on 10 g/L citrus-pectin agar (pH 10.5 for alkaliphiles) by flooding duplicate plates with Lugol's iodine to calculate halo-to-colony pectinase index (PI = Dh/Dc), followed by quantitative secondary assay of cell-free supernatant on 0.5% polygalacturonic acid at 55 C using dinitrosalicylic acid (DNS) reducing-sugar spectrophotometry against a heat-inactivated enzyme control.",
+  "limitations": [
+    "Primary Lugol's iodine plate screening is semi-quantitative and sensitive to colony growth rate and agar pH; secondary DNS spectrophotometry measures reducing-sugar release (galacturonic acid equivalents) under defined buffer/temperature conditions (pH 10.5, 55 C, 10 min in the cited alkaliphile protocol).",
+    "Iodine staining kills plated cells, necessitating duplicate unstained plates for downstream isolate recovery.",
+    "The cited protocol was formulated specifically for alkaliphilic isolates at pH 10.5 (with separately autoclaved 10 g/L Na2CO3) and requires pH/buffer adjustment for neutrophilic microbes.",
+    "This record defines an operational two-stage pectinase assay and assigns no enzymatic outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+      "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+      "claim": "Duplicate 10 g/L citrus-pectin agar plates (pH 10.5) inoculated with 4 uL culture are incubated 72 h at 37 C and flooded with Lugol's iodine (5 min) to compute PI = Dh/Dc from halo and colony diameters (mm).",
+      "locator": "xml:#mbo370058-sec-0040",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+      "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+      "claim": "Cell-free supernatant (200 uL) is incubated with 800 uL 0.5% polygalacturonic acid in 50 mM glycine-NaOH (pH 10.5) at 55 C for 10 min and quantified by DNS spectrophotometry (1 U = 1 umol D-galacturonic acid/min) against a heat-inactivated (95 C, 30 min) enzyme control.",
+      "locator": "xml:#mbo370058-sec-0050",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000013",
+      "term_name": "hydrolyzes",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO hydrolyzes is an object property assessed operationally for cleavage of citrus pectin and polygalacturonic acid.",
+          "locator": "/graphs/0/nodes/1468",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000302",
+      "term_name": "shows activity of",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO shows activity of is an object property quantified operationally for extracellular pectinase/polygalacturonase activity.",
+          "locator": "/graphs/0/nodes/1561",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Spot-inoculate 4 uL glycerol stock in duplicate onto citrus-pectin agar (10 g/L citrus pectin, 3 g/L peptone, 3 g/L yeast extract, CaCl2, MnSO4, MgCl2, K2HPO4, NaCl, 10 g/L separately autoclaved Na2CO3 to pH 10.5, 20 g/L agar), incubate 72 h at 37 C, flood one set with Lugol's iodine (1.0 g I2, 5.0 g KI in 330 mL water) for 5 min, and measure Dh/Dc; for positive isolates, culture 48 h at 37 C/200 rpm in pectin broth, harvest cell-free supernatant (5,000 x g, 30 min, 4 C), react 200 uL supernatant with 800 uL 0.5% (w/v) polygalacturonic acid in 50 mM glycine-NaOH (pH 10.5) at 55 C for 10 min, and quantify reducing sugars by DNS spectrophotometry vs heat-inactivated crude enzyme (95 C, 30 min).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+        "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+        "claim": "Duplicate 10 g/L citrus-pectin agar plates (pH 10.5) inoculated with 4 uL culture are incubated 72 h at 37 C and flooded with Lugol's iodine (5 min) to compute PI = Dh/Dc from halo and colony diameters (mm).",
+        "locator": "xml:#mbo370058-sec-0040",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+        "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+        "claim": "Cell-free supernatant (200 uL) is incubated with 800 uL 0.5% polygalacturonic acid in 50 mM glycine-NaOH (pH 10.5) at 55 C for 10 min and quantified by DNS spectrophotometry (1 U = 1 umol D-galacturonic acid/min) against a heat-inactivated (95 C, 30 min) enzyme control.",
+        "locator": "xml:#mbo370058-sec-0050",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Extracellular enzymatic hydrolysis of citrus pectin (plate halo) and polygalacturonic acid (liberated D-(+)-galacturonic acid reducing sugars).",
+    "readout": "Primary plate pectinase index PI = Dh / Dc (halo diameter mm / colony diameter mm) and secondary liquid pectinase activity in enzyme units (1 U = 1 umol D-(+)-galacturonic acid reducing sugars released per minute).",
+    "unit": "U/mL",
+    "interpretation": "Clear halos on iodine-flooded pectin plates (PI > 1) identify presumptive pectinase producers, confirmed and quantified in U/mL by DNS reducing-sugar release above the matched heat-inactivated enzyme control.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+        "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+        "claim": "Duplicate 10 g/L citrus-pectin agar plates (pH 10.5) inoculated with 4 uL culture are incubated 72 h at 37 C and flooded with Lugol's iodine (5 min) to compute PI = Dh/Dc from halo and colony diameters (mm).",
+        "locator": "xml:#mbo370058-sec-0040",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+        "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+        "claim": "Cell-free supernatant (200 uL) is incubated with 800 uL 0.5% polygalacturonic acid in 50 mM glycine-NaOH (pH 10.5) at 55 C for 10 min and quantified by DNS spectrophotometry (1 U = 1 umol D-galacturonic acid/min) against a heat-inactivated (95 C, 30 min) enzyme control.",
+        "locator": "xml:#mbo370058-sec-0050",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Heat-inactivated crude enzyme supernatant control (heated at 95 C for 30 min) assayed identically in the secondary polygalacturonic acid DNS reaction.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+          "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+          "claim": "Cell-free supernatant (200 uL) is incubated with 800 uL 0.5% polygalacturonic acid in 50 mM glycine-NaOH (pH 10.5) at 55 C for 10 min and quantified by DNS spectrophotometry (1 U = 1 umol D-galacturonic acid/min) against a heat-inactivated (95 C, 30 min) enzyme control.",
+          "locator": "xml:#mbo370058-sec-0050",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact DNS reagent composition, spectrophotometric measurement wavelength, and D-(+)-galacturonic acid standard curve range are deferred to the referenced Wang et al. (1997) DNS protocol."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:40:43Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/pectinase-iodine-plate-assay/2026-12-10T064043Z-assay-microbio-curation-af8dd2.yaml"
+    }
+  ]
+}

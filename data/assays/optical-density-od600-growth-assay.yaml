@@ -1,0 +1,181 @@
+{
+  "id": "AssayMech:optical-density-od600-growth-assay",
+  "name": "Calibrated microplate optical density (OD600) microbial growth assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Monitor microbial population growth kinetics in 96- or 384-well microplates by measuring blank-corrected turbidity at 600 nm (OD600) at regular intervals and converting OD600 to cell density (cells/mL) via a genus-, plate-format-, and volume-specific degree-4 polynomial CFU calibration curve.",
+  "limitations": [
+    "Microbial cell suspensions scatter rather than absorb light, violating the Beer-Lambert law: above OD600 ~0.1, raw OD falls progressively below true cells/mL, causing statistically significant errors in uncalibrated growth-rate (mu) estimates.",
+    "Identical OD600 values across taxa can represent vastly different cell densities depending on cell volume (the cited study observed a 15-fold difference at OD ~0.61-0.62: 8.2 x 10^8 cells/mL for E. coli vs 1.25 x 10^10 cells/mL for Staphylococcus epidermidis).",
+    "Calibration equations depend strictly on plate geometry (96-well 200 uL vs 384-well 80 uL path length), instrument optics, and organism; OD600 measures total particulate scattering (live plus dead cells) and cannot detect cell death unless paired with viable counts.",
+    "This record defines an operational calibrated OD600 growth assay and assigns no growth rate to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9562214/",
+      "title": "Estimating microbial population data from optical density",
+      "claim": "Cell suspensions scatter light rather than obeying Beer-Lambert absorbance; OD600-to-cells/mL depends on light path length, cell size, and concentration.",
+      "locator": "xml:#sec001",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9562214/",
+      "title": "Estimating microbial population data from optical density",
+      "claim": "15 two-fold dilutions in M9 buffer are paired with LB agar CFU counts and read in 96-well (200 uL, n=4) and 384-well (80 uL, n=6) plates with M9 blank subtraction.",
+      "locator": "xml:#sec004",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9562214/",
+      "title": "Estimating microbial population data from optical density",
+      "claim": "Growth-rate runs dilute overnight cultures to OD600 0.02-0.03 in 12 replicate wells and record OD600 every 20 min for 22 h.",
+      "locator": "xml:#sec005",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9562214/",
+      "title": "Estimating microbial population data from optical density",
+      "claim": "Linear fits fail (R^2 = 0.95) whereas degree-4 polynomials achieve R^2 = 0.99992-1.0 across four bacterial genera and both plate sizes.",
+      "locator": "xml:#sec007",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9562214/",
+      "title": "Estimating microbial population data from optical density",
+      "claim": "Proportionality between OD and cells/mL falls off above OD 0.1, producing statistically significant discrepancies in uncalibrated growth rate mu.",
+      "locator": "xml:#sec008",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9562214/",
+      "title": "Estimating microbial population data from optical density",
+      "claim": "Discussion demonstrates a 15-fold cell-density difference at nearly identical OD600 (0.622 E. coli vs 0.610 S. epidermidis) due to cell volume.",
+      "locator": "xml:#sec009",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000517",
+      "term_name": "grows in",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO grows in is an object property quantified kinetically by blank-corrected OD600 and calibrated cell-density time series in liquid media.",
+          "locator": "/graphs/0/nodes/1579",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "For calibration, concentrate overnight cultures 4x in M9 buffer, perform 15 two-fold serial dilutions paired with agar CFU counts, dispense 200 uL/well (96-well, 4 replicates) or 80 uL/well (384-well, 6 replicates) alongside M9 blank wells, measure OD600 every 5 min for 30 min, subtract blank OD, and fit a genus/plate-specific degree-4 polynomial (cells/mL vs corrected OD); for growth curves, dilute cultures to starting OD600 = 0.02-0.03 across 12 replicate wells and measure OD600 every 20 min for 22 h.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9562214/",
+        "title": "Estimating microbial population data from optical density",
+        "claim": "15 two-fold dilutions in M9 buffer are paired with LB agar CFU counts and read in 96-well (200 uL, n=4) and 384-well (80 uL, n=6) plates with M9 blank subtraction.",
+        "locator": "xml:#sec004",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9562214/",
+        "title": "Estimating microbial population data from optical density",
+        "claim": "Growth-rate runs dilute overnight cultures to OD600 0.02-0.03 in 12 replicate wells and record OD600 every 20 min for 22 h.",
+        "locator": "xml:#sec005",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9562214/",
+        "title": "Estimating microbial population data from optical density",
+        "claim": "Linear fits fail (R^2 = 0.95) whereas degree-4 polynomials achieve R^2 = 0.99992-1.0 across four bacterial genera and both plate sizes.",
+        "locator": "xml:#sec007",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Microbial suspension turbidity at 600 nm and calibrated population cell density and specific growth rate (mu).",
+    "readout": "Blank-corrected optical density at 600 nm (OD600) converted via degree-4 polynomial calibration to cells/mL and exponential growth rate mu (min^-1).",
+    "unit": "OD600 (calibrated to cells/mL and min^-1)",
+    "interpretation": "Use blank-subtracted OD600 converted through a genus- and pathlength-matched degree-4 polynomial curve to estimate cells/mL and mu; do not assume linearity above OD600 = 0.1 or compare raw OD across different cell sizes or well volumes.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9562214/",
+        "title": "Estimating microbial population data from optical density",
+        "claim": "Cell suspensions scatter light rather than obeying Beer-Lambert absorbance; OD600-to-cells/mL depends on light path length, cell size, and concentration.",
+        "locator": "xml:#sec001",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9562214/",
+        "title": "Estimating microbial population data from optical density",
+        "claim": "Linear fits fail (R^2 = 0.95) whereas degree-4 polynomials achieve R^2 = 0.99992-1.0 across four bacterial genera and both plate sizes.",
+        "locator": "xml:#sec007",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9562214/",
+        "title": "Estimating microbial population data from optical density",
+        "claim": "Proportionality between OD and cells/mL falls off above OD 0.1, producing statistically significant discrepancies in uncalibrated growth rate mu.",
+        "locator": "xml:#sec008",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9562214/",
+        "title": "Estimating microbial population data from optical density",
+        "claim": "Discussion demonstrates a 15-fold cell-density difference at nearly identical OD600 (0.622 E. coli vs 0.610 S. epidermidis) due to cell volume.",
+        "locator": "xml:#sec009",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Uninoculated cell-free buffer/media blank wells included on every 96-well and 384-well plate for background OD600 subtraction.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9562214/",
+          "title": "Estimating microbial population data from optical density",
+          "claim": "15 two-fold dilutions in M9 buffer are paired with LB agar CFU counts and read in 96-well (200 uL, n=4) and 384-well (80 uL, n=6) plates with M9 blank subtraction.",
+          "locator": "xml:#sec004",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9562214/",
+          "title": "Estimating microbial population data from optical density",
+          "claim": "Linear fits fail (R^2 = 0.95) whereas degree-4 polynomials achieve R^2 = 0.99992-1.0 across four bacterial genera and both plate sizes.",
+          "locator": "xml:#sec007",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Plate-reader shaking mode/frequency and lid/evaporation control during 22 h kinetic incubations are not detailed in Section sec005."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:40:32Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/optical-density-od600-growth-assay/2026-12-10T064032Z-assay-microbio-curation-857f27.yaml"
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "id": "AssayMech:mannitol-salt-agar-assay",
+  "name": "Mannitol Salt Agar (MSA) selective-differential halotolerance and mannitol fermentation assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Select for salt-tolerant bacteria and differentiate mannitol fermenters by streaking samples onto Mannitol Salt Agar (MSA), incubating at 37 C for 24-48 h, and scoring yellow colonies with surrounding yellow acid zones vs non-fermenting colonies.",
+  "limitations": [
+    "Growth and yellow mannitol-fermentation zones on MSA are only presumptive indicators (e.g., for Staphylococcus aureus); in the cited study, 71/150 nasal swab isolates fermented mannitol on MSA whereas only 53/150 matched the full coagulase/DNase/16S S. aureus profile.",
+    "Certain coagulase-negative staphylococci and other halotolerant bacteria can also grow and ferment mannitol on MSA, necessitating confirmatory coagulase, DNase, or molecular identification.",
+    "The cited primary paper uses commercial HiMedia MSA without specifying exact NaCl/mannitol/phenol-red concentrations or concurrent positive/negative QC strains.",
+    "This record defines an operational selective-differential plate assay and assigns no organism-level identification."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417121/",
+      "title": "Targeted inhibition of mecA and agrA genes in clinical MRSA isolates by natural bioactive compounds",
+      "claim": "Swab samples are streaked onto Mannitol Salt Agar (HiMedia) and incubated at 37 C for 24-48 h; yellow colonies indicate mannitol fermentation under high-salt conditions.",
+      "locator": "xml:#s2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417121/",
+      "title": "Targeted inhibition of mecA and agrA genes in clinical MRSA isolates by natural bioactive compounds",
+      "claim": "Results show 71 mannitol-fermenting MSA isolates versus 53 confirmed S. aureus isolates, illustrating that MSA yellow zones are presumptive rather than species-specific.",
+      "locator": "xml:#s3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417121/",
+      "title": "Targeted inhibition of mecA and agrA genes in clinical MRSA isolates by natural bioactive compounds",
+      "claim": "Discussion notes MSA selects for high-salt tolerance and differentiates mannitol fermentation as an initial presumptive screen prior to coagulase and DNase confirmation.",
+      "locator": "xml:#s4",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000011",
+      "term_name": "ferments",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO ferments is an object property tested operationally for mannitol fermentation producing yellow acid halos on MSA.",
+          "locator": "/graphs/0/nodes/1466",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000003",
+      "term_name": "builds acid from",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO builds acid from is an object property indicated by phenol-red yellowing around mannitol-fermenting colonies on MSA.",
+          "locator": "/graphs/0/nodes/1458",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:1000629",
+      "term_name": "halophily preference",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO halophily preference is a salt-tolerance phenotype selectively screened by high-salt Mannitol Salt Agar.",
+          "locator": "/graphs/0/nodes/1139",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Streak clinical swab samples or purified isolates onto commercial Mannitol Salt Agar (MSA) plates, incubate at 37 C for 24-48 h, and inspect for colony growth and yellow coloration of colonies and surrounding agar.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417121/",
+        "title": "Targeted inhibition of mecA and agrA genes in clinical MRSA isolates by natural bioactive compounds",
+        "claim": "Swab samples are streaked onto Mannitol Salt Agar (HiMedia) and incubated at 37 C for 24-48 h; yellow colonies indicate mannitol fermentation under high-salt conditions.",
+        "locator": "xml:#s2",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Growth under high-salt selection and acid production from D-mannitol fermentation on MSA.",
+    "readout": "Qualitative colony growth and development of yellow colonies with surrounding yellow agar zones after 24-48 h at 37 C.",
+    "interpretation": "Yellow colonies with yellow halos indicate salt-tolerant mannitol fermentation (presumptive positive); require confirmatory coagulase, DNase, or molecular testing because non-target halotolerant isolates can also ferment mannitol.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417121/",
+        "title": "Targeted inhibition of mecA and agrA genes in clinical MRSA isolates by natural bioactive compounds",
+        "claim": "Swab samples are streaked onto Mannitol Salt Agar (HiMedia) and incubated at 37 C for 24-48 h; yellow colonies indicate mannitol fermentation under high-salt conditions.",
+        "locator": "xml:#s2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417121/",
+        "title": "Targeted inhibition of mecA and agrA genes in clinical MRSA isolates by natural bioactive compounds",
+        "claim": "Results show 71 mannitol-fermenting MSA isolates versus 53 confirmed S. aureus isolates, illustrating that MSA yellow zones are presumptive rather than species-specific.",
+        "locator": "xml:#s3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417121/",
+        "title": "Targeted inhibition of mecA and agrA genes in clinical MRSA isolates by natural bioactive compounds",
+        "claim": "Discussion notes MSA selects for high-salt tolerance and differentiates mannitol fermentation as an initial presumptive screen prior to coagulase and DNase confirmation.",
+        "locator": "xml:#s4",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "The cited study did not report parallel mannitol-fermenting positive and non-fermenting negative reference QC strains on MSA."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact NaCl percentage (classically 7.5% w/v), D-mannitol concentration, and phenol red indicator concentration are deferred to the HiMedia MSA commercial formulation."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:39:34Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/mannitol-salt-agar-assay/2026-12-10T063934Z-assay-microbio-curation-c46ec7.yaml"
+    }
+  ]
+}

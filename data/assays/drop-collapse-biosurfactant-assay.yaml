@@ -1,0 +1,135 @@
+{
+  "id": "AssayMech:drop-collapse-biosurfactant-assay",
+  "name": "96-well oil-coated microplate drop-collapse biosurfactant assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Rapidly screen cell-free microbial culture supernatants for surface-tension-lowering biosurfactants by coating wells of a 96-well microplate with 2 uL petrol oil equilibrated 1 h at 37 C, dispensing 5 uL supernatant onto the oil surface, and visually scoring droplet flattening/collapse vs intact beading after 1 min relative to a distilled-water control.",
+  "limitations": [
+    "Drop collapse is strictly qualitative (collapsed = positive vs beaded = negative) and has lower sensitivity to low-concentration biosurfactants than the oil-spreading test, so weak producers can score false-negative.",
+    "Surface wetting behavior depends on microplate polymer surface properties, oil equilibration (1 h at 37 C), droplet placement technique, and non-surfactant media components.",
+    "The cited section specifies distilled water as negative control without reporting a positive chemical surfactant control (e.g., SDS) or uninoculated MSM blank specifically in Section s3-6.",
+    "This record defines an operational qualitative biosurfactant screen and assigns no biosurfactant identity to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+      "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+      "claim": "Cell-free supernatant is obtained from 3-day MSM (5% glucose, 2% crude oil) cultures centrifuged at 9,000 rpm for 10 min.",
+      "locator": "xml:#s3-4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+      "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+      "claim": "2 uL petrol oil per 96-well plate well is equilibrated 1 h at 37 C, topped with 5 uL supernatant, and scored at 1 min vs distilled water control: collapsed drops are positive, beaded drops are negative.",
+      "locator": "xml:#s3-6",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+      "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+      "claim": "Results score drop collapse across petrol, kerosene, and diesel in parallel with oil spreading and explain drop destabilization by interfacial-tension reduction.",
+      "locator": "xml:#s4-1",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000202",
+      "term_name": "produces",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO produces is an object property qualitatively screened for extracellular surface-tension-reducing biosurfactant production via microplate drop collapse.",
+          "locator": "/graphs/0/nodes/1522",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Dispense 2 uL petrol oil (or kerosene/diesel) into each well of a 96-well microtiter plate, equilibrate for 1 h at 37 C, add 5 uL cell-free culture supernatant (prepared by centrifuging 3-day MSM+oil cultures at 9,000 rpm for 10 min) onto the oil surface alongside distilled-water control wells, and inspect droplet shape after 1 min.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+        "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+        "claim": "Cell-free supernatant is obtained from 3-day MSM (5% glucose, 2% crude oil) cultures centrifuged at 9,000 rpm for 10 min.",
+        "locator": "xml:#s3-4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+        "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+        "claim": "2 uL petrol oil per 96-well plate well is equilibrated 1 h at 37 C, topped with 5 uL supernatant, and scored at 1 min vs distilled water control: collapsed drops are positive, beaded drops are negative.",
+        "locator": "xml:#s3-6",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Destabilization of liquid-hydrocarbon interfacial tension by extracellular biosurfactants in culture supernatant.",
+    "readout": "Qualitative droplet morphology on oil-coated 96-well surfaces after 1 min: flattened/collapsed droplet (positive) vs stably beaded droplet (negative).",
+    "interpretation": "Droplet collapse relative to a beaded distilled-water control indicates biosurfactant-mediated interfacial-tension reduction; negative drop collapse does not exclude low-titer biosurfactants detectable by oil spreading or tensiometry.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+        "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+        "claim": "2 uL petrol oil per 96-well plate well is equilibrated 1 h at 37 C, topped with 5 uL supernatant, and scored at 1 min vs distilled water control: collapsed drops are positive, beaded drops are negative.",
+        "locator": "xml:#s3-6",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+        "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+        "claim": "Results score drop collapse across petrol, kerosene, and diesel in parallel with oil spreading and explain drop destabilization by interfacial-tension reduction.",
+        "locator": "xml:#s4-1",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Distilled water negative control dispensed onto oil-coated microplate wells to confirm intact non-collapsing droplet beading.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+          "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+          "claim": "2 uL petrol oil per 96-well plate well is equilibrated 1 h at 37 C, topped with 5 uL supernatant, and scored at 1 min vs distilled water control: collapsed drops are positive, beaded drops are negative.",
+          "locator": "xml:#s3-6",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "Section s3-6 reports distilled water as negative control but does not specify a positive surfactant control or uninoculated MSM culture-medium blank for the drop-collapse wells."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Microplate material (polystyrene vs polypropylene) and whether visual inspection uses magnification or dye enhancement are not stated in Section s3-6."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:37:37Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/drop-collapse-biosurfactant-assay/2026-12-10T063737Z-assay-microbio-curation-a4a791.yaml"
+    }
+  ]
+}

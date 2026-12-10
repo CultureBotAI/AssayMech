@@ -1,0 +1,167 @@
+{
+  "id": "AssayMech:salkowski-colorimetric-iaa-assay",
+  "name": "Salkowski colorimetric indole-3-acetic acid (IAA) screening assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Screen bacterial culture supernatants (cultivated with and without 0.1 g/L L-tryptophan precursor) for indole-3-acetic acid (IAA) and related indolic auxins by mixing 100 uL clarified supernatant with 200 uL Salkowski reagent (0.5 M FeCl3 in 34.3% perchloric acid) in 96-well plates for 30 min in darkness and reading absorbance at 530 nm against a 0-250 mg/L IAA calibration curve.",
+  "limitations": [
+    "Salkowski reagent is NOT specific for IAA: it reacts with multiple indole analogs (indole-3-pyruvic acid, indole-3-acetamide, indole-3-butyric acid, skatole, and other indolic compounds), causing severe systematic overestimation relative to LC-MS/MS — 41- to 1,042-fold overestimation without L-tryptophan and 7- to 16,330-fold overestimation with L-tryptophan in the cited head-to-head validation.",
+    "Beer's law linearity degrades at high IAA concentrations, and high L-tryptophan supplementation increases background absorbance (limiting sensitivity to >=5-10 ug/mL).",
+    "Salkowski assays must therefore be interpreted strictly as presumptive total-indole/auxin-like screening readouts; specific IAA quantification requires chromatographic confirmation (LC-MS/MS or HPLC).",
+    "This record defines an operational colorimetric screening assay and assigns no IAA yield to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11212217/",
+      "title": "Comparative study between Salkowski reagent and chromatographic method for auxins quantification from bacterial production",
+      "claim": "Triplicate 10 mL modified TSA cultures with and without 0.1 g/L L-tryptophan and triplicate uninoculated controls are incubated 96 h at 30 +/- 2 C and centrifuged at 4,000 rpm for 10 min for parallel Salkowski and LC-MS/MS analysis.",
+      "locator": "xml:#s2_2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11212217/",
+      "title": "Comparative study between Salkowski reagent and chromatographic method for auxins quantification from bacterial production",
+      "claim": "100 uL supernatant + 200 uL Salkowski reagent (0.5 M FeCl3, 34.3% perchloric acid) is incubated 30 min in darkness at room temperature in 96-well plates and read at 530 nm against 0-250 mg/L IAA standards.",
+      "locator": "xml:#s2_2_1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11212217/",
+      "title": "Comparative study between Salkowski reagent and chromatographic method for auxins quantification from bacterial production",
+      "claim": "Reports apparent Salkowski IAA-equivalent concentrations (4.4-160 mg/L with Trp; 5.4-27.4 mg/L without Trp) across ten strains.",
+      "locator": "xml:#s3_1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11212217/",
+      "title": "Comparative study between Salkowski reagent and chromatographic method for auxins quantification from bacterial production",
+      "claim": "Discussion documents non-specificity of Salkowski reagent (cross-reacting with IPA, IAM, and indole analogs) and Beer's law non-linearity at high IAA.",
+      "locator": "xml:#s4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11212217/",
+      "title": "Comparative study between Salkowski reagent and chromatographic method for auxins quantification from bacterial production",
+      "claim": "Conclusions quantify Salkowski overestimation vs LC-MS/MS as 41-1,042-fold without tryptophan and 7-16,330-fold with tryptophan.",
+      "locator": "xml:#s5",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000202",
+      "term_name": "produces",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO produces is an object property screened presumptively for extracellular IAA/indole-compound production in tryptophan-supplemented and unsupplemented media.",
+          "locator": "/graphs/0/nodes/1522",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Cultivate bacterial isolates in triplicate 10 mL modified TSA tubes with and without 0.1 g/L L-tryptophan (alongside triplicate uninoculated medium controls) at 30 +/- 2 C for 96 h, centrifuge at 4,000 rpm for 10 min, combine 100 uL supernatant with 200 uL Salkowski reagent (0.5 M FeCl3 + 34.3% perchloric acid) in transparent 96-well plates, incubate 30 min at room temperature in the dark, and record absorbance at 530 nm against a 0-250 mg/L IAA calibration curve.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11212217/",
+        "title": "Comparative study between Salkowski reagent and chromatographic method for auxins quantification from bacterial production",
+        "claim": "Triplicate 10 mL modified TSA cultures with and without 0.1 g/L L-tryptophan and triplicate uninoculated controls are incubated 96 h at 30 +/- 2 C and centrifuged at 4,000 rpm for 10 min for parallel Salkowski and LC-MS/MS analysis.",
+        "locator": "xml:#s2_2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11212217/",
+        "title": "Comparative study between Salkowski reagent and chromatographic method for auxins quantification from bacterial production",
+        "claim": "100 uL supernatant + 200 uL Salkowski reagent (0.5 M FeCl3, 34.3% perchloric acid) is incubated 30 min in darkness at room temperature in 96-well plates and read at 530 nm against 0-250 mg/L IAA standards.",
+        "locator": "xml:#s2_2_1",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Colorimetric Fe(III)-perchloric-acid complex formation with IAA and cross-reactive extracellular indole compounds.",
+    "readout": "Spectrophotometric absorbance at 530 nm (orange-pink to orange coloration) expressed as apparent IAA-equivalent concentration (mg/L) from a 0-250 mg/L IAA standard curve.",
+    "unit": "mg/L",
+    "interpretation": "Treat 530 nm Salkowski readings strictly as presumptive total Salkowski-reactive indoles rather than true IAA concentration (which can be overestimated by 1 to 4 orders of magnitude); confirm specific IAA by LC-MS/MS.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11212217/",
+        "title": "Comparative study between Salkowski reagent and chromatographic method for auxins quantification from bacterial production",
+        "claim": "100 uL supernatant + 200 uL Salkowski reagent (0.5 M FeCl3, 34.3% perchloric acid) is incubated 30 min in darkness at room temperature in 96-well plates and read at 530 nm against 0-250 mg/L IAA standards.",
+        "locator": "xml:#s2_2_1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11212217/",
+        "title": "Comparative study between Salkowski reagent and chromatographic method for auxins quantification from bacterial production",
+        "claim": "Reports apparent Salkowski IAA-equivalent concentrations (4.4-160 mg/L with Trp; 5.4-27.4 mg/L without Trp) across ten strains.",
+        "locator": "xml:#s3_1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11212217/",
+        "title": "Comparative study between Salkowski reagent and chromatographic method for auxins quantification from bacterial production",
+        "claim": "Discussion documents non-specificity of Salkowski reagent (cross-reacting with IPA, IAM, and indole analogs) and Beer's law non-linearity at high IAA.",
+        "locator": "xml:#s4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11212217/",
+        "title": "Comparative study between Salkowski reagent and chromatographic method for auxins quantification from bacterial production",
+        "claim": "Conclusions quantify Salkowski overestimation vs LC-MS/MS as 41-1,042-fold without tryptophan and 7-16,330-fold with tryptophan.",
+        "locator": "xml:#s5",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Triplicate uninoculated modified TSA medium controls (with and without 0.1 g/L L-tryptophan), paired +/- L-tryptophan cultures per strain, and external IAA calibration standards (0-250 mg/L).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11212217/",
+          "title": "Comparative study between Salkowski reagent and chromatographic method for auxins quantification from bacterial production",
+          "claim": "Triplicate 10 mL modified TSA cultures with and without 0.1 g/L L-tryptophan and triplicate uninoculated controls are incubated 96 h at 30 +/- 2 C and centrifuged at 4,000 rpm for 10 min for parallel Salkowski and LC-MS/MS analysis.",
+          "locator": "xml:#s2_2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11212217/",
+          "title": "Comparative study between Salkowski reagent and chromatographic method for auxins quantification from bacterial production",
+          "claim": "100 uL supernatant + 200 uL Salkowski reagent (0.5 M FeCl3, 34.3% perchloric acid) is incubated 30 min in darkness at room temperature in 96-well plates and read at 530 nm against 0-250 mg/L IAA standards.",
+          "locator": "xml:#s2_2_1",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact volumetric mixing ratio of 0.5 M FeCl3 to 34.3% HClO4 in the Salkowski reagent preparation (classically 1:50 v/v per Gordon & Weber 1951) is deferred to the cited original protocol."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:41:06Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/salkowski-colorimetric-iaa-assay/2026-12-10T064106Z-assay-microbio-curation-fa1b53.yaml"
+    }
+  ]
+}

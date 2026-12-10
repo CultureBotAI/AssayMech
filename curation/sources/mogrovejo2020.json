@@ -1,0 +1,31 @@
+{
+  "source_id": "mogrovejo2020",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7147505/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#S2.SS4": {
+      "section_title": "Hemolytic Assay on Blood Agar",
+      "facts": [
+        "Actively growing isolates are cultured on Blood Agar Base with 5% sterile sheep or bovine blood (no human blood) at 15 C and 37 C for up to 7 days with E. faecalis (gamma), S. pneumoniae (alpha), and S. pyogenes (beta) control strains."
+      ]
+    },
+    "xml:#S3.SS2": {
+      "section_title": "Hemolysis on Blood Agar Plates",
+      "facts": [
+        "Defines beta-hemolysis (clear complete lysis zone), alpha-hemolysis (greenish methemoglobin zone), and gamma-hemolysis (no clearing or discoloration), showing temperature dependence."
+      ]
+    },
+    "xml:#S4.SS2": {
+      "section_title": "Environmental Strains Produce Compounds With Hemolytic Activity Expressed Differently at Low (15°C) and High (37°C) Temperatures",
+      "facts": [
+        "Discussion documents temperature-dependent hemolysis differences (15 C vs 37 C) and notes some environmental genera fail to grow on nutrient-rich blood agar."
+      ]
+    },
+    "xml:#S4.SS4": {
+      "section_title": "Blood Agar and Turbidimetric Assays Highlight Different Compounds Responsible for Hemolysis",
+      "facts": [
+        "Discussion contrasts whole-colony blood agar plates (detecting proteinaceous cytotoxins and secondary metabolites) with ethanol-extract turbidimetric suspension assays."
+      ]
+    }
+  }
+}

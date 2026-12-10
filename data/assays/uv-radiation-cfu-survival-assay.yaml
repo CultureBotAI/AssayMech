@@ -1,0 +1,104 @@
+{
+  "id": "AssayMech:uv-radiation-cfu-survival-assay",
+  "name": "Artificial UVB (313 nm) dose-response microbial CFU survival assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify bacterial survival under controlled artificial UVB irradiation by exposing pre-stationary cells resuspended at 1 x 10^7 cells/mL in unsupplemented saline medium inside UV-transparent polyethylene bags to 313 nm UVB lamps (integrated dose 19.63 kJ/m^2 over 65 min at 17 +/- 1 C) alongside dark-wrapped controls, enumerating post-exposure culturable CFU percentage and contrasting with short-term 3H-leucine metabolic incorporation.",
+  "limitations": [
+    "Culturable CFU survival (requiring 5-day post-irradiation colony proliferation on Marine agar) and short-term metabolic activity (1 h dark 3H-leucine incorporation) measure distinct endpoints on different timescales; cells can remain metabolically active after UVB without remaining culturable.",
+    "Optical attenuation by high cell density, medium chromophores, or bag wall thickness alters delivered biological UVB dose; cells in the cited protocol were washed and resuspended in unsupplemented artificial seawater at 1 x 10^7 cells/mL inside UV-transparent Whirlpak bags.",
+    "Artificial UVB-313EL lamps (peak 313 nm, zero emission <280 nm) do not replicate full natural solar UVA+UVB+PAR spectra (which also drive photoreactivation repair), and field logistics prevented CFU/BSP measurement during in situ solar exposures in the cited study.",
+    "This record defines an operational UVB survival assay and assigns no radiation-tolerance rating to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5483449/",
+      "title": "Bacterial Survival under Extreme UV Radiation: A Comparative Proteomics Study of Rhodobacter sp., Isolated from High Altitude Wetlands in Chile",
+      "claim": "Pre-stationary cells (1 x 10^7 cells/mL in 200 mL unsupplemented ASW inside 1,200 mL UV-transparent Whirlpak bags) are irradiated 65 min at 17 +/- 1 C under nine 313 nm UVB lamps (19.63 kJ/m^2, zero <280 nm, n=4) vs dark-wrapped controls (n=3), with viability quantified as % CFU after 5 days on Marine agar at 28 C (contrasted with 1 h 20 nM 3H-leucine incorporation).",
+      "locator": "xml:#s1",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1007072",
+      "term_name": "radiation tolerance",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO radiation tolerance is the phenotype class quantified operationally by CFU % survival across controlled artificial UVB doses (kJ/m^2).",
+          "locator": "/graphs/0/nodes/1435",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Harvest pre-stationary cells (8,000 x g, 5 min), resuspend to 1 x 10^7 cells/mL in unsupplemented artificial seawater (0.5% NaCl), dispense 200 mL aliquots into 1,200 mL UV-transparent polyethylene Whirlpak bags (quadruplicate UVB exposed, triplicate heavy-black-plastic-wrapped dark controls), expose horizontally for 65 min at 17 +/- 1 C under nine UVB-313EL lamps (peak 313 nm, no emission <280 nm, integrated dose 19.63 kJ/m^2), plate serial dilutions in triplicate on Marine agar (28 C, 5 days), and compute % CFU relative to initial cell counts (optionally pairing with 1 h dark 20 nM 3H-leucine incorporation).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5483449/",
+        "title": "Bacterial Survival under Extreme UV Radiation: A Comparative Proteomics Study of Rhodobacter sp., Isolated from High Altitude Wetlands in Chile",
+        "claim": "Pre-stationary cells (1 x 10^7 cells/mL in 200 mL unsupplemented ASW inside 1,200 mL UV-transparent Whirlpak bags) are irradiated 65 min at 17 +/- 1 C under nine 313 nm UVB lamps (19.63 kJ/m^2, zero <280 nm, n=4) vs dark-wrapped controls (n=3), with viability quantified as % CFU after 5 days on Marine agar at 28 C (contrasted with 1 h 20 nM 3H-leucine incorporation).",
+        "locator": "xml:#s1",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Post-irradiation culturable survival fraction of bacterial cells exposed to quantified 313 nm UVB doses.",
+    "readout": "Percentage of surviving colony-forming units (% CFU = post-treatment CFU / initial cell count x 100) after 5 days at 28 C across UVB dose-response points up to 19.63 kJ/m^2, compared against dark-wrapped controls.",
+    "unit": "% CFU survival (at kJ/m^2)",
+    "interpretation": "Express % CFU survival relative to initial cell counts and verify negligible viability loss in matched dark-wrapped Whirlpak controls; do not conflate culturable CFU survival with short-term 3H-leucine metabolic activity.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5483449/",
+        "title": "Bacterial Survival under Extreme UV Radiation: A Comparative Proteomics Study of Rhodobacter sp., Isolated from High Altitude Wetlands in Chile",
+        "claim": "Pre-stationary cells (1 x 10^7 cells/mL in 200 mL unsupplemented ASW inside 1,200 mL UV-transparent Whirlpak bags) are irradiated 65 min at 17 +/- 1 C under nine 313 nm UVB lamps (19.63 kJ/m^2, zero <280 nm, n=4) vs dark-wrapped controls (n=3), with viability quantified as % CFU after 5 days on Marine agar at 28 C (contrasted with 1 h 20 nM 3H-leucine incorporation).",
+        "locator": "xml:#s1",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Triplicate dark-wrapped control Whirlpak bags (200 mL matched 1 x 10^7 cells/mL suspension wrapped in heavy black plastic) incubated horizontally in the same chamber at 17 +/- 1 C alongside quadruplicate UVB-exposed bags.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5483449/",
+          "title": "Bacterial Survival under Extreme UV Radiation: A Comparative Proteomics Study of Rhodobacter sp., Isolated from High Altitude Wetlands in Chile",
+          "claim": "Pre-stationary cells (1 x 10^7 cells/mL in 200 mL unsupplemented ASW inside 1,200 mL UV-transparent Whirlpak bags) are irradiated 65 min at 17 +/- 1 C under nine 313 nm UVB lamps (19.63 kJ/m^2, zero <280 nm, n=4) vs dark-wrapped controls (n=3), with viability quantified as % CFU after 5 days on Marine agar at 28 C (contrasted with 1 h 20 nM 3H-leucine incorporation).",
+          "locator": "xml:#s1",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact intermediate dose-response sampling timepoints within the 65 min exposure and lamp-to-bag distance/radiometer calibration model are in Supplementary Figure S2 rather than Section s1 text."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:42:21Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/uv-radiation-cfu-survival-assay/2026-12-10T064221Z-assay-microbio-curation-eb3365.yaml"
+    }
+  ]
+}

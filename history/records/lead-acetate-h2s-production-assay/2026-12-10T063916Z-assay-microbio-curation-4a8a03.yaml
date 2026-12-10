@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/lead-acetate-h2s-production-assay.yaml",
+    "slug": "lead-acetate-h2s-production-assay"
+  },
+  "session": {
+    "id": "2026-12-10T063916Z-assay-microbio-curation-4a8a03",
+    "timestamp": "2026-12-10T06:39:16Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "details": "Author operational microbiology characterization assay AssayMech:lead-acetate-h2s-production-assay (Lead-acetate paper strip hydrogen sulfide (H2S) production assay) grounded in verified primary method source https://pmc.ncbi.nlm.nih.gov/articles/PMC12654729/ and pinned METPO metadata."
+    }
+  ]
+}

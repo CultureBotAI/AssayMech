@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/drop-collapse-biosurfactant-assay.yaml",
+    "slug": "drop-collapse-biosurfactant-assay"
+  },
+  "session": {
+    "id": "2026-12-10T063737Z-assay-microbio-curation-a4a791",
+    "timestamp": "2026-12-10T06:37:37Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "details": "Author operational microbiology characterization assay AssayMech:drop-collapse-biosurfactant-assay (96-well oil-coated microplate drop-collapse biosurfactant assay) grounded in verified primary method source https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/ and pinned METPO metadata."
+    }
+  ]
+}

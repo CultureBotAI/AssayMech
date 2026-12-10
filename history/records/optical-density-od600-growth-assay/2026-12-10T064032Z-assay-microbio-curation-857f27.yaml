@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/optical-density-od600-growth-assay.yaml",
+    "slug": "optical-density-od600-growth-assay"
+  },
+  "session": {
+    "id": "2026-12-10T064032Z-assay-microbio-curation-857f27",
+    "timestamp": "2026-12-10T06:40:32Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "details": "Author operational microbiology characterization assay AssayMech:optical-density-od600-growth-assay (Calibrated microplate optical density (OD600) microbial growth assay) grounded in verified primary method source https://pmc.ncbi.nlm.nih.gov/articles/PMC9562214/ and pinned METPO metadata."
+    }
+  ]
+}

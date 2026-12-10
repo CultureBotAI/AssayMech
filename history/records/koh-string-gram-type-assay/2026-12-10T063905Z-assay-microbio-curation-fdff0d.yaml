@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/koh-string-gram-type-assay.yaml",
+    "slug": "koh-string-gram-type-assay"
+  },
+  "session": {
+    "id": "2026-12-10T063905Z-assay-microbio-curation-fdff0d",
+    "timestamp": "2026-12-10T06:39:05Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "details": "Author operational microbiology characterization assay AssayMech:koh-string-gram-type-assay (3% potassium hydroxide (KOH) string Gram-type assay) grounded in verified primary method source https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/ and pinned METPO metadata."
+    }
+  ]
+}

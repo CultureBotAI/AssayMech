@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/oxidase-tmpd-filter-paper-assay.yaml",
+    "slug": "oxidase-tmpd-filter-paper-assay"
+  },
+  "session": {
+    "id": "2026-12-10T064038Z-assay-microbio-curation-4d5446",
+    "timestamp": "2026-12-10T06:40:38Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "details": "Author operational microbiology characterization assay AssayMech:oxidase-tmpd-filter-paper-assay (Tetramethyl-p-phenylenediamine (TMPD) filter-paper cytochrome c oxidase assay) grounded in verified primary method source https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/ and pinned METPO metadata."
+    }
+  ]
+}

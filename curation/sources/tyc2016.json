@@ -1,0 +1,31 @@
+{
+  "source_id": "tyc2016",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5199036/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec007": {
+      "section_title": "Microplate AlamarBlue® assay (MABA)",
+      "facts": [
+        "Black 96-well plates contain 200 uL/well medium, 10% (v/v) AlamarBlue, extracts (0.5-2 mg/mL), and microbes at OD600 = 0.002, read at Ex 530 nm / Em 590 nm every 15 min for 12 h at 37 C with untreated growth, antibiotic, and cell-free medium+extract background controls."
+      ]
+    },
+    "xml:#sec008": {
+      "section_title": "Estimation of the correlation RFU/CFU",
+      "facts": [
+        "Correlation between RFU and viable CFU is established by sampling 100 uL at 2, 4, and 6 h for triplicate overnight plate counts."
+      ]
+    },
+    "xml:#sec010": {
+      "section_title": "Validation of MABA for bacterial growth monitoring",
+      "facts": [
+        "Validation yields species-specific RFU-to-CFU linear correlations (R^2 = 0.9966 S. aureus, 0.9823 C. albicans, 0.9151 E. coli)."
+      ]
+    },
+    "xml:#sec016": {
+      "section_title": "Discussion",
+      "facts": [
+        "Discussion emphasizes that MABA suitability and RFU-CFU correlation must be established separately for each microbial model and application."
+      ]
+    }
+  }
+}

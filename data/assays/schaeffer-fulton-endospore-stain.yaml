@@ -1,0 +1,114 @@
+{
+  "id": "AssayMech:schaeffer-fulton-endospore-stain",
+  "name": "Schaeffer-Fulton malachite-green endospore staining microscopy assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Detect bacterial endospores in fixed smears by driving 0.5% malachite green (or alkaline 0.5% methylene blue) into spore coats over a steaming bath, rinsing with distilled water, counterstaining vegetative cells with 2.5% aqueous safranin, and examining at 100x oil immersion.",
+  "limitations": [
+    "Absence of stained endospores on a given culture plate does not exclude sporulation capacity because endospore formation depends on growth phase, nutrient depletion, and thermal/physiological induction.",
+    "Alternative methylene blue endospore staining requires alkaline pH optimization (e.g., pH 11-12 depending on species; the cited study notes pH 7 in Methods and optimal pH 12 in Results, preserved here without reconciliation).",
+    "The cited protocol does not state exact steaming duration or include concurrent known spore-forming and non-spore-forming reference control strains.",
+    "This record defines an operational staining assay and assigns no sporulation status to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8200220/",
+      "title": "Isolation of Two Bacterial Species from Argan Soil in Morocco Associated with Polyhydroxybutyrate (PHB) Accumulation: Current Potential and Future Prospects for the Bio-Based Polymer Production",
+      "claim": "Fixed smears are covered with blotting paper saturated with 0.5% malachite green (or 0.5% methylene blue) over a steaming bath, rinsed with distilled water, counterstained with 2.5% safranin, and examined at 100x oil immersion where endospores appear green (or blue) and vegetative cells appear red.",
+      "locator": "xml:#sec2dot2-polymers-13-01870",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8200220/",
+      "title": "Isolation of Two Bacterial Species from Argan Soil in Morocco Associated with Polyhydroxybutyrate (PHB) Accumulation: Current Potential and Future Prospects for the Bio-Based Polymer Production",
+      "claim": "Results report malachite green retention by endospores and note that alternative methylene blue endospore staining required 0.5% dye at pH 12 for optimal visualization in the tested strains.",
+      "locator": "xml:#sec3dot2-polymers-13-01870",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1000870",
+      "term_name": "sporulation",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO sporulation is the phenotype class assessed operationally by Schaeffer-Fulton endospore staining, distinct from spore forming and non-spore forming outcome classes.",
+          "locator": "/graphs/0/nodes/1290",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Fix bacterial smears on glass slides, cover with blotting paper saturated with 0.5% malachite green (or alkaline 0.5% methylene blue) over a steaming bath to promote dye penetration through the endospore coat, wash with distilled water, counterstain vegetative cells with 2.5% aqueous safranin, and examine by compound light microscopy under 100x oil immersion.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8200220/",
+        "title": "Isolation of Two Bacterial Species from Argan Soil in Morocco Associated with Polyhydroxybutyrate (PHB) Accumulation: Current Potential and Future Prospects for the Bio-Based Polymer Production",
+        "claim": "Fixed smears are covered with blotting paper saturated with 0.5% malachite green (or 0.5% methylene blue) over a steaming bath, rinsed with distilled water, counterstained with 2.5% safranin, and examined at 100x oil immersion where endospores appear green (or blue) and vegetative cells appear red.",
+        "locator": "xml:#sec2dot2-polymers-13-01870",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8200220/",
+        "title": "Isolation of Two Bacterial Species from Argan Soil in Morocco Associated with Polyhydroxybutyrate (PHB) Accumulation: Current Potential and Future Prospects for the Bio-Based Polymer Production",
+        "claim": "Results report malachite green retention by endospores and note that alternative methylene blue endospore staining required 0.5% dye at pH 12 for optimal visualization in the tested strains.",
+        "locator": "xml:#sec3dot2-polymers-13-01870",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Presence of dye-retaining bacterial endospores differentiated from counterstained vegetative cells.",
+    "readout": "Qualitative brightfield microscopic color contrast at 100x oil immersion: bright green (malachite green) or dark blue (alkaline methylene blue) endospores vs red safranin-counterstained vegetative cells.",
+    "interpretation": "Observation of green (or dark blue) refractile intracellular or free bodies alongside red vegetative cells indicates endospore presence under the tested culture conditions; absence does not rule out inducible sporulation.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8200220/",
+        "title": "Isolation of Two Bacterial Species from Argan Soil in Morocco Associated with Polyhydroxybutyrate (PHB) Accumulation: Current Potential and Future Prospects for the Bio-Based Polymer Production",
+        "claim": "Fixed smears are covered with blotting paper saturated with 0.5% malachite green (or 0.5% methylene blue) over a steaming bath, rinsed with distilled water, counterstained with 2.5% safranin, and examined at 100x oil immersion where endospores appear green (or blue) and vegetative cells appear red.",
+        "locator": "xml:#sec2dot2-polymers-13-01870",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8200220/",
+        "title": "Isolation of Two Bacterial Species from Argan Soil in Morocco Associated with Polyhydroxybutyrate (PHB) Accumulation: Current Potential and Future Prospects for the Bio-Based Polymer Production",
+        "claim": "Results report malachite green retention by endospores and note that alternative methylene blue endospore staining required 0.5% dye at pH 12 for optimal visualization in the tested strains.",
+        "locator": "xml:#sec3dot2-polymers-13-01870",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "The cited study screened thermoresistant isolates without reporting paired known spore-forming positive and non-spore-forming negative control strains."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact steaming duration, safranin counterstain incubation time, and slide fixation temperature are not stated in the cited methods section."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:41:11Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/schaeffer-fulton-endospore-stain/2026-12-10T064111Z-assay-microbio-curation-7038d0.yaml"
+    }
+  ]
+}

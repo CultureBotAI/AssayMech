@@ -1,0 +1,44 @@
+{
+  "source_id": "akindolire2025",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12043392/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec2.4.4": {
+      "section_title": "2.4.4. Siderophore Production",
+      "facts": [
+        "Triplicate spot-inoculated CAS agar plates include a non-inoculated CAS control plate to verify dye background stability."
+      ]
+    },
+    "xml:#sec2.4.5": {
+      "section_title": "2.4.5. Hydrolytic Enzyme Production—Cellulase Production",
+      "facts": [
+        "Colonies are spot-inoculated on agar containing 0.2% CMC, 0.02% peptone, mineral salts, and 1.7% agar, incubated 48 h at 15 C, flooded with 0.1% Congo red (15-20 min) and 1 M NaCl (15-20 min); yellow halos against red indicate cellulase activity."
+      ]
+    },
+    "xml:#sec2.4.6": {
+      "section_title": "2.4.6. Hydrolytic Enzyme Production—Proteolytic Activity",
+      "facts": [
+        "Isolates are spot-inoculated on LB agar supplemented with 1% skim milk, incubated 5-7 days at 15 C, and quantified by measuring clear proteolytic zone diameters around colonies."
+      ]
+    },
+    "xml:#sec2.4.8": {
+      "section_title": "2.4.8. Motility",
+      "facts": [
+        "SIM medium (20 g/L tryptone, 6.1 g/L peptone, 0.2 g/L ferrous ammonium sulfate, 0.2 g/L sodium thiosulfate, 3.5 g/L agar) is vertically stab-inoculated without touching the bottom and withdrawn along the same track; diffuse spread beyond the stab line confirms motility."
+      ]
+    },
+    "xml:#sec3.1": {
+      "section_title": "3.1. Isolation and PGP Traits of Bacterial Isolates",
+      "facts": [
+        "Results quantify cellulase plate activity diameters in millimetres (3.3-15.3 mm across tested isolates).",
+        "Results quantify extracellular protease activity by clear-zone diameter in millimetres (e.g., ~11 mm for strongly proteolytic isolates)."
+      ]
+    },
+    "xml:#sec3.3": {
+      "section_title": "3.3. Colonization Phenotype—Motility and Biofilm Formation",
+      "facts": [
+        "Results classify isolates as motile or non-motile based on diffuse growth in SIM medium at 15 C."
+      ]
+    }
+  }
+}

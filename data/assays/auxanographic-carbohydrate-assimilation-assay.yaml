@@ -1,0 +1,135 @@
+{
+  "id": "AssayMech:auxanographic-carbohydrate-assimilation-assay",
+  "name": "Auxanographic yeast-nitrogen-base (YNB) agar sole-carbohydrate assimilation assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Test aerobic microbial assimilation of individual carbohydrates as carbon sources by spot-inoculating standardized suspensions onto defined modified yeast-nitrogen-base (YNB) agar plates supplemented with 2% (w/w) test carbohydrate and comparing visible colony growth over 5 days at 30 C against a carbohydrate-free control plate.",
+  "limitations": [
+    "The modified YNB base in the cited protocol includes 1 g/L fermentable-carbohydrate-free yeast extract, which can allow trace background growth; strict comparison against the paired carbohydrate-free control plate is mandatory.",
+    "Aerobic assimilation (carbon-source utilization for growth) is distinct from anaerobic fermentation; an organism can assimilate a sugar without fermenting it.",
+    "Scoring is qualitative ('considerable growth' vs 'no growth') and sensitive to inoculum density (standardized at 12 x 10^8 CFU/mL in 10 uL spots).",
+    "This record defines an operational assimilation assay and assigns no substrate-utilization profile to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10590766/",
+      "title": "Isolation, screening and identification of ethanol producing yeasts from Ethiopian fermented beverages",
+      "claim": "Modified YNB agar containing 2% (w/w) single carbohydrate is poured at 4 mm depth in 90 mm plates, spotted with 10 uL culture (12 x 10^8 CFU/mL), incubated at 30 C, and compared every 2 days up to 5 days against a carbohydrate-free control plate.",
+      "locator": "xml:#sec0010",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10590766/",
+      "title": "Isolation, screening and identification of ethanol producing yeasts from Ethiopian fermented beverages",
+      "claim": "Results distinguish positive and negative carbohydrate assimilation profiles across 11 sugars and note taxonomic dependence.",
+      "locator": "xml:#sec0029",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000006",
+      "term_name": "uses as carbon source",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO uses as carbon source is an object property tested operationally across individual 2% (w/w) carbohydrates on defined YNB agar.",
+          "locator": "/graphs/0/nodes/1461",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000012",
+      "term_name": "uses for growth",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO uses for growth is an object property assessed operationally by comparing visible colony growth on carbohydrate-supplemented vs carbohydrate-free control agar.",
+          "locator": "/graphs/0/nodes/1467",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Prepare modified YNB agar (5 g/L (NH4)2SO4, 0.85 g/L KH2PO4, 0.15 g/L K2HPO4, 0.5 g/L MgSO4, 0.1 g/L NaCl, 0.1 g/L CaCl2, 1 g/L fermentable-carbohydrate-free yeast extract, 15 g/L agar) with 2% (w/w) individual test carbohydrate (glucose, sucrose, maltose, lactose, fructose, galactose, mannose, arabinose, mannitol, starch, or xylose) poured at 4 mm thickness into 90 mm plates; spot-inoculate 10 uL of 24 h culture (12 x 10^8 CFU/mL), incubate at 30 C, and examine every 2 days up to 5 days alongside a carbohydrate-free control plate.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10590766/",
+        "title": "Isolation, screening and identification of ethanol producing yeasts from Ethiopian fermented beverages",
+        "claim": "Modified YNB agar containing 2% (w/w) single carbohydrate is poured at 4 mm depth in 90 mm plates, spotted with 10 uL culture (12 x 10^8 CFU/mL), incubated at 30 C, and compared every 2 days up to 5 days against a carbohydrate-free control plate.",
+        "locator": "xml:#sec0010",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Aerobic growth supported by a single 2% (w/w) carbohydrate substrate on minimal nitrogen-base agar.",
+    "readout": "Qualitative visual colony growth at 2-day intervals up to 5 days relative to the paired carbohydrate-free negative control plate.",
+    "interpretation": "Substantial growth above the carbohydrate-free control indicates positive assimilation of the tested carbon source; growth no greater than the carbohydrate-free control indicates negative assimilation.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10590766/",
+        "title": "Isolation, screening and identification of ethanol producing yeasts from Ethiopian fermented beverages",
+        "claim": "Modified YNB agar containing 2% (w/w) single carbohydrate is poured at 4 mm depth in 90 mm plates, spotted with 10 uL culture (12 x 10^8 CFU/mL), incubated at 30 C, and compared every 2 days up to 5 days against a carbohydrate-free control plate.",
+        "locator": "xml:#sec0010",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10590766/",
+        "title": "Isolation, screening and identification of ethanol producing yeasts from Ethiopian fermented beverages",
+        "claim": "Results distinguish positive and negative carbohydrate assimilation profiles across 11 sugars and note taxonomic dependence.",
+        "locator": "xml:#sec0029",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Paired carbohydrate-free modified YNB agar plate inoculated identically to control for background growth on basal nutrients.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10590766/",
+          "title": "Isolation, screening and identification of ethanol producing yeasts from Ethiopian fermented beverages",
+          "claim": "Modified YNB agar containing 2% (w/w) single carbohydrate is poured at 4 mm depth in 90 mm plates, spotted with 10 uL culture (12 x 10^8 CFU/mL), incubated at 30 C, and compared every 2 days up to 5 days against a carbohydrate-free control plate.",
+          "locator": "xml:#sec0010",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Initial agar pH and quantitative growth-scoring threshold distinguishing weak vs positive assimilation are not stated in Section 2.3.5."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:36:02Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/auxanographic-carbohydrate-assimilation-assay/2026-12-10T063602Z-assay-microbio-curation-b5bd98.yaml"
+    }
+  ]
+}

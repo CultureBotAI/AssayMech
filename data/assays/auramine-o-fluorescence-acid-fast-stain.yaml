@@ -1,0 +1,115 @@
+{
+  "id": "AssayMech:auramine-o-fluorescence-acid-fast-stain",
+  "name": "Auramine O LED fluorescence acid-fast microscopy assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Detect acid-fast bacilli in smears by staining with filtered 0.1% auramine fluorochrome, decolorizing with 0.5% acid-alcohol, quenching background fluorescence with 0.5% potassium permanganate, and examining at 40x dry magnification under an LED fluorescence microscope.",
+  "limitations": [
+    "Although higher in diagnostic yield and approximately threefold faster to read than Ziehl-Neelsen microscopy, auramine fluorescence microscopy still missed roughly 15% of samples detected by molecular Xpert MTB/RIF in the cited study.",
+    "Excessive potassium permanganate counterstaining (>1 min) can quench specific bacillary fluorescence; exposure must not exceed 1 min.",
+    "Fluorescence microscopy detects acid-fastness rather than species identity or viability.",
+    "This record defines an operational staining assay and assigns no organism-level result."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6481031/",
+      "title": "Diagnostic Yield of Fluorescence and Ziehl-Neelsen Staining Techniques in the Diagnosis of Pulmonary Tuberculosis: A Comparative Study in a District Health Facility",
+      "claim": "Duplicate smears are prepared together with positive and negative control smears.",
+      "locator": "xml:#sec2.1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6481031/",
+      "title": "Diagnostic Yield of Fluorescence and Ziehl-Neelsen Staining Techniques in the Diagnosis of Pulmonary Tuberculosis: A Comparative Study in a District Health Facility",
+      "claim": "Smears are stained with filtered 0.1% auramine for at least 20 min, decolorized with 0.5% acid-alcohol for 30-60 s, counterstained with 0.5% potassium permanganate for a maximum of 1 min, air-dried, and examined with a 40x dry LED fluorescence objective.",
+      "locator": "xml:#sec2.3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6481031/",
+      "title": "Diagnostic Yield of Fluorescence and Ziehl-Neelsen Staining Techniques in the Diagnosis of Pulmonary Tuberculosis: A Comparative Study in a District Health Facility",
+      "claim": "LED fluorescence microscopy produced higher yield than Ziehl-Neelsen staining and read slides roughly three times faster (~2 min saved per slide), while still detecting ~15% fewer positive specimens than Xpert MTB/RIF.",
+      "locator": "xml:#sec5",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Prepare duplicate test smears with positive and negative control smears, flood with filtered 0.1% auramine for at least 20 min, rinse with water and drain, decolorize with 0.5% acid-alcohol for 30-60 s, rinse and drain, counterstain with 0.5% potassium permanganate for at most 1 min, rinse, air-dry, and inspect using a 40x dry objective on an LED fluorescence microscope.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6481031/",
+        "title": "Diagnostic Yield of Fluorescence and Ziehl-Neelsen Staining Techniques in the Diagnosis of Pulmonary Tuberculosis: A Comparative Study in a District Health Facility",
+        "claim": "Duplicate smears are prepared together with positive and negative control smears.",
+        "locator": "xml:#sec2.1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6481031/",
+        "title": "Diagnostic Yield of Fluorescence and Ziehl-Neelsen Staining Techniques in the Diagnosis of Pulmonary Tuberculosis: A Comparative Study in a District Health Facility",
+        "claim": "Smears are stained with filtered 0.1% auramine for at least 20 min, decolorized with 0.5% acid-alcohol for 30-60 s, counterstained with 0.5% potassium permanganate for a maximum of 1 min, air-dried, and examined with a 40x dry LED fluorescence objective.",
+        "locator": "xml:#sec2.3",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Acid-fast retention of auramine fluorochrome after 0.5% acid-alcohol decolorization.",
+    "readout": "Fluorescent bacilli visualized against a permanganate-quenched dark background using a 40x dry objective on an LED fluorescence microscope.",
+    "interpretation": "Score against concurrent positive and negative control smears; faster screening at 40x dry magnification does not eliminate false negatives relative to nucleic acid amplification.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6481031/",
+        "title": "Diagnostic Yield of Fluorescence and Ziehl-Neelsen Staining Techniques in the Diagnosis of Pulmonary Tuberculosis: A Comparative Study in a District Health Facility",
+        "claim": "Smears are stained with filtered 0.1% auramine for at least 20 min, decolorized with 0.5% acid-alcohol for 30-60 s, counterstained with 0.5% potassium permanganate for a maximum of 1 min, air-dried, and examined with a 40x dry LED fluorescence objective.",
+        "locator": "xml:#sec2.3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6481031/",
+        "title": "Diagnostic Yield of Fluorescence and Ziehl-Neelsen Staining Techniques in the Diagnosis of Pulmonary Tuberculosis: A Comparative Study in a District Health Facility",
+        "claim": "LED fluorescence microscopy produced higher yield than Ziehl-Neelsen staining and read slides roughly three times faster (~2 min saved per slide), while still detecting ~15% fewer positive specimens than Xpert MTB/RIF.",
+        "locator": "xml:#sec5",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Positive and negative control smears processed alongside duplicate sample smears.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6481031/",
+          "title": "Diagnostic Yield of Fluorescence and Ziehl-Neelsen Staining Techniques in the Diagnosis of Pulmonary Tuberculosis: A Comparative Study in a District Health Facility",
+          "claim": "Duplicate smears are prepared together with positive and negative control smears.",
+          "locator": "xml:#sec2.1",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO commit 800c9d27913158efdf466edf2cd710dbf1ce893f has no acid-fast fluorescence microscopy class or phenotype."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact excitation/emission filter bandwidths, smear fixation conditions, and quantitative bacilli-per-field scoring thresholds are not specified in the cited section."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:35:55Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/auramine-o-fluorescence-acid-fast-stain/2026-12-10T063555Z-assay-microbio-curation-88b857.yaml"
+    }
+  ]
+}

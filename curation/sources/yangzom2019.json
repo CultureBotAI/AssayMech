@@ -1,0 +1,19 @@
+{
+  "source_id": "yangzom2019",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6771325/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec2-6": {
+      "section_title": "Sodium chloride-esculin hydrolysis rapid spot test",
+      "facts": [
+        "0.25 mL of 0.2% esculin, 0.05% ammonium ferric citrate, 5% NaCl phosphate-buffered solution (pH 5.6 +/- 0.2) is pipetted onto 1.8 x 1.8 cm Whatman No. 2 filter paper, inoculated with a 24 h blood-agar colony, and incubated humidified at 37 C with E. faecalis ATCC 29212/51299 (+) and S. aureus (-) controls."
+      ]
+    },
+    "xml:#sec2-8": {
+      "section_title": "Rapid sodium chloride-esculin hydrolysis spot test",
+      "facts": [
+        "All 182 enterococcal isolates turned black within 30-60 min, whereas bile-esculin-positive streptococci turned positive only at 4-24 h, establishing a 90 min cutoff to prevent false positives."
+      ]
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/fluid-thioglycollate-aerobic-anaerobic-growth-assay.yaml",
+    "slug": "fluid-thioglycollate-aerobic-anaerobic-growth-assay"
+  },
+  "session": {
+    "id": "2026-12-10T063801Z-assay-microbio-curation-ade3ee",
+    "timestamp": "2026-12-10T06:38:01Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "details": "Author operational microbiology characterization assay AssayMech:fluid-thioglycollate-aerobic-anaerobic-growth-assay (Fluid thioglycollate and soybean-casein digest direct-inoculation aerobic/anaerobic growth assay) grounded in verified primary method source https://pmc.ncbi.nlm.nih.gov/articles/PMC9228097/ and pinned METPO metadata."
+    }
+  ]
+}

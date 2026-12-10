@@ -1,0 +1,126 @@
+{
+  "id": "AssayMech:negative-stain-tem-flagellar-morphology",
+  "name": "Negative-stain transmission electron microscopy (TEM) flagellar and cellular morphology assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Inspect microbial cell shape, dimensions, and flagellar presence or arrangement by adsorbing gently harvested cells onto carbon-coated copper grids, negatively staining with 2% (w/v) uranyl acetate, and imaging by transmission electron microscopy at 200 kV.",
+  "limitations": [
+    "Flagella are mechanically fragile and can detach during centrifugation, resuspension, blotting, or drying; in the cited study, a strain motile in both soft-agar and wet-mount assays displayed no visible flagella by negative-stain TEM.",
+    "Absence of visible flagella by TEM therefore does not prove genetic or phenotypic lack of flagellation without complementary motility assays.",
+    "Uranyl acetate is a heavy-metal radioactive/toxic stain and negative staining can flatten or shrink unfixed cells during air drying.",
+    "This record defines an operational ultrastructural assay and assigns no morphology or flagellation result to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13609909/",
+      "title": "Expanding the diversity of Desulfovibrio from the human gut: Desulfovibrio intestinivivus sp. nov., Desulfovibrio desulfopostgatei sp. nov. and Desulfovibrio faecalis sp. nov",
+      "claim": "Cultures are harvested at 1,500 x g for 1 min, adsorbed on carbon-coated 300-mesh copper grids for 1 min, negatively stained with 2% (w/v) uranyl acetate for 1 min, blotted, air-dried, and imaged at 200 kV by TEM.",
+      "locator": "xml:#s2-4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13609909/",
+      "title": "Expanding the diversity of Desulfovibrio from the human gut: Desulfovibrio intestinivivus sp. nov., Desulfovibrio desulfopostgatei sp. nov. and Desulfovibrio faecalis sp. nov",
+      "claim": "Phenotypic characterization reports cell length in micrometres and documents a motile strain with no flagella visible under negative-stain TEM, explicitly noting potential flagellar loss during sample preparation.",
+      "locator": "xml:#s3-2",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1007005",
+      "term_name": "flagellar arrangement",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO flagellar arrangement is a morphological phenotype assessed directly by negative-stain TEM.",
+          "locator": "/graphs/0/nodes/1423",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:1000666",
+      "term_name": "cell shape",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO cell shape is a morphological phenotype visualized by negative-stain TEM.",
+          "locator": "/graphs/0/nodes/1176",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Harvest 2 mL of overnight culture gently by centrifugation at 1,500 x g for 1 min, resuspend in 1 mL growth medium (Postgate C in the cited anaerobic study), adsorb onto a carbon-coated 300-mesh copper grid for 1 min, blot excess liquid with filter paper, negatively stain with 2% (w/v) uranyl acetate for 1 min, blot, air-dry, and image by TEM operating at 200 kV.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13609909/",
+        "title": "Expanding the diversity of Desulfovibrio from the human gut: Desulfovibrio intestinivivus sp. nov., Desulfovibrio desulfopostgatei sp. nov. and Desulfovibrio faecalis sp. nov",
+        "claim": "Cultures are harvested at 1,500 x g for 1 min, adsorbed on carbon-coated 300-mesh copper grids for 1 min, negatively stained with 2% (w/v) uranyl acetate for 1 min, blotted, air-dried, and imaged at 200 kV by TEM.",
+        "locator": "xml:#s2-4",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Microbial cell ultrastructure, shape, cell length, and extracellular flagellar filaments and insertion pattern.",
+    "readout": "High-resolution negative-stain TEM micrographs providing qualitative cell shape/flagellar arrangement and quantitative cell-length measurements.",
+    "unit": "um",
+    "interpretation": "Dark uranyl-acetate electron-dense background outlines electron-lucent cells and flagella; interpret absence of flagella cautiously against independent soft-agar and wet-mount motility tests because sample handling can shear flagella.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13609909/",
+        "title": "Expanding the diversity of Desulfovibrio from the human gut: Desulfovibrio intestinivivus sp. nov., Desulfovibrio desulfopostgatei sp. nov. and Desulfovibrio faecalis sp. nov",
+        "claim": "Cultures are harvested at 1,500 x g for 1 min, adsorbed on carbon-coated 300-mesh copper grids for 1 min, negatively stained with 2% (w/v) uranyl acetate for 1 min, blotted, air-dried, and imaged at 200 kV by TEM.",
+        "locator": "xml:#s2-4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13609909/",
+        "title": "Expanding the diversity of Desulfovibrio from the human gut: Desulfovibrio intestinivivus sp. nov., Desulfovibrio desulfopostgatei sp. nov. and Desulfovibrio faecalis sp. nov",
+        "claim": "Phenotypic characterization reports cell length in micrometres and documents a motile strain with no flagella visible under negative-stain TEM, explicitly noting potential flagellar loss during sample preparation.",
+        "locator": "xml:#s3-2",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No positive flagellated reference control strain was reported alongside test grids to verify flagellar preservation during preparation."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Uranyl acetate solution pH, sample cell density prior to grid adsorption, and minimum number of cells inspected per strain are not reported in the cited section."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:40:02Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/negative-stain-tem-flagellar-morphology/2026-12-10T064002Z-assay-microbio-curation-6f88f1.yaml"
+    }
+  ]
+}

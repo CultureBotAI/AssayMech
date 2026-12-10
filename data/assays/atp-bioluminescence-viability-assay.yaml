@@ -1,0 +1,144 @@
+{
+  "id": "AssayMech:atp-bioluminescence-viability-assay",
+  "name": "Luciferin-luciferase ATP bioluminescence (RLU) microbial detection assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Estimate total adenosine triphosphate (ATP) in aqueous samples using a commercial luciferin-luciferase reagent tube and luminometer reporting Relative Light Units (RLU), benchmarked against membrane-filtration CFU counts and pure-culture ATCC dilution controls.",
+  "limitations": [
+    "Total ATP bioluminescence cannot distinguish intracellular ATP of viable microbes from extracellular/non-microbial ATP (dead cells, organic debris, secretions, or biological matrices), causing false positives relative to culture.",
+    "Per-cell ATP content varies substantially with cell size (e.g., yeast vs bacteria), growth phase, nutritional state, and environmental stress (e.g., chlorine disinfection or thermal stress), resulting in low correlation with CFU plate counts in hospital water samples.",
+    "The cited study explicitly concluded that total ATP bioluminescence cannot serve as a standalone presumptive substitute for culture-based microbiological water testing.",
+    "This record defines an operational ATP bioluminescence assay and assigns no contamination status to any sample."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5493863/",
+      "title": "Effectiveness of ATP bioluminescence assay for presumptive identification of microorganisms in hospital water sources",
+      "claim": "ATP bioluminescence rapidly measures cellular material via ATP but suffers from low sensitivity and inability to differentiate intracellular microbial ATP from extracellular non-microbial ATP.",
+      "locator": "xml:#Sec1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5493863/",
+      "title": "Effectiveness of ATP bioluminescence assay for presumptive identification of microorganisms in hospital water sources",
+      "claim": "Water samples (200 mL, neutralized with 1.8% sodium thiosulfate) are tested in parallel by 0.45 um membrane-filtration culture on Plate Count Agar and Sabouraud agar.",
+      "locator": "xml:#Sec2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5493863/",
+      "title": "Effectiveness of ATP bioluminescence assay for presumptive identification of microorganisms in hospital water sources",
+      "claim": "3M Clean-Trace Water ATP luciferin-luciferase reagent rods read RLU on a luminometer, with sterile distilled water blanks and S. aureus ATCC 25923 / C. parapsilosis ATCC 22019 McFarland dilution controls.",
+      "locator": "xml:#Sec6",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5493863/",
+      "title": "Effectiveness of ATP bioluminescence assay for presumptive identification of microorganisms in hospital water sources",
+      "claim": "Discussion attributes poor RLU-CFU correlation to cell-size variation, stress/chlorine effects, non-culturable microbes, and extracellular non-microbial ATP interference.",
+      "locator": "xml:#Sec8",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5493863/",
+      "title": "Effectiveness of ATP bioluminescence assay for presumptive identification of microorganisms in hospital water sources",
+      "claim": "Conclusions state that the tested ATP bioluminescence system showed low correlation with microbiological cultures and cannot replace presumptive water culture.",
+      "locator": "xml:#Sec9",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Immediately after sample collection (in thiosulfate-neutralized Whirl-Pak bags for chlorinated water), dip the 3M Clean-Trace Water ATP sampling rod into the aqueous sample, transfer into the luciferin-luciferase reagent tube to initiate ATP-dependent light emission, and quantify luminescence in Relative Light Units (RLU) using a luminometer, calibrating against serial dilutions (McFarland 0.5-10 down to 10^-10) of reference strains (S. aureus ATCC 25923, C. parapsilosis ATCC 22019) in microorganism-free distilled water.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5493863/",
+        "title": "Effectiveness of ATP bioluminescence assay for presumptive identification of microorganisms in hospital water sources",
+        "claim": "Water samples (200 mL, neutralized with 1.8% sodium thiosulfate) are tested in parallel by 0.45 um membrane-filtration culture on Plate Count Agar and Sabouraud agar.",
+        "locator": "xml:#Sec2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5493863/",
+        "title": "Effectiveness of ATP bioluminescence assay for presumptive identification of microorganisms in hospital water sources",
+        "claim": "3M Clean-Trace Water ATP luciferin-luciferase reagent rods read RLU on a luminometer, with sterile distilled water blanks and S. aureus ATCC 25923 / C. parapsilosis ATCC 22019 McFarland dilution controls.",
+        "locator": "xml:#Sec6",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Total sample adenosine triphosphate (intracellular plus extracellular ATP) reacting with luciferin and luciferase.",
+    "readout": "Luminometric photon output expressed in Relative Light Units (RLU), compared by ROC/Pearson analysis against 0.45 um membrane-filtration CFU counts and pure-culture control dilutions.",
+    "unit": "RLU",
+    "interpretation": "RLU reflects total ATP (cellular plus extracellular organic matter) rather than specific viable bacterial CFU; interpret cautiously and never substitute total RLU for culture confirmation without separating extracellular ATP.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5493863/",
+        "title": "Effectiveness of ATP bioluminescence assay for presumptive identification of microorganisms in hospital water sources",
+        "claim": "ATP bioluminescence rapidly measures cellular material via ATP but suffers from low sensitivity and inability to differentiate intracellular microbial ATP from extracellular non-microbial ATP.",
+        "locator": "xml:#Sec1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5493863/",
+        "title": "Effectiveness of ATP bioluminescence assay for presumptive identification of microorganisms in hospital water sources",
+        "claim": "3M Clean-Trace Water ATP luciferin-luciferase reagent rods read RLU on a luminometer, with sterile distilled water blanks and S. aureus ATCC 25923 / C. parapsilosis ATCC 22019 McFarland dilution controls.",
+        "locator": "xml:#Sec6",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5493863/",
+        "title": "Effectiveness of ATP bioluminescence assay for presumptive identification of microorganisms in hospital water sources",
+        "claim": "Discussion attributes poor RLU-CFU correlation to cell-size variation, stress/chlorine effects, non-culturable microbes, and extracellular non-microbial ATP interference.",
+        "locator": "xml:#Sec8",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5493863/",
+        "title": "Effectiveness of ATP bioluminescence assay for presumptive identification of microorganisms in hospital water sources",
+        "claim": "Conclusions state that the tested ATP bioluminescence system showed low correlation with microbiological cultures and cannot replace presumptive water culture.",
+        "locator": "xml:#Sec9",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Microorganism- and cellular-material-free sterile distilled water blanks and pure-culture reference suspensions of Staphylococcus aureus ATCC 25923 and Candida parapsilosis ATCC 22019 across McFarland 0.5-10 and serial dilutions down to 10^-10.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5493863/",
+          "title": "Effectiveness of ATP bioluminescence assay for presumptive identification of microorganisms in hospital water sources",
+          "claim": "3M Clean-Trace Water ATP luciferin-luciferase reagent rods read RLU on a luminometer, with sterile distilled water blanks and S. aureus ATCC 25923 / C. parapsilosis ATCC 22019 McFarland dilution controls.",
+          "locator": "xml:#Sec6",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO commit 800c9d27913158efdf466edf2cd710dbf1ce893f has no ATP bioluminescence assay or cellular-ATP phenotype class."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact sampling-rod uptake volume, luciferin-luciferase reagent composition, luminometer integration time, and RLU pass/fail cutoff are proprietary to the 3M Clean-Trace Water ATP system."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:35:49Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/atp-bioluminescence-viability-assay/2026-12-10T063549Z-assay-microbio-curation-71f440.yaml"
+    }
+  ]
+}

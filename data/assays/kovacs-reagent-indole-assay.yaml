@@ -1,0 +1,150 @@
+{
+  "id": "AssayMech:kovacs-reagent-indole-assay",
+  "name": "Kovacs reagent spectrophotometric supernatant indole assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify extracellular microbial indole produced from tryptophan-containing tryptone broth by reacting clarified culture supernatant with Kovacs reagent (p-dimethylaminobenzaldehyde) in a 96-well plate for 1 h at room temperature and measuring rosindole absorbance at 571 nm against an indole standard curve.",
+  "limitations": [
+    "Supernatant indole concentration reflects net accumulation under the specific medium (10 g/L tryptone, 5 g/L NaCl), growth phase/optical density, and incubation time rather than absolute intracellular tryptophanase abundance.",
+    "The cited study noted that small physiological reductions in tryptophanase (TnaA) may produce only subtle changes in Kovacs-measured indole, requiring higher-sensitivity analytical or flux methods for fine quantification.",
+    "Indole is volatile and can be metabolized or adsorbed; timely centrifugation at 4 C and standardized 1 h incubation with Kovacs reagent are essential.",
+    "This record defines an operational indole quantification assay distinct from the conceptual METPO indole test class and assigns no organism-level result."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12719787/",
+      "title": "Metabolic silencing induced by the small bacterial membrane protein YohP",
+      "claim": "Key resources specify commercial Kovacs reagent (dimethyl-amino-benzaldehyde, Roth Cat#2950.1) and E. coli MG1655 / delta-tnaA strains.",
+      "locator": "xml:#sec9.1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12719787/",
+      "title": "Metabolic silencing induced by the small bacterial membrane protein YohP",
+      "claim": "Cells grown in tryptone broth (10 g/L tryptone, 5 g/L NaCl) are centrifuged at 20,000 x g for 30 min at 4 C; 10 uL supernatant is incubated with 200 uL Kovacs reagent for 1 h at room temperature and read at 571 nm against a 0-1 mM indole standard curve.",
+      "locator": "xml:#sec9.3.5",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12719787/",
+      "title": "Metabolic silencing induced by the small bacterial membrane protein YohP",
+      "claim": "Limitations note that subtle TnaA down-regulation produces only small shifts in Kovacs-measured indole, warranting more sensitive methods when detecting minor changes.",
+      "locator": "xml:#sec3.1",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1005010",
+      "term_name": "indole test",
+      "entity_type": "CLASS",
+      "relation": "ASSAY_IDENTITY",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO indole test is the named assay class realized operationally by this quantitative Kovacs-reagent rosindole protocol, distinct from indole test positive and negative outcome classes.",
+          "locator": "/graphs/0/nodes/1400",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000202",
+      "term_name": "produces",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO produces is an object property tested quantitatively for extracellular indole production from tryptophan.",
+          "locator": "/graphs/0/nodes/1522",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Grow bacteria in tryptone broth (10 g/L tryptone, 5 g/L NaCl) or INV medium to the target optical density, centrifuge at 20,000 x g for 30 min at 4 C to obtain cell-free supernatant, mix 10 uL supernatant with 200 uL Kovacs reagent (p-dimethylaminobenzaldehyde) in a 96-well plate, incubate 1 h at room temperature, and measure rosindole absorbance at 571 nm against a 0-1 mM indole calibration curve.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12719787/",
+        "title": "Metabolic silencing induced by the small bacterial membrane protein YohP",
+        "claim": "Cells grown in tryptone broth (10 g/L tryptone, 5 g/L NaCl) are centrifuged at 20,000 x g for 30 min at 4 C; 10 uL supernatant is incubated with 200 uL Kovacs reagent for 1 h at room temperature and read at 571 nm against a 0-1 mM indole standard curve.",
+        "locator": "xml:#sec9.3.5",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Cell-free supernatant indole concentration generated from medium tryptophan.",
+    "readout": "Spectrophotometric absorbance of the rosindole chromophore at 571 nm converted to indole concentration using a 0-1 mM standard curve (n >= 3 replicates).",
+    "unit": "mmol/L",
+    "interpretation": "Quantifies extracellular indole concentration in mM (0-1 mM calibration range); compare against wild-type and tryptophanase-deficient (delta-tnaA) or uninoculated broth baselines.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12719787/",
+        "title": "Metabolic silencing induced by the small bacterial membrane protein YohP",
+        "claim": "Cells grown in tryptone broth (10 g/L tryptone, 5 g/L NaCl) are centrifuged at 20,000 x g for 30 min at 4 C; 10 uL supernatant is incubated with 200 uL Kovacs reagent for 1 h at room temperature and read at 571 nm against a 0-1 mM indole standard curve.",
+        "locator": "xml:#sec9.3.5",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12719787/",
+        "title": "Metabolic silencing induced by the small bacterial membrane protein YohP",
+        "claim": "Limitations note that subtle TnaA down-regulation produces only small shifts in Kovacs-measured indole, warranting more sensitive methods when detecting minor changes.",
+        "locator": "xml:#sec3.1",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "External indole calibration standard curve (0-1 mM indole) and genetic tryptophanase-deficient strain (E. coli delta-tnaA, Keio JW3686) listed in key resources.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12719787/",
+          "title": "Metabolic silencing induced by the small bacterial membrane protein YohP",
+          "claim": "Key resources specify commercial Kovacs reagent (dimethyl-amino-benzaldehyde, Roth Cat#2950.1) and E. coli MG1655 / delta-tnaA strains.",
+          "locator": "xml:#sec9.1",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12719787/",
+          "title": "Metabolic silencing induced by the small bacterial membrane protein YohP",
+          "claim": "Cells grown in tryptone broth (10 g/L tryptone, 5 g/L NaCl) are centrifuged at 20,000 x g for 30 min at 4 C; 10 uL supernatant is incubated with 200 uL Kovacs reagent for 1 h at room temperature and read at 571 nm against a 0-1 mM indole standard curve.",
+          "locator": "xml:#sec9.3.5",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact HCl and amyl/isoamyl alcohol composition of the commercial Kovacs reagent (Roth Cat#2950.1) and the lower limit of detection at 571 nm are not detailed in the cited section."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:39:11Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/kovacs-reagent-indole-assay/2026-12-10T063911Z-assay-microbio-curation-486ec0.yaml"
+    }
+  ]
+}

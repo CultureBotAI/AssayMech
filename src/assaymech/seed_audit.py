@@ -1,4 +1,4 @@
-"""Read-only source-binding checks for the bounded initial assay seed.
+"""Read-only source-binding checks for the reviewed AssayMech corpus.
 
 Checks retained identities, source roles, locators, study bindings and projection
 hashes. It does not independently establish scientific truth, authenticate the
@@ -15,15 +15,38 @@ from pathlib import Path
 
 from .validate import load, relative_path
 
-# This is the reviewed initial identity set, not a classifier for arbitrary METPO.
+# Reviewed METPO semantic-role inventory; not a classifier for arbitrary METPO.
 ASSAY_IDS = {
     "METPO:1005010", "METPO:1005013", "METPO:1005016",
     "METPO:1007080", "METPO:1007081", "METPO:1007082",
 }
-OUTCOME_IDS = {f"METPO:{n}" for n in
-               (1005011, 1005012, 1005014, 1005015, 1005017, 1005018,
-                1007083, 1007084, 1007085, 1007086, 1007087, 1007088)}
-PREDICATE_IDS = {"METPO:2000017", "METPO:2000210"}
+PHENOTYPE_IDS = {
+    "METPO:1000531", "METPO:1000532", "METPO:1000533",
+    "METPO:1000601", "METPO:1000613", "METPO:1000629",
+    "METPO:1000666", "METPO:1000697", "METPO:1000701",
+    "METPO:1000870", "METPO:1000881", "METPO:1000882",
+    "METPO:1003000", "METPO:1003021", "METPO:1005025",
+    "METPO:1005039", "METPO:1007005", "METPO:1007062",
+    "METPO:1007070", "METPO:1007072", "METPO:1007073",
+    "METPO:1007074", "METPO:1007076", "METPO:1007077",
+    "METPO:1007089", "METPO:1007092",
+}
+OUTCOME_IDS = {f"METPO:{n}" for n in (
+    1000698, 1000699, 1000700,
+    1000702, 1000703,
+    1000871, 1000872,
+    1005011, 1005012, 1005014, 1005015, 1005017, 1005018,
+    1005026, 1005027,
+    1007083, 1007084, 1007085, 1007086, 1007087, 1007088,
+    1007090, 1007091,
+)}
+PREDICATE_IDS = {
+    "METPO:2000003", "METPO:2000004", "METPO:2000005", "METPO:2000006",
+    "METPO:2000011", "METPO:2000012", "METPO:2000013", "METPO:2000016",
+    "METPO:2000017", "METPO:2000019", "METPO:2000064", "METPO:2000065",
+    "METPO:2000202", "METPO:2000210", "METPO:2000302", "METPO:2000517",
+    "METPO:2000601",
+}
 
 
 def require(condition, message):
@@ -39,6 +62,9 @@ def locator_value(projection, locator):
             if re.fullmatch(r"-?[0-9]+", token) or token == "-":
                 require(re.fullmatch(r"0|[1-9][0-9]*", token),
                         "source array index must be canonical and nonnegative")
+    elif locator.startswith("xml:#"):
+        require(re.fullmatch(r"xml:#[A-Za-z0-9_.:-]+", locator) is not None,
+                "invalid XML section locator")
     else:
         require(locator.startswith(("html:#", "xlsx:")), "unsupported source locator")
     require(locator in projection["locators"], f"source locator not retained: {locator}")
@@ -102,8 +128,8 @@ def audit(records, catalogue, projections, roles, selection):
     row_by_id = {}
     expected_roles = {**dict.fromkeys(ASSAY_IDS, "ASSAY_IDENTITY"),
                       **dict.fromkeys(OUTCOME_IDS, "OUTCOME_CONCEPT"),
-                      **dict.fromkeys(PREDICATE_IDS, "TESTS_PREDICATE"),
-                      "METPO:1000697": "MEASURES_PHENOTYPE"}
+                      **dict.fromkeys(PHENOTYPE_IDS, "MEASURES_PHENOTYPE"),
+                      **dict.fromkeys(PREDICATE_IDS, "TESTS_PREDICATE")}
     for row in roles["rows"]:
         tid = row["term_id"]
         require(tid not in row_by_id, "duplicate METPO role row")
@@ -116,7 +142,7 @@ def audit(records, catalogue, projections, roles, selection):
         require(row["curated_role"] == expected_roles.get(tid),
                 "METPO semantic role differs from reviewed seed scope")
         require(not node.get("meta", {}).get("deprecated", False), "deprecated METPO term")
-        seeded = tid in ASSAY_IDS | PREDICATE_IDS
+        seeded = tid in ASSAY_IDS | PHENOTYPE_IDS | PREDICATE_IDS
         require((row["disposition"] == "SEEDED") == seeded
                 and bool(row["seed_ids"]) == seeded, "METPO role disposition differs")
         row_by_id[tid] = row

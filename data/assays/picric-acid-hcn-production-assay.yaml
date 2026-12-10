@@ -1,0 +1,107 @@
+{
+  "id": "AssayMech:picric-acid-hcn-production-assay",
+  "name": "Glycine-supplemented agar alkaline picric-acid filter-paper HCN production assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Detect microbial volatile hydrogen cyanide (HCN) production by streaking an overnight culture onto nutrient agar supplemented with 4.4 g/L glycine, placing Whatman No. 1 filter paper soaked in 0.5% picric acid and 2% sodium carbonate inside the inverted Petri-dish lid, sealing with Parafilm, incubating at 28 C for 96 h, and observing yellow-to-orange/red color shift.",
+  "limitations": [
+    "The assay is strictly qualitative (color change from yellow to orange/red) and requires glycine supplementation (4.4 g/L) as the direct metabolic precursor for bacterial cyanogenesis.",
+    "Parafilm sealing is critical to trap volatile HCN gas inside the Petri dish headspace while allowing color development on the alkaline picrate strip.",
+    "Picric acid is an explosive hazard when allowed to dry out, and HCN gas is acutely toxic; handle solutions wet and in appropriate containment.",
+    "This record defines an operational volatile cyanogenesis screening assay and assigns no organism-level result."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10403818/",
+      "title": "Characterization and genomics identification of key genes involved in denitrification-DNRA-nitrification pathway of plant growth-promoting rhizobacteria (Serratia marcescens OK482790)",
+      "claim": "Overnight culture is streaked on nutrient agar with 4.4 g/L glycine, inverted over Whatman No. 1 filter paper soaked in 0.5% picric acid in 2% Na2CO3 in the lid, sealed with Parafilm, and incubated at 28 C for 96 h; orange-to-red color indicates HCN production.",
+      "locator": "xml:#Sec1314",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10403818/",
+      "title": "Characterization and genomics identification of key genes involved in denitrification-DNRA-nitrification pathway of plant growth-promoting rhizobacteria (Serratia marcescens OK482790)",
+      "claim": "Results confirm visual scoring of alkaline picrate filter paper for HCN production.",
+      "locator": "xml:#Sec6",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000202",
+      "term_name": "produces",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO produces is an object property tested operationally for volatile hydrogen cyanide (HCN) production from glycine.",
+          "locator": "/graphs/0/nodes/1522",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Streak a loopful of overnight culture onto nutrient agar supplemented with 4.4 g/L glycine, invert the Petri dish, place a sterile Whatman No. 1 filter paper strip impregnated with yellow alkaline picrate solution (0.5% picric acid in 2% sodium carbonate) in the lid, seal the plate with Parafilm, incubate at 28 C for 96 h, and observe the paper for yellow-to-orange or red color transition.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10403818/",
+        "title": "Characterization and genomics identification of key genes involved in denitrification-DNRA-nitrification pathway of plant growth-promoting rhizobacteria (Serratia marcescens OK482790)",
+        "claim": "Overnight culture is streaked on nutrient agar with 4.4 g/L glycine, inverted over Whatman No. 1 filter paper soaked in 0.5% picric acid in 2% Na2CO3 in the lid, sealed with Parafilm, and incubated at 28 C for 96 h; orange-to-red color indicates HCN production.",
+        "locator": "xml:#Sec1314",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Volatile hydrogen cyanide (HCN) gas produced from glycine on solid nutrient agar.",
+    "readout": "Qualitative visual color transition of alkaline picrate filter paper from yellow to orange or red after 96 h at 28 C.",
+    "interpretation": "Orange-to-red coloration of the alkaline picric acid filter paper indicates HCN production from glycine; persistent yellow color indicates no detectable volatile HCN.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10403818/",
+        "title": "Characterization and genomics identification of key genes involved in denitrification-DNRA-nitrification pathway of plant growth-promoting rhizobacteria (Serratia marcescens OK482790)",
+        "claim": "Results confirm visual scoring of alkaline picrate filter paper for HCN production.",
+        "locator": "xml:#Sec6",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10403818/",
+        "title": "Characterization and genomics identification of key genes involved in denitrification-DNRA-nitrification pathway of plant growth-promoting rhizobacteria (Serratia marcescens OK482790)",
+        "claim": "Overnight culture is streaked on nutrient agar with 4.4 g/L glycine, inverted over Whatman No. 1 filter paper soaked in 0.5% picric acid in 2% Na2CO3 in the lid, sealed with Parafilm, and incubated at 28 C for 96 h; orange-to-red color indicates HCN production.",
+        "locator": "xml:#Sec1314",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "The cited method section did not report uninoculated glycine-agar blank plates or known HCN-positive and HCN-negative reference strains."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact filter paper dimensions, volume of alkaline picrate solution per strip, and grading criteria between weak orange and strong red reactions are not stated in Sec1314."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:40:54Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/picric-acid-hcn-production-assay/2026-12-10T064054Z-assay-microbio-curation-31f01b.yaml"
+    }
+  ]
+}

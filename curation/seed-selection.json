@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "scope": "Bounded initial assay corpus: six METPO assay concepts and three primary-method operational examples. No organism-level results are imported.",
+  "scope": "Expanded microbiology and critical-materials assay corpus: six METPO assay concepts, three primary-method CMM operational assays, and 76 primary-method microbiology operational characterization assays. No organism-level results are imported.",
   "record_ids": [
     "AssayMech:indole-test",
     "AssayMech:methyl-red-test",
@@ -10,7 +10,83 @@
     "AssayMech:urease-test",
     "AssayMech:nd-bioleaching-icp-ms",
     "AssayMech:ax17-extracted-feii-ferrozine",
-    "AssayMech:fusarium-intracellular-bi-tem-eds"
+    "AssayMech:fusarium-intracellular-bi-tem-eds",
+    "AssayMech:gram-stain-microscopy",
+    "AssayMech:koh-string-gram-type-assay",
+    "AssayMech:ziehl-neelsen-acid-fast-stain",
+    "AssayMech:auramine-o-fluorescence-acid-fast-stain",
+    "AssayMech:schaeffer-fulton-endospore-stain",
+    "AssayMech:india-ink-capsule-stain",
+    "AssayMech:sudan-black-b-phb-granule-stain",
+    "AssayMech:negative-stain-tem-flagellar-morphology",
+    "AssayMech:sem-cell-and-colony-morphometry",
+    "AssayMech:bath-cell-surface-hydrophobicity-assay",
+    "AssayMech:sim-semisolid-agar-motility-assay",
+    "AssayMech:soft-agar-swarming-motility-assay",
+    "AssayMech:crystal-violet-microtiter-biofilm-assay",
+    "AssayMech:catalase-h2o2-slide-assay",
+    "AssayMech:oxidase-tmpd-filter-paper-assay",
+    "AssayMech:christensen-urea-agar-urease-assay",
+    "AssayMech:kovacs-reagent-indole-assay",
+    "AssayMech:methyl-red-broth-assay",
+    "AssayMech:voges-proskauer-barritt-assay",
+    "AssayMech:simmons-citrate-utilization-assay",
+    "AssayMech:triple-sugar-iron-agar-assay",
+    "AssayMech:hugh-leifson-of-assay",
+    "AssayMech:carbohydrate-fermentation-durham-assay",
+    "AssayMech:auxanographic-carbohydrate-assimilation-assay",
+    "AssayMech:macconkey-lactose-differential-agar-assay",
+    "AssayMech:mannitol-salt-agar-assay",
+    "AssayMech:onpg-beta-galactosidase-assay",
+    "AssayMech:moeller-ornithine-decarboxylase-assay",
+    "AssayMech:nitrate-reduction-broth-assay",
+    "AssayMech:nessler-ammonia-production-assay",
+    "AssayMech:lead-acetate-h2s-production-assay",
+    "AssayMech:picric-acid-hcn-production-assay",
+    "AssayMech:blood-agar-hemolysis-assay",
+    "AssayMech:camp-synergistic-hemolysis-assay",
+    "AssayMech:tube-coagulase-plasma-assay",
+    "AssayMech:bile-solubility-deoxycholate-assay",
+    "AssayMech:dnase-agar-hydrolysis-assay",
+    "AssayMech:starch-hydrolysis-iodine-assay",
+    "AssayMech:cmc-congo-red-cellulase-assay",
+    "AssayMech:pectinase-iodine-plate-assay",
+    "AssayMech:skim-milk-casein-hydrolysis-assay",
+    "AssayMech:gelatin-liquefaction-hydrolysis-assay",
+    "AssayMech:tributyrin-lipase-hydrolysis-assay",
+    "AssayMech:esculin-hydrolysis-spot-assay",
+    "AssayMech:hippurate-hydrolysis-ninhydrin-assay",
+    "AssayMech:api-miniaturized-biochemical-panel-assay",
+    "AssayMech:biolog-phenotype-microarray-assay",
+    "AssayMech:optical-density-od600-growth-assay",
+    "AssayMech:viable-plate-count-cfu-assay",
+    "AssayMech:most-probable-number-microplate-assay",
+    "AssayMech:live-dead-syto9-pi-membrane-integrity-assay",
+    "AssayMech:resazurin-microplate-viability-assay",
+    "AssayMech:atp-bioluminescence-viability-assay",
+    "AssayMech:double-agar-overlay-phage-plaque-assay",
+    "AssayMech:kirby-bauer-disk-diffusion-assay",
+    "AssayMech:broth-microdilution-mic-assay",
+    "AssayMech:antimicrobial-time-kill-kinetic-assay",
+    "AssayMech:checkerboard-antimicrobial-interaction-assay",
+    "AssayMech:semisolid-agar-oxygen-requirement-assay",
+    "AssayMech:fluid-thioglycollate-aerobic-anaerobic-growth-assay",
+    "AssayMech:temperature-growth-range-assay",
+    "AssayMech:ph-growth-range-assay",
+    "AssayMech:nacl-salinity-growth-tolerance-assay",
+    "AssayMech:heavy-metal-mic-tolerance-assay",
+    "AssayMech:hydrostatic-pressure-growth-assay",
+    "AssayMech:water-activity-growth-tolerance-assay",
+    "AssayMech:hyperosmotic-glucose-tolerance-assay",
+    "AssayMech:ethanol-stress-tolerance-assay",
+    "AssayMech:uv-radiation-cfu-survival-assay",
+    "AssayMech:chrome-azurol-s-siderophore-assay",
+    "AssayMech:salkowski-colorimetric-iaa-assay",
+    "AssayMech:inorganic-phosphate-solubilization-assay",
+    "AssayMech:acetylene-reduction-nitrogenase-assay",
+    "AssayMech:oil-spreading-biosurfactant-assay",
+    "AssayMech:drop-collapse-biosurfactant-assay",
+    "AssayMech:emulsification-index-e24-biosurfactant-assay"
   ],
   "operational_bindings": [
     {
@@ -46,6 +122,386 @@
           "target_locator": "/mechanisms/0"
         }
       ]
+    },
+    {
+      "record_id": "AssayMech:gram-stain-microscopy",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7520987/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:koh-string-gram-type-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:ziehl-neelsen-acid-fast-stain",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6481031/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:auramine-o-fluorescence-acid-fast-stain",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6481031/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:schaeffer-fulton-endospore-stain",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8200220/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:india-ink-capsule-stain",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10714938/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:sudan-black-b-phb-granule-stain",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8200220/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:negative-stain-tem-flagellar-morphology",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13609909/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:sem-cell-and-colony-morphometry",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12700380/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:bath-cell-surface-hydrophobicity-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:sim-semisolid-agar-motility-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12043392/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:soft-agar-swarming-motility-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10904179/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:crystal-violet-microtiter-biofilm-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11253283/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:catalase-h2o2-slide-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:oxidase-tmpd-filter-paper-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:christensen-urea-agar-urease-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8980526/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:kovacs-reagent-indole-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12719787/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:methyl-red-broth-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12674966/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:voges-proskauer-barritt-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:simmons-citrate-utilization-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:triple-sugar-iron-agar-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12674966/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:hugh-leifson-of-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11714408/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:carbohydrate-fermentation-durham-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10590766/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:auxanographic-carbohydrate-assimilation-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10590766/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:macconkey-lactose-differential-agar-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13110482/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:mannitol-salt-agar-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417121/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:onpg-beta-galactosidase-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7710787/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:moeller-ornithine-decarboxylase-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9821173/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:nitrate-reduction-broth-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9834081/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:nessler-ammonia-production-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10403818/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:lead-acetate-h2s-production-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12654729/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:picric-acid-hcn-production-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10403818/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:blood-agar-hemolysis-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7147505/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:camp-synergistic-hemolysis-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12054153/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:tube-coagulase-plasma-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417121/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:bile-solubility-deoxycholate-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5540920/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:dnase-agar-hydrolysis-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417121/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:starch-hydrolysis-iodine-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7385192/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:cmc-congo-red-cellulase-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12043392/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:pectinase-iodine-plate-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:skim-milk-casein-hydrolysis-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12043392/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:gelatin-liquefaction-hydrolysis-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:tributyrin-lipase-hydrolysis-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6318097/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:esculin-hydrolysis-spot-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6771325/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:hippurate-hydrolysis-ninhydrin-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9096145/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:api-miniaturized-biochemical-panel-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5415181/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:biolog-phenotype-microarray-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3334903/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:optical-density-od600-growth-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9562214/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:viable-plate-count-cfu-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8312684/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:most-probable-number-microplate-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4984289/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:live-dead-syto9-pi-membrane-integrity-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4337318/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:resazurin-microplate-viability-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5199036/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:atp-bioluminescence-viability-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5493863/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:double-agar-overlay-phage-plaque-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7644846/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:kirby-bauer-disk-diffusion-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8939351/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:broth-microdilution-mic-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8939351/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:antimicrobial-time-kill-kinetic-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5027106/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:checkerboard-antimicrobial-interaction-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8563647/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:semisolid-agar-oxygen-requirement-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:fluid-thioglycollate-aerobic-anaerobic-growth-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9228097/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:temperature-growth-range-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12654729/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:ph-growth-range-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12654729/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:nacl-salinity-growth-tolerance-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12654729/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:heavy-metal-mic-tolerance-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9469766/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:hydrostatic-pressure-growth-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3688590/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:water-activity-growth-tolerance-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4988216/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:hyperosmotic-glucose-tolerance-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10590766/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:ethanol-stress-tolerance-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10590766/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:uv-radiation-cfu-survival-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5483449/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:chrome-azurol-s-siderophore-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13834732/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:salkowski-colorimetric-iaa-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11212217/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:inorganic-phosphate-solubilization-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7793946/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:acetylene-reduction-nitrogenase-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4428210/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:oil-spreading-biosurfactant-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:drop-collapse-biosurfactant-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:emulsification-index-e24-biosurfactant-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+      "cmm_targets": []
     }
   ],
   "ontology_identity_ids": [

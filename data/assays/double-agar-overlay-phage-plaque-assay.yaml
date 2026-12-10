@@ -1,0 +1,92 @@
+{
+  "id": "AssayMech:double-agar-overlay-phage-plaque-assay",
+  "name": "Double-agar overlay (DLA) bacteriophage plaque (PFU) enumeration assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Enumerate infectious virulent bacteriophages by mixing serial phage dilutions with a susceptible host bacterial suspension in molten soft top agar (0.4%-0.6% agar), pouring onto a solid bottom agar plate (1%-1.5% agar) to form a confluent host lawn, incubating until lysis clears discrete zones, and counting Plaque Forming Units (PFU/mL).",
+  "limitations": [
+    "DLA exclusively enumerates infectious lytic phages capable of completing productive lysis on the specific chosen host strain; temperate/non-lytic phages, phages requiring another host receptor, or large-capsid phages that diffuse poorly in 0.4%-0.6% agar can be missed (requiring 0.2% agarose or CaCl2/MgCl2 adsorption supplements).",
+    "Broad clearing zones from undiluted spot tests can result from non-phage antimicrobial compounds, bacteriocins, or lysis-from-without rather than productive infection; counting and describing single discrete plaques from serial dilutions is mandatory.",
+    "Molecular qPCR phage methods cannot distinguish infectious virions from defective particles, so DLA remains the functional infectivity reference standard.",
+    "This record defines an operational phage plaque enumeration assay and assigns no host-range or titer outcome."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7644846/",
+      "title": "Bacteriophage Enumeration and Detection Methods",
+      "claim": "Double-agar overlay uses a 1%-1.5% bottom agar layer and a 0.4%-0.6% soft top agar layer mixed with host bacteria (or 0.2% agarose / CaCl2-MgCl2 when needed), incubating to count single discrete plaques as PFU/mL while distinguishing single plaques from non-specific clearing.",
+      "locator": "xml:#S2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7644846/",
+      "title": "Bacteriophage Enumeration and Detection Methods",
+      "claim": "Concluding remarks confirm DLA as the functional reference method for enumerating infectious virulent phages because molecular methods cannot distinguish infective from defective particles.",
+      "locator": "xml:#S6",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Prepare bottom nutrient agar plates (1%-1.5% agar, e.g., LB or BHI for E. coli), mix serial dilutions of phage sample with susceptible host bacteria in molten soft top agar (0.4%-0.6% agar, optionally substituting 0.2% agarose for large phages or adding CaCl2/MgCl2 for adsorption), pour evenly over the bottom layer (or spot dilutions onto a hardened top-agar lawn), incubate at the host's optimal growth temperature (e.g., 37 C overnight for E. coli), and count discrete single plaques to compute PFU/mL.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7644846/",
+        "title": "Bacteriophage Enumeration and Detection Methods",
+        "claim": "Double-agar overlay uses a 1%-1.5% bottom agar layer and a 0.4%-0.6% soft top agar layer mixed with host bacteria (or 0.2% agarose / CaCl2-MgCl2 when needed), incubating to count single discrete plaques as PFU/mL while distinguishing single plaques from non-specific clearing.",
+        "locator": "xml:#S2",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Infectious virulent bacteriophage particles capable of productive lytic infection on the indicator bacterial lawn.",
+    "readout": "Counts of discrete clear single plaques in the confluent bacterial lawn converted via dilution factor and plated volume to Plaque Forming Units per milliliter (PFU/mL).",
+    "unit": "PFU/mL",
+    "interpretation": "Each discrete plaque represents one productive lytic infection center (PFU) initiated by an infectious phage on the chosen host; verify single plaques via serial dilution rather than relying on confluent clearing zones that may reflect chemical inhibition.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7644846/",
+        "title": "Bacteriophage Enumeration and Detection Methods",
+        "claim": "Double-agar overlay uses a 1%-1.5% bottom agar layer and a 0.4%-0.6% soft top agar layer mixed with host bacteria (or 0.2% agarose / CaCl2-MgCl2 when needed), incubating to count single discrete plaques as PFU/mL while distinguishing single plaques from non-specific clearing.",
+        "locator": "xml:#S2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7644846/",
+        "title": "Bacteriophage Enumeration and Detection Methods",
+        "claim": "Concluding remarks confirm DLA as the functional reference method for enumerating infectious virulent phages because molecular methods cannot distinguish infective from defective particles.",
+        "locator": "xml:#S6",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO commit 800c9d27913158efdf466edf2cd710dbf1ce893f has no bacteriophage plaque-formation or phage-susceptibility phenotype class."
+    },
+    {
+      "scope": "controls",
+      "reason": "The cited review method section does not explicitly prescribe a phage-free bacterial lawn negative control or known-titer reference phage control."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact soft-agar tempering temperature (~45-50 C to preserve host/phage viability), host inoculum OD/volume, and countable plaque range per plate (classically 30-300 PFU) are not specified in Section S2."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:37:31Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/double-agar-overlay-phage-plaque-assay/2026-12-10T063731Z-assay-microbio-curation-74f88c.yaml"
+    }
+  ]
+}

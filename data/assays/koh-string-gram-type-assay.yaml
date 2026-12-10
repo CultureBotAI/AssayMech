@@ -1,0 +1,93 @@
+{
+  "id": "AssayMech:koh-string-gram-type-assay",
+  "name": "3% potassium hydroxide (KOH) string Gram-type assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Assess bacterial Gram-type cell-envelope architecture without microscopy by mixing dense colony biomass with 3% (w/v) aqueous KOH on a glass slide and testing for viscous DNA string formation upon lifting an applicator.",
+  "limitations": [
+    "The assay is a qualitative, rapid complement to Gram staining and can yield equivocal results if insufficient colony mass is used or if mixing is shorter than 60 s.",
+    "Mucoid or heavily capsulated Gram-positive strains can occasionally appear viscous and require confirmation by microscopic Gram staining.",
+    "The cited study applied the test to alkaliphilic isolates as a complement to Gram staining and did not specify concurrent known Gram-positive and Gram-negative reference control strains.",
+    "This record defines an operational test protocol and asserts no Gram-type result for any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+      "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+      "claim": "Colony biomass is stirred continuously for 60 s with a drop of 3% (w/v) KOH on a glass slide; formation of a thick stringy suspension upon lifting the toothpick indicates Gram-negative bacteria and its absence indicates Gram-positive bacteria.",
+      "locator": "xml:#mbo370058-sec-0110",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1000697",
+      "term_name": "gram stain",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO gram stain represents the Gram-type phenotype assessed operationally by alkaline lysis viscosity in the 3% KOH string test, distinct from positive or negative outcome classes.",
+          "locator": "/graphs/0/nodes/1207",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Mix a generous amount of fresh colony biomass with one drop of 3% (w/v) KOH on a glass microscope slide using a toothpick applicator, stir continuously for 60 s, and gently lift the applicator to inspect for a viscous, stringy suspension.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+        "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+        "claim": "Colony biomass is stirred continuously for 60 s with a drop of 3% (w/v) KOH on a glass slide; formation of a thick stringy suspension upon lifting the toothpick indicates Gram-negative bacteria and its absence indicates Gram-positive bacteria.",
+        "locator": "xml:#mbo370058-sec-0110",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Alkaline cell-wall susceptibility and release of viscous genomic DNA in 3% (w/v) KOH.",
+    "readout": "Presence or absence of a thick, stringy mucoid thread when lifting the applicator after 60 s of stirring.",
+    "interpretation": "Formation of a viscous string indicates lysis of a thin-peptidoglycan Gram-negative cell wall, whereas absence of stringing indicates resistance characteristic of Gram-positive cells; use alongside microscopic Gram staining.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+        "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+        "claim": "Colony biomass is stirred continuously for 60 s with a drop of 3% (w/v) KOH on a glass slide; formation of a thick stringy suspension upon lifting the toothpick indicates Gram-negative bacteria and its absence indicates Gram-positive bacteria.",
+        "locator": "xml:#mbo370058-sec-0110",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "The cited primary study did not report parallel known Gram-positive and Gram-negative reference control strains for the KOH string test."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact reagent drop volume, colony age limits, and string-length threshold are not specified in the cited section."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:39:05Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/koh-string-gram-type-assay/2026-12-10T063905Z-assay-microbio-curation-fdff0d.yaml"
+    }
+  ]
+}

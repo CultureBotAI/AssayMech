@@ -1,0 +1,125 @@
+{
+  "id": "AssayMech:methyl-red-broth-assay",
+  "name": "MR-VP broth methyl red mixed-acid fermentation assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Detect sustained bacterial mixed-acid glucose fermentation operationally by cultivating an isolate in Methyl Red-Voges-Proskauer (MR-VP) broth at 37 C for 24 h, adding 5 drops of methyl red pH indicator, and scoring red (acidic, positive) vs yellow (negative) coloration.",
+  "limitations": [
+    "Although the cited study incubated MR-VP broth for 24 h at 37 C, insufficient incubation time (commonly <48 h in standard IMViC protocols) or over-inoculation can produce false-positive or ambiguous reactions before organisms convert initial acidic intermediates into neutral end products.",
+    "Methyl red is a qualitative pH indicator and does not identify individual organic acids (e.g., lactic, acetic, formic, succinic).",
+    "The cited primary section does not report parallel MR-positive and MR-negative quality-control strains or uninoculated MR-VP broth controls.",
+    "This record defines an operational methyl red protocol distinct from the conceptual METPO methyl red test class and assigns no outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12674966/",
+      "title": "Isolation and Identification of Pathogenic Bacteria Present in Commercially Important Fish, Shellfish, Water, and Soil Samples of Kaptai Lake, Bangladesh",
+      "claim": "Isolates are inoculated into MR-VP broth, incubated at 37 C for 24 h, and treated with 5 drops of methyl red indicator; red color indicates a positive reaction and yellow indicates a negative reaction.",
+      "locator": "xml:#emi470252-sec-0016",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12674966/",
+      "title": "Isolation and Identification of Pathogenic Bacteria Present in Commercially Important Fish, Shellfish, Water, and Soil Samples of Kaptai Lake, Bangladesh",
+      "claim": "Results apply the methyl red test alongside TSI, oxidase, and catalase to characterize aquatic bacterial isolates.",
+      "locator": "xml:#emi470252-sec-0022",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1005013",
+      "term_name": "methyl red test",
+      "entity_type": "CLASS",
+      "relation": "ASSAY_IDENTITY",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO methyl red test is the named assay class realized operationally by this MR-VP broth methyl-red indicator protocol, distinct from methyl red test positive and negative outcome classes.",
+          "locator": "/graphs/0/nodes/1403",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000003",
+      "term_name": "builds acid from",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO builds acid from is an object property tested operationally for stable mixed-acid accumulation from glucose in MR-VP broth.",
+          "locator": "/graphs/0/nodes/1458",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Inoculate isolated colonies into sterile Methyl Red-Voges-Proskauer (MR-VP) glucose-buffered broth, incubate at 37 C for 24 h, add 5 drops of methyl red indicator solution directly to the culture tube, and observe immediate indicator color.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12674966/",
+        "title": "Isolation and Identification of Pathogenic Bacteria Present in Commercially Important Fish, Shellfish, Water, and Soil Samples of Kaptai Lake, Bangladesh",
+        "claim": "Isolates are inoculated into MR-VP broth, incubated at 37 C for 24 h, and treated with 5 drops of methyl red indicator; red color indicates a positive reaction and yellow indicates a negative reaction.",
+        "locator": "xml:#emi470252-sec-0016",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Sustained acidic broth pH resulting from stable mixed-acid glucose fermentation.",
+    "readout": "Qualitative visual color of methyl red indicator after adding 5 drops to incubated MR-VP broth (red = positive, yellow = negative).",
+    "interpretation": "A distinct red color indicates stable acidic fermentation products lowering broth pH, whereas yellow indicates absence of sustained low pH; consider extending incubation to 48 h if results are borderline.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12674966/",
+        "title": "Isolation and Identification of Pathogenic Bacteria Present in Commercially Important Fish, Shellfish, Water, and Soil Samples of Kaptai Lake, Bangladesh",
+        "claim": "Isolates are inoculated into MR-VP broth, incubated at 37 C for 24 h, and treated with 5 drops of methyl red indicator; red color indicates a positive reaction and yellow indicates a negative reaction.",
+        "locator": "xml:#emi470252-sec-0016",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12674966/",
+        "title": "Isolation and Identification of Pathogenic Bacteria Present in Commercially Important Fish, Shellfish, Water, and Soil Samples of Kaptai Lake, Bangladesh",
+        "claim": "Results apply the methyl red test alongside TSI, oxidase, and catalase to characterize aquatic bacterial isolates.",
+        "locator": "xml:#emi470252-sec-0022",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "The cited study did not report parallel MR-positive (e.g., E. coli) and MR-negative (e.g., Enterobacter/Klebsiella) control strains or uninoculated MR-VP broth blanks."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Broth tube volume, exact methyl red dye concentration/solvent, and pH cutoff value are not specified in the cited section."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:39:39Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/methyl-red-broth-assay/2026-12-10T063939Z-assay-microbio-curation-de728c.yaml"
+    }
+  ]
+}

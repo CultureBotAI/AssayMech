@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/inorganic-phosphate-solubilization-assay.yaml",
+    "slug": "inorganic-phosphate-solubilization-assay"
+  },
+  "session": {
+    "id": "2026-12-10T063853Z-assay-microbio-curation-ae84f7",
+    "timestamp": "2026-12-10T06:38:53Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "details": "Author operational microbiology characterization assay AssayMech:inorganic-phosphate-solubilization-assay (Pikovskaya hydroxyapatite molybdenum-blue inorganic phosphate solubilization assay) grounded in verified primary method source https://pmc.ncbi.nlm.nih.gov/articles/PMC7793946/ and pinned METPO metadata."
+    }
+  ]
+}

@@ -15,10 +15,12 @@ def seed_inputs():
 
 
 def test_actual_seed(seed_inputs):
-    assert audit(*seed_inputs) == dict(records=9, metpo_role_rows=21, sources=9, cmm_links=4)
+    assert audit(*seed_inputs) == dict(records=85, metpo_role_rows=72, sources=62, cmm_links=4)
 
 
-@pytest.mark.parametrize("term_id", ["METPO:1007083", "METPO:1000697"])
+@pytest.mark.parametrize("term_id", [
+    "METPO:1007083", "METPO:1000697", "METPO:1000698", "METPO:1007089", "METPO:1007090",
+])
 def test_real_class_cannot_be_assay_identity(seed_inputs, term_id):
     records, _, _, roles, _ = seed_inputs
     record = next(r for r in records if r["id"] == "AssayMech:catalase-test")
@@ -110,8 +112,40 @@ def test_concept_field_evidence_selects_own_assay(seed_inputs, field):
         entries = record["controls"][0]["evidence"]
     else:
         entries = record["evidence"] if field == "description" else record[field]["evidence"]
-    assert audit(*seed_inputs)["records"] == 9
+    assert audit(*seed_inputs)["records"] == 85
     entries[0]["locator"] = "/graphs/0/nodes/1400"  # Actual indole-test node.
     assert record["ontology_groundings"][0]["term_id"] == "METPO:1007080"
     with pytest.raises(ValueError, match="own assay identity"):
+        audit(*seed_inputs)
+
+
+@pytest.mark.parametrize("bad_locator", ["xml:#", "xml:#bad id", "xml:#sec/1", "xml:#sec?x=1"])
+def test_malformed_xml_locator_rejected_even_if_key_retained(bad_locator):
+    with pytest.raises(ValueError, match="invalid XML section locator"):
+        locator_value({"locators": {bad_locator: {"section_title": "exists"}}}, bad_locator)
+
+
+def test_microbio_operational_assay_cannot_cite_wrong_primary_study(seed_inputs):
+    records = seed_inputs[0]
+    gram = next(r for r in records if r["id"] == "AssayMech:gram-stain-microscopy")
+    koh = next(r for r in records if r["id"] == "AssayMech:koh-string-gram-type-assay")
+    gram["method"]["evidence"] = deepcopy(koh["method"]["evidence"])
+    with pytest.raises(ValueError, match="different study"):
+        audit(*seed_inputs)
+
+
+def test_unstated_cc_version_cannot_claim_cc_by_4(seed_inputs):
+    record = next(r for r in seed_inputs[0]
+                  if r["id"] == "AssayMech:acetylene-reduction-nitrogenase-assay")
+    record["evidence"][0]["source_license"] = "CC-BY-4.0"
+    with pytest.raises(ValueError, match="licence differs"):
+        audit(*seed_inputs)
+
+
+def test_phenotype_grounding_cannot_ground_unrelated_operational_assay(seed_inputs):
+    records = seed_inputs[0]
+    gram = next(r for r in records if r["id"] == "AssayMech:gram-stain-microscopy")
+    coag = next(r for r in records if r["id"] == "AssayMech:tube-coagulase-plasma-assay")
+    gram["ontology_groundings"] = deepcopy(coag["ontology_groundings"])
+    with pytest.raises(ValueError, match="another seed assay"):
         audit(*seed_inputs)

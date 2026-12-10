@@ -1,0 +1,107 @@
+{
+  "id": "AssayMech:nessler-ammonia-production-assay",
+  "name": "Peptone-water Nessler's reagent ammonia production assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Detect microbial ammonia release from nitrogenous peptone degradation by incubating a fresh culture in 10 mL peptone water at 28 C for 7 days, adding 0.5 mL alkaline Nessler's reagent (K2HgI4), and observing golden-yellow color development.",
+  "limitations": [
+    "Nessler's reagent contains toxic mercuric iodide (100 g HgI2, 70 g KI, 160 g NaOH per liter) requiring hazardous-waste containment.",
+    "The assay is purely qualitative in the cited protocol and does not quantify ammonia concentration or distinguish deamination of peptone amino acids from dissimilatory nitrate reduction to ammonium (DNRA).",
+    "The cited primary method does not specify an uninoculated peptone-water blank tube, which is important because aged peptone media or ambient ammonia can cause faint background yellowing.",
+    "This record defines an operational ammonia detection assay and assigns no organism-level outcome."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10403818/",
+      "title": "Characterization and genomics identification of key genes involved in denitrification-DNRA-nitrification pathway of plant growth-promoting rhizobacteria (Serratia marcescens OK482790)",
+      "claim": "24 h culture is inoculated into 10 mL peptone water, incubated at 28 C for 7 days, and treated with 0.5 mL Nessler's reagent (100 g HgI2, 70 g KI, 160 g NaOH per L); golden-yellow color indicates ammonia production.",
+      "locator": "xml:#Sec1312",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10403818/",
+      "title": "Characterization and genomics identification of key genes involved in denitrification-DNRA-nitrification pathway of plant growth-promoting rhizobacteria (Serratia marcescens OK482790)",
+      "claim": "Results document golden-yellow coloration with Nessler's reagent in peptone water as the positive ammonia-production readout.",
+      "locator": "xml:#Sec5",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000202",
+      "term_name": "produces",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO produces is an object property tested operationally for microbial ammonia production in peptone water.",
+          "locator": "/graphs/0/nodes/1522",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Inoculate fresh 24 h microbial culture into 10 mL sterile peptone water medium, incubate at 28 C for 7 days, add 0.5 mL Nessler's reagent (prepared per liter from 100 g HgI2 and 70 g KI dissolved in minimal water, slowly added to cooled 160 g NaOH in 500 mL water, diluted to 1,000 mL), and inspect visually for golden-yellow coloration.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10403818/",
+        "title": "Characterization and genomics identification of key genes involved in denitrification-DNRA-nitrification pathway of plant growth-promoting rhizobacteria (Serratia marcescens OK482790)",
+        "claim": "24 h culture is inoculated into 10 mL peptone water, incubated at 28 C for 7 days, and treated with 0.5 mL Nessler's reagent (100 g HgI2, 70 g KI, 160 g NaOH per L); golden-yellow color indicates ammonia production.",
+        "locator": "xml:#Sec1312",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Accumulation of dissolved ammonia/ammonium ions in peptone-water culture supernatant.",
+    "readout": "Qualitative visual development of golden-yellow (to brownish) color upon addition of 0.5 mL Nessler's reagent.",
+    "interpretation": "Golden-yellow color formation indicates ammonia production in peptone water; absence of yellow coloration indicates no detectable ammonia accumulation.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10403818/",
+        "title": "Characterization and genomics identification of key genes involved in denitrification-DNRA-nitrification pathway of plant growth-promoting rhizobacteria (Serratia marcescens OK482790)",
+        "claim": "Results document golden-yellow coloration with Nessler's reagent in peptone water as the positive ammonia-production readout.",
+        "locator": "xml:#Sec5",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10403818/",
+        "title": "Characterization and genomics identification of key genes involved in denitrification-DNRA-nitrification pathway of plant growth-promoting rhizobacteria (Serratia marcescens OK482790)",
+        "claim": "24 h culture is inoculated into 10 mL peptone water, incubated at 28 C for 7 days, and treated with 0.5 mL Nessler's reagent (100 g HgI2, 70 g KI, 160 g NaOH per L); golden-yellow color indicates ammonia production.",
+        "locator": "xml:#Sec1312",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "The cited method section did not report uninoculated peptone-water blank controls or known ammonia-producing positive and negative control strains."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact inoculum volume, shaking vs static incubation, and color development wait time before reading are not specified in Sec1312."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:40:08Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/nessler-ammonia-production-assay/2026-12-10T064008Z-assay-microbio-curation-123fb3.yaml"
+    }
+  ]
+}

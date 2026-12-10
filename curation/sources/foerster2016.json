@@ -1,0 +1,31 @@
+{
+  "source_id": "foerster2016",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5027106/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#Sec1": {
+      "section_title": "Background",
+      "facts": [
+        "Drugs with identical MICs can differ sharply in bactericidal kinetics, modeled via four pharmacodynamic parameters (psi_max, psi_min, Hill coefficient kappa, zMIC)."
+      ]
+    },
+    "xml:#Sec4": {
+      "section_title": "Viable cell counts",
+      "facts": [
+        "Modified Miles-Misra viable counting performs six 1:10 PBS dilutions (20 uL + 180 uL) and spots 10 uL droplets onto pre-dried agar, counting dilutions with 3-30 colonies to compute CFU/mL."
+      ]
+    },
+    "xml:#Sec6": {
+      "section_title": "Time-kill assay",
+      "facts": [
+        "Pre-incubated (4 h log-phase) 90 uL cultures in 96-well plates receive 10 uL of 11 twofold drug dilutions (0.016x-16x MIC) or PBS control across 8 replicate timepoint rows."
+      ]
+    },
+    "xml:#Sec7": {
+      "section_title": "Estimating bacterial growth rates",
+      "facts": [
+        "Net exponential growth/kill rates psi are estimated by log-linear regression over 0-6 h using maximum-likelihood estimation for censored observations below the 100 CFU/mL limit of detection."
+      ]
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "id": "AssayMech:oil-spreading-biosurfactant-assay",
+  "name": "Oil-spreading Petri-dish interfacial clearance biosurfactant assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Screen cell-free microbial culture supernatants for surface-active biosurfactant production by floating a thin layer of hydrocarbon oil on distilled water in a 90 mm Petri dish, applying 200 uL cell-free supernatant onto the center of the oil film, and measuring the oil-displacement clearing zone diameter after 30 s against distilled water (negative) and SDS (positive) controls.",
+  "limitations": [
+    "Oil-spreading diameter depends strongly on hydrocarbon type (petrol, kerosene, and diesel yielded distinct diameters for the same supernatant in Table 1), water/oil film thickness, and supernatant volume (note Section s3-5 uses 10 mL oil + 200 uL supernatant for crude screening whereas Section s3-16 uses 50 uL petrol for extracted biosurfactant).",
+    "Oil displacement detects general interfacial-tension reduction (even at relatively low biosurfactant concentrations) and does not identify biosurfactant chemical class (e.g., rhamnolipid vs lipopeptide vs sophorolipid), which requires extraction, FTIR/GC-FID/MS, and tensiometry.",
+    "The cited Table 1 reports oil-spreading diameters numerically (e.g., 3.5-6.0) without explicitly printing the length unit (cm vs mm) inside Table 1; this record omits an unverified unit rather than guessing.",
+    "This record defines an operational biosurfactant screening assay and assigns no biosurfactant yield to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+      "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+      "claim": "Isolates grown 3 days at 37 C/120 rpm in MSM (5% glucose, 2% crude oil) are centrifuged at 9,000 rpm for 10 min to prepare cell-free supernatant for biosurfactant screening.",
+      "locator": "xml:#s3-4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+      "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+      "claim": "200 uL cell-free supernatant is placed onto a thin oil film over ~20 mL distilled water in a 90 mm Petri dish and clearing diameter is measured after 30 s with distilled water (-) and SDS (+) controls.",
+      "locator": "xml:#s3-5",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+      "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+      "claim": "Results report triplicate oil-spreading diameters across petrol, kerosene, and diesel and note oil spreading sensitively detects lower biosurfactant concentrations.",
+      "locator": "xml:#s4-1",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000202",
+      "term_name": "produces",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO produces is an object property screened operationally for extracellular surface-active biosurfactant production via oil-film displacement.",
+          "locator": "/graphs/0/nodes/1522",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Cultivate isolates in minimal salt medium with glucose (5%) and crude oil (2%) for 3 days at 37 C/120 rpm, centrifuge at 9,000 rpm for 10 min to obtain cell-free supernatant, fill a 90 mm Petri dish with ~20 mL distilled water overlaid with a thin film of crude oil (10 mL in Section s3-5), gently apply 200 uL cell-free supernatant to the center of the oil film, and measure the displaced clear zone diameter after 30 s in triplicate against distilled water (negative) and SDS (positive) controls.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+        "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+        "claim": "Isolates grown 3 days at 37 C/120 rpm in MSM (5% glucose, 2% crude oil) are centrifuged at 9,000 rpm for 10 min to prepare cell-free supernatant for biosurfactant screening.",
+        "locator": "xml:#s3-4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+        "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+        "claim": "200 uL cell-free supernatant is placed onto a thin oil film over ~20 mL distilled water in a 90 mm Petri dish and clearing diameter is measured after 30 s with distilled water (-) and SDS (+) controls.",
+        "locator": "xml:#s3-5",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Interfacial tension reduction by extracellular biosurfactants displacing a hydrocarbon oil film on water.",
+    "readout": "Diameter of the oil-displaced clearing zone measured 30 s after applying 200 uL cell-free supernatant (mean +/- SE of three replicates across petrol, kerosene, and diesel oils), benchmarked against distilled water and SDS controls.",
+    "interpretation": "Clear oil displacement exceeding the distilled-water negative control indicates surface-active biosurfactant presence, with larger diameters reflecting stronger interfacial activity; confirm chemical structure separately.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+        "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+        "claim": "200 uL cell-free supernatant is placed onto a thin oil film over ~20 mL distilled water in a 90 mm Petri dish and clearing diameter is measured after 30 s with distilled water (-) and SDS (+) controls.",
+        "locator": "xml:#s3-5",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+        "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+        "claim": "Results report triplicate oil-spreading diameters across petrol, kerosene, and diesel and note oil spreading sensitively detects lower biosurfactant concentrations.",
+        "locator": "xml:#s4-1",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Distilled water negative control and sodium dodecyl sulfate (SDS) positive surfactant control tested identically on the oil film.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+          "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+          "claim": "200 uL cell-free supernatant is placed onto a thin oil film over ~20 mL distilled water in a 90 mm Petri dish and clearing diameter is measured after 30 s with distilled water (-) and SDS (+) controls.",
+          "locator": "xml:#s3-5",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact SDS positive-control concentration (% w/v), uninoculated MSM-plus-oil supernatant blank, and explicit length unit (cm vs mm) for Table 1 oil-spreading diameters are not specified in Sections s3-5 and s4-1."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:40:20Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/oil-spreading-biosurfactant-assay/2026-12-10T064020Z-assay-microbio-curation-8ee7c5.yaml"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "AssayMech:india-ink-capsule-stain",
+  "name": "India ink negative capsule staining microscopy assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Visualize extracellular microbial polysaccharide capsules by negative staining with India ink followed by 1% crystal violet counterstaining of cells and light-microscopic inspection for an unstained transparent halo around stained cells.",
+  "limitations": [
+    "Heat fixation must be avoided because thermal shrinkage can create artifactual clear halos around unencapsulated cells; the cited protocol air-dries smears naturally.",
+    "Thin or partially deficient capsules may produce reduced halos near light-microscopy resolution limits and required phosphotungstic-acid TEM confirmation in the cited study.",
+    "Culture medium and growth phase strongly affect capsule expression.",
+    "This record defines an operational microscopy assay and asserts no capsule phenotype for any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10714938/",
+      "title": "Capsular polysaccharide determines the serotyping of Riemerella anatipestifer",
+      "claim": "Colony biomass is mixed with a drop of India ink on a glass slide, spread thinly, air-dried, stained with 1% crystal violet for 2 min, gently rinsed with deionized water, air-dried naturally, and examined by light microscopy.",
+      "locator": "xml:#s2-4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10714938/",
+      "title": "Capsular polysaccharide determines the serotyping of Riemerella anatipestifer",
+      "claim": "Encapsulated wild-type and complemented strains display a clear transparent halo surrounding stained cells, whereas a capsule-biosynthesis deletion mutant displays a smaller or absent halo, corroborated by phosphotungstic-acid TEM.",
+      "locator": "xml:#s3-3",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1007076",
+      "term_name": "capsule presence",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO capsule presence is the phenotype class assessed operationally by India ink negative staining microscopy.",
+          "locator": "/graphs/0/nodes/1438",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Mix a fresh bacterial colony with a drop of India ink on a glass slide, spread thinly across the slide, air-dry without heat fixation, flood with 1% crystal violet for 2 min, wash gently with deionized water, air-dry naturally, and observe by light microscopy.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10714938/",
+        "title": "Capsular polysaccharide determines the serotyping of Riemerella anatipestifer",
+        "claim": "Colony biomass is mixed with a drop of India ink on a glass slide, spread thinly, air-dried, stained with 1% crystal violet for 2 min, gently rinsed with deionized water, air-dried naturally, and examined by light microscopy.",
+        "locator": "xml:#s2-4",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Extracellular capsule layer excluding particulate India ink carbon granules around crystal-violet-stained cells.",
+    "readout": "Qualitative brightfield microscopic visualization of a clear, transparent unstained halo surrounding purple crystal-violet-stained cells against a dark India ink background.",
+    "interpretation": "A distinct transparent halo surrounding stained cells indicates extracellular capsule presence, whereas absent or markedly diminished halos indicate capsule deficiency; confirm thin capsules by complementary TEM when needed.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10714938/",
+        "title": "Capsular polysaccharide determines the serotyping of Riemerella anatipestifer",
+        "claim": "Colony biomass is mixed with a drop of India ink on a glass slide, spread thinly, air-dried, stained with 1% crystal violet for 2 min, gently rinsed with deionized water, air-dried naturally, and examined by light microscopy.",
+        "locator": "xml:#s2-4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10714938/",
+        "title": "Capsular polysaccharide determines the serotyping of Riemerella anatipestifer",
+        "claim": "Encapsulated wild-type and complemented strains display a clear transparent halo surrounding stained cells, whereas a capsule-biosynthesis deletion mutant displays a smaller or absent halo, corroborated by phosphotungstic-acid TEM.",
+        "locator": "xml:#s3-3",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Isogenic capsulated wild-type, capsule-biosynthesis deletion mutant, and genetically complemented strains evaluated in parallel (verified by phosphotungstic-acid TEM).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10714938/",
+          "title": "Capsular polysaccharide determines the serotyping of Riemerella anatipestifer",
+          "claim": "Encapsulated wild-type and complemented strains display a clear transparent halo surrounding stained cells, whereas a capsule-biosynthesis deletion mutant displays a smaller or absent halo, corroborated by phosphotungstic-acid TEM.",
+          "locator": "xml:#s3-3",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact objective magnification and colony culture age for India ink smear preparation are not reported in the cited section."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:38:48Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/india-ink-capsule-stain/2026-12-10T063848Z-assay-microbio-curation-53b801.yaml"
+    }
+  ]
+}

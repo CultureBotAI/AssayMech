@@ -1,0 +1,131 @@
+{
+  "id": "AssayMech:camp-synergistic-hemolysis-assay",
+  "name": "Christie-Atkins-Munch-Petersen (CAMP) synergistic hemolysis blood-agar assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Detect synergistic pore-forming CAMP-factor hemolysis by streaking test isolates adjacent to beta-hemolysin-producing Staphylococcus aureus ATCC 25923 on 5% sheep blood agar, incubating at 37 C in 5% CO2 for 24 h alongside positive and negative control strains, and scoring characteristic arrowhead-shaped enhanced hemolysis.",
+  "limitations": [
+    "CAMP-negative Streptococcus agalactiae (GBS) strains carrying cfb gene deletions occur clinically (3.6%, 19/526 isolates in the cited antenatal screening cohort), so a negative CAMP test does not exclude GBS and requires complementary chromogenic media, MALDI-TOF MS, or non-cfb molecular confirmation.",
+    "The assay requires 5% sheep blood agar (sphingomyelin-rich erythrocytes susceptible to S. aureus beta-hemolysin) and a verified beta-hemolysin-producing S. aureus indicator streak (ATCC 25923).",
+    "Excessive proximity or touching between test and S. aureus streaks can obscure the arrowhead synergy zone.",
+    "This record defines an operational synergistic hemolysis assay and assigns no organism-level result."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12054153/",
+      "title": "CAMP-negative Streptococcus agalactiae strains exhibited complete or partial chromosomal deletions of the CAMP-factor encoding gene cfb",
+      "claim": "Isolates are cultured on 5% sheep blood agar adjacent to S. aureus ATCC 25923 at 37 C in 5% CO2 for 24 h with S. agalactiae ATCC 13813 (+) and E. faecalis ATCC 29212 (-) controls; arrowhead hemolysis indicates a positive CAMP reaction.",
+      "locator": "xml:#s2-3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12054153/",
+      "title": "CAMP-negative Streptococcus agalactiae strains exhibited complete or partial chromosomal deletions of the CAMP-factor encoding gene cfb",
+      "claim": "Cohort evaluation identified 19/526 (3.6%) CAMP-negative S. agalactiae isolates confirmed by chromogenic agar, VITEK-2, and MALDI-TOF MS.",
+      "locator": "xml:#s3-1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12054153/",
+      "title": "CAMP-negative Streptococcus agalactiae strains exhibited complete or partial chromosomal deletions of the CAMP-factor encoding gene cfb",
+      "claim": "Discussion links CAMP-negative GBS false negatives to cfb gene deficiency and notes limitations of CAMP-only or cfb-only screening.",
+      "locator": "xml:#s4",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1005025",
+      "term_name": "hemolysis",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO hemolysis is the phenotype class tested specifically for beta-hemolysin-synergistic arrowhead erythrocyte lysis in the CAMP assay, distinct from hemolytic and non-hemolytic outcome classes.",
+          "locator": "/graphs/0/nodes/1410",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Streak test isolates perpendicularly/adjacent to Staphylococcus aureus ATCC 25923 (beta-hemolysin producer) on 5% sheep blood agar plates alongside positive (Streptococcus agalactiae ATCC 13813) and negative (Enterococcus faecalis ATCC 29212) control strains, incubate at 37 C in 5% CO2 for 24 h, and inspect for arrowhead-shaped enhanced hemolysis at the streak intersection.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12054153/",
+        "title": "CAMP-negative Streptococcus agalactiae strains exhibited complete or partial chromosomal deletions of the CAMP-factor encoding gene cfb",
+        "claim": "Isolates are cultured on 5% sheep blood agar adjacent to S. aureus ATCC 25923 at 37 C in 5% CO2 for 24 h with S. agalactiae ATCC 13813 (+) and E. faecalis ATCC 29212 (-) controls; arrowhead hemolysis indicates a positive CAMP reaction.",
+        "locator": "xml:#s2-3",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Synergistic erythrocyte lysis mediated by CAMP pore-forming factor acting on S. aureus beta-hemolysin-sensitized sheep erythrocytes.",
+    "readout": "Qualitative visual presence or absence of a characteristic arrow-shaped zone of enhanced hemolysis adjacent to the S. aureus ATCC 25923 streak.",
+    "interpretation": "Distinct arrowhead synergistic hemolysis indicates CAMP factor activity verified against S. agalactiae ATCC 13813 (+) and E. faecalis ATCC 29212 (-); absence of arrowhead hemolysis does not exclude cfb-deficient GBS variants.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12054153/",
+        "title": "CAMP-negative Streptococcus agalactiae strains exhibited complete or partial chromosomal deletions of the CAMP-factor encoding gene cfb",
+        "claim": "Isolates are cultured on 5% sheep blood agar adjacent to S. aureus ATCC 25923 at 37 C in 5% CO2 for 24 h with S. agalactiae ATCC 13813 (+) and E. faecalis ATCC 29212 (-) controls; arrowhead hemolysis indicates a positive CAMP reaction.",
+        "locator": "xml:#s2-3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12054153/",
+        "title": "CAMP-negative Streptococcus agalactiae strains exhibited complete or partial chromosomal deletions of the CAMP-factor encoding gene cfb",
+        "claim": "Cohort evaluation identified 19/526 (3.6%) CAMP-negative S. agalactiae isolates confirmed by chromogenic agar, VITEK-2, and MALDI-TOF MS.",
+        "locator": "xml:#s3-1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12054153/",
+        "title": "CAMP-negative Streptococcus agalactiae strains exhibited complete or partial chromosomal deletions of the CAMP-factor encoding gene cfb",
+        "claim": "Discussion links CAMP-negative GBS false negatives to cfb gene deficiency and notes limitations of CAMP-only or cfb-only screening.",
+        "locator": "xml:#s4",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Positive control Streptococcus agalactiae ATCC 13813, negative control Enterococcus faecalis ATCC 29212, and beta-hemolysin indicator strain Staphylococcus aureus ATCC 25923.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12054153/",
+          "title": "CAMP-negative Streptococcus agalactiae strains exhibited complete or partial chromosomal deletions of the CAMP-factor encoding gene cfb",
+          "claim": "Isolates are cultured on 5% sheep blood agar adjacent to S. aureus ATCC 25923 at 37 C in 5% CO2 for 24 h with S. agalactiae ATCC 13813 (+) and E. faecalis ATCC 29212 (-) controls; arrowhead hemolysis indicates a positive CAMP reaction.",
+          "locator": "xml:#s2-3",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact inter-streak spacing distance (mm) between test isolate and S. aureus ATCC 25923 is not stated in Section s2-3."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:36:38Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/camp-synergistic-hemolysis-assay/2026-12-10T063638Z-assay-microbio-curation-61064e.yaml"
+    }
+  ]
+}
