@@ -22,7 +22,7 @@
       "reference": "https://asm.org/getmedia/40946f85-9357-4563-aa8a-994427efa825/methyl-red-and-voges-proskauer-test-protocols.pdf",
       "title": "McDevitt (2009), Methyl Red and Voges-Proskauer Test Protocols, American Society for Microbiology",
       "claim": "The named assay has the scoped detection mechanism represented in the graph.",
-      "locator": "pdf:page=2-5;section=Theory and MR/VP interpretation"
+      "locator": "pdf:page=2-6;section=Theory and MR/VP interpretation"
     }
   ],
   "ontology_groundings": [
@@ -73,6 +73,13 @@
       "action": "EDIT",
       "summary": "Add evidence-backed causal measurement graph",
       "history_file": "history/records/methyl-red-test/2026-12-10T083334Z-codex-assay-causal-4e03c7.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T08:42:19Z",
+      "curator": "codex-assay-causal",
+      "action": "EDIT",
+      "summary": "Correct protocol evidence locator coverage after independent review",
+      "history_file": "history/records/methyl-red-test/2026-12-10T084219Z-codex-assay-causal-663b8f.yaml"
     }
   ],
   "causal_graph": {
@@ -112,7 +119,7 @@
             "reference": "https://asm.org/getmedia/40946f85-9357-4563-aa8a-994427efa825/methyl-red-and-voges-proskauer-test-protocols.pdf",
             "title": "McDevitt (2009), Methyl Red and Voges-Proskauer Test Protocols, American Society for Microbiology",
             "claim": "The MR theory describes acid generation from glucose fermentation.",
-            "locator": "pdf:page=2-5;section=Theory and MR/VP interpretation"
+            "locator": "pdf:page=2-6;section=Theory and MR/VP interpretation"
           }
         ]
       },
@@ -128,7 +135,7 @@
             "reference": "https://asm.org/getmedia/40946f85-9357-4563-aa8a-994427efa825/methyl-red-and-voges-proskauer-test-protocols.pdf",
             "title": "McDevitt (2009), Methyl Red and Voges-Proskauer Test Protocols, American Society for Microbiology",
             "claim": "Mixed-acid products decrease the culture pH.",
-            "locator": "pdf:page=2-5;section=Theory and MR/VP interpretation"
+            "locator": "pdf:page=2-6;section=Theory and MR/VP interpretation"
           }
         ]
       },
@@ -144,7 +151,7 @@
             "reference": "https://asm.org/getmedia/40946f85-9357-4563-aa8a-994427efa825/methyl-red-and-voges-proskauer-test-protocols.pdf",
             "title": "McDevitt (2009), Methyl Red and Voges-Proskauer Test Protocols, American Society for Microbiology",
             "claim": "The MR response is an indicator of sufficiently acidic medium.",
-            "locator": "pdf:page=2-5;section=Theory and MR/VP interpretation"
+            "locator": "pdf:page=2-6;section=Theory and MR/VP interpretation"
           }
         ]
       }
@@ -168,7 +175,7 @@
         "reference": "https://asm.org/getmedia/40946f85-9357-4563-aa8a-994427efa825/methyl-red-and-voges-proskauer-test-protocols.pdf",
         "title": "McDevitt (2009), Methyl Red and Voges-Proskauer Test Protocols, American Society for Microbiology",
         "claim": "The protocol describes the biological endpoint and the selected detection chemistry.",
-        "locator": "pdf:page=2-5;section=Theory and MR/VP interpretation"
+        "locator": "pdf:page=2-6;section=Theory and MR/VP interpretation"
       }
     ]
   },
@@ -188,7 +195,7 @@
         "reference": "https://asm.org/getmedia/40946f85-9357-4563-aa8a-994427efa825/methyl-red-and-voges-proskauer-test-protocols.pdf",
         "title": "McDevitt (2009), Methyl Red and Voges-Proskauer Test Protocols, American Society for Microbiology",
         "claim": "The protocol describes the biological endpoint and the selected detection chemistry.",
-        "locator": "pdf:page=2-5;section=Theory and MR/VP interpretation"
+        "locator": "pdf:page=2-6;section=Theory and MR/VP interpretation"
       }
     ]
   }

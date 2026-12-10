@@ -111,6 +111,13 @@
       "action": "EDIT",
       "summary": "Add evidence-backed causal measurement graph",
       "history_file": "history/records/oxidase-test/2026-12-10T083401Z-codex-assay-causal-c507b6.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T08:42:31Z",
+      "curator": "codex-assay-causal",
+      "action": "EDIT",
+      "summary": "Correct protocol evidence locator coverage after independent review",
+      "history_file": "history/records/oxidase-test/2026-12-10T084231Z-codex-assay-causal-cf74e5.yaml"
     }
   ],
   "causal_graph": {
@@ -183,6 +190,12 @@
             "title": "Shields and Cathcart (2010), Oxidase Test Protocol, American Society for Microbiology",
             "claim": "Electron loss by TMPD generates the dark blue coloured species.",
             "locator": "pdf:page=1-2;section=Theory and Figure 1"
+          },
+          {
+            "reference": "https://asm.org/ASM/media/protocol-images/Oxidase-Test-Protocol.pdf?ext=.pdf",
+            "title": "Shields and Cathcart (2010), Oxidase Test Protocol, American Society for Microbiology",
+            "claim": "The protocol-specific reading windows and reagent autooxidation caveat constrain interpretation of the colour response.",
+            "locator": "pdf:page=3-7;section=Protocols and Comments and Tips"
           }
         ]
       }

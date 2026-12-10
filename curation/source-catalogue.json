@@ -129,7 +129,7 @@
       "projection": "curation/sources/asm-oxidase.json",
       "projection_kind": "Curator paraphrases with PDF page and section locators",
       "rights_note": "Copyright American Society for Microbiology, 2016. No CC licence established; citation and factual paraphrase only.",
-      "projection_sha256": "d374f6118718afc154d0af6d716d868ebe4978ebc0103d48f16bf9f673bf8b3b"
+      "projection_sha256": "3ba40126ce1a1cf2a61e6c0f12147e129e622f4f80ddef128c2e1ef6fd0d1b2b"
     },
     {
       "source_id": "asm-indole",
@@ -162,7 +162,7 @@
       "projection": "curation/sources/asm-mrvp.json",
       "projection_kind": "Curator paraphrases with PDF page and section locators",
       "rights_note": "Copyright American Society for Microbiology, 2016. No CC licence established; citation and factual paraphrase only.",
-      "projection_sha256": "a64550c8d0767899907a7cdecf172748484621fa0d83ab87db58dd89c3c31945"
+      "projection_sha256": "2ff3151092d2f382c29f82e211c67af215ed7a608c9bfc44d9e843825ee4acc6"
     }
   ]
 }

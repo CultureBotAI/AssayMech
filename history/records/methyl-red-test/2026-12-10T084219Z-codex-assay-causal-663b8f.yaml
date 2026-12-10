@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/methyl-red-test.yaml",
+    "slug": "methyl-red-test"
+  },
+  "session": {
+    "id": "2026-12-10T084219Z-codex-assay-causal-663b8f",
+    "timestamp": "2026-12-10T08:42:19Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-assay-causal",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Correct protocol evidence locator coverage after independent review",
+      "details": "Resolve issue 13: distinguish oxidase mechanism from protocol reading-window evidence, and include page 6 in paired MR/VP citations. Core causal claims remain unchanged."
+    }
+  ]
+}

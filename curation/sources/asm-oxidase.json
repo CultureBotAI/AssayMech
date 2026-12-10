@@ -7,8 +7,14 @@
       "section_title": "Theory and Figure 1",
       "facts": [
         "In the TMPD variant, cytochrome c oxidase transfers electrons from cytochrome c to oxygen.",
-        "Reduced TMPD donates electrons to oxidized cytochrome c and becomes a blue/purple oxidized radical; this is a coupled electron-transfer chain, not direct measurement of oxygen consumption.",
-        "The protocol distinguishes method-dependent early, delayed and late colour responses."
+        "Reduced TMPD donates electrons to oxidized cytochrome c and becomes a blue/purple oxidized radical; this is a coupled electron-transfer chain, not direct measurement of oxygen consumption."
+      ]
+    },
+    "pdf:page=3-7;section=Protocols and Comments and Tips": {
+      "section_title": "Protocols and Comments and Tips",
+      "facts": [
+        "Reading windows vary by oxidase method, with early and delayed responses distinguished.",
+        "Late reagent autooxidation can cause misleading colour; the selected method determines interpretation."
       ]
     }
   }
