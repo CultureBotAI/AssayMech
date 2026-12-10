@@ -15,7 +15,7 @@ def seed_inputs():
 
 
 def test_actual_seed(seed_inputs):
-    assert audit(*seed_inputs) == dict(records=9, metpo_role_rows=21, sources=9, cmm_links=4)
+    assert audit(*seed_inputs) == dict(records=9, metpo_role_rows=21, sources=14, cmm_links=4)
 
 
 @pytest.mark.parametrize("term_id", ["METPO:1007083", "METPO:1000697"])
@@ -91,6 +91,16 @@ def test_noncanonical_pointer_rejected_even_if_key_retained(index):
     locator = "/graphs/0/nodes/" + index
     with pytest.raises(ValueError, match="canonical"):
         locator_value({"locators": {locator: {"id": "exists"}}}, locator)
+
+
+def test_precise_pdf_locator_is_bound_to_retained_projection():
+    locator = "pdf:page=1-2;section=Theory"
+    projection = {"locators": {locator: {"facts": ["Synthetic fixture"]}}}
+    assert locator_value(projection, locator) == projection["locators"][locator]
+    with pytest.raises(ValueError, match="not retained"):
+        locator_value(projection, "pdf:page=3;section=Theory")
+    with pytest.raises(ValueError, match="unsupported"):
+        locator_value({"locators": {"pdf:page=0;section=Theory": {}}}, "pdf:page=0;section=Theory")
 
 
 def test_cmm_bibliography_must_match_primary_identity(seed_inputs):

@@ -1,0 +1,15 @@
+{
+  "source_id": "asm-mrvp",
+  "reference": "https://asm.org/getmedia/40946f85-9357-4563-aa8a-994427efa825/methyl-red-and-voges-proskauer-test-protocols.pdf",
+  "projection_notice": "Curator paraphrases; source body remains in private literature storage. Not an independent scientific validation.",
+  "locators": {
+    "pdf:page=2-5;section=Theory and MR/VP interpretation": {
+      "section_title": "Theory and MR/VP interpretation",
+      "facts": [
+        "Mixed-acid glucose fermentation lowers the pH of buffered culture medium; methyl red becomes red under sufficiently acidic conditions.",
+        "Butanediol fermentation produces acetoin. In the VP reaction, oxygen and alkali allow acetoin oxidation to diacetyl, which reacts with peptone guanidine groups to give a red product; alpha-naphthol intensifies the response.",
+        "MR and VP are separate reactions, not obligatory inverse outcomes. Incubation and reading times affect results."
+      ]
+    }
+  }
+}

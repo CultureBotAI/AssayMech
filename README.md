@@ -39,6 +39,14 @@ Original code and schemas are CC0. Scientific records are CC-BY-4.0 with source 
 
 See [seed provenance](docs/seed-provenance.md) for exact source pins, method limits and the bounded 21-term inventory. Run `just audit-seed` for the offline source-binding checks. Scientific data attribution is in [LICENSE-DATA](LICENSE-DATA).
 
+## Causal measurement graphs
+
+Assay graphs trace the scoped biological or chemical endpoint through signal
+generation to a readout. Each directed edge carries source evidence and
+conditions; graph limits preserve method and organism scope. See
+[graph curation and validation](docs/causal-graphs.md). A concept graph does
+not assign an organism outcome or supply a complete operational protocol.
+
 ## Static catalogue
 
 Run `just build-site` and `just check-site` to generate the complete catalogue and

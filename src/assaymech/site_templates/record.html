@@ -18,6 +18,15 @@
 <section aria-labelledby="measurement"><h2 id="measurement">Measurement and interpretation</h2>{% if record.measurement is defined %}
 <dl><dt>Target</dt><dd>{{ record.measurement.target }}</dd><dt>Readout</dt><dd>{{ record.measurement.readout }}</dd><dt>Unit</dt><dd>{{ record.measurement.unit|default('No unit recorded') }}</dd><dt>Interpretation</dt><dd>{{ record.measurement.interpretation }}</dd></dl>{{ evidence(record.measurement.evidence) }}{% else %}<p>No measurement specification recorded.</p>{% endif %}</section>
 <section aria-labelledby="controls-title"><h2 id="controls-title">Controls</h2>{% for control in record.controls|default([]) %}<article class="relation"><p>{{ control.description }}</p>{{ evidence(control.evidence) }}</article>{% else %}<p>No controls recorded. This is not a statement that controls are unnecessary.</p>{% endfor %}</section>
+{% if record.causal_graph is defined %}{% set graph = record.causal_graph %}
+<section aria-labelledby="causal-graph"><h2 id="causal-graph">Causal measurement graph</h2>
+<p>{{ graph.scope }}</p><p>Arrows follow signal generation from cause to effect. They do not assign an outcome to an organism.</p>
+<dl>{% for node in graph.nodes %}<dt id="causal-node-{{ node.node_id }}">{{ node.label }}</dt><dd>{{ node.kind|label }} · <code>{{ node.node_id }}</code></dd>{% endfor %}</dl>
+{% for edge in graph.edges %}<article class="relation" id="causal-edge-{{ edge.edge_id }}">
+<h3><a href="#causal-node-{{ edge.source }}">{{ edge.source }}</a> → {{ edge.relation|label }} → <a href="#causal-node-{{ edge.target }}">{{ edge.target }}</a></h3>
+<p>{{ edge.mechanism }}</p><p><strong>Conditions:</strong> {{ edge.conditions }}</p>{{ evidence(edge.evidence) }}</article>{% endfor %}
+<h3>Graph limits</h3><ul>{% for limit in graph.limitations %}<li>{{ limit }}</li>{% endfor %}</ul>
+</section>{% endif %}
 <section aria-labelledby="relationships"><h2 id="relationships">Scoped CMM relationships</h2>
 {% for link in record.related_records|default([]) %}<article class="relation"><h3>{{ link.relation|label }} · {{ link.identifier }}</h3><p>Corpus: {{ link.corpus }}</p>
 <p>{{ link.basis }}</p><p><strong>Scope:</strong> {{ link.scope }}</p><p>Target locator: <code>{{ link.target_locator }}</code></p>

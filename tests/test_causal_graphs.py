@@ -39,6 +39,15 @@ def test_valid_causal_graph(graph_record):
     validate_record(graph_record)
 
 
+def test_current_corpus_has_valid_signal_graphs():
+    paths = sorted((ROOT / "data/assays").glob("*.yaml"))
+    assert paths, "a graph-coverage check must not pass on an empty inventory"
+    for path in paths:
+        record = load(path.read_text())
+        assert "causal_graph" in record, f"unfinished graph curation: {path.name}"
+        validate_record(record)
+
+
 @pytest.mark.parametrize("defect, message", [
     ("duplicate_node", "duplicate causal node"),
     ("duplicate_edge", "duplicate causal edge"),

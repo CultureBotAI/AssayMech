@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/catalase-test.yaml",
+    "slug": "catalase-test"
+  },
+  "session": {
+    "id": "2026-12-10T083257Z-codex-assay-causal-5317f4",
+    "timestamp": "2026-12-10T08:32:57Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-assay-causal",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add evidence-backed causal measurement graph",
+      "details": "Read ASM detection protocols and scoped primary methods; preserve METPO identity, measurement limits and explicit protocol gaps. Each directed edge has source evidence and conditions."
+    }
+  ]
+}

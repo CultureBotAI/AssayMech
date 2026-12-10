@@ -108,6 +108,61 @@
       "doi": "10.1128/AEM.71.2.876-882.2005",
       "rights_note": "Copyright 2005 American Society for Microbiology; no CC licence established. Citation and factual paraphrase only; original full text remains outside this repository.",
       "projection_sha256": "04c71e3ebe2a26f3fde9a06e7412a48cefac17efd5a525a7d6acbd96f4f9d5e1"
+    },
+    {
+      "source_id": "asm-catalase",
+      "reference": "https://asm.org/getContentAsset/f641969c-db2b-4cf3-8c7d-6ada429a9f79/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/Catalase-Test-Protocol.pdf?language=en-US",
+      "access_date": "2026-12-10",
+      "original_sha256": "04ba7b44253b064c1c8eac9a796940af4aafe01a464f6036dfb409a2e76e1951",
+      "original_bytes": 702364,
+      "projection": "curation/sources/asm-catalase.json",
+      "projection_kind": "Curator paraphrases with PDF page and section locators",
+      "rights_note": "Copyright American Society for Microbiology, 2016. No CC licence established; citation and factual paraphrase only.",
+      "projection_sha256": "ecde7466d90368297d0d0d0a3b5588de4d790adba1e7deaa74a9d419e8e64511"
+    },
+    {
+      "source_id": "asm-oxidase",
+      "reference": "https://asm.org/ASM/media/protocol-images/Oxidase-Test-Protocol.pdf?ext=.pdf",
+      "access_date": "2026-12-10",
+      "original_sha256": "046e88e69e99713c370e98beddd0fedce2e89a4c44de8f1241879e7e42ddd96f",
+      "original_bytes": 380894,
+      "projection": "curation/sources/asm-oxidase.json",
+      "projection_kind": "Curator paraphrases with PDF page and section locators",
+      "rights_note": "Copyright American Society for Microbiology, 2016. No CC licence established; citation and factual paraphrase only.",
+      "projection_sha256": "d374f6118718afc154d0af6d716d868ebe4978ebc0103d48f16bf9f673bf8b3b"
+    },
+    {
+      "source_id": "asm-indole",
+      "reference": "https://asm.org/getContentAsset/e2c55ea1-d5c0-43e1-bfaf-66d2715c1e21/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/Indole-Test-Protocol.pdf?language=en-US",
+      "access_date": "2026-12-10",
+      "original_sha256": "277abec5a5552fcbb8bb35c6382eb5bd043ee89614f92da116e925876722b56b",
+      "original_bytes": 244142,
+      "projection": "curation/sources/asm-indole.json",
+      "projection_kind": "Curator paraphrases with PDF page and section locators",
+      "rights_note": "Copyright American Society for Microbiology, 2016. No CC licence established; citation and factual paraphrase only.",
+      "projection_sha256": "747c794c399cfb6e34e054295b1e50e6ecb9ae93d881ae450ffe7ad975672b2e"
+    },
+    {
+      "source_id": "asm-urease",
+      "reference": "https://asm.org/getattachment/ac4fe214-106d-407c-b6c6-e3bb49ac6ffb/urease-test-protocol-3223.pdf",
+      "access_date": "2026-12-10",
+      "original_sha256": "4d7f5a12f79afa74bb08f23381c267781778b37d3c54b0dce083e9b04c339565",
+      "original_bytes": 11355,
+      "projection": "curation/sources/asm-urease.json",
+      "projection_kind": "Curator paraphrases with PDF page and section locators; inspected via Tavily PDF text extraction; original_sha256 and original_bytes identify retained extraction JSON, not original PDF bytes",
+      "rights_note": "Copyright American Society for Microbiology, 2016. No CC licence established; citation and factual paraphrase only.",
+      "projection_sha256": "f9060799da083a11724a9656df24b014d13f9404ebada8db0cfbeabe652a8212"
+    },
+    {
+      "source_id": "asm-mrvp",
+      "reference": "https://asm.org/getmedia/40946f85-9357-4563-aa8a-994427efa825/methyl-red-and-voges-proskauer-test-protocols.pdf",
+      "access_date": "2026-12-10",
+      "original_sha256": "da2cdb7fcabc748c944d3851382972ed028f86e8860b5e477eb2d39c243077b0",
+      "original_bytes": 304885,
+      "projection": "curation/sources/asm-mrvp.json",
+      "projection_kind": "Curator paraphrases with PDF page and section locators",
+      "rights_note": "Copyright American Society for Microbiology, 2016. No CC licence established; citation and factual paraphrase only.",
+      "projection_sha256": "a64550c8d0767899907a7cdecf172748484621fa0d83ab87db58dd89c3c31945"
     }
   ]
 }

@@ -166,6 +166,103 @@
       "action": "CREATE",
       "summary": "Curate initial sourced assay concept or scoped operational assay",
       "history_file": "history/records/ax17-extracted-feii-ferrozine/2026-11-09T023832Z-assay-stream-c-381808.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T08:32:46Z",
+      "curator": "codex-assay-causal",
+      "action": "EDIT",
+      "summary": "Add evidence-backed causal measurement graph",
+      "history_file": "history/records/ax17-extracted-feii-ferrozine/2026-12-10T083246Z-codex-assay-causal-d01bad.yaml"
     }
-  ]
+  ],
+  "causal_graph": {
+    "scope": "Ax17 ferrihydrite experiment in Sklute et al.; oxalate-extractable Fe(II) in matched biotic and abiotic sample fractions.",
+    "nodes": [
+      {
+        "node_id": "reduction",
+        "label": "Fe(III) reduction in the Ax17 ferrihydrite treatment",
+        "kind": "PROCESS"
+      },
+      {
+        "node_id": "feii_pool",
+        "label": "Fe(II) in the sampled medium/mineral pool",
+        "kind": "MATERIAL"
+      },
+      {
+        "node_id": "extract",
+        "label": "Fe(II) released into the oxalate extract",
+        "kind": "MATERIAL"
+      },
+      {
+        "node_id": "response",
+        "label": "Ferrozine spectrophotometric response",
+        "kind": "READOUT"
+      }
+    ],
+    "edges": [
+      {
+        "edge_id": "reduced_iron",
+        "source": "reduction",
+        "target": "feii_pool",
+        "relation": "PRODUCES",
+        "mechanism": "Reduction of ferrihydrite Fe(III) forms Fe(II) in this experimental system.",
+        "conditions": "Interpret the biotic treatment against composition-matched heated and unheated controls; medium already contains Fe(II).",
+        "evidence": [
+          {
+            "reference": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2023.1272245/full",
+            "title": "Sklute et al. (2023), Fe(III) (oxyhydr)oxide reduction by the thermophilic iron-reducing bacterium Desulfovulcanus ferrireducens",
+            "claim": "Ferrihydrite biotic samples and matched abiotic controls differ in extracted Fe(II).",
+            "locator": "html:#s3",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2023.1272245/full",
+            "title": "Sklute et al. (2023), Fe(III) (oxyhydr)oxide reduction by the thermophilic iron-reducing bacterium Desulfovulcanus ferrireducens",
+            "claim": "The study specifies Ax17 ferrihydrite cultures and matched controls.",
+            "locator": "html:#s2",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      {
+        "edge_id": "extraction",
+        "source": "feii_pool",
+        "target": "extract",
+        "relation": "CAUSES",
+        "mechanism": "Oxalate dissolution makes the extractable fraction of sample Fe(II) available for analysis.",
+        "conditions": "Use the selected unfiltered sample or the fraction filtered at 0.22 micrometres before dissolution.",
+        "evidence": [
+          {
+            "reference": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2023.1272245/full",
+            "title": "Sklute et al. (2023), Fe(III) (oxyhydr)oxide reduction by the thermophilic iron-reducing bacterium Desulfovulcanus ferrireducens",
+            "claim": "The method dissolves samples in oxalate before measuring Fe(II).",
+            "locator": "html:#s2",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      {
+        "edge_id": "ferrozine_signal",
+        "source": "extract",
+        "target": "response",
+        "relation": "DETECTED_AS",
+        "mechanism": "Fe(II) in the oxalate extract generates the ferrozine spectrophotometric response.",
+        "conditions": "Apply the cited ferrozine assay to the prepared extract and compare matched controls.",
+        "evidence": [
+          {
+            "reference": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2023.1272245/full",
+            "title": "Sklute et al. (2023), Fe(III) (oxyhydr)oxide reduction by the thermophilic iron-reducing bacterium Desulfovulcanus ferrireducens",
+            "claim": "Oxalate-extracted Fe(II) is measured spectrophotometrically by ferrozine.",
+            "locator": "html:#s2",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      }
+    ],
+    "limitations": [
+      "Added FeCl2 and abiotic reduction contribute background; the entire Fe(II) signal cannot be assigned to microbial reduction.",
+      "Extraction is operational and may miss poorly soluble products; this graph is not extended to infer negative reduction in akaganeite/lepidocrocite treatments.",
+      "Neither absorbance nor extracted Fe(II) alone identifies a mineral phase."
+    ]
+  }
 }

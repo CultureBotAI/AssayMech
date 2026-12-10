@@ -6,6 +6,7 @@ observable readout. It is a directed acyclic explanation, not a statistical
 causal model, a protocol execution order, or an organism phenotype observation.
 The field is optional for compatibility; coverage is assessed separately from
 structural validity. An absent graph is unfinished curation, not a negative result.
+The corpus coverage test requires a graph on every current assay record.
 
 Each node has a local `node_id`, label and kind (`PROCESS`, `MATERIAL`, `STATE`,
 or `READOUT`). Each edge has a local `edge_id`, source and target node IDs,
@@ -34,3 +35,26 @@ projections and checksums in the source catalogue, and run `just check` and
 `just check-vendored`. Keep copyrighted source bodies in private research
 storage. The graph's evidence uses the same source-binding audit as the rest of
 the record.
+
+## December 2026 evidence coverage
+
+The full current inventory is nine records: six microbial characterization
+concepts and three microbe-based operational methods. All are in scope; none
+was excluded because its category is bioprocessing, biotransformation or
+bioaccumulation. No new assay identities or organism outcomes are added.
+
+ASM's catalase, oxidase, indole, urease and paired MR/VP protocols supply the
+concept detection chemistry. The source catalogue retains page/section locators,
+curator paraphrases and source representation hashes. For urease, the retained
+hash identifies Tavily's PDF text extraction: the legacy PDF URL returned 404
+on direct retrieval, while the source text was accessible through Tavily. This
+is explicitly distinguished from a hash of the publisher's original PDF.
+
+The three operational graphs reuse the pinned primary studies and preserve
+their fraction and endpoint boundaries. The Bi graph starts at preparation of
+Bi-containing sections; it does not invent a cellular import pathway. The
+oxidase graph explicitly includes cytochrome c between oxidase turnover and
+TMPD oxidation. MR/VP graphs retain their distinct chemical endpoints.
+
+Review the edge evidence and conditions individually: a complete graph count
+or passing schema is not by itself proof of scientific support.

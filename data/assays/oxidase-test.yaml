@@ -17,6 +17,12 @@
       "claim": "The selected class defines the named assay; its identity alone is not an organism-level positive or negative result.",
       "locator": "/graphs/0/nodes/1441",
       "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://asm.org/ASM/media/protocol-images/Oxidase-Test-Protocol.pdf?ext=.pdf",
+      "title": "Shields and Cathcart (2010), Oxidase Test Protocol, American Society for Microbiology",
+      "claim": "The named assay has the scoped detection mechanism represented in the graph.",
+      "locator": "pdf:page=1-2;section=Theory and Figure 1"
     }
   ],
   "ontology_groundings": [
@@ -46,36 +52,48 @@
     },
     {
       "scope": "controls",
-      "reason": "The selected METPO definition does not establish an assay-specific positive/negative control protocol."
+      "reason": "A complete variant-specific control specification has not been curated into this concept record; consult the cited method."
     },
     {
       "scope": "protocol_parameters",
-      "reason": "Reagent concentrations, incubation conditions, decision thresholds and performance characteristics require a separately sourced operational protocol."
+      "reason": "The graph supplies detection chemistry, not a complete operational protocol with all reagent, timing and performance parameters."
     }
   ],
   "method": {
-    "summary": "Use a redox indicator to assess cytochrome c oxidase activity.",
+    "summary": "TMPD/Kovacs oxidase indicator variant: coupled electron transfer through cytochrome c; concept-level signal mechanism only.",
     "evidence": [
       {
         "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
         "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
-        "claim": "The selected class defines the named assay; its identity alone is not an organism-level positive or negative result.",
+        "claim": "The pinned node is the named assay parent, distinct from its positive and negative outcome classes.",
         "locator": "/graphs/0/nodes/1441",
         "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://asm.org/ASM/media/protocol-images/Oxidase-Test-Protocol.pdf?ext=.pdf",
+        "title": "Shields and Cathcart (2010), Oxidase Test Protocol, American Society for Microbiology",
+        "claim": "The protocol describes the biological endpoint and the selected detection chemistry.",
+        "locator": "pdf:page=1-2;section=Theory and Figure 1"
       }
     ]
   },
   "measurement": {
-    "target": "Cytochrome c oxidase activity",
-    "readout": "Qualitative response of a redox indicator.",
-    "interpretation": "A response must be interpreted under a separately specified protocol and controls; this record assigns no outcome to an organism.",
+    "target": "Cytochrome c oxidase turnover with oxygen",
+    "readout": "Blue/purple oxidized TMPD response",
+    "interpretation": "The cited detection variant explains the graph; complete operational parameters remain outside this concept record. No organism outcome is asserted.",
     "evidence": [
       {
         "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
         "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
-        "claim": "The selected class defines the named assay; its identity alone is not an organism-level positive or negative result.",
+        "claim": "The pinned node is the named assay parent, distinct from its positive and negative outcome classes.",
         "locator": "/graphs/0/nodes/1441",
         "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://asm.org/ASM/media/protocol-images/Oxidase-Test-Protocol.pdf?ext=.pdf",
+        "title": "Shields and Cathcart (2010), Oxidase Test Protocol, American Society for Microbiology",
+        "claim": "The protocol describes the biological endpoint and the selected detection chemistry.",
+        "locator": "pdf:page=1-2;section=Theory and Figure 1"
       }
     ]
   },
@@ -86,6 +104,92 @@
       "action": "CREATE",
       "summary": "Curate initial sourced assay concept or scoped operational assay",
       "history_file": "history/records/oxidase-test/2026-11-09T023832Z-assay-stream-c-3faaa7.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T08:34:01Z",
+      "curator": "codex-assay-causal",
+      "action": "EDIT",
+      "summary": "Add evidence-backed causal measurement graph",
+      "history_file": "history/records/oxidase-test/2026-12-10T083401Z-codex-assay-causal-c507b6.yaml"
     }
-  ]
+  ],
+  "causal_graph": {
+    "scope": "TMPD/Kovacs oxidase indicator variant: coupled electron transfer through cytochrome c; concept-level signal mechanism only.",
+    "nodes": [
+      {
+        "node_id": "oxidase",
+        "label": "Cytochrome c oxidase turnover with oxygen",
+        "kind": "PROCESS"
+      },
+      {
+        "node_id": "oxidized_c",
+        "label": "Electron-depleted cytochrome c",
+        "kind": "STATE"
+      },
+      {
+        "node_id": "tmpd_oxidation",
+        "label": "TMPD donates an electron to oxidized cytochrome c",
+        "kind": "PROCESS"
+      },
+      {
+        "node_id": "colour",
+        "label": "Blue/purple oxidized TMPD response",
+        "kind": "READOUT"
+      }
+    ],
+    "edges": [
+      {
+        "edge_id": "c_oxidation",
+        "source": "oxidase",
+        "target": "oxidized_c",
+        "relation": "PRODUCES",
+        "mechanism": "Oxidase accepts electrons from cytochrome c and transfers them to oxygen.",
+        "conditions": "Active cytochrome c oxidase pathway with oxygen available.",
+        "evidence": [
+          {
+            "reference": "https://asm.org/ASM/media/protocol-images/Oxidase-Test-Protocol.pdf?ext=.pdf",
+            "title": "Shields and Cathcart (2010), Oxidase Test Protocol, American Society for Microbiology",
+            "claim": "Figure 1 describes electron transfer from cytochrome c through oxidase to oxygen.",
+            "locator": "pdf:page=1-2;section=Theory and Figure 1"
+          }
+        ]
+      },
+      {
+        "edge_id": "donor_transfer",
+        "source": "oxidized_c",
+        "target": "tmpd_oxidation",
+        "relation": "CAUSES",
+        "mechanism": "Electron-depleted cytochrome c accepts an electron from reduced TMPD.",
+        "conditions": "TMPD is present as the artificial electron donor.",
+        "evidence": [
+          {
+            "reference": "https://asm.org/ASM/media/protocol-images/Oxidase-Test-Protocol.pdf?ext=.pdf",
+            "title": "Shields and Cathcart (2010), Oxidase Test Protocol, American Society for Microbiology",
+            "claim": "Figure 1e identifies cytochrome c as the electron acceptor from TMPD.",
+            "locator": "pdf:page=1-2;section=Theory and Figure 1"
+          }
+        ]
+      },
+      {
+        "edge_id": "colour_generation",
+        "source": "tmpd_oxidation",
+        "target": "colour",
+        "relation": "DETECTED_AS",
+        "mechanism": "Oxidation of TMPD generates the coloured radical measured visually.",
+        "conditions": "Interpret within the selected method-specific reading window.",
+        "evidence": [
+          {
+            "reference": "https://asm.org/ASM/media/protocol-images/Oxidase-Test-Protocol.pdf?ext=.pdf",
+            "title": "Shields and Cathcart (2010), Oxidase Test Protocol, American Society for Microbiology",
+            "claim": "Electron loss by TMPD generates the dark blue coloured species.",
+            "locator": "pdf:page=1-2;section=Theory and Figure 1"
+          }
+        ]
+      }
+    ],
+    "limitations": [
+      "The graph applies to TMPD, not every oxidase reagent formulation.",
+      "Late reagent oxidation is not sufficient evidence of an enzymatic positive response; it is not a direct respiration-rate measurement."
+    ]
+  }
 }

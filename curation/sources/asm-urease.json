@@ -1,0 +1,15 @@
+{
+  "source_id": "asm-urease",
+  "reference": "https://asm.org/getattachment/ac4fe214-106d-407c-b6c6-e3bb49ac6ffb/urease-test-protocol-3223.pdf",
+  "projection_notice": "Curator paraphrases; source body remains in private literature storage. Not an independent scientific validation.",
+  "locators": {
+    "pdf:page=1-4;section=Theory and Christensen agar protocol": {
+      "section_title": "Theory and Christensen agar protocol",
+      "facts": [
+        "Urease hydrolyzes urea to ammonia and carbon dioxide; ammonia raises medium pH.",
+        "Phenol red changes toward pink in alkaline urea medium.",
+        "Buffer capacity differs between Christensen agar and Stuart broth, so their responses are not interchangeable."
+      ]
+    }
+  }
+}

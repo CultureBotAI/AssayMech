@@ -40,7 +40,9 @@ def locator_value(projection, locator):
                 require(re.fullmatch(r"0|[1-9][0-9]*", token),
                         "source array index must be canonical and nonnegative")
     else:
-        require(locator.startswith(("html:#", "xlsx:")), "unsupported source locator")
+        require(locator.startswith(("html:#", "xlsx:"))
+                or re.fullmatch(r"pdf:page=[1-9][0-9]*(?:-[1-9][0-9]*)?;section=.+", locator),
+                "unsupported source locator")
     require(locator in projection["locators"], f"source locator not retained: {locator}")
     return projection["locators"][locator]
 
