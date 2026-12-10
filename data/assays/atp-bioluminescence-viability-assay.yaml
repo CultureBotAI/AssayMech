@@ -8,7 +8,7 @@
   "description": "Estimate total adenosine triphosphate (ATP) in aqueous samples using a commercial luciferin-luciferase reagent tube and luminometer reporting Relative Light Units (RLU), benchmarked against membrane-filtration CFU counts and pure-culture ATCC dilution controls.",
   "limitations": [
     "Total ATP bioluminescence cannot distinguish intracellular ATP of viable microbes from extracellular/non-microbial ATP (dead cells, organic debris, secretions, or biological matrices), causing false positives relative to culture.",
-    "Per-cell ATP content varies substantially with cell size (e.g., yeast vs bacteria), growth phase, nutritional state, and environmental stress (e.g., chlorine disinfection or thermal stress), resulting in low correlation with CFU plate counts in hospital water samples.",
+    "Per-cell ATP content varies with cell size (e.g., yeast vs bacteria), growth phase, nutritional state, and chlorine disinfection, and microorganisms requiring lower or higher growth temperatures than the fixed 30 C / 35 C culture media contribute ATP without forming colonies, yielding low correlation between hospital-water RLU and culture counts.",
     "The cited study explicitly concluded that total ATP bioluminescence cannot serve as a standalone presumptive substitute for culture-based microbiological water testing.",
     "This record defines an operational ATP bioluminescence assay and assigns no contamination status to any sample."
   ],
@@ -30,7 +30,7 @@
     {
       "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5493863/",
       "title": "Effectiveness of ATP bioluminescence assay for presumptive identification of microorganisms in hospital water sources",
-      "claim": "3M Clean-Trace Water ATP luciferin-luciferase reagent rods read RLU on a luminometer, with sterile distilled water blanks and S. aureus ATCC 25923 / C. parapsilosis ATCC 22019 McFarland dilution controls.",
+      "claim": "Pure-culture control dilutions of S. aureus ATCC 25923 and C. parapsilosis ATCC 22019 in microorganism-free sterile distilled water (McFarland 0.5-10 down to 10^-10) are correlated with RLU via spectrophotometric absorbance (uninoculated sterile-water blank RLU values are not separately reported).",
       "locator": "xml:#Sec6",
       "source_license": "CC-BY-4.0"
     },
@@ -62,7 +62,7 @@
       {
         "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5493863/",
         "title": "Effectiveness of ATP bioluminescence assay for presumptive identification of microorganisms in hospital water sources",
-        "claim": "3M Clean-Trace Water ATP luciferin-luciferase reagent rods read RLU on a luminometer, with sterile distilled water blanks and S. aureus ATCC 25923 / C. parapsilosis ATCC 22019 McFarland dilution controls.",
+        "claim": "Pure-culture control dilutions of S. aureus ATCC 25923 and C. parapsilosis ATCC 22019 in microorganism-free sterile distilled water (McFarland 0.5-10 down to 10^-10) are correlated with RLU via spectrophotometric absorbance (uninoculated sterile-water blank RLU values are not separately reported).",
         "locator": "xml:#Sec6",
         "source_license": "CC-BY-4.0"
       }
@@ -70,7 +70,7 @@
   },
   "measurement": {
     "target": "Total sample adenosine triphosphate (intracellular plus extracellular ATP) reacting with luciferin and luciferase.",
-    "readout": "Luminometric photon output expressed in Relative Light Units (RLU), compared by ROC/Pearson analysis against 0.45 um membrane-filtration CFU counts and pure-culture control dilutions.",
+    "readout": "Luminometric photon output expressed in Relative Light Units (RLU), evaluated by ROC analysis against binary 0.45 um membrane-filtration culture positivity in hospital water samples and by Pearson correlation against spectrophotometric absorbance of spiked pure-culture reference dilutions in distilled water.",
     "unit": "RLU",
     "interpretation": "RLU reflects total ATP (cellular plus extracellular organic matter) rather than specific viable bacterial CFU; interpret cautiously and never substitute total RLU for culture confirmation without separating extracellular ATP.",
     "evidence": [
@@ -84,7 +84,7 @@
       {
         "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5493863/",
         "title": "Effectiveness of ATP bioluminescence assay for presumptive identification of microorganisms in hospital water sources",
-        "claim": "3M Clean-Trace Water ATP luciferin-luciferase reagent rods read RLU on a luminometer, with sterile distilled water blanks and S. aureus ATCC 25923 / C. parapsilosis ATCC 22019 McFarland dilution controls.",
+        "claim": "Pure-culture control dilutions of S. aureus ATCC 25923 and C. parapsilosis ATCC 22019 in microorganism-free sterile distilled water (McFarland 0.5-10 down to 10^-10) are correlated with RLU via spectrophotometric absorbance (uninoculated sterile-water blank RLU values are not separately reported).",
         "locator": "xml:#Sec6",
         "source_license": "CC-BY-4.0"
       },
@@ -106,12 +106,12 @@
   },
   "controls": [
     {
-      "description": "Microorganism- and cellular-material-free sterile distilled water blanks and pure-culture reference suspensions of Staphylococcus aureus ATCC 25923 and Candida parapsilosis ATCC 22019 across McFarland 0.5-10 and serial dilutions down to 10^-10.",
+      "description": "Pure-culture reference suspensions of Staphylococcus aureus ATCC 25923 and Candida parapsilosis ATCC 22019 prepared in microorganism-free sterile distilled water across McFarland 0.5-10 and serial dilutions down to 10^-10.",
       "evidence": [
         {
           "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5493863/",
           "title": "Effectiveness of ATP bioluminescence assay for presumptive identification of microorganisms in hospital water sources",
-          "claim": "3M Clean-Trace Water ATP luciferin-luciferase reagent rods read RLU on a luminometer, with sterile distilled water blanks and S. aureus ATCC 25923 / C. parapsilosis ATCC 22019 McFarland dilution controls.",
+          "claim": "Pure-culture control dilutions of S. aureus ATCC 25923 and C. parapsilosis ATCC 22019 in microorganism-free sterile distilled water (McFarland 0.5-10 down to 10^-10) are correlated with RLU via spectrophotometric absorbance (uninoculated sterile-water blank RLU values are not separately reported).",
           "locator": "xml:#Sec6",
           "source_license": "CC-BY-4.0"
         }
@@ -130,6 +130,10 @@
     {
       "scope": "protocol_parameters",
       "reason": "Exact sampling-rod uptake volume, luciferin-luciferase reagent composition, luminometer integration time, and RLU pass/fail cutoff are proprietary to the 3M Clean-Trace Water ATP system."
+    },
+    {
+      "scope": "controls",
+      "reason": "Section Sec6 uses microorganism-free sterile distilled water as the diluent for spiked ATCC reference suspensions but does not separately report uninoculated sterile-water RLU blank values."
     }
   ],
   "curation_history": [
@@ -139,6 +143,13 @@
       "action": "CREATE",
       "summary": "Curate sourced operational microbiology characterization assay",
       "history_file": "history/records/atp-bioluminescence-viability-assay/2026-12-10T063549Z-assay-microbio-curation-71f440.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:17:15Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/atp-bioluminescence-viability-assay/2026-12-10T071715Z-assay-microbio-curation-4d4aae.yaml"
     }
   ]
 }

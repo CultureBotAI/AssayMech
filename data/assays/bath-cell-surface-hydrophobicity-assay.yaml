@@ -5,9 +5,9 @@
   "categories": [
     "MICROBIAL_CHARACTERIZATION"
   ],
-  "description": "Quantify microbial cell-surface hydrophobicity by partitioning washed logarithmic-phase cells suspended in phosphate-urea-magnesium (PUM) buffer against a liquid hydrocarbon phase and calculating the percentage reduction in aqueous-phase optical density at 400 nm.",
+  "description": "Quantify microbial cell-surface hydrophobicity by partitioning harvested logarithmic-phase cells suspended in phosphate-urea-magnesium (PUM) buffer against a liquid hydrocarbon phase and calculating the percentage reduction in aqueous-phase optical density at 400 nm.",
   "limitations": [
-    "Percentage partitioning depends on hydrocarbon identity (petrol in the cited protocol vs hexadecane/octane in variants), ionic strength/pH of PUM buffer, vortexing energy and duration, and settling time.",
+    "Percentage partitioning depends on hydrocarbon identity (Section s3-9 specifies 3 mL petrol, referred to as 'crude oil (petrol oil)' in Section s4-1, vs hexadecane/octane in other variants), ionic strength/pH of PUM buffer, vortexing energy and duration, and settling time.",
     "BATH provides an indirect measure of surface hydrophobicity and interfacial partitioning rather than direct chemical identification of biosurfactants or surface polymers.",
     "Residual hydrocarbon microdroplets or cell clumping in the aqueous phase can distort OD400 readings.",
     "This record defines an operational partitioning assay and assigns no hydrophobicity score to any organism."
@@ -16,7 +16,7 @@
     {
       "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
       "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
-      "claim": "Washed cells in PUM buffer (6 mL) are mixed with 3 mL petrol, pre-incubated 10 min at 37 C, vortexed 5 min, separated 60 min, and quantified at 400 nm as %BATH = (1 - ODb/ODa) x 100 relative to a hydrocarbon-free suspension control.",
+      "claim": "Harvested cells resuspended in PUM buffer (6 mL) are mixed with 3 mL petrol, pre-incubated 10 min at 37 C, vortexed 5 min, separated 60 min, and quantified at 400 nm as %BATH = (1 - ODb/ODa) x 100 relative to a hydrocarbon-free suspension control.",
       "locator": "xml:#s3-9",
       "source_license": "CC-BY-4.0"
     },
@@ -34,7 +34,7 @@
       {
         "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
         "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
-        "claim": "Washed cells in PUM buffer (6 mL) are mixed with 3 mL petrol, pre-incubated 10 min at 37 C, vortexed 5 min, separated 60 min, and quantified at 400 nm as %BATH = (1 - ODb/ODa) x 100 relative to a hydrocarbon-free suspension control.",
+        "claim": "Harvested cells resuspended in PUM buffer (6 mL) are mixed with 3 mL petrol, pre-incubated 10 min at 37 C, vortexed 5 min, separated 60 min, and quantified at 400 nm as %BATH = (1 - ODb/ODa) x 100 relative to a hydrocarbon-free suspension control.",
         "locator": "xml:#s3-9",
         "source_license": "CC-BY-4.0"
       }
@@ -49,7 +49,7 @@
       {
         "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
         "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
-        "claim": "Washed cells in PUM buffer (6 mL) are mixed with 3 mL petrol, pre-incubated 10 min at 37 C, vortexed 5 min, separated 60 min, and quantified at 400 nm as %BATH = (1 - ODb/ODa) x 100 relative to a hydrocarbon-free suspension control.",
+        "claim": "Harvested cells resuspended in PUM buffer (6 mL) are mixed with 3 mL petrol, pre-incubated 10 min at 37 C, vortexed 5 min, separated 60 min, and quantified at 400 nm as %BATH = (1 - ODb/ODa) x 100 relative to a hydrocarbon-free suspension control.",
         "locator": "xml:#s3-9",
         "source_license": "CC-BY-4.0"
       },
@@ -69,7 +69,7 @@
         {
           "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
           "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
-          "claim": "Washed cells in PUM buffer (6 mL) are mixed with 3 mL petrol, pre-incubated 10 min at 37 C, vortexed 5 min, separated 60 min, and quantified at 400 nm as %BATH = (1 - ODb/ODa) x 100 relative to a hydrocarbon-free suspension control.",
+          "claim": "Harvested cells resuspended in PUM buffer (6 mL) are mixed with 3 mL petrol, pre-incubated 10 min at 37 C, vortexed 5 min, separated 60 min, and quantified at 400 nm as %BATH = (1 - ODb/ODa) x 100 relative to a hydrocarbon-free suspension control.",
           "locator": "xml:#s3-9",
           "source_license": "CC-BY-4.0"
         }
@@ -97,6 +97,13 @@
       "action": "CREATE",
       "summary": "Curate sourced operational microbiology characterization assay",
       "history_file": "history/records/bath-cell-surface-hydrophobicity-assay/2026-12-10T063608Z-assay-microbio-curation-ca6b75.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:17:26Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/bath-cell-surface-hydrophobicity-assay/2026-12-10T071726Z-assay-microbio-curation-69b9b4.yaml"
     }
   ]
 }

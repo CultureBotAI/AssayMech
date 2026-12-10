@@ -26,6 +26,24 @@
       "facts": [
         "MacConkey agar formulation per liter comprises 17 g gelatin peptone, 3 g proteose peptone, 10 g lactose monohydrate, 1.5 g bile salts, 5 g NaCl, 0.03 g neutral red, 0.001 g crystal violet, and 13.5 g agar to differentiate LacZ-positive lactose fermenters."
       ]
+    },
+    "xml:#Sec16": {
+      "section_title": "Substrate specificity and kinetic parameters of β-galactosidase activity",
+      "curator_facts": [
+        "Substrate specificity and kinetics assay initial reaction rates on 0.5-25 mM ONPG and 20-360 mM lactose in 50 mM potassium phosphate buffer (pH 7.5) at 40 C."
+      ]
+    },
+    "xml:#Sec23": {
+      "section_title": "Purification of β-galactosidase",
+      "curator_facts": [
+        "Purification results report beta-galactosidase activity in U/mL and specific activity in units/mg protein (Table 3)."
+      ]
+    },
+    "xml:#Sec25": {
+      "section_title": "Effect of various cations on β-galactosidase catalytic activity",
+      "curator_facts": [
+        "Effector screening (Table 4) shows 5.0 mM Mn2+ and 2.5 mM Mg2+ activate beta-galactosidase (132% and 126%), whereas chelating agent EDTA and anionic detergent SDS strongly inhibit catalytic activity (with EDTA inhibition reversed by divalent cations)."
+      ]
     }
   }
 }

@@ -1,0 +1,139 @@
+{
+  "id": "AssayMech:agar-colony-morphology-pigmentation-assay",
+  "name": "Macroscopic agar colony morphology and pigmentation assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Characterize macroscopic microbial colony architecture and pigmentation on solid nutrient agar by point-inoculating purified isolates, incubating at 37 C for 24 h (pH 10.5 for alkaliphiles in the cited study), and inspecting isolated colonies with the naked eye for diameter, color/pigmentation, texture, elevation, opacity, margin, and consistency.",
+  "method": {
+    "summary": "Point-inoculate isolated microbial strains onto solid nutrient-agar plates (reported in Section 2.2 in g/L as Meat extract 1, Yeast extract 2, Peptone 5, NaCl 5, and agar 1.8 [verbatim text, likely 1.8% w/v / 18 g/L], adjusted to pH 10.5 with 20% w/v Na2CO3 for alkaliphiles), incubate at 37 C for 24 h, and visually evaluate isolated colonies with the naked eye for color, texture, elevation, opacity, margin, consistency, and diameter.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+        "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+        "locator": "xml:#mbo370058-sec-0060",
+        "claim": "Isolates are point-inoculated on nutrient-agar medium (listed in g/L as Meat extract 1, Yeast extract 2, Peptone 5, NaCl 5, agar 1.8 [verbatim], pH 10.5 via 20% w/v Na2CO3) and incubated at 37 C for 24 h.",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+        "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+        "locator": "xml:#mbo370058-sec-0080",
+        "claim": "Macroscopic colony morphology is evaluated with the naked eye across six defined cultural traits: color, texture, elevation, opacity, margin, and consistency (following Breakwell et al., 2007).",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Macroscopic colony morphological architecture (diameter, elevation, margin, texture, opacity, consistency) and visible colony pigmentation/color on solid agar.",
+    "readout": "Categorical naked-eye morphological descriptors (color/pigmentation, texture, elevation, opacity, margin, consistency) together with colony diameter (mm) after 24 h at 37 C.",
+    "interpretation": "Record all macroscopic descriptors and colony diameter strictly alongside exact agar medium formulation, pH, incubation temperature, and culture age (24 h); use as presumptive phenotypic characterization complementary to microscopic and molecular methods.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+        "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+        "locator": "xml:#mbo370058-sec-0080",
+        "claim": "Macroscopic colony morphology is evaluated with the naked eye across six defined cultural traits: color, texture, elevation, opacity, margin, and consistency (following Breakwell et al., 2007).",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+        "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+        "locator": "xml:#mbo370058-sec-0290",
+        "claim": "Results on 24 h nutrient agar at 37 C (pH 10.5) report macroscopic colony diameters (5-9 mm), pigmentation/color (white vs cream), smooth moist texture, umbonate elevation, opaque glistening appearance, and serrated vs undulated margins.",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "limitations": [
+    "Macroscopic colony diameter, pigmentation, margin, elevation, and consistency depend strongly on agar composition, pH (pH 10.5 in the cited alkaliphile study), moisture, inoculation density, temperature, and incubation duration.",
+    "Naked-eye qualitative scoring of color, opacity, and texture introduces inter-observer subjectivity without standardized color charts or digital imaging calibration.",
+    "Note an internal recipe ambiguity in Oluoch et al. (2025) Section 2.2 preserved verbatim: the nutrient-agar list in (g/L) prints 'agar 1.8' (likely intending 1.8% w/v = 18 g/L for solid agar plates).",
+    "This record defines an operational macroscopic agar colony morphology assay (split from SEM cellular morphometry in AssayMech:sem-cell-and-colony-morphometry) and assigns no colony phenotype to any organism."
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1007062",
+      "term_name": "colony morphology",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "locator": "/graphs/0/nodes/1425",
+          "source_license": "CC-BY-4.0",
+          "claim": "METPO phenotype class colony morphology measured via naked-eye scoring of colony diameter, elevation, margin, texture, opacity, and consistency on solid agar."
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:1003021",
+      "term_name": "pigmentation",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "locator": "/graphs/0/nodes/1383",
+          "source_license": "CC-BY-4.0",
+          "claim": "METPO phenotype class pigmentation measured via visual scoring of macroscopic colony color on solid nutrient agar."
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+      "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+      "locator": "xml:#mbo370058-sec-0060",
+      "claim": "Isolates are point-inoculated on nutrient-agar medium (listed in g/L as Meat extract 1, Yeast extract 2, Peptone 5, NaCl 5, agar 1.8 [verbatim], pH 10.5 via 20% w/v Na2CO3) and incubated at 37 C for 24 h.",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+      "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+      "locator": "xml:#mbo370058-sec-0080",
+      "claim": "Macroscopic colony morphology is evaluated with the naked eye across six defined cultural traits: color, texture, elevation, opacity, margin, and consistency (following Breakwell et al., 2007).",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+      "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+      "locator": "xml:#mbo370058-sec-0290",
+      "claim": "Results on 24 h nutrient agar at 37 C (pH 10.5) report macroscopic colony diameters (5-9 mm), pigmentation/color (white vs cream), smooth moist texture, umbonate elevation, opaque glistening appearance, and serrated vs undulated margins.",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "The cited study did not report reference control strains of known colony morphology or pigmentation alongside test isolates."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Colony diameter measurement tool (ruler vs caliper), lighting geometry, standardized color reference chart, and verification of the verbatim 'agar 1.8' (g/L vs % w/v) value are not specified in Sections 2.2 and 2.2.1.1."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T07:22:01Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Create split microbiology operational assay per independent adversarial review",
+      "history_file": "history/records/agar-colony-morphology-pigmentation-assay/2026-12-10T072201Z-assay-microbio-curation-7006a3.yaml"
+    }
+  ]
+}

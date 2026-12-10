@@ -8,8 +8,8 @@
   "description": "Characterize time- and concentration-dependent bactericidal vs bacteriostatic pharmacodynamics by exposing pre-incubated log-phase bacterial cultures in 96-well plates to 11 twofold antimicrobial dilutions (0.016x-16x MIC) plus an untreated PBS control, quantifying viable CFU/mL across timepoints via modified Miles-Misra drop plating (LOD 100 CFU/mL), and fitting net growth/kill rates (psi) and four-parameter pharmacodynamic curves.",
   "limitations": [
     "Antimicrobials with identical single-point MIC values can exhibit vastly different bactericidal kill kinetics (maximal kill rate psi_min and Hill slope kappa), which MIC assays alone cannot resolve.",
-    "Drop-plate viable counting has a lower limit of detection of 100 CFU/mL (10 uL spot of undiluted/10^-1 sample); censored counts below LOD require maximum-likelihood estimation rather than naive omission or zero substitution.",
-    "Antibiotic carryover in low dilutions spotted directly onto agar can suppress colony outgrowth unless diluted or neutralized; pre-incubation (4 h to stable early/mid-log phase) is essential so starting physiology is uniform.",
+    "Drop-plate viable counting has a lower limit of detection of 100 CFU/mL (1 colony in a 10 uL spot of undiluted sample; a 10^-1 dilution yields a 1,000 CFU/mL LOD); censored counts below LOD require maximum-likelihood estimation rather than naive omission or zero substitution.",
+    "Pre-incubation (4 h to stable early/mid-log phase) is essential so starting physiology is uniform before drug addition; in the cited protocol, fastidious Neisseria gonorrhoeae required GW liquid medium and 5% CO2.",
     "This record defines an operational time-kill pharmacodynamic assay and assigns no killing rate to any drug-organism pair."
   ],
   "evidence": [
@@ -39,6 +39,13 @@
       "title": "Time-kill curve analysis and pharmacodynamic modelling for in vitro evaluation of antimicrobials against Neisseria gonorrhoeae",
       "claim": "Net exponential growth/kill rates psi are estimated by log-linear regression over 0-6 h using maximum-likelihood estimation for censored observations below the 100 CFU/mL limit of detection.",
       "locator": "xml:#Sec7",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5027106/",
+      "title": "Time-kill curve analysis and pharmacodynamic modelling for in vitro evaluation of antimicrobials against Neisseria gonorrhoeae",
+      "locator": "xml:#Sec8",
+      "claim": "Four-parameter Regoes pharmacodynamic model (psi_max, psi_min, zMIC, Hill coefficient kappa) is fitted in R package drc.",
       "source_license": "CC-BY-4.0"
     }
   ],
@@ -132,6 +139,13 @@
         "claim": "Net exponential growth/kill rates psi are estimated by log-linear regression over 0-6 h using maximum-likelihood estimation for censored observations below the 100 CFU/mL limit of detection.",
         "locator": "xml:#Sec7",
         "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5027106/",
+        "title": "Time-kill curve analysis and pharmacodynamic modelling for in vitro evaluation of antimicrobials against Neisseria gonorrhoeae",
+        "locator": "xml:#Sec8",
+        "claim": "Four-parameter Regoes pharmacodynamic model (psi_max, psi_min, zMIC, Hill coefficient kappa) is fitted in R package drc.",
+        "source_license": "CC-BY-4.0"
       }
     ]
   },
@@ -166,6 +180,13 @@
       "action": "CREATE",
       "summary": "Curate sourced operational microbiology characterization assay",
       "history_file": "history/records/antimicrobial-time-kill-kinetic-assay/2026-12-10T063537Z-assay-microbio-curation-b4dfaa.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:17:04Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/antimicrobial-time-kill-kinetic-assay/2026-12-10T071704Z-assay-microbio-curation-7fd10e.yaml"
     }
   ]
 }

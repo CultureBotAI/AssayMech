@@ -13,6 +13,9 @@
       "section_title": "Results",
       "facts": [
         "Results Table 3 reports isolate-level liquid heavy-metal MICs in mM (up to 25 mM Cu, 15 mM Mn/Zn, 10 mM Co, 2.5 mM Hg) alongside matching EC50 and PCA analyses."
+      ],
+      "curator_facts": [
+        "Results Table 3 reports heavy-metal MIC values (up to 25 mM CuSO4, 15 mM MnSO4, 15 mM ZnCl2, 10 mM CoCl2, 2.5 mM HgCl2) exceeding the Methods ranges, lists 30 isolates vs 27 stated in Methods, and prose states lowest Hg MIC 0.25 mM whereas Table 3 lists 0.1-0.2 mM; Table 4 omits units and reports physically impossible negative EC50 values (-0.4687 to -4.453) and EC50s exceeding Table 3 MICs."
       ]
     }
   }

@@ -5,7 +5,7 @@
   "categories": [
     "MICROBIAL_CHARACTERIZATION"
   ],
-  "description": "Detect microbial catalase activity operationally by mixing colony biomass with 3% (v/v) aqueous hydrogen peroxide on a glass microscope slide and observing immediate oxygen-bubble effervescence against a dark background.",
+  "description": "Detect microbial catalase activity operationally by mixing colony biomass with 3% (v/v) aqueous hydrogen peroxide on a glass microscope slide and observing oxygen-bubble effervescence against a dark background.",
   "limitations": [
     "This qualitative slide assay does not quantify enzyme activity and can produce false positives if blood-agar medium (containing erythrocyte catalase) or reactive metal loops are inadvertently carried into the H2O2 drop.",
     "Hydrogen peroxide degrades over time; reagent potency should be verified with a known catalase-positive control strain (not reported in the cited section).",
@@ -42,7 +42,7 @@
     }
   ],
   "method": {
-    "summary": "Transfer a loopful of isolated bacterial colony onto a microscope slide, mix with 3% (v/v) aqueous hydrogen peroxide (H2O2), and immediately observe against a dark background for evolution of oxygen gas bubbles (2 H2O2 -> 2 H2O + O2).",
+    "summary": "Transfer a loopful of isolated bacterial colony onto a microscope slide, mix with 3% (v/v) aqueous hydrogen peroxide (H2O2), and observe against a dark background for evolution of oxygen gas bubbles (2 H2O2 -> 2 H2O + O2).",
     "evidence": [
       {
         "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
@@ -55,7 +55,7 @@
   },
   "measurement": {
     "target": "Enzymatic decomposition of hydrogen peroxide to water and oxygen gas by catalase.",
-    "readout": "Qualitative visual observation of immediate gas bubble evolution (effervescence) against a dark background.",
+    "readout": "Qualitative visual observation of gas bubble evolution (effervescence) against a dark background.",
     "interpretation": "Visible effervescence indicates catalase activity under the tested conditions, while absence of bubbling indicates no detectable catalase activity; verify reagent potency with controls and exclude blood-agar carry-over.",
     "evidence": [
       {
@@ -88,6 +88,13 @@
       "action": "CREATE",
       "summary": "Curate sourced operational microbiology characterization assay",
       "history_file": "history/records/catalase-h2o2-slide-assay/2026-12-10T063650Z-assay-microbio-curation-e779fc.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:17:48Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/catalase-h2o2-slide-assay/2026-12-10T071748Z-assay-microbio-curation-555d1f.yaml"
     }
   ]
 }

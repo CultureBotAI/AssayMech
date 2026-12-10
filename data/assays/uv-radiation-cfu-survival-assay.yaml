@@ -9,7 +9,7 @@
   "limitations": [
     "Culturable CFU survival (requiring 5-day post-irradiation colony proliferation on Marine agar) and short-term metabolic activity (1 h dark 3H-leucine incorporation) measure distinct endpoints on different timescales; cells can remain metabolically active after UVB without remaining culturable.",
     "Optical attenuation by high cell density, medium chromophores, or bag wall thickness alters delivered biological UVB dose; cells in the cited protocol were washed and resuspended in unsupplemented artificial seawater at 1 x 10^7 cells/mL inside UV-transparent Whirlpak bags.",
-    "Artificial UVB-313EL lamps (peak 313 nm, zero emission <280 nm) do not replicate full natural solar UVA+UVB+PAR spectra (which also drive photoreactivation repair), and field logistics prevented CFU/BSP measurement during in situ solar exposures in the cited study.",
+    "Artificial UVB-313EL lamps (peak 313 nm, zero emission <280 nm) do not replicate full natural solar UVA+UVB+PAR spectra (which also drive photoreactivation repair), and field logistics prevented CFU/BSP measurement during in situ solar exposures; note also internal discrepancies in Perez et al. (2017) preserved without reconciliation: Methods Section s1 states 5 days at 28 C and quadruplicate UVB treatments, whereas Discussion states 72 h incubation and Figure 1 caption states three replicates.",
     "This record defines an operational UVB survival assay and assigns no radiation-tolerance rating to any organism."
   ],
   "evidence": [
@@ -89,7 +89,7 @@
     },
     {
       "scope": "protocol_parameters",
-      "reason": "Exact intermediate dose-response sampling timepoints within the 65 min exposure and lamp-to-bag distance/radiometer calibration model are in Supplementary Figure S2 rather than Section s1 text."
+      "reason": "Exact intermediate dose-response sampling clock times within the 65 min exposure and lamp-to-bag distance/radiometer calibration details are not stated in Section s1 (Supplementary Figure S2 reports the lamp emission spectrum only), and 5-day vs 72 h incubation and n=4 vs n=3 replicate discrepancies are unresolved in the source."
     }
   ],
   "curation_history": [
@@ -99,6 +99,13 @@
       "action": "CREATE",
       "summary": "Curate sourced operational microbiology characterization assay",
       "history_file": "history/records/uv-radiation-cfu-survival-assay/2026-12-10T064221Z-assay-microbio-curation-eb3365.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:20:49Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/uv-radiation-cfu-survival-assay/2026-12-10T072049Z-assay-microbio-curation-345c1f.yaml"
     }
   ]
 }

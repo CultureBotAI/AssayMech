@@ -20,6 +20,12 @@
       "facts": [
         "Cells grown in tryptone broth (10 g/L tryptone, 5 g/L NaCl) are centrifuged at 20,000 x g for 30 min at 4 C; 10 uL supernatant is incubated with 200 uL Kovacs reagent for 1 h at room temperature and read at 571 nm against a 0-1 mM indole standard curve."
       ]
+    },
+    "xml:#sec2.3": {
+      "section_title": "The absence of YohP reduces the survival rate of  E. coli  under stress conditions",
+      "curator_facts": [
+        "Results (Figure 4C) report that indole was undetectable in cells grown on phosphate-rich INV medium, prompting a switch to tryptone broth where Kovacs quantification (n >= 3 replicates, mean +/- SD) detected indole in wild-type E. coli but not in the delta-tnaA negative control strain."
+      ]
     }
   }
 }

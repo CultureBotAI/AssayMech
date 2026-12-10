@@ -5,7 +5,7 @@
   "categories": [
     "MICROBIAL_CHARACTERIZATION"
   ],
-  "description": "Quantify surface-attached microbial biofilm biomass in 96-well microtiter plates by washing away planktonic cells, heat-drying and staining adherent material with 0.1% (w/v) crystal violet, resolubilizing bound dye in 30% acetic acid, and measuring absorbance at 590 nm across time-resolved or serial-dilution series.",
+  "description": "Quantify surface-attached microbial biofilm biomass in 96-well microtiter plates by washing away planktonic cells, air-drying at 37 C and staining adherent material with 0.1% (w/v) crystal violet, resolubilizing bound dye in 30% acetic acid, and measuring absorbance at 590 nm across time-resolved or serial-dilution series.",
   "limitations": [
     "Because crystal violet staining is destructive, single-timepoint measurements confound differences in total biofilm capacity with shifts in biofilm buildup and dispersal timing; time-resolved replicate plates or serial inoculum dilutions are required to capture dynamics.",
     "Crystal violet binds negatively charged extracellular polymeric matrix and both live and dead attached cells non-specifically, so A590 measures total stained biomass rather than viable cell counts.",
@@ -145,6 +145,13 @@
       "action": "CREATE",
       "summary": "Curate sourced operational microbiology characterization assay",
       "history_file": "history/records/crystal-violet-microtiter-biofilm-assay/2026-12-10T063719Z-assay-microbio-curation-96d7f5.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:18:05Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/crystal-violet-microtiter-biofilm-assay/2026-12-10T071805Z-assay-microbio-curation-6a0754.yaml"
     }
   ]
 }

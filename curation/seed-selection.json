@@ -86,7 +86,9 @@
     "AssayMech:acetylene-reduction-nitrogenase-assay",
     "AssayMech:oil-spreading-biosurfactant-assay",
     "AssayMech:drop-collapse-biosurfactant-assay",
-    "AssayMech:emulsification-index-e24-biosurfactant-assay"
+    "AssayMech:emulsification-index-e24-biosurfactant-assay",
+    "AssayMech:agar-colony-morphology-pigmentation-assay",
+    "AssayMech:polygalacturonase-dns-reducing-sugar-assay"
   ],
   "operational_bindings": [
     {
@@ -97,6 +99,9 @@
           "identifier": "cmmmech:neodymium",
           "target_locator": "/mechanisms/1"
         }
+      ],
+      "secondary_references": [
+        "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs42003-025-08061-4/MediaObjects/42003_2025_8061_MOESM6_ESM.xlsx"
       ]
     },
     {
@@ -221,7 +226,10 @@
     {
       "record_id": "AssayMech:simmons-citrate-utilization-assay",
       "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
-      "cmm_targets": []
+      "cmm_targets": [],
+      "secondary_references": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10100763/"
+      ]
     },
     {
       "record_id": "AssayMech:triple-sugar-iron-agar-assay",
@@ -246,7 +254,10 @@
     {
       "record_id": "AssayMech:macconkey-lactose-differential-agar-assay",
       "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13110482/",
-      "cmm_targets": []
+      "cmm_targets": [],
+      "secondary_references": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7710787/"
+      ]
     },
     {
       "record_id": "AssayMech:mannitol-salt-agar-assay",
@@ -401,7 +412,10 @@
     {
       "record_id": "AssayMech:broth-microdilution-mic-assay",
       "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8939351/",
-      "cmm_targets": []
+      "cmm_targets": [],
+      "secondary_references": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5175475/"
+      ]
     },
     {
       "record_id": "AssayMech:antimicrobial-time-kill-kinetic-assay",
@@ -471,7 +485,10 @@
     {
       "record_id": "AssayMech:chrome-azurol-s-siderophore-assay",
       "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13834732/",
-      "cmm_targets": []
+      "cmm_targets": [],
+      "secondary_references": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12043392/"
+      ]
     },
     {
       "record_id": "AssayMech:salkowski-colorimetric-iaa-assay",
@@ -501,6 +518,16 @@
     {
       "record_id": "AssayMech:emulsification-index-e24-biosurfactant-assay",
       "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:agar-colony-morphology-pigmentation-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:polygalacturonase-dns-reducing-sugar-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
       "cmm_targets": []
     }
   ],

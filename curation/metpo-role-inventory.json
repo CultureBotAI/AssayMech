@@ -47,8 +47,7 @@
       "curated_role": "MEASURES_PHENOTYPE",
       "disposition": "SEEDED",
       "seed_ids": [
-        "AssayMech:semisolid-agar-oxygen-requirement-assay",
-        "AssayMech:fluid-thioglycollate-aerobic-anaerobic-growth-assay"
+        "AssayMech:semisolid-agar-oxygen-requirement-assay"
       ]
     },
     {
@@ -242,7 +241,7 @@
       "curated_role": "MEASURES_PHENOTYPE",
       "disposition": "SEEDED",
       "seed_ids": [
-        "AssayMech:sem-cell-and-colony-morphometry"
+        "AssayMech:agar-colony-morphology-pigmentation-assay"
       ]
     },
     {
@@ -410,7 +409,7 @@
       "curated_role": "MEASURES_PHENOTYPE",
       "disposition": "SEEDED",
       "seed_ids": [
-        "AssayMech:sem-cell-and-colony-morphometry"
+        "AssayMech:agar-colony-morphology-pigmentation-assay"
       ]
     },
     {
@@ -638,11 +637,10 @@
       "curated_role": "TESTS_PREDICATE",
       "disposition": "SEEDED",
       "seed_ids": [
-        "AssayMech:methyl-red-broth-assay",
-        "AssayMech:triple-sugar-iron-agar-assay",
         "AssayMech:hugh-leifson-of-assay",
-        "AssayMech:carbohydrate-fermentation-durham-assay",
-        "AssayMech:mannitol-salt-agar-assay"
+        "AssayMech:mannitol-salt-agar-assay",
+        "AssayMech:methyl-red-broth-assay",
+        "AssayMech:triple-sugar-iron-agar-assay"
       ]
     },
     {
@@ -724,16 +722,17 @@
       "disposition": "SEEDED",
       "seed_ids": [
         "AssayMech:christensen-urea-agar-urease-assay",
-        "AssayMech:onpg-beta-galactosidase-assay",
-        "AssayMech:dnase-agar-hydrolysis-assay",
-        "AssayMech:starch-hydrolysis-iodine-assay",
         "AssayMech:cmc-congo-red-cellulase-assay",
-        "AssayMech:pectinase-iodine-plate-assay",
-        "AssayMech:skim-milk-casein-hydrolysis-assay",
-        "AssayMech:gelatin-liquefaction-hydrolysis-assay",
-        "AssayMech:tributyrin-lipase-hydrolysis-assay",
+        "AssayMech:dnase-agar-hydrolysis-assay",
         "AssayMech:esculin-hydrolysis-spot-assay",
-        "AssayMech:hippurate-hydrolysis-ninhydrin-assay"
+        "AssayMech:gelatin-liquefaction-hydrolysis-assay",
+        "AssayMech:hippurate-hydrolysis-ninhydrin-assay",
+        "AssayMech:onpg-beta-galactosidase-assay",
+        "AssayMech:pectinase-iodine-plate-assay",
+        "AssayMech:polygalacturonase-dns-reducing-sugar-assay",
+        "AssayMech:skim-milk-casein-hydrolysis-assay",
+        "AssayMech:starch-hydrolysis-iodine-assay",
+        "AssayMech:tributyrin-lipase-hydrolysis-assay"
       ]
     },
     {
@@ -802,11 +801,13 @@
       "curated_role": "TESTS_PREDICATE",
       "disposition": "SEEDED",
       "seed_ids": [
-        "AssayMech:kirby-bauer-disk-diffusion-assay",
-        "AssayMech:broth-microdilution-mic-assay",
         "AssayMech:antimicrobial-time-kill-kinetic-assay",
+        "AssayMech:broth-microdilution-mic-assay",
         "AssayMech:checkerboard-antimicrobial-interaction-assay",
-        "AssayMech:ethanol-stress-tolerance-assay"
+        "AssayMech:ethanol-stress-tolerance-assay",
+        "AssayMech:heavy-metal-mic-tolerance-assay",
+        "AssayMech:kirby-bauer-disk-diffusion-assay",
+        "AssayMech:resazurin-microplate-viability-assay"
       ]
     },
     {
@@ -853,17 +854,18 @@
       "curated_role": "TESTS_PREDICATE",
       "disposition": "SEEDED",
       "seed_ids": [
-        "AssayMech:onpg-beta-galactosidase-assay",
-        "AssayMech:moeller-ornithine-decarboxylase-assay",
-        "AssayMech:dnase-agar-hydrolysis-assay",
-        "AssayMech:starch-hydrolysis-iodine-assay",
+        "AssayMech:api-miniaturized-biochemical-panel-assay",
         "AssayMech:cmc-congo-red-cellulase-assay",
-        "AssayMech:pectinase-iodine-plate-assay",
-        "AssayMech:skim-milk-casein-hydrolysis-assay",
+        "AssayMech:dnase-agar-hydrolysis-assay",
         "AssayMech:gelatin-liquefaction-hydrolysis-assay",
-        "AssayMech:tributyrin-lipase-hydrolysis-assay",
         "AssayMech:hippurate-hydrolysis-ninhydrin-assay",
-        "AssayMech:api-miniaturized-biochemical-panel-assay"
+        "AssayMech:moeller-ornithine-decarboxylase-assay",
+        "AssayMech:onpg-beta-galactosidase-assay",
+        "AssayMech:pectinase-iodine-plate-assay",
+        "AssayMech:polygalacturonase-dns-reducing-sugar-assay",
+        "AssayMech:skim-milk-casein-hydrolysis-assay",
+        "AssayMech:starch-hydrolysis-iodine-assay",
+        "AssayMech:tributyrin-lipase-hydrolysis-assay"
       ]
     },
     {
@@ -880,18 +882,6 @@
         "AssayMech:viable-plate-count-cfu-assay",
         "AssayMech:most-probable-number-microplate-assay",
         "AssayMech:fluid-thioglycollate-aerobic-anaerobic-growth-assay"
-      ]
-    },
-    {
-      "term_id": "METPO:2000601",
-      "term_name": "denitrifies",
-      "source_locator": "/graphs/0/nodes/1581",
-      "source_entity_type": "PROPERTY",
-      "property_type": "OBJECT",
-      "curated_role": "TESTS_PREDICATE",
-      "disposition": "SEEDED",
-      "seed_ids": [
-        "AssayMech:nitrate-reduction-broth-assay"
       ]
     }
   ]

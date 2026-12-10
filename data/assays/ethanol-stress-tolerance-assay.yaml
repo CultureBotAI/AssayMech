@@ -8,7 +8,7 @@
   "description": "Assess microbial (yeast) tolerance to 10%, 15%, and 20% (v/v) absolute ethanol in YPD broth (pH 4.5, 30 C, 72 h) across three complementary endpoints: fermentation gas evolution, biomass dry weight, and viable CFU survival percentage relative to an unstressed ethanol-free YPD control.",
   "limitations": [
     "Ethanol is volatile; screw-cap closures are required to prevent evaporative ethanol loss over 72 h at 30 C.",
-    "Growth (dry mass), fermentation gas evolution, and viable survival percentage measure distinct physiological endpoints that can diverge under sub-lethal ethanol stress; the cited threshold bins (>50% highly tolerant, 25%-50% moderately tolerant, <25% slightly tolerant) apply strictly to the 72 h CFU survival percentage.",
+    "Growth (dry mass), fermentation gas volume (mL), and viable survival percentage measure distinct physiological endpoints that can diverge under sub-lethal ethanol stress; the cited threshold bins (>50% highly tolerant, 25%-50% moderately tolerant, <25% slightly tolerant) apply strictly to 72 h CFU survival percentage (note Section sec0030 prose states 5 isolates were highly tolerant at 10% ethanol whereas Table 1 lists 7 isolates >50%, preserved without reconciliation).",
     "Spreading a fixed 20 uL aliquot exclusively from the 10^-3 PBS dilution limits dynamic range when survival drops drastically at 15%-20% (v/v) ethanol.",
     "This record defines an operational ethanol-stress assay and assigns no ethanol-tolerance tier to any organism."
   ],
@@ -80,7 +80,7 @@
   },
   "measurement": {
     "target": "Microbial viable survival percentage, dry-mass growth, and fermentation gas response under 10%-20% (v/v) ethanol stress.",
-    "readout": "Viable cell survival percentage (% relative to unstressed ethanol-free YPD control), plus dry biomass (mg) and qualitative gas formation after 72 h at 30 C.",
+    "readout": "Viable cell survival percentage (% relative to unstressed ethanol-free YPD control), plus dry biomass (mg) and fermentation gas volume (mL, reported quantitatively in Table 1 though the volumetric capture apparatus is omitted in Section 2.3.7) after 72 h at 30 C.",
     "unit": "%",
     "interpretation": "In the cited framework, ethanol survival percentage is categorized as highly tolerant (>50% survival), moderately tolerant (25%-50%), or slightly tolerant (<25%) at each tested ethanol concentration relative to the pure YPD control.",
     "evidence": [
@@ -131,6 +131,13 @@
       "action": "CREATE",
       "summary": "Curate sourced operational microbiology characterization assay",
       "history_file": "history/records/ethanol-stress-tolerance-assay/2026-12-10T063755Z-assay-microbio-curation-446d1a.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:18:27Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/ethanol-stress-tolerance-assay/2026-12-10T071827Z-assay-microbio-curation-941a93.yaml"
     }
   ]
 }

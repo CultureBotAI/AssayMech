@@ -5,7 +5,7 @@
   "categories": [
     "MICROBIAL_CHARACTERIZATION"
   ],
-  "description": "Detect acid-fast bacilli in heat-fixed sputum smears using steamed 0.1% carbol fuchsin primary staining, 25% sulfuric acid decolorization, and 0.1% methylene blue counterstaining examined under 100x oil-immersion brightfield microscopy.",
+  "description": "Detect acid-fast bacilli in sputum smears (fixation deferred to cited standard procedure) using steamed 0.1% carbol fuchsin primary staining, 25% sulfuric acid decolorization, and 0.1% methylene blue counterstaining examined under 100x oil-immersion brightfield microscopy.",
   "limitations": [
     "Sputum smear sensitivity by Ziehl-Neelsen staining is low and variable (reported 20%-80% in cited background; 45.2% false-negative rate relative to Xpert MTB/RIF in the cited study), depending on specimen quality, smear preparation, and microscopic diligence.",
     "Microscopic acid-fastness does not identify mycobacterial species or establish antimicrobial susceptibility.",
@@ -63,7 +63,7 @@
   },
   "measurement": {
     "target": "Acid-fast retention of carbol fuchsin dye against strong mineral-acid decolorization in bacterial cell envelopes.",
-    "readout": "Qualitative visual detection of red/pink carbol-fuchsin-retaining bacilli against a methylene-blue-counterstained background under 100x oil-immersion microscopy.",
+    "readout": "Qualitative visual detection of red carbol-fuchsin-retaining bacilli against a methylene-blue-counterstained background under 100x oil-immersion microscopy.",
     "interpretation": "Presence of acid-fast bacilli requires verification against concurrent positive and negative control smears; negative smears do not exclude paucibacillary organisms given the high false-negative rate relative to molecular testing.",
     "evidence": [
       {
@@ -117,6 +117,13 @@
       "action": "CREATE",
       "summary": "Curate sourced operational microbiology characterization assay",
       "history_file": "history/records/ziehl-neelsen-acid-fast-stain/2026-12-10T064243Z-assay-microbio-curation-59d698.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:21:05Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/ziehl-neelsen-acid-fast-stain/2026-12-10T072105Z-assay-microbio-curation-3c70a6.yaml"
     }
   ]
 }

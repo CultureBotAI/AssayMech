@@ -8,7 +8,7 @@
   "description": "Measure microbial nitrogenase activity indirectly by incubating samples in argon-flushed sealed glass vials injected with acetylene (C2H2) for 7 h, quantifying enzymatically reduced ethylene (C2H4) in the headspace by gas chromatography with flame ionization detection (GC-FID, Porapak N column), and converting ethylene production to estimated N2 fixation via the theoretical 3:1 molar ratio.",
   "limitations": [
     "Acetylene is NOT a physiologically inert tracer: it inhibits or differentially up-/down-regulates specific sulfate-reducing bacteria, aerobic methanotrophs (e.g., Methylomicrobium), and nitrous-oxide reductase (denitrification), introducing species-specific unknown directional bias in complex microbial communities.",
-    "The theoretical 3:1 molar conversion factor (3 mol C2H4 reduced per 1 mol N2 fixed) is an approximation that varies with H2 evolution and alternative nitrogenases (V/Fe-only) unless calibrated independently against 15N2 incorporation.",
+    "The commonly employed 3:1 molar conversion factor (3 mol C2H4 reduced per 1 mol N2 fixed) is a theoretical approximation whose accuracy can vary across microbial communities and conditions; additionally, Table 1 reports ARA in umol N2 m^-2 h^-1 whereas whole-core MIMS net fluxes are in umol N2-N m^-2 h^-1 (a factor-of-2 stoichiometric distinction).",
     "Evacuating headspace and replacing air with argon measures anaerobic/microoxic nitrogenase activity under artificial headspace conditions and may perturb aerobic diazotrophs.",
     "This record defines an operational nitrogenase activity proxy assay and assigns no nitrogen-fixation rate to any organism or sediment."
   ],
@@ -36,6 +36,12 @@
       "title": "Examining the impact of acetylene on N-fixation and the active sediment microbial community",
       "claim": "Documents significant 7 h acetylene-induced shifts in active microbial communities including repression of strictly aerobic methanotrophs (Methylomicrobium).",
       "locator": "xml:#sec13"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4428210/",
+      "title": "Examining the impact of acetylene on N-fixation and the active sediment microbial community",
+      "locator": "xml:#sec8",
+      "claim": "Table 1 reports ARA rates as 'ARA N2 Flux, umol m^-2 h^-1' (moles of N2, distinct from MIMS 'Net N2-N flux'), shows ~70% inhibition by 40 mM molybdate, and records 'n.a.' for no-acetylene control sub-cores reserved for 16S rRNA community analysis."
     }
   ],
   "ontology_groundings": [
@@ -90,8 +96,8 @@
   "measurement": {
     "target": "Nitrogenase-catalyzed reduction of headspace acetylene (C2H2) to ethylene (C2H4) as a proxy for dinitrogen fixation.",
     "readout": "GC-FID headspace ethylene (C2H4) production rate extrapolated to sample area/biomass and converted to theoretical N2-fixation rate via the 3:1 molar ratio.",
-    "unit": "umol N2-N m^-2 h^-1 (via C2H4 GC-FID)",
-    "interpretation": "Ethylene accumulation above no-acetylene controls demonstrates nitrogenase activity, while molybdate-inhibited attenuation implicates sulfate-reducing diazotrophs; interpret absolute N2-fixation rates cautiously due to 3:1 ratio uncertainty and acetylene inhibition artifacts.",
+    "unit": "umol N2 m^-2 h^-1 (via C2H4 GC-FID)",
+    "interpretation": "Headspace ethylene accumulation in acetylene-injected vials quantifies nitrogenase proxy activity (reported as ARA N2 flux via a 3:1 C2H4:N2 molar ratio), while attenuation upon 40 mM molybdate addition implicates sulfate-reducing diazotrophs; interpret absolute N2-fixation rates cautiously given 3:1 ratio uncertainty and acetylene inhibition artifacts.",
     "evidence": [
       {
         "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4428210/",
@@ -116,18 +122,30 @@
         "title": "Examining the impact of acetylene on N-fixation and the active sediment microbial community",
         "claim": "Documents significant 7 h acetylene-induced shifts in active microbial communities including repression of strictly aerobic methanotrophs (Methylomicrobium).",
         "locator": "xml:#sec13"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4428210/",
+        "title": "Examining the impact of acetylene on N-fixation and the active sediment microbial community",
+        "locator": "xml:#sec8",
+        "claim": "Table 1 reports ARA rates as 'ARA N2 Flux, umol m^-2 h^-1' (moles of N2, distinct from MIMS 'Net N2-N flux'), shows ~70% inhibition by 40 mM molybdate, and records 'n.a.' for no-acetylene control sub-cores reserved for 16S rRNA community analysis."
       }
     ]
   },
   "controls": [
     {
-      "description": "Matched no-acetylene controls (filtered seawater alone and 40 mM sodium molybdate alone) and sulfate-reducer-inhibited controls (acetylene + 40 mM Na2MoO4) incubated identically in argon-flushed sealed 40 mL vials.",
+      "description": "Sulfate-reducer-inhibited ARA treatment (acetylene + 40 mM Na2MoO4 vs acetylene + filtered seawater) incubated identically in argon-flushed sealed 40 mL vials (note: the parallel no-acetylene seawater and molybdate sub-cores were molecular 16S rRNA community controls marked 'n.a.' for ARA in Table 1 rather than GC-FID ethylene blanks).",
       "evidence": [
         {
           "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4428210/",
           "title": "Examining the impact of acetylene on N-fixation and the active sediment microbial community",
           "claim": "Duplicate sediment halves in 40 mL sealed vials (with seawater-alone and 40 mM Na2MoO4 controls) are evacuated, Ar-flushed, injected with 10 mL C2H2, incubated 7 h, and quantified on a Shimadzu GC-FID with an 80/100-mesh Porapak N column using a 3:1 conversion.",
           "locator": "xml:#sec5"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4428210/",
+          "title": "Examining the impact of acetylene on N-fixation and the active sediment microbial community",
+          "locator": "xml:#sec8",
+          "claim": "Table 1 reports ARA rates as 'ARA N2 Flux, umol m^-2 h^-1' (moles of N2, distinct from MIMS 'Net N2-N flux'), shows ~70% inhibition by 40 mM molybdate, and records 'n.a.' for no-acetylene control sub-cores reserved for 16S rRNA community analysis."
         }
       ]
     }
@@ -140,6 +158,10 @@
     {
       "scope": "protocol_parameters",
       "reason": "GC-FID oven/detector temperatures, carrier gas flow rate, injected headspace aliquot volume, ethylene calibration gas standards, and incubation temperature are not detailed in Section sec5 (note Section sec5 also writes '0-2m' where '0-2 cm' is clearly intended next to '2-4 cm')."
+    },
+    {
+      "scope": "controls",
+      "reason": "No abiotic killed-sediment or no-acetylene GC-FID headspace ethylene blank measurements are reported (the no-acetylene seawater and molybdate vials in Table 1 were 16S rRNA community controls marked 'n.a.' for ARA)."
     }
   ],
   "curation_history": [
@@ -149,6 +171,13 @@
       "action": "CREATE",
       "summary": "Curate sourced operational microbiology characterization assay",
       "history_file": "history/records/acetylene-reduction-nitrogenase-assay/2026-12-10T063531Z-assay-microbio-curation-c4781a.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:16:58Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/acetylene-reduction-nitrogenase-assay/2026-12-10T071658Z-assay-microbio-curation-f069b2.yaml"
     }
   ]
 }

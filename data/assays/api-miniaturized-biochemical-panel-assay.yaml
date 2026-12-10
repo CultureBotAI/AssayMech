@@ -108,7 +108,7 @@
   },
   "controls": [
     {
-      "description": "Four characterized reference type/genotype strains (ATCC 49843, LMG 16247, 233/00, and LMG 16252) profiled alongside field isolates for UPGMA clustering comparison.",
+      "description": "Four characterized reference genotype strains (ATCC 49843, LMG 16247, 233/00, and LMG 16252) profiled alongside field isolates for UPGMA clustering comparison.",
       "evidence": [
         {
           "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5415181/",
@@ -137,6 +137,13 @@
       "action": "CREATE",
       "summary": "Curate sourced operational microbiology characterization assay",
       "history_file": "history/records/api-miniaturized-biochemical-panel-assay/2026-12-10T063543Z-assay-microbio-curation-122b92.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:17:09Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/api-miniaturized-biochemical-panel-assay/2026-12-10T071709Z-assay-microbio-curation-2980c7.yaml"
     }
   ]
 }

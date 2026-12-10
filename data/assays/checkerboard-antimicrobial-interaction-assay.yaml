@@ -9,7 +9,7 @@
   "limitations": [
     "Interaction classification (synergy vs additivity vs antagonism) depends on the analytical framework applied (e.g., Loewe additivity vs Bliss independence) and the growth-inhibition MIC threshold (>80% OD reduction in the cited protocol).",
     "Compound precipitation or coloration during incubation can inflate optical density readings; running a matched cell-free mirror plate with identical reagent dilutions is mandatory to subtract OD_background.",
-    "Because drugs are diluted in discrete twofold steps across 96 wells, fractional inhibitory concentration indices carry +/- 1 twofold-dilution step uncertainty.",
+    "Because drugs are diluted in discrete twofold concentration steps across 96-well rows and columns, discrete grid resolution bounds single-agent and combination MIC precision; evaporation during static 35 +/- 2 C incubation (18 +/- 2 h) can also concentrate edge wells unless plates are sealed or humidified (Section sec0017).",
     "This record defines an operational two-dimensional checkerboard assay and assigns no synergy score to any antimicrobial pair."
   ],
   "evidence": [
@@ -54,6 +54,34 @@
       "claim": "Interaction outcomes are evaluated using nonparametric Loewe additivity and Bliss independence models.",
       "locator": "xml:#sec0020",
       "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8563647/",
+      "title": "New and simplified method for drug combination studies by checkerboard assay",
+      "locator": "xml:#sec0014",
+      "claim": "Drug B stock (4x highest concentration in 2x CAMHB) is dispensed at 100 uL into column 12 wells.",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8563647/",
+      "title": "New and simplified method for drug combination studies by checkerboard assay",
+      "locator": "xml:#sec0015",
+      "claim": "Drug B is serially diluted twofold across columns 12 to 2 using a 100 uL multichannel pipette.",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8563647/",
+      "title": "New and simplified method for drug combination studies by checkerboard assay",
+      "locator": "xml:#sec0017",
+      "claim": "Covered 96-well microplates are incubated statically at 35 +/- 2 C for 18 +/- 2 h.",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8563647/",
+      "title": "New and simplified method for drug combination studies by checkerboard assay",
+      "locator": "xml:#sec0018",
+      "claim": "Well contents are mixed and optical density (OD) is measured at 600 nm (or around 600 nm, e.g., 595 or 605 nm).",
+      "source_license": "CC-BY-4.0"
     }
   ],
   "ontology_groundings": [
@@ -95,7 +123,7 @@
     }
   ],
   "method": {
-    "summary": "Prepare 4x and 8x Drug A stocks in 2x CAMHB (100 uL across row A, 8x in A12), serially dilute twofold down rows A-G with a multichannel pipette, add Drug B orthogonally across columns 12-2 in rows A-H (leaving well H1 drug-free for 100% growth control, column 1 for Drug A alone, row H for Drug B alone, and 77 interior wells for pairwise combinations), inoculate 100 uL of 10^6 CFU/mL suspension in 0.9% NaCl (final 5 x 10^5 CFU/mL), run a matched uninoculated mirror plate for OD_background, measure OD, and compute % growth and Loewe/Bliss interactions.",
+    "summary": "Prepare 4x and 8x Drug A stocks in 2x CAMHB (100 uL across row A, 8x in A12), serially dilute twofold down rows A-G, dispense 100 uL of 4x Drug B stock in 2x CAMHB into column 12 and serially dilute twofold across columns 12-2 (leaving well H1 drug-free for 100% growth control, column 1 for Drug A alone, row H for Drug B alone, and 77 interior wells for pairwise combinations), inoculate 100 uL of 10^6 CFU/mL suspension in 0.9% NaCl (final 5 x 10^5 CFU/mL) alongside a matched bacteria-free mirror plate, incubate statically at 35 +/- 2 C for 18 +/- 2 h, mix wells, read OD at 600 nm (or ~600 nm, e.g., 595/605 nm), and compute % growth and Loewe/Bliss interactions.",
     "evidence": [
       {
         "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8563647/",
@@ -124,12 +152,40 @@
         "claim": "100 uL of 10^6 CFU/mL suspension yields 5 x 10^5 CFU/mL final inoculum; an uninoculated mirror plate provides no-growth control and OD_background for precipitates.",
         "locator": "xml:#sec0016",
         "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8563647/",
+        "title": "New and simplified method for drug combination studies by checkerboard assay",
+        "locator": "xml:#sec0014",
+        "claim": "Drug B stock (4x highest concentration in 2x CAMHB) is dispensed at 100 uL into column 12 wells.",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8563647/",
+        "title": "New and simplified method for drug combination studies by checkerboard assay",
+        "locator": "xml:#sec0015",
+        "claim": "Drug B is serially diluted twofold across columns 12 to 2 using a 100 uL multichannel pipette.",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8563647/",
+        "title": "New and simplified method for drug combination studies by checkerboard assay",
+        "locator": "xml:#sec0017",
+        "claim": "Covered 96-well microplates are incubated statically at 35 +/- 2 C for 18 +/- 2 h.",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8563647/",
+        "title": "New and simplified method for drug combination studies by checkerboard assay",
+        "locator": "xml:#sec0018",
+        "claim": "Well contents are mixed and optical density (OD) is measured at 600 nm (or around 600 nm, e.g., 595 or 605 nm).",
+        "source_license": "CC-BY-4.0"
       }
     ]
   },
   "measurement": {
     "target": "Pairwise microbial growth inhibition across orthogonal concentration matrices of two antimicrobial or adjuvant compounds.",
-    "readout": "Percentage bacterial growth per well = ((OD_drug - OD_background) / (OD_drugfree - OD_background)) x 100, combination MIC (>80% growth reduction), and nonparametric Loewe additivity / Bliss independence interaction scores.",
+    "readout": "Percentage bacterial growth per well from OD600 (or 595/605 nm) = ((OD_drug - OD_background) / (OD_drugfree - OD_background)) x 100, combination MIC (>80% growth reduction), and nonparametric Loewe additivity / Bliss independence interaction scores.",
     "unit": "% growth (and ug/mL MIC)",
     "interpretation": "Subtract uninoculated mirror-plate OD_background before computing % growth relative to drug-free well H1; classify synergy, additivity, indifference, or antagonism strictly under the chosen explicit Loewe or Bliss model.",
     "evidence": [
@@ -145,6 +201,13 @@
         "title": "New and simplified method for drug combination studies by checkerboard assay",
         "claim": "Interaction outcomes are evaluated using nonparametric Loewe additivity and Bliss independence models.",
         "locator": "xml:#sec0020",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8563647/",
+        "title": "New and simplified method for drug combination studies by checkerboard assay",
+        "locator": "xml:#sec0018",
+        "claim": "Well contents are mixed and optical density (OD) is measured at 600 nm (or around 600 nm, e.g., 595 or 605 nm).",
         "source_license": "CC-BY-4.0"
       }
     ]
@@ -174,10 +237,6 @@
     {
       "scope": "cmmmech",
       "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
-    },
-    {
-      "scope": "protocol_parameters",
-      "reason": "Exact spectrophotometric OD wavelength, incubation temperature, and incubation duration are referenced to CLSI/EUCAST guidelines rather than repeated in Sections sec0016-sec0019."
     }
   ],
   "curation_history": [
@@ -187,6 +246,13 @@
       "action": "CREATE",
       "summary": "Curate sourced operational microbiology characterization assay",
       "history_file": "history/records/checkerboard-antimicrobial-interaction-assay/2026-12-10T063656Z-assay-microbio-curation-8ef37b.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:17:53Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/checkerboard-antimicrobial-interaction-assay/2026-12-10T071753Z-assay-microbio-curation-71a3db.yaml"
     }
   ]
 }

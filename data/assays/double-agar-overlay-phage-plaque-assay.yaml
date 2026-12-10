@@ -7,8 +7,8 @@
   ],
   "description": "Enumerate infectious virulent bacteriophages by mixing serial phage dilutions with a susceptible host bacterial suspension in molten soft top agar (0.4%-0.6% agar), pouring onto a solid bottom agar plate (1%-1.5% agar) to form a confluent host lawn, incubating until lysis clears discrete zones, and counting Plaque Forming Units (PFU/mL).",
   "limitations": [
-    "DLA exclusively enumerates infectious lytic phages capable of completing productive lysis on the specific chosen host strain; temperate/non-lytic phages, phages requiring another host receptor, or large-capsid phages that diffuse poorly in 0.4%-0.6% agar can be missed (requiring 0.2% agarose or CaCl2/MgCl2 adsorption supplements).",
-    "Broad clearing zones from undiluted spot tests can result from non-phage antimicrobial compounds, bacteriocins, or lysis-from-without rather than productive infection; counting and describing single discrete plaques from serial dilutions is mandatory.",
+    "DLA exclusively enumerates infectious phages capable of completing productive lysis on the specific chosen host strain; non-lytic or non-productive infections, phages requiring another host receptor, or large-capsid phages that diffuse poorly in 0.4%-0.6% agar can be missed (requiring 0.2% agarose or CaCl2/MgCl2 adsorption supplements).",
+    "Broad clearing zones from undiluted spot tests can result from other antimicrobial compounds in the sample or mixed phages rather than single productive infections; counting and describing discrete single plaques from serial dilutions is mandatory.",
     "Molecular qPCR phage methods cannot distinguish infectious virions from defective particles, so DLA remains the functional infectivity reference standard.",
     "This record defines an operational phage plaque enumeration assay and assigns no host-range or titer outcome."
   ],
@@ -77,7 +77,7 @@
     },
     {
       "scope": "protocol_parameters",
-      "reason": "Exact soft-agar tempering temperature (~45-50 C to preserve host/phage viability), host inoculum OD/volume, and countable plaque range per plate (classically 30-300 PFU) are not specified in Section S2."
+      "reason": "Exact soft-agar tempering temperature, host inoculum OD/volume, and countable plaque range per plate are not specified in Section S2."
     }
   ],
   "curation_history": [
@@ -87,6 +87,13 @@
       "action": "CREATE",
       "summary": "Curate sourced operational microbiology characterization assay",
       "history_file": "history/records/double-agar-overlay-phage-plaque-assay/2026-12-10T063731Z-assay-microbio-curation-74f88c.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:18:11Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/double-agar-overlay-phage-plaque-assay/2026-12-10T071811Z-assay-microbio-curation-188f77.yaml"
     }
   ]
 }

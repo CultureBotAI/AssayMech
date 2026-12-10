@@ -7,7 +7,7 @@
   ],
   "description": "Detect microbial L-ornithine decarboxylase activity anaerobically by inoculating 1% (v/v) culture into Moeller decarboxylase broth (pH 6.0 +/- 0.2) supplemented with 2% L-ornithine monohydrochloride in 96-well plates, overlaying with sterile mineral oil, incubating anaerobically at 37 C for 96 h, and scoring bromocresol purple/cresol red reversal from yellow (glucose fermentation) to purple (putrescine alkalinization).",
   "limitations": [
-    "Genomic presence of an ornithine decarboxylase homolog (EC 4.1.1.17) does not establish functional in vitro decarboxylation; the cited study showed Lacticaseibacillus paracasei PS23 carried an odc homolog yet remained phenotypically negative in Moeller broth.",
+    "Genomic presence of an ornithine decarboxylase gene homolog [EC:4.1.1.17] does not establish functional in vitro decarboxylation; the cited study showed Lacticaseibacillus paracasei PS23 carried an ornithine decarboxylase gene homolog yet remained phenotypically negative in Moeller broth.",
     "Organisms that fail to ferment the basal glucose in Moeller broth can leave the medium purple without true decarboxylation unless paired amino-acid-free Moeller base control wells are run alongside test wells (the cited study used an uninoculated 1% MRS blank and a positive strain control).",
     "Mineral oil sealing and anaerobic incubation are mandatory because oxidative surface metabolism can alkalinize the indicator independently of amino-acid decarboxylation.",
     "This record defines an operational decarboxylase assay and assigns no biogenic-amine production phenotype to any organism."
@@ -23,8 +23,15 @@
     {
       "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9821173/",
       "title": "Safety Evaluation and Anti-Inflammatory Efficacy of Lacticaseibacillus paracasei PS23",
-      "claim": "Results confirm purple vs bright yellow discrimination at 96 h and demonstrate that carrying an odc gene homolog does not guarantee phenotypic ornithine decarboxylase activity.",
+      "claim": "Results confirm purple vs bright yellow discrimination at 96 h and demonstrate that carrying an ornithine decarboxylase gene homolog [EC:4.1.1.17] does not guarantee phenotypic ornithine decarboxylase activity.",
       "locator": "xml:#sec2dot2-ijms-24-00724",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9821173/",
+      "title": "Safety Evaluation and Anti-Inflammatory Efficacy of Lacticaseibacillus paracasei PS23",
+      "locator": "xml:#sec2dot1-ijms-24-00724",
+      "claim": "Whole-genome safety BLAST scan identifies one gene homologous to a known ornithine decarboxylase [EC:4.1.1.17] in L. paracasei PS23.",
       "source_license": "CC-BY-4.0"
     }
   ],
@@ -86,7 +93,7 @@
       {
         "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9821173/",
         "title": "Safety Evaluation and Anti-Inflammatory Efficacy of Lacticaseibacillus paracasei PS23",
-        "claim": "Results confirm purple vs bright yellow discrimination at 96 h and demonstrate that carrying an odc gene homolog does not guarantee phenotypic ornithine decarboxylase activity.",
+        "claim": "Results confirm purple vs bright yellow discrimination at 96 h and demonstrate that carrying an ornithine decarboxylase gene homolog [EC:4.1.1.17] does not guarantee phenotypic ornithine decarboxylase activity.",
         "locator": "xml:#sec2dot2-ijms-24-00724",
         "source_license": "CC-BY-4.0"
       },
@@ -134,6 +141,13 @@
       "action": "CREATE",
       "summary": "Curate sourced operational microbiology characterization assay",
       "history_file": "history/records/moeller-ornithine-decarboxylase-assay/2026-12-10T063945Z-assay-microbio-curation-1ed594.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:19:20Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/moeller-ornithine-decarboxylase-assay/2026-12-10T071920Z-assay-microbio-curation-0fb42b.yaml"
     }
   ]
 }

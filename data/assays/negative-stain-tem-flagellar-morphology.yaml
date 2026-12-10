@@ -7,7 +7,7 @@
   ],
   "description": "Inspect microbial cell shape, dimensions, and flagellar presence or arrangement by adsorbing gently harvested cells onto carbon-coated copper grids, negatively staining with 2% (w/v) uranyl acetate, and imaging by transmission electron microscopy at 200 kV.",
   "limitations": [
-    "Flagella are mechanically fragile and can detach during centrifugation, resuspension, blotting, or drying; in the cited study, a strain motile in both soft-agar and wet-mount assays displayed no visible flagella by negative-stain TEM.",
+    "Flagella are mechanically fragile and can detach during centrifugation, resuspension, blotting, or drying; in Section s3-2 of the cited study, prose states that no flagella were observed by negative-stain TEM for any strain (including motile reference strain Desulfovibrio desulfuricans DSM 642 and a strain motile in soft-agar/wet-mount tests), whereas the publisher alt-text for Figure 3 states 'One strain displays a visible flagellum' (discrepancy preserved without reconciliation).",
     "Absence of visible flagella by TEM therefore does not prove genetic or phenotypic lack of flagellation without complementary motility assays.",
     "Uranyl acetate is a heavy-metal radioactive/toxic stain and negative staining can flatten or shrink unfixed cells during air drying.",
     "This record defines an operational ultrastructural assay and assigns no morphology or flagellation result to any organism."
@@ -107,7 +107,7 @@
     },
     {
       "scope": "controls",
-      "reason": "No positive flagellated reference control strain was reported alongside test grids to verify flagellar preservation during preparation."
+      "reason": "Although motile reference strain Desulfovibrio desulfuricans DSM 642 was imaged alongside novel isolates in Figure 3(a), Methods Section s2-4 did not establish a formal positive flagellar-preservation QC control verifying intact flagellar retention during grid preparation."
     },
     {
       "scope": "protocol_parameters",
@@ -121,6 +121,13 @@
       "action": "CREATE",
       "summary": "Curate sourced operational microbiology characterization assay",
       "history_file": "history/records/negative-stain-tem-flagellar-morphology/2026-12-10T064002Z-assay-microbio-curation-6f88f1.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:19:31Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/negative-stain-tem-flagellar-morphology/2026-12-10T071931Z-assay-microbio-curation-19db29.yaml"
     }
   ]
 }

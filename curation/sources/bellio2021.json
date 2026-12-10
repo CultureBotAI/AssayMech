@@ -38,6 +38,30 @@
       "facts": [
         "Interaction outcomes are evaluated using nonparametric Loewe additivity and Bliss independence models."
       ]
+    },
+    "xml:#sec0014": {
+      "section_title": "Preparation and dispensing of drug B",
+      "curator_facts": [
+        "Prepare 1.0 mL Drug B stock (4x highest tested concentration) in 2x CAMHB and dispense 100 uL into column 12 wells."
+      ]
+    },
+    "xml:#sec0015": {
+      "section_title": "Second serial dilution of drug B",
+      "curator_facts": [
+        "Serially dilute Drug B twofold across columns 12 to 2 using a 100 uL multichannel pipette, discarding the excess 100 uL from column 2."
+      ]
+    },
+    "xml:#sec0017": {
+      "section_title": "Plate Incubation",
+      "curator_facts": [
+        "Incubate covered 96-well checkerboard microplates statically at 35 +/- 2 C for 18 +/- 2 h (optionally using sealing film or an incubator water tray to limit evaporation)."
+      ]
+    },
+    "xml:#sec0018": {
+      "section_title": "Optical analysis by a microplate reader",
+      "curator_facts": [
+        "Mix well contents with a multichannel pipette and measure optical density (OD) on a microplate reader at 600 nm (or around 600 nm, e.g., 595 or 605 nm)."
+      ]
     }
   }
 }

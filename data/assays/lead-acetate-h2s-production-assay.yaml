@@ -5,7 +5,7 @@
   "categories": [
     "MICROBIAL_CHARACTERIZATION"
   ],
-  "description": "Detect volatile microbial hydrogen sulfide (H2S) production using lead-acetate-impregnated test paper suspended above a growing culture, observing darkening/browning of the paper due to lead sulfide (PbS) precipitation.",
+  "description": "Detect microbial hydrogen sulfide (H2S) production using lead-acetate-impregnated test paper (Art. No. RZK01472), observing browning or blackening of the paper due to lead sulfide formation.",
   "limitations": [
     "Lead-acetate test paper is substantially more sensitive than iron-salt agar media (such as TSI or SIM) and can detect trace H2S from organic sulfur catabolism that does not blacken iron-based slants; results across lead-acetate and iron-agar assays are therefore not directly interchangeable.",
     "Lead salts are toxic heavy metals requiring appropriate handling and disposal.",
@@ -49,7 +49,7 @@
     }
   ],
   "method": {
-    "summary": "Expose lead-acetate test paper (Art. No. RZK01472) to the headspace of an actively growing microbial culture under optimal growth conditions and inspect visually for browning or blackening of the test paper caused by lead sulfide formation.",
+    "summary": "Test actively growing microbial cultures for H2S production using commercial lead-acetate test paper (Art. No. RZK01472) and inspect visually for browning or blackening of the test paper.",
     "evidence": [
       {
         "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12654729/",
@@ -102,6 +102,13 @@
       "action": "CREATE",
       "summary": "Curate sourced operational microbiology characterization assay",
       "history_file": "history/records/lead-acetate-h2s-production-assay/2026-12-10T063916Z-assay-microbio-curation-4a8a03.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:19:09Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/lead-acetate-h2s-production-assay/2026-12-10T071909Z-assay-microbio-curation-edca19.yaml"
     }
   ]
 }

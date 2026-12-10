@@ -7,9 +7,9 @@
   ],
   "description": "Detect and semi-quantitatively score extracellular microbial siderophore production by growing bacterial strains on blue Chrome Azurol S (CAS)-Fe(III) indicator agar (incubated 48 h at 37 C in triplicate), observing iron-removal color conversion to a yellow-to-orange halo, and calculating the siderophore production coefficient k = halo diameter / colony diameter standardized against reference strain Klebsiella pneumoniae ATCC 700603.",
   "limitations": [
-    "CAS agar detects non-specific Fe(III) chelation from the blue CAS-Fe(III)-HDTMA/CTAB complex; organic acids or non-siderophore chelators can also generate halos, and the cationic detergent HDTMA/CTAB in universal CAS agar is toxic to many Gram-positive bacteria and fungi unless modified (e.g., overlay CAS).",
+    "CAS blue agar detects Fe(III) removal from the CAS-Fe(III)-detergent indicator complex (CTAB in Akindolire et al., 2025) and does not by itself identify the chemical class or structure of the secreted iron chelator.",
     "The siderophore production coefficient k (halo diameter / colony diameter) and quartile high-producer cutoff (k >= 2.00 in the cited K. pneumoniae study) depend on agar composition, carbon source (glucose), incubation time, and strain collection distribution, and do not identify siderophore chemical class (catecholate, hydroxamate, carboxylate).",
-    "Kuznetsova et al. (2026) standardized against K. pneumoniae ATCC 700603 at 37 C for 48 h, while Akindolire et al. (2025) additionally specified a non-inoculated CAS agar control plate; combine both control practices.",
+    "Kuznetsova et al. (2026) incubated mesophilic isolates at 37 C for 48 h standardized against K. pneumoniae ATCC 700603, whereas Akindolire et al. (2025) spot-inoculated psychrophilic isolates at 15 C for 5-7 days alongside a non-inoculated CAS agar control plate; incubation conditions must match the target organism while combining reference and uninoculated controls.",
     "This record defines an operational CAS siderophore assay and assigns no siderophore phenotype to any organism."
   ],
   "evidence": [
@@ -85,7 +85,7 @@
     "target": "Extracellular Fe(III)-chelating activity stripping iron from the blue CAS-Fe(III)-detergent indicator complex.",
     "readout": "Yellow-to-orange halo diameter (mm), colony diameter (mm), and dimensionless siderophore production coefficient k = halo diameter / colony diameter across triplicate plates.",
     "unit": "ratio (mm/mm)",
-    "interpretation": "Yellow-to-orange halo formation around colonies indicates Fe(III)-chelating siderophore production (k > 1); compare k quantitatively against reference strain ATCC 700603 and verify chemical class separately (e.g., Arnow or Csaky assays).",
+    "interpretation": "Yellow-to-orange halo formation around colonies indicates Fe(III)-chelating siderophore production (k > 1); compare k quantitatively against reference strain ATCC 700603 and verify specific siderophore chemical class separately.",
     "evidence": [
       {
         "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13834732/",
@@ -131,7 +131,7 @@
     },
     {
       "scope": "protocol_parameters",
-      "reason": "Exact CAS dye, FeCl3, and CTAB/HDTMA masses and basal glucose concentration are referenced to Schwyn & Neilands / Louden protocols rather than printed in Section sec-0004."
+      "reason": "Exact CAS dye, FeCl3, detergent, and glucose masses are deferred to Louden et al. [11] in Kuznetsova et al. (2026) Section sec-0004 and to Schwyn & Neilands [25] / Louden et al. [26] in Akindolire et al. (2025) Section sec2.4.4."
     }
   ],
   "curation_history": [
@@ -141,6 +141,13 @@
       "action": "CREATE",
       "summary": "Curate sourced operational microbiology characterization assay",
       "history_file": "history/records/chrome-azurol-s-siderophore-assay/2026-12-10T063708Z-assay-microbio-curation-aea707.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:17:59Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/chrome-azurol-s-siderophore-assay/2026-12-10T071759Z-assay-microbio-curation-00b498.yaml"
     }
   ]
 }

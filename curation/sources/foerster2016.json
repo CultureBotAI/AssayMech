@@ -26,6 +26,12 @@
       "facts": [
         "Net exponential growth/kill rates psi are estimated by log-linear regression over 0-6 h using maximum-likelihood estimation for censored observations below the 100 CFU/mL limit of detection."
       ]
+    },
+    "xml:#Sec8": {
+      "section_title": "Pharmacodynamic model",
+      "curator_facts": [
+        "Four-parameter Regoes pharmacodynamic model fits psi(a) using maximal growth rate psi_max, minimal growth rate psi_min, pharmacodynamic MIC zMIC, and Hill coefficient kappa in R package drc."
+      ]
     }
   }
 }

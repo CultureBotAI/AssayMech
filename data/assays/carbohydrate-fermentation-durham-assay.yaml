@@ -7,7 +7,8 @@
   ],
   "description": "Evaluate microbial fermentation of individual carbohydrates (glucose, sucrose, maltose, galactose, fructose, lactose, mannose, arabinose, xylose) by inoculating standardized cultures into 20 g/L test-carbohydrate YPD broth containing phenol red and an inverted Durham tube, monitoring gas trapping every 12 h over 72 h at 30 C.",
   "limitations": [
-    "Because the cited protocol used yeast extract-peptone base adjusted to initial pH 4.5 (already below phenol red's neutral red transition range) for ethanologenic yeasts, fermentation scoring relied primarily on visible gas trapping in the inverted Durham tube with or without color shift.",
+    "Because the cited protocol used yeast extract-peptone base adjusted to initial pH 4.5 (already below phenol red's neutral-to-acid color transition range) with a remarkably low printed concentration of '4 ug/L phenol red' (several orders of magnitude below typical indicator concentrations, preserved verbatim as a likely source unit typo), fermentation scoring in this protocol relies on visible gas trapping in the inverted Durham tube rather than acid indicator shift.",
+    "Note two internal discrepancies in Bitew et al. (2023) preserved without silent reconciliation: Methods Section sec0009 specifies 72 h incubation at 30 C across 9 sugars (excluding mannitol and starch), whereas Results Section sec0029 states 48 h incubation at 30 C and mentions mannitol and starch alongside the fermentation sugars.",
     "Durham tubes can fail to retain very small amounts of dissolved CO2 or can trap air bubbles during autoclaving if tubes are not checked before inoculation.",
     "Base medium nutrients (yeast extract and peptone) can support baseline growth without fermentable sugar, so carbohydrate-free uninoculated/base controls are essential.",
     "This record defines an operational carbohydrate fermentation assay and assigns no fermentation profile to any organism."
@@ -43,24 +44,6 @@
           "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
           "claim": "METPO ferments is an object property tested operationally across individual carbohydrates in Durham-tube broth.",
           "locator": "/graphs/0/nodes/1466",
-          "source_license": "CC-BY-4.0"
-        }
-      ]
-    },
-    {
-      "term_id": "METPO:2000003",
-      "term_name": "builds acid from",
-      "entity_type": "OBJECT_PROPERTY",
-      "relation": "TESTS_PREDICATE",
-      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
-      "source_path": "metpo.json",
-      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
-      "evidence": [
-        {
-          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
-          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
-          "claim": "METPO builds acid from is an object property monitored via phenol red pH indicator change when medium pH starts above the acid transition.",
-          "locator": "/graphs/0/nodes/1458",
           "source_license": "CC-BY-4.0"
         }
       ]
@@ -119,7 +102,7 @@
   },
   "controls": [
     {
-      "description": "Reference yeast strain (Sc DB) tested in parallel for carbohydrate fermentation spectrum comparison in Results.",
+      "description": "Reference yeast strain (Sc ©DB) tested in parallel for carbohydrate fermentation spectrum comparison in Results.",
       "evidence": [
         {
           "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10590766/",
@@ -142,7 +125,7 @@
     },
     {
       "scope": "protocol_parameters",
-      "reason": "Exact sterilization method for heat-labile sugars (autoclaving vs filter sterilization) and minimum gas-bubble volume cutoff are not stated."
+      "reason": "Exact sterilization method for heat-labile sugars (autoclaving vs filter sterilization), minimum gas-bubble volume cutoff, and verification of the printed '4 ug/L phenol red' concentration and 72 h (#sec0009) vs 48 h (#sec0029) / 9-vs-11-sugar discrepancies are not resolved in the source."
     }
   ],
   "curation_history": [
@@ -152,6 +135,13 @@
       "action": "CREATE",
       "summary": "Curate sourced operational microbiology characterization assay",
       "history_file": "history/records/carbohydrate-fermentation-durham-assay/2026-12-10T063644Z-assay-microbio-curation-6f4470.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:17:42Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/carbohydrate-fermentation-durham-assay/2026-12-10T071742Z-assay-microbio-curation-5c832b.yaml"
     }
   ]
 }

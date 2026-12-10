@@ -8,6 +8,18 @@
       "facts": [
         "Cells grown to OD600 ~0.6 are pelleted (5,000 x g, 6 min), washed 3x in 1 mL PBS (pH ~7.4) to prevent medium-derived false positives, incubated in 400 uL 1% sodium hippurate (2 h, 37 C), overlaid slowly with 200 uL 3.5% ninhydrin, re-incubated 20 min at 37 C, and scored for purple color."
       ]
+    },
+    "xml:#sec2": {
+      "section_title": "Materials and equipment",
+      "curator_facts": [
+        "Materials and equipment explicitly defines 3.5% (w/v) ninhydrin solution (0.7 g ninhydrin in 10 mL acetone + 10 mL butanol, stored at 4 C in dark bottles) and 1% (w/v) sodium hippurate solution (0.2 g sodium hippurate in 19.8 mL 1x PBS, stored at -20 C for up to 3 days)."
+      ]
+    },
+    "xml:#sec6": {
+      "section_title": "Troubleshooting",
+      "curator_facts": [
+        "Troubleshooting Problem 3 warns that both negative controls and test samples can yield false positives in the hippurate hydrolysis assay if cells are not washed at least three times with 1x PBS to remove trace amino acids."
+      ]
     }
   }
 }

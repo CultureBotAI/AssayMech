@@ -5,12 +5,12 @@
   "categories": [
     "MICROBIAL_CHARACTERIZATION"
   ],
-  "description": "Detect microbial nitrate reduction to nitrite or beyond nitrite by incubating cultures in potassium nitrate broth at 37 C for 24 h alongside an uninoculated broth control, adding sulfanilic acid (reagent A) and N,N-dimethyl-1-naphthylamine (reagent B) to detect nitrite, and confirming residual unreduced nitrate with powdered zinc dust.",
+  "description": "Detect microbial reduction of nitrate to nitrite by incubating cultures in potassium nitrate broth at 37 C for 24 h alongside an uninoculated broth control, adding sulfanilic acid (reagent A) and N,N-dimethyl-1-naphthylamine (reagent B) to detect nitrite, and adding powdered zinc dust to verify unreduced nitrate.",
   "limitations": [
-    "Absence of red color after adding reagents A and B is ambiguous until powdered zinc is added: red development upon zinc addition confirms unreduced nitrate (negative test), whereas persistent absence of color after zinc addition indicates complete nitrate reduction beyond nitrite (e.g., to N2 or NH3).",
-    "Note that the cited section's wording ('disappearance on addition of zinc' after a red A+B reaction) refers to zinc further reducing existing nitrite in a nitrite-positive tube; in standard practice zinc is added specifically to colorless tubes after A+B to distinguish complete denitrification from no reduction.",
-    "Without a Durham tube or gas chromatography, this colorimetric broth assay does not distinguish denitrification to N2 gas from dissimilatory nitrate reduction to ammonium (DNRA).",
-    "This record defines an operational nitrate reduction assay and assigns no metabolic result to any organism."
+    "The cited protocol (Thirumala et al., 2022, Section 2.3.5) tests nitrate-to-nitrite reduction only and defines just two outcomes (red after A+B disappearing on zinc = positive; colorless after A+B turning red on zinc = negative); it does not specify a colorless-after-zinc complete-reduction/denitrification outcome or Durham gas collection.",
+    "Because the cited section adds zinc to every tube rather than exclusively to colorless tubes after A+B, its 'disappearance on addition of zinc' wording is preserved verbatim as a source-specific protocol feature rather than extrapolated to denitrification.",
+    "Without a Durham tube, gas chromatography, or ammonium assay, this colorimetric nitrate-broth protocol cannot test denitrification to N2 gas or distinguish it from dissimilatory nitrate reduction to ammonium (DNRA).",
+    "This record defines an operational nitrate-to-nitrite reduction assay and assigns no metabolic result to any organism."
   ],
   "evidence": [
     {
@@ -46,24 +46,6 @@
           "source_license": "CC-BY-4.0"
         }
       ]
-    },
-    {
-      "term_id": "METPO:2000601",
-      "term_name": "denitrifies",
-      "entity_type": "OBJECT_PROPERTY",
-      "relation": "TESTS_PREDICATE",
-      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
-      "source_path": "metpo.json",
-      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
-      "evidence": [
-        {
-          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
-          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
-          "claim": "METPO denitrifies is an object property partially screened when nitrate is reduced completely beyond nitrite (colorless both before and after zinc dust), though gas confirmation is required.",
-          "locator": "/graphs/0/nodes/1581",
-          "source_license": "CC-BY-4.0"
-        }
-      ]
     }
   ],
   "method": {
@@ -79,9 +61,9 @@
     ]
   },
   "measurement": {
-    "target": "Reduction of nitrate (NO3-) to nitrite (NO2-) and depletion of residual nitrate in liquid broth.",
+    "target": "Reduction of nitrate (NO3-) to nitrite (NO2-) in potassium nitrate broth.",
     "readout": "Qualitative red azo-dye coloration after reagents A and B (nitrite detected) and after subsequent zinc-dust addition (residual nitrate chemically reduced to nitrite).",
-    "interpretation": "Red color immediately after reagents A+B indicates nitrate reduction to nitrite; no color after A+B followed by red color upon zinc addition indicates unreduced nitrate (negative); no color after A+B and no color after zinc indicates complete reduction beyond nitrite (positive).",
+    "interpretation": "In the cited protocol (Section 2.3.5), red color after reagents A+B (which disappears upon zinc addition) indicates nitrate reduction to nitrite (positive), whereas no color after A+B followed by red color upon zinc addition indicates unreduced nitrate (negative); the cited paper does not define or test a complete-reduction-beyond-nitrite (denitrification) endpoint.",
     "evidence": [
       {
         "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9834081/",
@@ -130,6 +112,13 @@
       "action": "CREATE",
       "summary": "Curate sourced operational microbiology characterization assay",
       "history_file": "history/records/nitrate-reduction-broth-assay/2026-12-10T064014Z-assay-microbio-curation-cd332e.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:19:41Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/nitrate-reduction-broth-assay/2026-12-10T071941Z-assay-microbio-curation-bbce30.yaml"
     }
   ]
 }

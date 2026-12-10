@@ -7,7 +7,7 @@
   ],
   "description": "Detect free extracellular bacterial coagulase activity by inoculating pure catalase-positive staphylococcal isolates into rabbit plasma tubes and observing visible fibrin clot formation.",
   "limitations": [
-    "Coagulase positivity alone is not 100% specific for Staphylococcus aureus because other coagulase-positive staphylococci (and citrate-utilizing organisms in citrated plasma) can clot plasma; in the cited study, 63/150 nasal isolates were coagulase-positive while 53/150 matched the full S. aureus profile confirmed by DNase and 16S rRNA sequencing.",
+    "Coagulase positivity alone is not 100% specific for Staphylococcus aureus because other coagulase-positive staphylococci (and citrate-utilizing organisms in citrated plasma) can clot plasma; in the cited study, 63/150 nasal isolates were coagulase-positive while 53/150 matched the full phenotypic presumptive S. aureus profile (including DNase), and 3 selected multidrug-resistant isolates (VITKV25, VITKV32, VITKV39) were subsequently confirmed by 16S rRNA sequencing.",
     "Fibrinolysin (staphylokinase) activity during prolonged incubation can dissolve an initially formed clot if tubes are not inspected at early timepoints (classically 4 h before overnight reading).",
     "The cited primary paper specifies commercial HiMedia rabbit plasma without stating exact plasma dilution, incubation duration/temperature, or concurrent coagulase-positive and coagulase-negative control strains.",
     "This record defines an operational coagulase clotting assay and assigns no coagulase status to any organism."
@@ -116,6 +116,13 @@
       "action": "CREATE",
       "summary": "Curate sourced operational microbiology characterization assay",
       "history_file": "history/records/tube-coagulase-plasma-assay/2026-12-10T064216Z-assay-microbio-curation-029731.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:20:42Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/tube-coagulase-plasma-assay/2026-12-10T072042Z-assay-microbio-curation-978ef9.yaml"
     }
   ]
 }

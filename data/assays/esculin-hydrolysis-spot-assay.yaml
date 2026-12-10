@@ -7,7 +7,7 @@
   ],
   "description": "Rapidly screen Gram-positive catalase-negative cocci for salt-tolerant esculin hydrolysis by rubbing a 24 h blood-agar colony onto Whatman No. 2 filter paper impregnated with 0.2% esculin, 0.05% ammonium ferric citrate, and 5% NaCl (pH 5.6 +/- 0.2), incubating humidified aerobically at 37 C for 30-60 min (discarding after 90 min), and scoring black esculetin-iron complex formation.",
   "limitations": [
-    "Strict reading-time cutoff is essential: all 182 Enterococcus isolates turned black within 30-60 min, whereas two bile-esculin-positive Streptococcus isolates produced delayed false-positive blackening at 4-24 h; tests must therefore be discarded after 90 min.",
+    "Strict reading-time cutoff is essential: all 182 Enterococcus isolates turned black within 30-60 min, whereas delayed false-positive blackening occurred among bile-esculin-positive Streptococcus isolates at 4-24 h (reported as 2 isolates at 24 h in Section sec2-8 prose and Table 3 body versus 2 isolates at 4 h and 3 at ~24 h in Table 3 footnote b); tests must therefore be discarded after 90 min.",
     "This rapid spot assay specifically combines 5% NaCl tolerance with esculin hydrolysis for presumptive differentiation of Enterococcus from bile-esculin-positive streptococci and was validated against conventional bile esculin azide (BEA) agar and 6.5% NaCl broth.",
     "Cold-stored reagent (4-6 C) forms a precipitate that must be gently heated back into solution before pipetting onto filter paper, and humidification (2-5 mL water in Petri dish) is required to prevent drying.",
     "This record defines an operational rapid esculin hydrolysis assay and assigns no organism-level outcome."
@@ -126,6 +126,13 @@
       "action": "CREATE",
       "summary": "Curate sourced operational microbiology characterization assay",
       "history_file": "history/records/esculin-hydrolysis-spot-assay/2026-12-10T063749Z-assay-microbio-curation-44018d.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:18:22Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/esculin-hydrolysis-spot-assay/2026-12-10T071822Z-assay-microbio-curation-13c584.yaml"
     }
   ]
 }

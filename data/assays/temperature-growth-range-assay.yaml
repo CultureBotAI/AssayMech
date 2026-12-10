@@ -67,7 +67,7 @@
     }
   ],
   "method": {
-    "summary": "Inoculate microbial isolate into liquid growth medium (R2A in the cited study), incubate parallel cultures across discrete temperatures (4, 22, 30, 37, 42, 50, and 60 C) for 72 h, and quantify growth at each temperature by measuring optical density at 600 nm (OD600) on a UV/Vis spectrophotometer.",
+    "summary": "Inoculate microbial isolate into liquid growth medium (basal medium not explicitly restated for the temperature series in Section 2.2; liquid R2A is explicitly named for the parallel NaCl/pH tests), incubate parallel cultures across discrete temperatures (4, 22, 30, 37, 42, 50, and 60 C) for 72 h, and quantify growth at each temperature by measuring optical density at 600 nm (OD600) on a UV/Vis spectrophotometer.",
     "evidence": [
       {
         "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12654729/",
@@ -111,7 +111,7 @@
     },
     {
       "scope": "protocol_parameters",
-      "reason": "Initial inoculum OD600, culture volume, shaking vs static incubation, evaporation sealing at 50-60 C, and minimum delta-OD600 positivity threshold are not stated in Section 2.2."
+      "reason": "Basal liquid medium for the temperature series (inferred as R2A from the surrounding NaCl/pH sections), initial inoculum OD600, culture volume, shaking vs static incubation, evaporation sealing at 50-60 C, and minimum delta-OD600 positivity threshold are not stated in Section 2.2."
     }
   ],
   "curation_history": [
@@ -121,6 +121,13 @@
       "action": "CREATE",
       "summary": "Curate sourced operational microbiology characterization assay",
       "history_file": "history/records/temperature-growth-range-assay/2026-12-10T064159Z-assay-microbio-curation-06910a.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:20:26Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/temperature-growth-range-assay/2026-12-10T072026Z-assay-microbio-curation-457235.yaml"
     }
   ]
 }

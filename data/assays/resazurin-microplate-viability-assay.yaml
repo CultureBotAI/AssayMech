@@ -8,8 +8,8 @@
   "description": "Measure microbial metabolic activity and antimicrobial growth inhibition in black 96-well plates by incubating microbial suspensions with 10% (v/v) AlamarBlue (resazurin) redox indicator, recording relative fluorescence units (RFU) of reduced resorufin, and validating RFU linearity against parallel viable CFU plate counts.",
   "limitations": [
     "Resazurin reduction measures cellular metabolic redox activity rather than directly counting cell division; RFU-to-CFU correlation must be validated empirically for each microorganism and medium (cited R^2 = 0.9966 for S. aureus, 0.9823 for C. albicans, and 0.9151 for E. coli over 6 h).",
-    "Colored or chemically reducing test extracts/compounds can directly reduce resazurin abiotically or quench resorufin fluorescence, requiring compound-plus-medium controls.",
-    "Over-reduction of fluorescent resorufin to colorless hydroresorufin at high cell densities or long incubations can cause fluorescence signal decline.",
+    "Optical or background fluorescence interference from plant extracts and growth media requires normalizing sample RFU against cell-free medium-plus-extract blank wells in every run.",
+    "Note a minor internal replicate-count discrepancy in Tyc et al. (2016) preserved without reconciliation: Methods Section sec007 specifies 10 replicates for extract treatments and positive growth controls, whereas Figures 2-4 captions state mean of 12 replicates.",
     "This record defines an operational metabolic viability screening assay and assigns no organism-level susceptibility outcome."
   ],
   "evidence": [
@@ -76,6 +76,24 @@
           "claim": "METPO tolerates is an object property screened operationally by comparing metabolic RFU in the presence vs absence of antimicrobial extracts or reference drugs.",
           "locator": "/graphs/0/nodes/1513",
           "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000065",
+      "term_name": "does not tolerate",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "locator": "/graphs/0/nodes/1514",
+          "source_license": "CC-BY-4.0",
+          "claim": "METPO object property does not tolerate tested via suppression of background-normalized resazurin RFU under antimicrobial exposure."
         }
       ]
     }
@@ -166,6 +184,13 @@
       "action": "CREATE",
       "summary": "Curate sourced operational microbiology characterization assay",
       "history_file": "history/records/resazurin-microplate-viability-assay/2026-12-10T064100Z-assay-microbio-curation-dc41a2.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:19:57Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/resazurin-microplate-viability-assay/2026-12-10T071957Z-assay-microbio-curation-c966ba.yaml"
     }
   ]
 }

@@ -20,6 +20,12 @@
       "facts": [
         "Discussion emphasizes temperature dependence of minimal aw (25 C vs 30 C) and contrasts static aw growth with dynamic relative-humidity desiccation survival."
       ]
+    },
+    "xml:#sec2-1": {
+      "section_title": "Organisms and growth conditions.",
+      "curator_facts": [
+        "Test fungal strains (Aspergillus niger N402, Cladosporium halotolerans CBS 139586, Penicillium rubens CBS 401.92) are routinely cultivated at 25 C on DG18 agar (aw = 0.96)."
+      ]
     }
   }
 }

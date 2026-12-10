@@ -2342,28 +2342,6 @@
         }
       }
     },
-    "/graphs/0/nodes/1581": {
-      "id": "https://w3id.org/metpo/2000601",
-      "lbl": "denitrifies",
-      "type": "PROPERTY",
-      "propertyType": "OBJECT",
-      "meta": {
-        "synonyms": [
-          {
-            "pred": "hasRelatedSynonym",
-            "val": "denitrification",
-            "meta": {
-              "basicPropertyValues": [
-                {
-                  "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
-                  "val": "https://metatraits.embl.de/"
-                }
-              ]
-            }
-          }
-        ]
-      }
-    },
     "/graphs/0/edges/1111": {
       "sub": "https://w3id.org/metpo/1000531",
       "pred": "is_a",

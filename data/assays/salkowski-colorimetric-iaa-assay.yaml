@@ -152,7 +152,7 @@
     },
     {
       "scope": "protocol_parameters",
-      "reason": "Exact volumetric mixing ratio of 0.5 M FeCl3 to 34.3% HClO4 in the Salkowski reagent preparation (classically 1:50 v/v per Gordon & Weber 1951) is deferred to the cited original protocol."
+      "reason": "Exact volumetric mixing ratio of 0.5 M FeCl3 to 34.3% HClO4 in the Salkowski reagent preparation is deferred to the cited original protocol."
     }
   ],
   "curation_history": [
@@ -162,6 +162,13 @@
       "action": "CREATE",
       "summary": "Curate sourced operational microbiology characterization assay",
       "history_file": "history/records/salkowski-colorimetric-iaa-assay/2026-12-10T064106Z-assay-microbio-curation-fa1b53.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:20:02Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/salkowski-colorimetric-iaa-assay/2026-12-10T072002Z-assay-microbio-curation-bbc602.yaml"
     }
   ]
 }

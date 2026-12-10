@@ -1,16 +1,16 @@
 {
   "id": "AssayMech:fluid-thioglycollate-aerobic-anaerobic-growth-assay",
-  "name": "Fluid thioglycollate and soybean-casein digest direct-inoculation aerobic/anaerobic growth assay",
+  "name": "Fluid thioglycollate and soybean-casein digest direct-inoculation sterility growth assay",
   "record_kind": "OPERATIONAL_ASSAY",
   "categories": [
     "MICROBIAL_CHARACTERIZATION"
   ],
-  "description": "Detect viable aerobic, anaerobic, and fungal microorganisms by direct inoculation into paired sterile Fluid Thioglycollate Medium (incubated at 30-35 C for 14 days for anaerobic and aerobic bacteria) and Soybean-Casein Digest Medium (CASO broth, 20-25 C for 14 days for aerobic bacteria, fungi, and yeasts) following European Pharmacopoeia sterility-testing principles, with negative medium sterility controls and positive growth-promotion controls.",
+  "description": "Detect viable culturable aerobic bacteria, anaerobic bacteria, yeasts, and fungi in test articles by direct inoculation into paired sterile Fluid Thioglycollate Medium (30-35 C, 14 days) and Soybean-Casein Digest Medium (CASO broth, 20-25 C, 14 days) following European Pharmacopoeia sterility-testing principles, scoring binary broth turbidity or sediment relative to uninoculated negative controls and positive growth-promotion controls.",
   "limitations": [
     "Antimicrobial agents present in test articles (e.g., ciprofloxacin-loaded implants) can inhibit microbial outgrowth and produce false-negative sterility results; the cited study explicitly excluded ciprofloxacin from test specimens and verified Bacillus subtilis growth in the presence of the matrix.",
-    "Turbidity/sediment scoring over 14 days provides a binary presence/absence detection of culturable contaminants rather than quantitative CFU counts or species identification.",
+    "Turbidity/sediment scoring over 14 days provides binary presence/absence detection of culturable contaminants rather than quantitative CFU counts, species identification, or isolate oxygen-preference classification: FTM (30-35 C) supports both aerobic and anaerobic growth without scoring vertical redox depth bands, and CASO (20-25 C) differs in incubation temperature.",
     "In the cited study, positive growth-promotion control was confirmed using aerobic Bacillus subtilis, whereas separate obligate-anaerobic (e.g., Clostridium sporogenes) and fungal positive controls were not explicitly reported in Section 2.9.",
-    "This record defines an operational direct-inoculation aerobic/anaerobic growth assay and assigns no sterility or oxygen-preference result."
+    "This record defines an operational pharmacopoeial direct-inoculation sterility growth assay (not an isolate oxygen-preference classifier; see AssayMech:semisolid-agar-oxygen-requirement-assay) and assigns no sterility result."
   ],
   "evidence": [
     {
@@ -29,24 +29,6 @@
     }
   ],
   "ontology_groundings": [
-    {
-      "term_id": "METPO:1000601",
-      "term_name": "oxygen preference",
-      "entity_type": "CLASS",
-      "relation": "MEASURES_PHENOTYPE",
-      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
-      "source_path": "metpo.json",
-      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
-      "evidence": [
-        {
-          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
-          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
-          "claim": "METPO oxygen preference is tested operationally across reducing Fluid Thioglycollate Medium (supporting anaerobes and aerobes) paired with aerobic CASO broth.",
-          "locator": "/graphs/0/nodes/1111",
-          "source_license": "CC-BY-4.0"
-        }
-      ]
-    },
     {
       "term_id": "METPO:2000517",
       "term_name": "grows in",
@@ -141,6 +123,13 @@
       "action": "CREATE",
       "summary": "Curate sourced operational microbiology characterization assay",
       "history_file": "history/records/fluid-thioglycollate-aerobic-anaerobic-growth-assay/2026-12-10T063801Z-assay-microbio-curation-ade3ee.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:18:32Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/fluid-thioglycollate-aerobic-anaerobic-growth-assay/2026-12-10T071832Z-assay-microbio-curation-79b41d.yaml"
     }
   ]
 }

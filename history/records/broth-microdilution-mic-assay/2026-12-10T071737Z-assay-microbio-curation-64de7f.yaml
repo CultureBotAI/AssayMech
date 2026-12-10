@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/broth-microdilution-mic-assay.yaml",
+    "slug": "broth-microdilution-mic-assay"
+  },
+  "session": {
+    "id": "2026-12-10T071737Z-assay-microbio-curation-64de7f",
+    "timestamp": "2026-12-10T07:17:37Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "details": "Applied verified fixes from the independent adversarial scientific review of commit a74cd45 against raw JATS XML sections and pinned METPO 800c9d27913158efdf466edf2cd710dbf1ce893f."
+    }
+  ]
+}

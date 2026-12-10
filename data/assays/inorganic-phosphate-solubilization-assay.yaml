@@ -126,7 +126,7 @@
     },
     {
       "scope": "protocol_parameters",
-      "reason": "Exact Murphy-Riley molybdenum-blue reagent concentrations, detection wavelength (classically 880-882 nm), and Pi standard curve range are deferred to Murphy & Riley (1958)."
+      "reason": "Exact Murphy-Riley molybdenum-blue reagent concentrations, detection wavelength, and Pi standard curve range are deferred to Murphy & Riley (1958) (note also Section S2.SS1 states 3.2 g/L NaH2PO4 whereas Section S3.SS2 labels SPi 30 mM NaH2PO4 and measures ~22 mM supernatant Pi)."
     }
   ],
   "curation_history": [
@@ -136,6 +136,13 @@
       "action": "CREATE",
       "summary": "Curate sourced operational microbiology characterization assay",
       "history_file": "history/records/inorganic-phosphate-solubilization-assay/2026-12-10T063853Z-assay-microbio-curation-ae84f7.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:18:48Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/inorganic-phosphate-solubilization-assay/2026-12-10T071848Z-assay-microbio-curation-6be1be.yaml"
     }
   ]
 }

@@ -32,6 +32,18 @@
       "facts": [
         "Discussion confirms smoothing splines outperform rigid sigmoidal models and that A and AUC are more robust than lambda and mu on non-sigmoidal curves."
       ]
+    },
+    "xml:#s2d": {
+      "section_title": "Detecting significant differences",
+      "curator_facts": [
+        "Experimental design section describes comparing technical, biological, and experimental replications using 95% confidence intervals derived from curve parameters."
+      ]
+    },
+    "xml:#s3c": {
+      "section_title": "Detecting significant differences",
+      "curator_facts": [
+        "Comparison of GEN III negative control well A01 against non-reactive wells demonstrates that A01 can display reproducible, strain-specific growth-like curves higher than typical negative wells on the same plate, warning against blindly subtracting A01 as a plate-wide error baseline."
+      ]
     }
   }
 }

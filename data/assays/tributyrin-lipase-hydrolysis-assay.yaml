@@ -9,7 +9,7 @@
   "limitations": [
     "Tributyrin is a short-chain triglyceride (C4) hydrolyzed by both true lipases and non-lipase carboxylesterases; clearing on tributyrin agar establishes lipolytic/esterolytic activity rather than long-chain true lipase specificity.",
     "Divalent cation supplementation (e.g., 2.5 mM Ca2+ and 5.0 mM Mg2+) significantly alters clearing zone size in a strain-dependent manner (strongly enhancing Pseudomonas aeruginosa clearance while shortening incubation from up to 7 days to 48-72 h) and slightly alters agar firmness.",
-    "Note a minor unit discrepancy in the cited article: Table 1 and Table 2 captions state 'mm' while narrative text refers to '2.02 cm' (matching 2.02 in Table 2); this record preserves the ambiguity explicitly without silently altering source values.",
+    "The cited article contains an unresolved unit contradiction preserved without silently choosing one unit: Table 1 and Table 2 captions state 'mm' (e.g., 1.15-2.02), whereas Section sec0015 uses 0.6 cm (6 mm) diameter wells and Section sec0020 narrative prose states '2.02 cm' and '1.87 cm' for those same Table 2 values; measurement.unit is therefore omitted.",
     "This record defines an operational lipolytic plate assay and assigns no organism-level lipolytic score."
   ],
   "evidence": [
@@ -94,8 +94,7 @@
   },
   "measurement": {
     "target": "Extracellular lipolytic/esterolytic hydrolysis of emulsified 1% (v/v) tributyrin in opaque solid agar.",
-    "readout": "Clear zone (halo) diameter around 0.6 cm agar wells measured at 12, 24, and 48 h across replicates and compared statistically by factorial ANOVA/Tukey test.",
-    "unit": "mm",
+    "readout": "Clear zone (halo) diameter around 0.6 cm agar wells measured at 12, 24, and 48 h across replicates and compared statistically by factorial ANOVA/Tukey test (unit omitted here because Tables 1-2 label captions 'mm' whereas narrative prose in Section sec0020 reports '2.02 cm' and '1.87 cm' around 0.6 cm wells).",
     "interpretation": "Transparent halo clearing around inoculated wells indicates tributyrin hydrolysis (esterase and/or lipase activity); confirm true long-chain lipase activity separately if required.",
     "evidence": [
       {
@@ -163,6 +162,13 @@
       "action": "CREATE",
       "summary": "Curate sourced operational microbiology characterization assay",
       "history_file": "history/records/tributyrin-lipase-hydrolysis-assay/2026-12-10T064205Z-assay-microbio-curation-c04c41.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:20:34Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/tributyrin-lipase-hydrolysis-assay/2026-12-10T072034Z-assay-microbio-curation-cbede3.yaml"
     }
   ]
 }

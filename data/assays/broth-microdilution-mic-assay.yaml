@@ -5,7 +5,7 @@
   "categories": [
     "MICROBIAL_CHARACTERIZATION"
   ],
-  "description": "Determine quantitative antimicrobial Minimum Inhibitory Concentrations (MIC, ug/mL) by inoculating ~5 x 10^5 CFU/mL (50 uL/well) into 96-well cation-adjusted Mueller-Hinton broth trays containing twofold serial antimicrobial dilutions, incubating at 35 C for 18-24 h alongside growth, sterility, and inoculum-count verification controls, with optional subculturing of clear wells on charcoal/MgSO4 agar to determine Minimum Bactericidal Concentration (MBC, >=99.9% kill).",
+  "description": "Determine quantitative antimicrobial Minimum Inhibitory Concentrations (MIC, ug/mL) by inoculating standardized bacterial suspensions (~5 x 10^5 CFU/mL) into 96-well broth microdilution plates containing twofold serial antimicrobial dilutions (either dried pre-loaded Sensititre trays at 50 uL/well per Mills et al., 2022, or liquid cation-adjusted Mueller-Hinton broth trays at 100-200 uL/well per Lallemand et al., 2016), incubating at 35-37 C for 18-24 h, with optional subculturing of clear wells on charcoal/MgSO4 agar to determine Minimum Bactericidal Concentration (MBC, >=99.9% kill).",
   "limitations": [
     "Antimicrobials can chemically degrade in Mueller-Hinton broth at 35-37 C during the 18-24 h incubation (Lallemand et al., 2016 measured 44.7% cefotaxime degradation at 24 h and half-lives of 27.4 h for amoxicillin and 14.2 h for clarithromycin in MHB at 37 C), artificially elevating measured MIC and MBC values.",
     "MIC reflects visible growth inhibition (>=2 mm pellet button counted as growth per CLSI M07-A9) and does NOT distinguish bacteriostatic arrest from bactericidal killing without downstream MBC subculturing (>=99.9% initial-inoculum kill on antibiotic-carryover-neutralizing charcoal agar).",
@@ -81,7 +81,7 @@
     }
   ],
   "method": {
-    "summary": "Standardize overnight bacterial culture to 1-2 x 10^8 CFU/mL via OD-CFU curve, dilute to ~5 x 10^5 CFU/mL, dispense 50 uL/well into 96-well broth microdilution trays containing twofold serial antimicrobial dilutions in cation-adjusted Mueller-Hinton broth alongside no-antibiotic growth and uninoculated MHB sterility controls (verifying loaded inoculum is 10^5-10^6 CFU/mL by agar spread plating), seal and incubate at 35 C for 18-24 h, read lowest concentration inhibiting visible growth (pellet <2 mm) as MIC (ug/mL), and optionally subculture clear wells in triplicate onto TSA with MgSO4 and activated charcoal to determine MBC (>=99.9% kill).",
+    "summary": "Two cited broth microdilution variants are documented: (1) Mills et al. (2022) standardize overnight culture to 1-2 x 10^8 CFU/mL via OD-CFU curve, dilute to ~5 x 10^5 CFU/mL (verified at 10^5-10^6 CFU/mL by spread plating), dispense 50 uL/well into dried pre-loaded Sensititre GPN3F 96-well trays with growth and sterility controls, and incubate at 35 C for 18-24 h; (2) Lallemand et al. (2016) test twofold serial antimicrobial dilutions in liquid cation-adjusted Mueller-Hinton broth (100 uL degradation / 200 uL AST wells) per CLSI M07-A9 (pellet <2 mm cutoff) and optionally subculture clear wells in triplicate onto TSA with MgSO4 and activated charcoal to determine MBC (>=99.9% kill).",
     "evidence": [
       {
         "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8939351/",
@@ -144,7 +144,7 @@
   },
   "controls": [
     {
-      "description": "Positive growth control wells (broth plus inoculum, no antibiotic), negative sterility control wells (Mueller-Hinton broth only, no inoculum), spread-plate inoculum-density verification (confirming 10^5-10^6 CFU/mL), and CLSI reference QC strains (e.g., E. coli ATCC 25922 in Lallemand et al., 2016).",
+      "description": "Positive growth control wells (broth plus inoculum, no antibiotic), negative sterility control wells (Mueller-Hinton broth only, no inoculum), and spread-plate inoculum-density verification (confirming 10^5-10^6 CFU/mL in Mills et al., 2022); note that E. coli ATCC 25922 and S. aureus HG001 were the experimental test organisms in Lallemand et al. (2016), not batch AST QC controls.",
       "evidence": [
         {
           "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8939351/",
@@ -171,6 +171,10 @@
     {
       "scope": "protocol_parameters",
       "reason": "Exact cation concentrations (Ca2+/Mg2+) in cation-adjusted MHB and exact activated-charcoal/MgSO4 concentrations in TSA for MBC carryover neutralization are deferred to CLSI M07/M45 and cited analytical standards."
+    },
+    {
+      "scope": "controls",
+      "reason": "Neither Mills et al. (2022) Section s3-3 nor Lallemand et al. (2016) Section s2 reported dedicated CLSI batch AST reference QC control strains separate from the experimental test organisms."
     }
   ],
   "curation_history": [
@@ -180,6 +184,13 @@
       "action": "CREATE",
       "summary": "Curate sourced operational microbiology characterization assay",
       "history_file": "history/records/broth-microdilution-mic-assay/2026-12-10T063632Z-assay-microbio-curation-1d8474.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:17:37Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/broth-microdilution-mic-assay/2026-12-10T071737Z-assay-microbio-curation-64de7f.yaml"
     }
   ]
 }

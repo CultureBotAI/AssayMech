@@ -8,6 +8,7 @@
   "description": "Quantify microbial xerophilic/osmotic growth limits and radial growth speed (mm/day) across steady-state water activities (aw 0.75 to 0.99) by point-inoculating standardized spore suspensions onto malt extract agar (MEA) amended with 0%-50% glycerol, verifying aw instrumentally before and after incubation, and regressing colony diameter over 3 weeks.",
   "limitations": [
     "Minimal permissive water activity (aw) depends on temperature (the cited discussion notes Aspergillus niger grew to aw 0.80 at 25 C vs reported aw 0.78 at 30 C) and on the specific humectant/solute used (non-ionic glycerol vs NaCl or sugars).",
+    "Note a METPO ontology definitional nuance: pinned METPO defines METPO:1007092 (xerophilic phenotype) as thriving at low water activity (typically aw < 0.85, distinct from halophily and osmotic tolerance), while METPO:1007073 denotes general osmotic tolerance; both are co-grounded here because this glycerol-amended aw gradient (0.99 down to 0.75) assesses fungal growth across both regimes.",
     "Steady-state aw growth limits differ fundamentally from survival and germination under dynamic relative-humidity shifts (fast RH drops can kill conidia that survive slow drying).",
     "Glycerol-agar aw must be verified instrumentally (Novasina labmaster-aw) both before AND after the 3-week experiment to rule out plate desiccation or water-activity drift.",
     "This record defines an operational steady-state aw tolerance assay and assigns no xerophily limit to any organism."
@@ -32,6 +33,13 @@
       "title": "The Indoor Fungus Cladosporium halotolerans Survives Humidity Dynamics Markedly Better than Aspergillus niger and Penicillium rubens despite Less Growth at Lowered Steady-State Water Activity",
       "claim": "Discussion emphasizes temperature dependence of minimal aw (25 C vs 30 C) and contrasts static aw growth with dynamic relative-humidity desiccation survival.",
       "locator": "xml:#sec4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4988216/",
+      "title": "The Indoor Fungus Cladosporium halotolerans Survives Humidity Dynamics Markedly Better than Aspergillus niger and Penicillium rubens despite Less Growth at Lowered Steady-State Water Activity",
+      "locator": "xml:#sec2-1",
+      "claim": "Test fungal strains are routinely cultivated at 25 C on DG18 agar (aw = 0.96).",
       "source_license": "CC-BY-4.0"
     }
   ],
@@ -74,13 +82,20 @@
     }
   ],
   "method": {
-    "summary": "Prepare malt extract agar (MEA) amended with 0% to 50% glycerol spanning steady-state aw 0.99 down to 0.75, measure exact aw of every batch before and after growth using a Novasina labmaster-aw water-activity meter, point-inoculate 3 uL of 1 x 10^6 conidia/mL harvested in ice-cold 10 mM ACES buffer with 0.02% Tween 80 (pH 6.8), measure colony diameters three times weekly for 3 weeks, and compute radial growth rate (mm/day) by linear regression.",
+    "summary": "Prepare malt extract agar (MEA) amended with 0% to 50% glycerol spanning steady-state aw 0.99 down to 0.75, measure exact aw of every batch before and after growth using a Novasina labmaster-aw water-activity meter, point-inoculate 3 uL of 1 x 10^6 conidia/mL harvested in ice-cold 10 mM ACES buffer with 0.02% Tween 80 (pH 6.8), incubate at 25 C (routine growth temperature in Sections sec2-1 and sec4), measure colony diameters three times weekly for 3 weeks, and compute radial growth rate (mm/day) by linear regression.",
     "evidence": [
       {
         "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4988216/",
         "title": "The Indoor Fungus Cladosporium halotolerans Survives Humidity Dynamics Markedly Better than Aspergillus niger and Penicillium rubens despite Less Growth at Lowered Steady-State Water Activity",
         "claim": "MEA with 0%-50% glycerol (aw 0.99-0.75, verified pre- and post-growth with Novasina labmaster-aw) is inoculated with 3 uL of 1 x 10^6 conidia/mL in ACES/Tween 80 buffer and colony diameters are measured 3x/week for 3 weeks for linear regression growth speed.",
         "locator": "xml:#sec2-2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4988216/",
+        "title": "The Indoor Fungus Cladosporium halotolerans Survives Humidity Dynamics Markedly Better than Aspergillus niger and Penicillium rubens despite Less Growth at Lowered Steady-State Water Activity",
+        "locator": "xml:#sec2-1",
+        "claim": "Test fungal strains are routinely cultivated at 25 C on DG18 agar (aw = 0.96).",
         "source_license": "CC-BY-4.0"
       }
     ]
@@ -145,6 +160,13 @@
       "action": "CREATE",
       "summary": "Curate sourced operational microbiology characterization assay",
       "history_file": "history/records/water-activity-growth-tolerance-assay/2026-12-10T064237Z-assay-microbio-curation-d1e451.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:20:57Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/water-activity-growth-tolerance-assay/2026-12-10T072057Z-assay-microbio-curation-ff535f.yaml"
     }
   ]
 }

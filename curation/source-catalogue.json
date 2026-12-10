@@ -12,7 +12,7 @@
       "original_bytes": 1047983,
       "projection": "curation/sources/metpo.json",
       "projection_kind": "verbatim selected JSON objects at original JSON Pointers",
-      "projection_sha256": "7ae537bca328ce65bb6c5c9d036205bc532fd2d24f1f2019deb8b3d0c50c8551"
+      "projection_sha256": "3916e559c7a9d0b34860c8c54a1b5f30399e81f0a04dc8f4d1ba62f5636db53c"
     },
     {
       "source_id": "cmm-neodymium",
@@ -166,7 +166,7 @@
       "original_bytes": 55587,
       "projection": "curation/sources/arroyo2017.json",
       "projection_kind": "curator paraphrases and precise JATS XML section locators",
-      "projection_sha256": "46da3a84686e10b32476a9ee4d69d2ad6e3471c121b57f9161c958c120c94a56",
+      "projection_sha256": "d4f22fec65ea8f940c7ed3cde307964f6ee65ad75e26e36b86bb020aa249bc66",
       "source_license": "CC-BY-4.0"
     },
     {
@@ -178,7 +178,7 @@
       "original_bytes": 207670,
       "projection": "curation/sources/banting2016.json",
       "projection_kind": "curator paraphrases and precise JATS XML section locators",
-      "projection_sha256": "cd3969f8a0c5272b6fdc8978ee5f359a33288dabf123df3847e23082df9698a3",
+      "projection_sha256": "99463bf99d950e13ae090936dd6d4d35eb31c3b5dd75089cda2ade1737113378",
       "source_license": "CC-BY-4.0"
     },
     {
@@ -202,7 +202,7 @@
       "original_bytes": 37594,
       "projection": "curation/sources/bellio2021.json",
       "projection_kind": "curator paraphrases and precise JATS XML section locators",
-      "projection_sha256": "2015f763c12f9b83335001c66856d1b34870f3d93473a65b8e51771a3cf50cd9",
+      "projection_sha256": "748c24a1e5a6a660ed47ce7961be08510454efd060b39d403177adc3ba7ca67b",
       "source_license": "CC-BY-4.0"
     },
     {
@@ -262,7 +262,7 @@
       "original_bytes": 116949,
       "projection": "curation/sources/dai2020.json",
       "projection_kind": "curator paraphrases and precise JATS XML section locators",
-      "projection_sha256": "7afbedb2be5305aa638e0e39b3f234b8fc2584d222273348f93ac4d6eeed37cc",
+      "projection_sha256": "c1a6ac77c4df583689ce9af827ff1d4d6a5440da120d2bc85fcf40d4e090a72f",
       "source_license": "CC-BY-4.0"
     },
     {
@@ -298,7 +298,7 @@
       "original_bytes": 104453,
       "projection": "curation/sources/foerster2016.json",
       "projection_kind": "curator paraphrases and precise JATS XML section locators",
-      "projection_sha256": "fa3ee8eb3b407d91ec9993497aa6a200cd4c4f5a183456750a6788cbf4d394f6",
+      "projection_sha256": "a42f8549f429fe744470dcdd2ce0ef11ac04817999cf1ab9e51c2c2ec92fe2a1",
       "source_license": "CC-BY-4.0"
     },
     {
@@ -310,7 +310,7 @@
       "original_bytes": 117924,
       "projection": "curation/sources/fulweiler2015.json",
       "projection_kind": "curator paraphrases and precise JATS XML section locators",
-      "projection_sha256": "a97db2357ad9294835415b1208a66b95a7accc053a2e61714c83da2445e561b5",
+      "projection_sha256": "c3e023f079cccef335d1383c37591e36f58f4a19ec022f1db1a3801962028d2e",
       "rights_note": "Copyright 2015 Fulweiler et al. Distributed under the Creative Commons Attribution License (CC BY; version unstated in source JATS XML). Citation and original factual paraphrase only; original full text remains outside this repository."
     },
     {
@@ -334,7 +334,7 @@
       "original_bytes": 199367,
       "projection": "curation/sources/gupta2022.json",
       "projection_kind": "curator paraphrases and precise JATS XML section locators",
-      "projection_sha256": "20d4b3a4eac12b233e2baec6c07f2eef0a6fd7dc5538f7c3cf1b8b047c3b2579",
+      "projection_sha256": "931be26a576431dae1371f76972b790e043f906793c120a6aca7a31a772a0c92",
       "source_license": "CC-BY-NC-ND-4.0"
     },
     {
@@ -358,7 +358,7 @@
       "original_bytes": 112903,
       "projection": "curation/sources/hamed2020.json",
       "projection_kind": "curator paraphrases and precise JATS XML section locators",
-      "projection_sha256": "99f21cdef4cf7306c4cb1d0410e4b0b91078833af1af77fc11a471bc1d46f1ea",
+      "projection_sha256": "ebcc6acae80692659d9d91ce115eae3c267de8ca68cbe06b0f44b9475e36d916",
       "source_license": "CC-BY-4.0"
     },
     {
@@ -370,7 +370,7 @@
       "original_bytes": 131579,
       "projection": "curation/sources/jui2024.json",
       "projection_kind": "curator paraphrases and precise JATS XML section locators",
-      "projection_sha256": "e5cdb8a3e71833bb0bb8e9a367cfe697ff1742f66ff2259d247132249269b8b6",
+      "projection_sha256": "2a535f2b21bcb687d645c489fe84e4caa6c03d58f1928683bcba9a78896f3a53",
       "source_license": "CC-BY-4.0"
     },
     {
@@ -466,7 +466,7 @@
       "original_bytes": 234683,
       "projection": "curation/sources/li2022.json",
       "projection_kind": "curator paraphrases and precise JATS XML section locators",
-      "projection_sha256": "dc1789adcb660334331823ee70bd5384746eb8164c4a0e746186bc9c6f4fd6be",
+      "projection_sha256": "d44bcf76e788350deb2b4708004efe314cf07afc44daab7a1749eb9471acbe5c",
       "source_license": "CC-BY-4.0"
     },
     {
@@ -514,7 +514,7 @@
       "original_bytes": 163580,
       "projection": "curation/sources/mills2022.json",
       "projection_kind": "curator paraphrases and precise JATS XML section locators",
-      "projection_sha256": "f8725bce5dddd98a6c675471095e3218cc4b217f10c7c4eee81d703436240a46",
+      "projection_sha256": "4d255271c992008e3eb6754320b2483babbca4dde7d621564d7c902ffab4cc59",
       "source_license": "CC-BY-4.0"
     },
     {
@@ -550,7 +550,7 @@
       "original_bytes": 167674,
       "projection": "curation/sources/najar2022.json",
       "projection_kind": "curator paraphrases and precise JATS XML section locators",
-      "projection_sha256": "0a061c6f587dd33ffe161c5af3c9683f6589ebd53cfb3a1bd77c6563ca65d47e",
+      "projection_sha256": "6b79fe122e63a45c3b71ecd5d8bffb353442eeaaf47426269bf2b9eceaa81bef",
       "source_license": "CC-BY-4.0"
     },
     {
@@ -562,7 +562,7 @@
       "original_bytes": 275763,
       "projection": "curation/sources/natriashvili2025.json",
       "projection_kind": "curator paraphrases and precise JATS XML section locators",
-      "projection_sha256": "b2bb3d09f621a72ccc3b71f9668ef4f30ddecb3126c08d897c8d22ca59dace4d",
+      "projection_sha256": "6defabc1780605d8a01ac1f50357b8fd33dfbcf5f2ef0a4677b145de556b5274",
       "source_license": "CC-BY-4.0"
     },
     {
@@ -574,7 +574,7 @@
       "original_bytes": 133096,
       "projection": "curation/sources/oluoch2025.json",
       "projection_kind": "curator paraphrases and precise JATS XML section locators",
-      "projection_sha256": "b5678151fabca88996abf43556d24385ba6bb2030d410a33d45ebf7834a45291",
+      "projection_sha256": "8b27cd1a176f34effdf9a8476384ab9aeafaca38707e465b62222daf2a0e5d35",
       "source_license": "CC-BY-4.0"
     },
     {
@@ -634,7 +634,7 @@
       "original_bytes": 111750,
       "projection": "curation/sources/segers2016.json",
       "projection_kind": "curator paraphrases and precise JATS XML section locators",
-      "projection_sha256": "03ad65ef60b0d3750b626413b2d13af42ac819c8ff9fadeaba189c874355f1a1",
+      "projection_sha256": "4553f9de9537da5e77626382a5a0713d305201a6d507a345dc932f55eb227544",
       "source_license": "CC-BY-4.0"
     },
     {
@@ -694,7 +694,7 @@
       "original_bytes": 180490,
       "projection": "curation/sources/vaas2012.json",
       "projection_kind": "curator paraphrases and precise JATS XML section locators",
-      "projection_sha256": "82f7cf865a53843e237c50758364211bed372ea0c9313579be4412ec91cb5a31",
+      "projection_sha256": "2d809cfa564e2ff8c97b2d08ee2ab0c1cff23be95a1221ab4493ce0c21d911a2",
       "source_license": "CC-BY-4.0"
     },
     {
@@ -706,7 +706,7 @@
       "original_bytes": 128950,
       "projection": "curation/sources/vinodhini2025.json",
       "projection_kind": "curator paraphrases and precise JATS XML section locators",
-      "projection_sha256": "b02257d4490cbbfb4e55fcd66a427008ffe8e792120b84c50ce99bf15119965c",
+      "projection_sha256": "4021c61ff60782c1a7d373a9ad9ea2dbbea14d3a7d1ee8ed0ec7f84784436fc5",
       "source_license": "CC-BY-4.0"
     },
     {

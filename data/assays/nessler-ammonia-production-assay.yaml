@@ -61,8 +61,8 @@
     ]
   },
   "measurement": {
-    "target": "Accumulation of dissolved ammonia/ammonium ions in peptone-water culture supernatant.",
-    "readout": "Qualitative visual development of golden-yellow (to brownish) color upon addition of 0.5 mL Nessler's reagent.",
+    "target": "Accumulation of dissolved ammonia/ammonium ions in peptone-water culture broth.",
+    "readout": "Qualitative visual development of golden-yellow color upon addition of 0.5 mL Nessler's reagent.",
     "interpretation": "Golden-yellow color formation indicates ammonia production in peptone water; absence of yellow coloration indicates no detectable ammonia accumulation.",
     "evidence": [
       {
@@ -102,6 +102,13 @@
       "action": "CREATE",
       "summary": "Curate sourced operational microbiology characterization assay",
       "history_file": "history/records/nessler-ammonia-production-assay/2026-12-10T064008Z-assay-microbio-curation-123fb3.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:19:36Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/nessler-ammonia-production-assay/2026-12-10T071936Z-assay-microbio-curation-d25ff5.yaml"
     }
   ]
 }

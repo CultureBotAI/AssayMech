@@ -26,6 +26,12 @@
       "facts": [
         "CLSI M45 broth microdilution loads 50 uL/well of ~5 x 10^5 CFU/mL (verified by spread plating to 10^5-10^6 CFU/mL) into 96-well trays with growth and sterility controls, incubating 18-24 h at 35 C and scoring pellets >=2 mm as growth to read MIC in ug/mL."
       ]
+    },
+    "xml:#s3-1": {
+      "section_title": "Bacterial cultures.",
+      "curator_facts": [
+        "Bacterial cultures resuscitated on BHI agar and grown 15-18 h at 32 C in 5 mL BHI broth are adjusted to 1-2 x 10^8 (density units omitted in s3-1, CFU/mL in s3-3) for disk diffusion."
+      ]
     }
   }
 }
