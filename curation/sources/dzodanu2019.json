@@ -6,7 +6,8 @@
     "xml:#sec1": {
       "section_title": "1. Introduction",
       "facts": [
-        "Ziehl-Neelsen sputum smear microscopy has low and variable sensitivity (20%-80%) depending on specimen collection, smear quality, and microscopic examination."
+        "Ziehl-Neelsen sputum smear microscopy has low and variable sensitivity (20%-80%) depending on specimen collection, smear quality, and microscopic examination.",
+        "Introduction explicitly cautions that fluorochrome dyes can bind inorganic objects and produce false-positive fluorescence microscopy readings."
       ]
     },
     "xml:#sec2.1": {

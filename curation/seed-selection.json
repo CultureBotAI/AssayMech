@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "scope": "Expanded microbiology and critical-materials assay corpus: six METPO assay concepts, three primary-method CMM operational assays, and 76 primary-method microbiology operational characterization assays. No organism-level results are imported.",
+  "scope": "Expanded microbiology and critical-materials assay corpus: six METPO assay concepts, three primary-method CMM operational assays, and 78 primary-method microbiology operational characterization assays. No organism-level results are imported.",
   "record_ids": [
     "AssayMech:indole-test",
     "AssayMech:methyl-red-test",

@@ -23,19 +23,19 @@
     },
     "xml:#sec2-8": {
       "section_title": "(q)PCR.",
-      "curator_facts": [
+      "facts": [
         "Campylobacter qPCR screening uses 1:10 boiled lysates (95 C, 10 min) with duplexed 100-copy internal amplification control (IAC) plasmid to detect PCR inhibition."
       ]
     },
     "xml:#sec2-10": {
       "section_title": "MPN enumeration.",
-      "curator_facts": [
+      "facts": [
         "MPN enumeration scores wells positive by TTC metabolic change and/or Campylobacter qPCR (exponential amplification with CT < 35 and no IAC inhibition) and applies standard three-tube MPN tables to calculate MPN/300 mL (irrigation water) or MPN/100 mL (wastewater)."
       ]
     },
     "xml:#sec3-4": {
       "section_title": "MPN enumeration.",
-      "curator_facts": [
+      "facts": [
         "MPN enumeration results compare TTC redox positivity (89%, mean 94.2 +/- 178 MPN/300 mL, range 0 to >2,400/300 mL) against specific qPCR assays, showing nontarget Arcobacter butzleri drove most TTC positivity."
       ]
     }

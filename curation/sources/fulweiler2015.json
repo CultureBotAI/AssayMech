@@ -29,7 +29,7 @@
     },
     "xml:#sec8": {
       "section_title": "Net N 2  Fluxes and N-Fixation Estimates",
-      "curator_facts": [
+      "facts": [
         "Table 1 reports ARA results as 'ARA N2 Flux, umol m^-2 h^-1' (moles of N2, distinct from MIMS 'Net N2-N flux, umol m^-2 h^-1'), shows ~70% rate reduction upon 40 mM molybdate addition, and records 'n.a.' for all no-acetylene control sub-cores (which were reserved for 16S rRNA community analysis rather than assayed by GC-FID for background ethylene)."
       ]
     }

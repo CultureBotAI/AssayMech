@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/koh-string-gram-type-assay.yaml",
+    "slug": "koh-string-gram-type-assay"
+  },
+  "session": {
+    "id": "2026-12-10T073348Z-assay-microbio-curation-4d5349",
+    "timestamp": "2026-12-10T07:33:48Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Resolve residual minor wording notes from independent re-review",
+      "details": "Closed residual minor claim/section-reference notes identified during independent adversarial re-review of commit db648d4."
+    }
+  ]
+}

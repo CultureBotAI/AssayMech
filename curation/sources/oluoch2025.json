@@ -41,38 +41,38 @@
     },
     "xml:#mbo370058-sec-0060": {
       "section_title": "Phenotypic Characterization of the Pectinase‐Producing Alkaliphilic Microbial Isolates",
-      "curator_facts": [
+      "facts": [
         "Isolates are point-inoculated on nutrient-agar medium listed in (g/L) as Meat extract 1, Yeast extract 2, Peptone 5, NaCl 5, and agar 1.8 (verbatim text, likely 1.8% w/v / 18 g/L), adjusted to pH 10.5 with 20% (w/v) Na2CO3 and incubated at 37 C for 24 h unless otherwise stated."
       ]
     },
     "xml:#mbo370058-sec-0080": {
       "section_title": "Colony and Cell Characterization",
-      "curator_facts": [
+      "facts": [
         "Macroscopic colony morphology is inspected with the naked eye for color, texture, elevation, opacity, margin, and consistency (following Breakwell et al., 2007), while individual cell morphology is inspected separately by wet-mount stereomicroscopy."
       ]
     },
     "xml:#mbo370058-sec-0260": {
       "section_title": "Primary Screening",
-      "curator_facts": [
+      "facts": [
         "Primary screening results confirm clear Lugol's iodine hydrolysis halos around alkaliphilic colonies on pH 10.5 solid citrus-pectin plates after 72 h at 37 C, yielding pectinase index (PI = Dh/Dc) values of 1.4 to 1.6."
       ]
     },
     "xml:#mbo370058-sec-0270": {
       "section_title": "Secondary Screening",
-      "curator_facts": [
+      "facts": [
         "Secondary liquid polygalacturonic-acid DNS screening results report extracellular alkaline pectinase activities of 0.03 to 0.15 U/mL after 48 h at 37 C and pH 10.5, noting isolate LBW 448 showed 3-4x higher liquid activity (0.15 U/mL) despite similar plate PI (1.4) because plate halos reflect substrate disappearance whereas DNS measures product release."
       ]
     },
     "xml:#mbo370058-sec-0290": {
       "section_title": "Morphological Characteristics",
-      "curator_facts": [
+      "facts": [
         "Morphological results on 24 h nutrient agar at 37 C (pH 10.5) describe colony diameters (5-9 mm), white vs cream color, smooth moist textures, umbonate elevation, opaque glistening appearance, and serrated vs undulated margins."
       ]
     },
     "xml:#mbo370058-sec-0300": {
       "section_title": "Biochemical Characteristics",
-      "curator_facts": [
-        "Biochemical results confirm catalase, oxidase, oxygen-requirement, Gram, and KOH-string outcomes on 24 h nutrient-agar cultures grown at 37 C (Figure 4 caption); prose writes '3% (v/v) KOH', differing from '3% (w/v) KOH' in Methods Section 2.2.2.4."
+      "facts": [
+        "Biochemical results confirm catalase, oxidase, oxygen-requirement, Gram, and KOH-string outcomes on 24 h nutrient-agar cultures grown at 37 C (Figure 4 caption); prose writes '3% (v/v) KOH', differing from '3% (w/v) KOH' in Methods Section 2.2.2.2."
       ]
     }
   }

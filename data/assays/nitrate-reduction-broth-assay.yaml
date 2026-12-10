@@ -41,7 +41,7 @@
         {
           "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
           "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
-          "claim": "METPO reduces is an object property tested operationally for enzymatic reduction of nitrate (NO3-) to nitrite (NO2-) or further reduced nitrogen species.",
+          "claim": "METPO reduces is an object property tested operationally for enzymatic reduction of nitrate (NO3-) to nitrite (NO2-) in potassium nitrate broth.",
           "locator": "/graphs/0/nodes/1472",
           "source_license": "CC-BY-4.0"
         }
@@ -119,6 +119,13 @@
       "action": "EDIT",
       "summary": "Remediate independent adversarial scientific review findings",
       "history_file": "history/records/nitrate-reduction-broth-assay/2026-12-10T071941Z-assay-microbio-curation-bbce30.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:34:01Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Resolve residual minor wording notes from independent re-review",
+      "history_file": "history/records/nitrate-reduction-broth-assay/2026-12-10T073401Z-assay-microbio-curation-e7b865.yaml"
     }
   ]
 }

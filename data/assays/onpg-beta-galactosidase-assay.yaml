@@ -8,7 +8,7 @@
   "description": "Quantify microbial beta-galactosidase catalytic activity by incubating enzyme preparation with 5 mM ortho-nitrophenyl-beta-D-galactopyranoside (ONPG) in 50 mM McIlvaine buffer (pH 6.5) at 40 C for 10 min, stopping the reaction with 2 M Na2CO3, and measuring liberated yellow o-nitrophenolate absorbance at 410 nm.",
   "limitations": [
     "ONPG is a chromogenic synthetic substrate whose catalytic efficiency differs from natural lactose (the cited study measured Km = 1.4 mM and Kcat/Km = 219.7 s^-1 mM^-1 for ONPG vs Km = 12.92 mM and Kcat/Km = 7.1 s^-1 mM^-1 for lactose); note also a source-internal buffer/pH shift across sections preserved without reconciliation: Sec10 uses 50 mM McIlvaine buffer (pH 6.5), Sec14/Sec16 use 50 mM (potassium) phosphate buffer (pH 7.5), and Sec27 Table 5 states 50 mM sodium phosphate buffer (pH 7.8).",
-    "High product concentrations (D-galactose) competitively inhibit beta-galactosidase activity, and divalent cations (Mg2+, Mn2+) , chelators (EDTA), or anionic detergents (SDS) strongly modulate measured activity.",
+    "High product concentrations (D-galactose) competitively inhibit beta-galactosidase activity, and divalent cations (Mg2+, Mn2+), chelators (EDTA), or anionic detergents (SDS) strongly modulate measured activity.",
     "The cited enzymatic assay uses clarified/purified enzyme extract rather than intact permeabilized whole cells, so whole-cell lactose transport (LacY permease) is not tested.",
     "This record defines an operational beta-galactosidase activity assay and assigns no organism-level outcome."
   ],
@@ -52,7 +52,7 @@
       "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7710787/",
       "title": "Activation of LacZ gene in Escherichia coli DH5α via α-complementation mechanism for β-galactosidase production and its biochemical characterizations",
       "locator": "xml:#Sec25",
-      "claim": "Table 4 effector screening shows 5.0 mM Mn2+ and 2.5 mM Mg2+ activate beta-galactosidase, whereas chelating agent EDTA and anionic detergent SDS strongly inhibit activity.",
+      "claim": "Section Sec25 (Table 4 and dose-titration text) shows Mg2+ and Mn2+ activate beta-galactosidase (10 mM in Table 4; optimal 5.0 mM Mn2+ and 2.5 mM Mg2+ in text), whereas chelating agent EDTA and anionic detergent SDS strongly inhibit activity.",
       "source_license": "CC-BY-4.0"
     }
   ],
@@ -150,7 +150,7 @@
           "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7710787/",
           "title": "Activation of LacZ gene in Escherichia coli DH5α via α-complementation mechanism for β-galactosidase production and its biochemical characterizations",
           "locator": "xml:#Sec25",
-          "claim": "Table 4 effector screening shows 5.0 mM Mn2+ and 2.5 mM Mg2+ activate beta-galactosidase, whereas chelating agent EDTA and anionic detergent SDS strongly inhibit activity.",
+          "claim": "Section Sec25 (Table 4 and dose-titration text) shows Mg2+ and Mn2+ activate beta-galactosidase (10 mM in Table 4; optimal 5.0 mM Mn2+ and 2.5 mM Mg2+ in text), whereas chelating agent EDTA and anionic detergent SDS strongly inhibit activity.",
           "source_license": "CC-BY-4.0"
         }
       ]
@@ -184,6 +184,13 @@
       "action": "EDIT",
       "summary": "Remediate independent adversarial scientific review findings",
       "history_file": "history/records/onpg-beta-galactosidase-assay/2026-12-10T071946Z-assay-microbio-curation-6c5f9d.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:34:07Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Resolve residual minor wording notes from independent re-review",
+      "history_file": "history/records/onpg-beta-galactosidase-assay/2026-12-10T073407Z-assay-microbio-curation-1f258b.yaml"
     }
   ]
 }

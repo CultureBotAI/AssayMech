@@ -97,7 +97,7 @@
       {
         "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12700380/",
         "title": "Whole-genome analysis of Lysinibacillus boronitolerans MSR1: A dairy-isolated multidrug-resistant and non-pathogenic strain",
-        "claim": "Results record macroscopic agar colony diameter (mm), shape, color, margin, elevation, and surface alongside SEM-measured rod shape, average cell length (um), and cell width (um) at 10,000x-40,000x.",
+        "claim": "Results report quantitative SEM cell dimensions (um) and rod morphology imaged on a Carl Zeiss Sigma 300 SEM at 10,000x-40,000x.",
         "locator": "xml:#sec018",
         "source_license": "CC-BY-4.0"
       }
@@ -153,6 +153,13 @@
       "action": "EDIT",
       "summary": "Remediate independent adversarial scientific review findings",
       "history_file": "history/records/sem-cell-and-colony-morphometry/2026-12-10T072008Z-assay-microbio-curation-f4a3c7.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:34:20Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Resolve residual minor wording notes from independent re-review",
+      "history_file": "history/records/sem-cell-and-colony-morphometry/2026-12-10T073420Z-assay-microbio-curation-2ace66.yaml"
     }
   ]
 }

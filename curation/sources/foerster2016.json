@@ -29,7 +29,7 @@
     },
     "xml:#Sec8": {
       "section_title": "Pharmacodynamic model",
-      "curator_facts": [
+      "facts": [
         "Four-parameter Regoes pharmacodynamic model fits psi(a) using maximal growth rate psi_max, minimal growth rate psi_min, pharmacodynamic MIC zMIC, and Hill coefficient kappa in R package drc."
       ]
     }

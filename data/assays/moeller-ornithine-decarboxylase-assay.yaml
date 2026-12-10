@@ -23,7 +23,7 @@
     {
       "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9821173/",
       "title": "Safety Evaluation and Anti-Inflammatory Efficacy of Lacticaseibacillus paracasei PS23",
-      "claim": "Results confirm purple vs bright yellow discrimination at 96 h and demonstrate that carrying an ornithine decarboxylase gene homolog [EC:4.1.1.17] does not guarantee phenotypic ornithine decarboxylase activity.",
+      "claim": "Results confirm purple vs bright yellow discrimination at 96 h and demonstrate that carrying an ornithine decarboxylase gene homolog does not guarantee phenotypic ornithine decarboxylase activity.",
       "locator": "xml:#sec2dot2-ijms-24-00724",
       "source_license": "CC-BY-4.0"
     },
@@ -93,7 +93,7 @@
       {
         "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9821173/",
         "title": "Safety Evaluation and Anti-Inflammatory Efficacy of Lacticaseibacillus paracasei PS23",
-        "claim": "Results confirm purple vs bright yellow discrimination at 96 h and demonstrate that carrying an ornithine decarboxylase gene homolog [EC:4.1.1.17] does not guarantee phenotypic ornithine decarboxylase activity.",
+        "claim": "Results confirm purple vs bright yellow discrimination at 96 h and demonstrate that carrying an ornithine decarboxylase gene homolog does not guarantee phenotypic ornithine decarboxylase activity.",
         "locator": "xml:#sec2dot2-ijms-24-00724",
         "source_license": "CC-BY-4.0"
       },
@@ -148,6 +148,13 @@
       "action": "EDIT",
       "summary": "Remediate independent adversarial scientific review findings",
       "history_file": "history/records/moeller-ornithine-decarboxylase-assay/2026-12-10T071920Z-assay-microbio-curation-0fb42b.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:33:54Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Resolve residual minor wording notes from independent re-review",
+      "history_file": "history/records/moeller-ornithine-decarboxylase-assay/2026-12-10T073354Z-assay-microbio-curation-0e9c11.yaml"
     }
   ]
 }

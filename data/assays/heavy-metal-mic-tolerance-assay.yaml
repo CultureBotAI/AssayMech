@@ -41,7 +41,7 @@
         {
           "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
           "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
-          "claim": "METPO metal tolerance is the phenotype class quantified operationally by liquid heavy-metal MIC and EC50 assays.",
+          "claim": "METPO metal tolerance is the phenotype class quantified operationally by liquid heavy-metal MIC assays.",
           "locator": "/graphs/0/nodes/1437",
           "source_license": "CC-BY-4.0"
         }
@@ -146,6 +146,13 @@
       "action": "EDIT",
       "summary": "Remediate independent adversarial scientific review findings",
       "history_file": "history/records/heavy-metal-mic-tolerance-assay/2026-12-10T071838Z-assay-microbio-curation-af2d3d.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:33:42Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Resolve residual minor wording notes from independent re-review",
+      "history_file": "history/records/heavy-metal-mic-tolerance-assay/2026-12-10T073342Z-assay-microbio-curation-b4303e.yaml"
     }
   ]
 }

@@ -41,7 +41,7 @@
         {
           "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
           "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
-          "claim": "METPO hydrolyzes is an object property assessed operationally for cleavage of citrus pectin and polygalacturonic acid.",
+          "claim": "METPO hydrolyzes is an object property assessed operationally for cleavage of citrus pectin on solid agar.",
           "locator": "/graphs/0/nodes/1468",
           "source_license": "CC-BY-4.0"
         }
@@ -128,6 +128,13 @@
       "action": "EDIT",
       "summary": "Remediate independent adversarial scientific review findings",
       "history_file": "history/records/pectinase-iodine-plate-assay/2026-12-10T071951Z-assay-microbio-curation-4371f6.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:34:14Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Resolve residual minor wording notes from independent re-review",
+      "history_file": "history/records/pectinase-iodine-plate-assay/2026-12-10T073414Z-assay-microbio-curation-cfae29.yaml"
     }
   ]
 }

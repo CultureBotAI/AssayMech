@@ -11,13 +11,13 @@
     },
     "xml:#sec2": {
       "section_title": "Materials and equipment",
-      "curator_facts": [
+      "facts": [
         "Materials and equipment explicitly defines 3.5% (w/v) ninhydrin solution (0.7 g ninhydrin in 10 mL acetone + 10 mL butanol, stored at 4 C in dark bottles) and 1% (w/v) sodium hippurate solution (0.2 g sodium hippurate in 19.8 mL 1x PBS, stored at -20 C for up to 3 days)."
       ]
     },
     "xml:#sec6": {
       "section_title": "Troubleshooting",
-      "curator_facts": [
+      "facts": [
         "Troubleshooting Problem 3 warns that both negative controls and test samples can yield false positives in the hippurate hydrolysis assay if cells are not washed at least three times with 1x PBS to remove trace amino acids."
       ]
     }

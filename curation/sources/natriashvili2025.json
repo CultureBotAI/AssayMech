@@ -23,7 +23,7 @@
     },
     "xml:#sec2.3": {
       "section_title": "The absence of YohP reduces the survival rate of  E. coli  under stress conditions",
-      "curator_facts": [
+      "facts": [
         "Results (Figure 4C) report that indole was undetectable in cells grown on phosphate-rich INV medium, prompting a switch to tryptone broth where Kovacs quantification (n >= 3 replicates, mean +/- SD) detected indole in wild-type E. coli but not in the delta-tnaA negative control strain."
       ]
     }

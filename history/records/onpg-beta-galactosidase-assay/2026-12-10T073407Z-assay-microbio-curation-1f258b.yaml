@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/onpg-beta-galactosidase-assay.yaml",
+    "slug": "onpg-beta-galactosidase-assay"
+  },
+  "session": {
+    "id": "2026-12-10T073407Z-assay-microbio-curation-1f258b",
+    "timestamp": "2026-12-10T07:34:07Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Resolve residual minor wording notes from independent re-review",
+      "details": "Closed residual minor claim/section-reference notes identified during independent adversarial re-review of commit db648d4."
+    }
+  ]
+}

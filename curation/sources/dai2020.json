@@ -11,7 +11,7 @@
     },
     "xml:#S2.SS1": {
       "section_title": "Tobacco Samples, Culture Conditions, and Plasmids",
-      "curator_facts": [
+      "facts": [
         "Culture conditions specify the basal solid plate formulation (labeled 'R2A agar medium' by the authors: 10 g/L tryptone, 5 g/L beef extract, 5 g/L NaCl, pH 7.0) supplemented with 2% starch for amylase identification."
       ]
     }

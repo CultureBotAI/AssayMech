@@ -14,11 +14,6 @@
     "xml:#s3": {
       "section_title": "3 Results",
       "facts": [
-        "Results show 71 mannitol-fermenting MSA isolates versus 53 confirmed S. aureus isolates, illustrating that MSA yellow zones are presumptive rather than species-specific.",
-        "Visible clot formation defines a positive tube coagulase test; 63/150 nasal swab isolates tested coagulase-positive compared with 53/150 matching the complete S. aureus profile.",
-        "Zone of clearance on DNase agar is recorded as a positive DNase reaction (53/150 nasal swab isolates positive)."
-      ],
-      "curator_facts": [
         "Results report 71 mannitol-fermenting MSA isolates, 63 coagulase-positive isolates, and 53/150 phenotypically presumptive Staphylococcus aureus isolates matching the full Gram/mannitol/catalase/coagulase/oxidase/DNase phenotypic profile, with 3 selected multidrug-resistant isolates (VITKV25, VITKV32, VITKV39) confirmed by 16S rRNA gene sequencing."
       ]
     },

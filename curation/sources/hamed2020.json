@@ -29,20 +29,20 @@
     },
     "xml:#Sec16": {
       "section_title": "Substrate specificity and kinetic parameters of β-galactosidase activity",
-      "curator_facts": [
+      "facts": [
         "Substrate specificity and kinetics assay initial reaction rates on 0.5-25 mM ONPG and 20-360 mM lactose in 50 mM potassium phosphate buffer (pH 7.5) at 40 C."
       ]
     },
     "xml:#Sec23": {
       "section_title": "Purification of β-galactosidase",
-      "curator_facts": [
+      "facts": [
         "Purification results report beta-galactosidase activity in U/mL and specific activity in units/mg protein (Table 3)."
       ]
     },
     "xml:#Sec25": {
       "section_title": "Effect of various cations on β-galactosidase catalytic activity",
-      "curator_facts": [
-        "Effector screening (Table 4) shows 5.0 mM Mn2+ and 2.5 mM Mg2+ activate beta-galactosidase (132% and 126%), whereas chelating agent EDTA and anionic detergent SDS strongly inhibit catalytic activity (with EDTA inhibition reversed by divalent cations)."
+      "facts": [
+        "Effector screening shows Mg2+ and Mn2+ activate beta-galactosidase (10 mM in Table 4: 122% and 116%; optimal 5.0 mM Mn2+ at 132% and 2.5 mM Mg2+ at 126% in dose-titration text), whereas chelating agent EDTA and anionic detergent SDS strongly inhibit catalytic activity (with EDTA inhibition reversed by divalent cations)."
       ]
     }
   }

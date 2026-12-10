@@ -40,9 +40,6 @@
     "xml:#s3-9": {
       "section_title": "Bacterial adhesion to hydrocarbon assay",
       "facts": [
-        "Washed cells in PUM buffer (6 mL) are mixed with 3 mL petrol, pre-incubated 10 min at 37 C, vortexed 5 min, separated 60 min, and quantified at 400 nm as %BATH = (1 - ODb/ODa) x 100 relative to a hydrocarbon-free suspension control."
-      ],
-      "curator_facts": [
         "Logarithmic-phase cells grown 3 d at 37 C and 150 rpm in LB are harvested at 9,000 rpm for 30 min at 4 C and resuspended in 25 mL PUM buffer (16.948 g/L K2HPO4, 1.8 g/L urea, 7.26 g/L KH2PO4, 0.2 g/L MgSO4.7H2O).",
         "Cell suspension (6 mL) is combined with 3 mL petrol (referred to as crude oil/petrol oil in Results), pre-incubated 10 min at 37 C, vortexed 5 min, and settled 60 min; %BATH = (1 - ODb/ODa) x 100 at 400 nm versus petrol-free suspension."
       ]
@@ -50,11 +47,6 @@
     "xml:#s4-1": {
       "section_title": "Isolation of biosurfactant-producing isolate",
       "facts": [
-        "Results note that BATH serves as an indirect screening assay for surface hydrophobicity and biosurfactant-associated hydrocarbon adherence.",
-        "Results report triplicate oil-spreading diameters across petrol, kerosene, and diesel and note oil spreading sensitively detects lower biosurfactant concentrations.",
-        "Results score drop collapse across petrol, kerosene, and diesel in parallel with oil spreading and explain drop destabilization by interfacial-tension reduction."
-      ],
-      "curator_facts": [
         "Screening results compare oil-spreading clearing diameters (Table 1 omits length units), drop-collapse qualitative scores, and BATH cell-surface hydrophobicity values across biosurfactant-producing isolates.",
         "Table 2 reports E24 emulsification indices with Water (0%, 0%, 0%) and uninoculated Media (0%, 0%, 0%) negative controls across individual Petrol, Kerosene, and Diesel phases, with an internal prose-vs-Table-2 discrepancy (prose claims highest E24 on kerosene for B24 at 66.3% whereas Table 2 lists 66.9 +/- 0.3% under Petrol and 22.2 +/- 0.5% under Kerosene)."
       ]
@@ -62,12 +54,12 @@
     "xml:#s4-6": {
       "section_title": "Characterization of biosurfactant",
       "facts": [
-        "Discussion pairs emulsification index with Du Nouy ring surface tension and critical micelle concentration (CMC) to characterize biosurfactant physicochemical function."
+        "Discussion notes pairing E24 emulsification index with surface tension tensiometry and critical micelle concentration (CMC) to characterize biosurfactant surface activity."
       ]
     },
     "xml:#s3-8": {
       "section_title": "Surface tension measurement",
-      "curator_facts": [
+      "facts": [
         "Surface tension is measured with a tensiometer (Cambridge Instrument Co. Ltd, UK) operating on the Du Nouy ring principle, calibrated with distilled water (70 mN/m) and using fresh MSM media as negative control across triplicate measurements."
       ]
     }

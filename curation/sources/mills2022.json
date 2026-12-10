@@ -29,7 +29,7 @@
     },
     "xml:#s3-1": {
       "section_title": "Bacterial cultures.",
-      "curator_facts": [
+      "facts": [
         "Bacterial cultures resuscitated on BHI agar and grown 15-18 h at 32 C in 5 mL BHI broth are adjusted to 1-2 x 10^8 (density units omitted in s3-1, CFU/mL in s3-3) for disk diffusion."
       ]
     }

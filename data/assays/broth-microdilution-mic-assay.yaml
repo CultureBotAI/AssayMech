@@ -81,7 +81,7 @@
     }
   ],
   "method": {
-    "summary": "Two cited broth microdilution variants are documented: (1) Mills et al. (2022) standardize overnight culture to 1-2 x 10^8 CFU/mL via OD-CFU curve, dilute to ~5 x 10^5 CFU/mL (verified at 10^5-10^6 CFU/mL by spread plating), dispense 50 uL/well into dried pre-loaded Sensititre GPN3F 96-well trays with growth and sterility controls, and incubate at 35 C for 18-24 h; (2) Lallemand et al. (2016) test twofold serial antimicrobial dilutions in liquid cation-adjusted Mueller-Hinton broth (100 uL degradation / 200 uL AST wells) per CLSI M07-A9 (pellet <2 mm cutoff) and optionally subculture clear wells in triplicate onto TSA with MgSO4 and activated charcoal to determine MBC (>=99.9% kill).",
+    "summary": "Two cited broth microdilution variants are documented: (1) Mills et al. (2022) standardize overnight culture to 1-2 x 10^8 CFU/mL via OD-CFU curve, dilute to ~5 x 10^5 CFU/mL (verified at 10^5-10^6 CFU/mL by spread plating), dispense 50 uL/well into dried pre-loaded Sensititre GPN3F 96-well trays with growth and sterility controls, incubate at 35 C for 18-24 h, and read MIC per CLSI M07-A9 (pellet >=2 mm scored as growth); (2) Lallemand et al. (2016) test twofold serial antimicrobial dilutions in liquid cation-adjusted Mueller-Hinton broth (100 uL degradation / 200 uL AST wells) and optionally subculture clear wells in triplicate onto TSA with MgSO4 and activated charcoal to determine MBC (>=99.9% kill).",
     "evidence": [
       {
         "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8939351/",
@@ -191,6 +191,13 @@
       "action": "EDIT",
       "summary": "Remediate independent adversarial scientific review findings",
       "history_file": "history/records/broth-microdilution-mic-assay/2026-12-10T071737Z-assay-microbio-curation-64de7f.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:33:36Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Resolve residual minor wording notes from independent re-review",
+      "history_file": "history/records/broth-microdilution-mic-assay/2026-12-10T073336Z-assay-microbio-curation-6d8e90.yaml"
     }
   ]
 }

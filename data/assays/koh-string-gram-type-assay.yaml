@@ -8,7 +8,7 @@
   "description": "Assess bacterial Gram-type cell-envelope group without microscopy by mixing dense colony biomass with 3% (w/v) aqueous KOH on a glass slide for 60 s and testing for viscous mucoidal string formation upon lifting an applicator.",
   "limitations": [
     "The assay is a qualitative, rapid complement to Gram staining and can yield equivocal results if insufficient colony mass is used or if mixing is shorter than 60 s.",
-    "Note a minor internal unit discrepancy in Oluoch et al. (2025) preserved verbatim: Methods Section 2.2.2.4 specifies 3% (w/v) KOH whereas Results Section 3.2.2 writes 3% (v/v) KOH (Figure 4 caption also notes 24 h nutrient-agar cultures grown at 37 C).",
+    "Note a minor internal unit discrepancy in Oluoch et al. (2025) preserved verbatim: Methods Section 2.2.2.2 specifies 3% (w/v) KOH whereas Results Section 3.2.2 writes 3% (v/v) KOH (Figure 4 caption also notes 24 h nutrient-agar cultures grown at 37 C).",
     "The cited study applied the test to alkaliphilic isolates as a complement to Gram staining and did not specify concurrent known Gram-positive and Gram-negative reference control strains.",
     "This record defines an operational test protocol and asserts no Gram-type result for any organism."
   ],
@@ -102,6 +102,13 @@
       "action": "EDIT",
       "summary": "Remediate independent adversarial scientific review findings",
       "history_file": "history/records/koh-string-gram-type-assay/2026-12-10T071859Z-assay-microbio-curation-e38f82.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:33:48Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Resolve residual minor wording notes from independent re-review",
+      "history_file": "history/records/koh-string-gram-type-assay/2026-12-10T073348Z-assay-microbio-curation-4d5349.yaml"
     }
   ]
 }

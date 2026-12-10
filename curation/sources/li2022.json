@@ -6,10 +6,7 @@
     "xml:#sec2dot2-ijms-24-00724": {
       "section_title": "2.2. L. paracasei PS23 Did Not Exhibit Ornithine Decarboxylase Activity In Vitro",
       "facts": [
-        "Results confirm purple vs bright yellow discrimination at 96 h and demonstrate that carrying an odc gene homolog does not guarantee phenotypic ornithine decarboxylase activity."
-      ],
-      "curator_facts": [
-        "Phenotypic Moeller ornithine decarboxylase results confirm that L. paracasei PS23 remained phenotypically negative despite carrying an ornithine decarboxylase gene homolog [EC:4.1.1.17], whereas positive control L. saerimneri ATCC 33222 turned purple."
+        "Phenotypic Moeller ornithine decarboxylase results confirm that L. paracasei PS23 remained phenotypically negative despite carrying an ornithine decarboxylase gene homolog (identified in Section 2.1), whereas positive control L. saerimneri ATCC 33222 turned purple."
       ]
     },
     "xml:#sec3dot3-ijms-24-00724": {
@@ -20,7 +17,7 @@
     },
     "xml:#sec2dot1-ijms-24-00724": {
       "section_title": "2.1. Genome-Based Safety Assessment of L. paracasei PS23",
-      "curator_facts": [
+      "facts": [
         "Whole-genome BLAST safety assessment of L. paracasei PS23 identifies one gene homologous to a known ornithine decarboxylase [EC:4.1.1.17] potentially involved in putrescine biosynthesis."
       ]
     }

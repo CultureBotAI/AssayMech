@@ -49,7 +49,7 @@
   "limitations": [
     "Macroscopic colony diameter, pigmentation, margin, elevation, and consistency depend strongly on agar composition, pH (pH 10.5 in the cited alkaliphile study), moisture, inoculation density, temperature, and incubation duration.",
     "Naked-eye qualitative scoring of color, opacity, and texture introduces inter-observer subjectivity without standardized color charts or digital imaging calibration.",
-    "Note an internal recipe ambiguity in Oluoch et al. (2025) Section 2.2 preserved verbatim: the nutrient-agar list in (g/L) prints 'agar 1.8' (likely intending 1.8% w/v = 18 g/L for solid agar plates).",
+    "Note two internal ambiguities in Oluoch et al. (2025) preserved verbatim without reconciliation: (a) Section 2.2 nutrient-agar weights in (g/L) print 'agar 1.8' (likely intending 1.8% w/v = 18 g/L); and (b) Section 3.2.1 attributes 5-9 mm colony diameters to 24 h nutrient agar while citing Appendix Table A1, which itself reports those 5-9 mm diameters for 72 h colonies on modified Kelly & Fogarty medium (and Methods Section 2.2.1.1 lists six qualitative traits without describing diameter measurement).",
     "This record defines an operational macroscopic agar colony morphology assay (split from SEM cellular morphometry in AssayMech:sem-cell-and-colony-morphometry) and assigns no colony phenotype to any organism."
   ],
   "ontology_groundings": [
@@ -124,7 +124,7 @@
     },
     {
       "scope": "protocol_parameters",
-      "reason": "Colony diameter measurement tool (ruler vs caliper), lighting geometry, standardized color reference chart, and verification of the verbatim 'agar 1.8' (g/L vs % w/v) value are not specified in Sections 2.2 and 2.2.1.1."
+      "reason": "Colony diameter measurement procedure/tool (omitted from Section 2.2.1.1's six-trait qualitative list), lighting geometry, standardized color reference chart, verification of the verbatim 'agar 1.8' (g/L vs % w/v) value, and resolution of Section 3.2.1 (24 h nutrient agar) vs Appendix Table A1 (72 h Kelly & Fogarty medium) diameter provenance are not specified in the cited source."
     }
   ],
   "curation_history": [
@@ -134,6 +134,13 @@
       "action": "CREATE",
       "summary": "Create split microbiology operational assay per independent adversarial review",
       "history_file": "history/records/agar-colony-morphology-pigmentation-assay/2026-12-10T072201Z-assay-microbio-curation-7006a3.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:33:29Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Resolve residual minor wording notes from independent re-review",
+      "history_file": "history/records/agar-colony-morphology-pigmentation-assay/2026-12-10T073329Z-assay-microbio-curation-d42899.yaml"
     }
   ]
 }
