@@ -1,0 +1,158 @@
+{
+  "id": "AssayMech:heavy-metal-mic-tolerance-assay",
+  "name": "Heavy-metal broth-dilution minimum inhibitory concentration (MIC) tolerance assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify microbial heavy-metal tolerance by incubating triplicate liquid tube-dilution cultures across graded metal-salt concentrations (CuSO4, MnSO4, ZnCl2, HgCl2, CoCl2) at organism-appropriate temperature (60 C for 24 h for thermophiles in the cited study), reading OD600 spectrophotometrically, and determining Minimum Inhibitory Concentrations (MIC, mmol/L).",
+  "limitations": [
+    "Measured heavy-metal MIC depends strongly on free-ion bioavailability in the chosen medium: complex organic media (peptone, yeast extract, phosphates) chelate or precipitate divalent metal ions, shifting apparent MIC compared with minimal defined media.",
+    "Metal stock solutions were gently acidified with HNO3 and stored <=1 month at 4 C to maintain solubility; medium pH shifts from acidified stocks can confound toxicity if unchecked.",
+    "The cited article contains multiple unresolved internal discrepancies preserved verbatim without reconciliation: (a) Methods Section s2 lists lower concentration ranges (CuSO4 0.5-15 mM, MnSO4 0.05-3 mM, ZnCl2 1-10 mM, HgCl2 0.005-1 mM, CoCl2 0.05-2 mM) than Results Table 3 (MICs up to 25, 15, 15, 2.5, and 10 mM, respectively, with units omitted in Table 3 headers); (b) Table 4 ('Estimated EC50 values') omits units and contains physically impossible negative values (e.g., -0.4687 to -4.453) and EC50s exceeding Table 3 MICs (e.g., 63.93 vs 25 mM CuSO4; 13.63 vs 0.5 mM HgCl2); (c) Methods states 27 isolates whereas Tables 3-4 list 30 isolates; and (d) Section s3 prose states lowest Hg MIC 0.25 mM whereas Table 3 lists 0.1 and 0.2 mM.",
+    "Growth tolerance in liquid metal-salt dilutions does not distinguish intracellular bioaccumulation, efflux pumping, or extracellular precipitation; this record assigns no metal-tolerance score to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9469766/",
+      "title": "Coexistence of Heavy Metal Tolerance and Antibiotic Resistance in Thermophilic Bacteria Belonging to Genus Geobacillus",
+      "claim": "HNO3-acidified autoclaved metal stocks (CuSO4, MnSO4, ZnCl2, HgCl2, CoCl2, stored <=1 month at 4 C) are tested in triplicate liquid tube dilutions incubated 24 h at 60 C and read at OD600 to determine MIC and EC50.",
+      "locator": "xml:#s2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9469766/",
+      "title": "Coexistence of Heavy Metal Tolerance and Antibiotic Resistance in Thermophilic Bacteria Belonging to Genus Geobacillus",
+      "claim": "Results Table 3 reports heavy-metal MICs up to 25 mM CuSO4, 15 mM MnSO4, 15 mM ZnCl2, 10 mM CoCl2, and 2.5 mM HgCl2 (with internal Methods-vs-Table-3 concentration, 27-vs-30 isolate, 0.25-vs-0.1 mM Hg, and Table 4 EC50 anomalies disclosed).",
+      "locator": "xml:#s3",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1007074",
+      "term_name": "metal tolerance",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO metal tolerance is the phenotype class quantified operationally by liquid heavy-metal MIC assays.",
+          "locator": "/graphs/0/nodes/1437",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000064",
+      "term_name": "tolerates",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO tolerates is an object property quantified across graded Cu, Mn, Zn, Hg, and Co salt concentrations in liquid culture.",
+          "locator": "/graphs/0/nodes/1513",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000065",
+      "term_name": "does not tolerate",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "locator": "/graphs/0/nodes/1514",
+          "source_license": "CC-BY-4.0",
+          "claim": "METPO object property does not tolerate tested via heavy-metal MIC growth inhibition above tolerable concentrations."
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Prepare heavy-metal stock solutions from chloride and sulfate salts (CuSO4, MnSO4, ZnCl2, HgCl2, CoCl2) in distilled water gently acidified with HNO3, autoclave, and store at 4 C for <=1 month; perform liquid tube dilutions in triplicate, incubate at target growth temperature (60 C for 24 h for hot-spring thermophiles in the cited study), measure growth at OD600 using a UV-Vis spectrophotometer, and determine MIC (mmol/L).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9469766/",
+        "title": "Coexistence of Heavy Metal Tolerance and Antibiotic Resistance in Thermophilic Bacteria Belonging to Genus Geobacillus",
+        "claim": "HNO3-acidified autoclaved metal stocks (CuSO4, MnSO4, ZnCl2, HgCl2, CoCl2, stored <=1 month at 4 C) are tested in triplicate liquid tube dilutions incubated 24 h at 60 C and read at OD600 to determine MIC and EC50.",
+        "locator": "xml:#s2",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Microbial growth inhibition across graded soluble heavy-metal salt concentrations (Cu2+, Mn2+, Zn2+, Hg2+, Co2+).",
+    "readout": "Spectrophotometric OD600 at 24 h across triplicate dilution tubes used to determine Minimum Inhibitory Concentration (MIC) in mmol/L (mM) (the cited article also prints a Table 4 labeled EC50, excluded as a reliable readout here due to missing units and physically impossible negative values and values exceeding MICs).",
+    "unit": "mmol/L",
+    "interpretation": "MIC (mM) represents the lowest tested metal-salt concentration preventing growth in the exact test medium; interpret metal tolerance strictly within the stated medium chemistry and counter-ion/pH speciation.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9469766/",
+        "title": "Coexistence of Heavy Metal Tolerance and Antibiotic Resistance in Thermophilic Bacteria Belonging to Genus Geobacillus",
+        "claim": "HNO3-acidified autoclaved metal stocks (CuSO4, MnSO4, ZnCl2, HgCl2, CoCl2, stored <=1 month at 4 C) are tested in triplicate liquid tube dilutions incubated 24 h at 60 C and read at OD600 to determine MIC and EC50.",
+        "locator": "xml:#s2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9469766/",
+        "title": "Coexistence of Heavy Metal Tolerance and Antibiotic Resistance in Thermophilic Bacteria Belonging to Genus Geobacillus",
+        "claim": "Results Table 3 reports heavy-metal MICs up to 25 mM CuSO4, 15 mM MnSO4, 15 mM ZnCl2, 10 mM CoCl2, and 2.5 mM HgCl2 (with internal Methods-vs-Table-3 concentration, 27-vs-30 isolate, 0.25-vs-0.1 mM Hg, and Table 4 EC50 anomalies disclosed).",
+        "locator": "xml:#s3",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "Section s2 specifies triplicate samples and EC50 calculation relative to growth but does not explicitly describe uninoculated metal-salt precipitation blanks or metal-free positive growth control tubes."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact basal liquid medium used for the tube dilutions, final pH after adding HNO3-acidified metal stocks, initial inoculum density, and resolution of the Methods vs Table 3 concentration-range discrepancy are not resolved in the cited article."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:38:19Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/heavy-metal-mic-tolerance-assay/2026-12-10T063819Z-assay-microbio-curation-07ad78.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:18:38Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/heavy-metal-mic-tolerance-assay/2026-12-10T071838Z-assay-microbio-curation-af2d3d.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:33:42Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Resolve residual minor wording notes from independent re-review",
+      "history_file": "history/records/heavy-metal-mic-tolerance-assay/2026-12-10T073342Z-assay-microbio-curation-b4303e.yaml"
+    }
+  ]
+}

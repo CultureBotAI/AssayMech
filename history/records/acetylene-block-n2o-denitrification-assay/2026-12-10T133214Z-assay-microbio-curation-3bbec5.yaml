@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/acetylene-block-n2o-denitrification-assay.yaml",
+    "slug": "acetylene-block-n2o-denitrification-assay"
+  },
+  "session": {
+    "id": "2026-12-10T133214Z-assay-microbio-curation-3bbec5",
+    "timestamp": "2026-12-10T13:32:14Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "details": "Author Wave 2 operational microbiology characterization assay AssayMech:acetylene-block-n2o-denitrification-assay (Acetylene-inhibition (C2H2 block) headspace GC N2O potential denitrification assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC13831260/ and pinned METPO metadata."
+    }
+  ]
+}

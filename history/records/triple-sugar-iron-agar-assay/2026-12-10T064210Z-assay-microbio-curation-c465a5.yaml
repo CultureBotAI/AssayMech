@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/triple-sugar-iron-agar-assay.yaml",
+    "slug": "triple-sugar-iron-agar-assay"
+  },
+  "session": {
+    "id": "2026-12-10T064210Z-assay-microbio-curation-c465a5",
+    "timestamp": "2026-12-10T06:42:10Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "details": "Author operational microbiology characterization assay AssayMech:triple-sugar-iron-agar-assay (Triple Sugar Iron (TSI) agar slant-and-butt fermentation, gas, and H2S assay) grounded in verified primary method source https://pmc.ncbi.nlm.nih.gov/articles/PMC12674966/ and pinned METPO metadata."
+    }
+  ]
+}

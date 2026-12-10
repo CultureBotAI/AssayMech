@@ -1,0 +1,61 @@
+{
+  "source_id": "stiefel2015",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4337318/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#Sec1": {
+      "section_title": "Background",
+      "facts": [
+        "Membrane integrity is an indirect viability proxy distinct from culturable replication; premixed SYTO 9/PI kits prevent separate background subtraction."
+      ]
+    },
+    "xml:#Sec10": {
+      "section_title": "Binding affinity of SYTO9 to live and dead cells",
+      "facts": [
+        "Explains how Gram-negative SYTO 9 permeability artifacts cause live-cell overestimation in combined staining."
+      ]
+    },
+    "xml:#Sec11": {
+      "section_title": "Bleaching of SYTO9",
+      "facts": [
+        "Requires parallel 0.9% NaCl buffer-substitution replicates to quantify and subtract empirical SYTO 9 photobleaching."
+      ]
+    },
+    "xml:#Sec12": {
+      "section_title": "Background fluorescence",
+      "facts": [
+        "Quantifies 2.7% SYTO 9 cross-signal bleed-through into the 645 nm channel and demonstrates nonlinear G/R curves after background correction."
+      ]
+    },
+    "xml:#Sec19": {
+      "section_title": "Microplate reader",
+      "facts": [
+        "Microplate protocol uses 100 uL suspension + 50 uL 2.5 uM SYTO 9 (15 min dark, Ex 488/20 Em 528/20 & 645/40) followed by 50 uL 15 uM PI (15 min dark)."
+      ]
+    },
+    "xml:#Sec3": {
+      "section_title": "Approach to obtain live and dead bacterial cells",
+      "facts": [
+        "Live (0.9% NaCl) and dead (70% isopropanol, verified 0 CFU with <10% OD change) calibration standards establish controlled live/dead ratios."
+      ]
+    },
+    "xml:#Sec4": {
+      "section_title": "SYTO9 staining",
+      "facts": [
+        "Dead Gram-negative P. aeruginosa cells display 18-fold higher SYTO 9 fluorescence than equal numbers of live cells (also observed in E. coli, unlike Gram-positive S. aureus/B. subtilis)."
+      ]
+    },
+    "xml:#Sec5": {
+      "section_title": "SYTO9 signal after counterstaining with PI",
+      "facts": [
+        "PI displaces 85%-87% of dead-cell SYTO 9 signal, yet dead P. aeruginosa still retain 2.7-fold higher SYTO 9 RFU than live cells; SYTO 9 bleaches 4%-8% every 5 min."
+      ]
+    },
+    "xml:#Sec6": {
+      "section_title": "PI signal after counterstaining",
+      "facts": [
+        "Unbound PI produces ~700 RFU background at 645 nm compared with ~1,200 RFU from dead cells after background subtraction."
+      ]
+    }
+  }
+}

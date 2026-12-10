@@ -1,0 +1,25 @@
+{
+  "source_id": "aragosa2021",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8200220/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec2dot2-polymers-13-01870": {
+      "section_title": "2.2. Screening for Endospore Forming Bacteria",
+      "facts": [
+        "Fixed smears are covered with blotting paper saturated with 0.5% malachite green (or 0.5% methylene blue) over a steaming bath, rinsed with distilled water, counterstained with 2.5% safranin, and examined at 100x oil immersion where endospores appear green (or blue) and vegetative cells appear red."
+      ]
+    },
+    "xml:#sec2dot3dot2-polymers-13-01870": {
+      "section_title": "2.3.2. Sudan Black Staining on Glass Slides",
+      "facts": [
+        "Heat-fixed smears are stained with ethanolic Sudan Black B for 15 min, washed with xylene, counterstained with 5% aqueous safranin for 1 min, and examined at 100x oil immersion for blue-black cytoplasmic granules presumptive of PHB accumulation."
+      ]
+    },
+    "xml:#sec3dot2-polymers-13-01870": {
+      "section_title": "3.2. Screening for Endospore Forming Bacteria",
+      "facts": [
+        "Results report malachite green retention by endospores and note that alternative methylene blue endospore staining required 0.5% dye at pH 12 for optimal visualization in the tested strains."
+      ]
+    }
+  }
+}

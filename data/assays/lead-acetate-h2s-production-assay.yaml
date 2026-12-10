@@ -1,0 +1,114 @@
+{
+  "id": "AssayMech:lead-acetate-h2s-production-assay",
+  "name": "Lead-acetate paper strip hydrogen sulfide (H2S) production assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Detect microbial hydrogen sulfide (H2S) production using lead-acetate-impregnated test paper (Art. No. RZK01472), observing browning or blackening of the paper due to lead sulfide formation.",
+  "limitations": [
+    "Lead-acetate test paper is substantially more sensitive than iron-salt agar media (such as TSI or SIM) and can detect trace H2S from organic sulfur catabolism that does not blacken iron-based slants; results across lead-acetate and iron-agar assays are therefore not directly interchangeable.",
+    "Lead salts are toxic heavy metals requiring appropriate handling and disposal.",
+    "The cited study provides only a brief qualitative method using commercial lead acetate paper (Art. No. RZK01472) without specifying basal sulfur-containing broth composition, incubation duration, or uninoculated control strips.",
+    "This record defines an operational H2S detection assay and assigns no organism-level result."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12654729/",
+      "title": "Neobacillus terrisolis sp. nov. and Neobacillus solisequens sp. nov. Isolated from Soil",
+      "claim": "H2S production is detected using lead acetate test paper (Art. No. RZK01472) via blackening of the lead acetate reaction product.",
+      "locator": "xml:#sec2dot2-microorganisms-13-02437",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12654729/",
+      "title": "Neobacillus terrisolis sp. nov. and Neobacillus solisequens sp. nov. Isolated from Soil",
+      "claim": "Results record browning of lead acetate test papers as positive evidence of H2S production.",
+      "locator": "xml:#sec3dot1-microorganisms-13-02437",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000202",
+      "term_name": "produces",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO produces is an object property assessed operationally for volatile hydrogen sulfide (H2S) gas evolution captured on lead-acetate paper.",
+          "locator": "/graphs/0/nodes/1522",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Test actively growing microbial cultures for H2S production using commercial lead-acetate test paper (Art. No. RZK01472) and inspect visually for browning or blackening of the test paper.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12654729/",
+        "title": "Neobacillus terrisolis sp. nov. and Neobacillus solisequens sp. nov. Isolated from Soil",
+        "claim": "H2S production is detected using lead acetate test paper (Art. No. RZK01472) via blackening of the lead acetate reaction product.",
+        "locator": "xml:#sec2dot2-microorganisms-13-02437",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Volatile hydrogen sulfide (H2S) gas released by microbial sulfur metabolism.",
+    "readout": "Qualitative visual browning or blackening of lead-acetate test paper.",
+    "interpretation": "Brown-to-black discoloration of lead-acetate paper indicates volatile H2S production reacting to form PbS; unchanged white paper indicates no detectable H2S under the tested medium and incubation duration.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12654729/",
+        "title": "Neobacillus terrisolis sp. nov. and Neobacillus solisequens sp. nov. Isolated from Soil",
+        "claim": "H2S production is detected using lead acetate test paper (Art. No. RZK01472) via blackening of the lead acetate reaction product.",
+        "locator": "xml:#sec2dot2-microorganisms-13-02437",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12654729/",
+        "title": "Neobacillus terrisolis sp. nov. and Neobacillus solisequens sp. nov. Isolated from Soil",
+        "claim": "Results record browning of lead acetate test papers as positive evidence of H2S production.",
+        "locator": "xml:#sec3dot1-microorganisms-13-02437",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "The cited study did not report uninoculated medium headspace controls or known H2S-positive and H2S-negative reference control strains."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Basal sulfur-source medium formulation, incubation duration, temperature, and exact strip placement distance above the culture are not detailed in Section 2.2."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:39:16Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/lead-acetate-h2s-production-assay/2026-12-10T063916Z-assay-microbio-curation-4a8a03.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:19:09Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/lead-acetate-h2s-production-assay/2026-12-10T071909Z-assay-microbio-curation-edca19.yaml"
+    }
+  ]
+}

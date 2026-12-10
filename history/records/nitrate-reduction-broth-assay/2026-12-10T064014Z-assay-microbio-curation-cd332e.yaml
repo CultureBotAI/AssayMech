@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/nitrate-reduction-broth-assay.yaml",
+    "slug": "nitrate-reduction-broth-assay"
+  },
+  "session": {
+    "id": "2026-12-10T064014Z-assay-microbio-curation-cd332e",
+    "timestamp": "2026-12-10T06:40:14Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "details": "Author operational microbiology characterization assay AssayMech:nitrate-reduction-broth-assay (Nitrate broth sulfanilic-acid/naphthylamine and zinc-dust reduction assay) grounded in verified primary method source https://pmc.ncbi.nlm.nih.gov/articles/PMC9834081/ and pinned METPO metadata."
+    }
+  ]
+}

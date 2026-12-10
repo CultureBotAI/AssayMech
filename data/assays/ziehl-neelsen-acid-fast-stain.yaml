@@ -1,0 +1,129 @@
+{
+  "id": "AssayMech:ziehl-neelsen-acid-fast-stain",
+  "name": "Ziehl-Neelsen hot carbol-fuchsin acid-fast microscopy assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Detect acid-fast bacilli in sputum smears (fixation deferred to cited standard procedure) using steamed 0.1% carbol fuchsin primary staining, 25% sulfuric acid decolorization, and 0.1% methylene blue counterstaining examined under 100x oil-immersion brightfield microscopy.",
+  "limitations": [
+    "Sputum smear sensitivity by Ziehl-Neelsen staining is low and variable (reported 20%-80% in cited background; 45.2% false-negative rate relative to Xpert MTB/RIF in the cited study), depending on specimen quality, smear preparation, and microscopic diligence.",
+    "Microscopic acid-fastness does not identify mycobacterial species or establish antimicrobial susceptibility.",
+    "Slide examination is slower than LED auramine fluorescence microscopy (~3x slower per slide in the cited comparison).",
+    "This record defines an operational staining method and assigns no organism-level diagnostic result."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6481031/",
+      "title": "Diagnostic Yield of Fluorescence and Ziehl-Neelsen Staining Techniques in the Diagnosis of Pulmonary Tuberculosis: A Comparative Study in a District Health Facility",
+      "claim": "Ziehl-Neelsen sputum smear microscopy has low and variable sensitivity (20%-80%) depending on specimen collection, smear quality, and microscopic examination.",
+      "locator": "xml:#sec1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6481031/",
+      "title": "Diagnostic Yield of Fluorescence and Ziehl-Neelsen Staining Techniques in the Diagnosis of Pulmonary Tuberculosis: A Comparative Study in a District Health Facility",
+      "claim": "Duplicate smears are prepared from each sputum sample together with positive and negative control smears.",
+      "locator": "xml:#sec2.1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6481031/",
+      "title": "Diagnostic Yield of Fluorescence and Ziehl-Neelsen Staining Techniques in the Diagnosis of Pulmonary Tuberculosis: A Comparative Study in a District Health Facility",
+      "claim": "Smears are flooded with filtered 0.1% carbol fuchsin, steamed and stained for 5 min, rinsed, decolorized with 25% sulfuric acid for 5 min, rinsed, counterstained with 0.1% methylene blue for 1 min, air-dried, and examined under 100x oil immersion.",
+      "locator": "xml:#sec2.2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6481031/",
+      "title": "Diagnostic Yield of Fluorescence and Ziehl-Neelsen Staining Techniques in the Diagnosis of Pulmonary Tuberculosis: A Comparative Study in a District Health Facility",
+      "claim": "In the cited evaluation against Xpert MTB/RIF, Ziehl-Neelsen staining yielded 45.2% false negatives and required roughly three times the slide-reading time of LED fluorescence microscopy.",
+      "locator": "xml:#sec5",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Prepare duplicate smears alongside positive and negative control smears on a staining bridge, flood with filtered 0.1% carbol fuchsin, steam and stain for 5 min, rinse with water and drain, decolorize with 25% sulfuric acid for 5 min, rinse and drain, counterstain with 0.1% methylene blue for 1 min, rinse, air-dry, and examine under a 100x oil-immersion objective.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6481031/",
+        "title": "Diagnostic Yield of Fluorescence and Ziehl-Neelsen Staining Techniques in the Diagnosis of Pulmonary Tuberculosis: A Comparative Study in a District Health Facility",
+        "claim": "Duplicate smears are prepared from each sputum sample together with positive and negative control smears.",
+        "locator": "xml:#sec2.1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6481031/",
+        "title": "Diagnostic Yield of Fluorescence and Ziehl-Neelsen Staining Techniques in the Diagnosis of Pulmonary Tuberculosis: A Comparative Study in a District Health Facility",
+        "claim": "Smears are flooded with filtered 0.1% carbol fuchsin, steamed and stained for 5 min, rinsed, decolorized with 25% sulfuric acid for 5 min, rinsed, counterstained with 0.1% methylene blue for 1 min, air-dried, and examined under 100x oil immersion.",
+        "locator": "xml:#sec2.2",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Acid-fast retention of carbol fuchsin dye against strong mineral-acid decolorization in bacterial cell envelopes.",
+    "readout": "Qualitative visual detection of red carbol-fuchsin-retaining bacilli against a methylene-blue-counterstained background under 100x oil-immersion microscopy.",
+    "interpretation": "Presence of acid-fast bacilli requires verification against concurrent positive and negative control smears; negative smears do not exclude paucibacillary organisms given the high false-negative rate relative to molecular testing.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6481031/",
+        "title": "Diagnostic Yield of Fluorescence and Ziehl-Neelsen Staining Techniques in the Diagnosis of Pulmonary Tuberculosis: A Comparative Study in a District Health Facility",
+        "claim": "Smears are flooded with filtered 0.1% carbol fuchsin, steamed and stained for 5 min, rinsed, decolorized with 25% sulfuric acid for 5 min, rinsed, counterstained with 0.1% methylene blue for 1 min, air-dried, and examined under 100x oil immersion.",
+        "locator": "xml:#sec2.2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6481031/",
+        "title": "Diagnostic Yield of Fluorescence and Ziehl-Neelsen Staining Techniques in the Diagnosis of Pulmonary Tuberculosis: A Comparative Study in a District Health Facility",
+        "claim": "In the cited evaluation against Xpert MTB/RIF, Ziehl-Neelsen staining yielded 45.2% false negatives and required roughly three times the slide-reading time of LED fluorescence microscopy.",
+        "locator": "xml:#sec5",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Positive and negative control smears prepared and stained in parallel with duplicate test smears.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6481031/",
+          "title": "Diagnostic Yield of Fluorescence and Ziehl-Neelsen Staining Techniques in the Diagnosis of Pulmonary Tuberculosis: A Comparative Study in a District Health Facility",
+          "claim": "Duplicate smears are prepared from each sputum sample together with positive and negative control smears.",
+          "locator": "xml:#sec2.1",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO commit 800c9d27913158efdf466edf2cd710dbf1ce893f has no acid-fast staining assay or acid-fast phenotype class."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact smear fixation heating parameters, exact carbol-fuchsin phenol concentration, and microscopic field-count grading scale are deferred to external reference procedures."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:42:43Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/ziehl-neelsen-acid-fast-stain/2026-12-10T064243Z-assay-microbio-curation-59d698.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:21:05Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/ziehl-neelsen-acid-fast-stain/2026-12-10T072105Z-assay-microbio-curation-3c70a6.yaml"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "id": "AssayMech:hydrostatic-pressure-growth-assay",
+  "name": "High hydrostatic pressure microbial cultivation and growth-yield assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify microbial growth rate (r, h^-1) and maximum population density (K, OD600) across elevated hydrostatic pressures (0.1 to 40 MPa) and temperatures (4 to 37 C) by culturing cells in sterilized syringes filled with 3/4 liquid medium and 1/4 oxygen-saturated Fluorinert FC-72 inside dedicated per-timepoint high-pressure bottles (HPBs) to prevent decompression-recompression artifacts.",
+  "limitations": [
+    "Repeated decompression and recompression of a single pressurized vessel stresses cells and alters growth kinetics; each sampling timepoint must therefore occupy its own separate high-pressure bottle (HPB), increasing experimental replication overhead.",
+    "In closed pressurized syringes, dissolved oxygen rapidly limits aerobic growth unless an inert liquid oxygen carrier (1/4 volume oxygen-saturated Fluorinert FC-72) is included.",
+    "Growth rate (r) alone did not resolve pressure affinity in the cited piezotolerant/piezophilic strain (Photobacterium phosphoreum ANT-2200) and had to be evaluated jointly with maximum yield (K, OD600) and DAPI direct cell counts (after sonication/vortexing to disrupt aggregates).",
+    "This record defines an operational hydrostatic-pressure growth assay and assigns no piezophilic/piezotolerant status to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3688590/",
+      "title": "Effects of Hydrostatic Pressure on Growth and Luminescence of a Moderately-Piezophilic Luminous Bacteria Photobacterium phosphoreum ANT-2200",
+      "claim": "Mid-log cultures are inoculated 1:10 into 5 mL syringes with 3/4 SCW medium and 1/4 O2-saturated Fluorinert FC-72 inside dedicated per-timepoint high-pressure bottles at 0.1-40 MPa and 4-37 C, measured by OD600 calibrated to sonicated DAPI counts.",
+      "locator": "xml:#s2a",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3688590/",
+      "title": "Effects of Hydrostatic Pressure on Growth and Luminescence of a Moderately-Piezophilic Luminous Bacteria Photobacterium phosphoreum ANT-2200",
+      "claim": "Logistic fits yield r (h^-1) and K (OD600) across 0.1-40 MPa, demonstrating that pressure affinity cannot always be defined from growth rate r alone without K.",
+      "locator": "xml:#s3a",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1007070",
+      "term_name": "pressure tolerance",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO pressure tolerance is the phenotype class quantified across 0.1-40 MPa hydrostatic pressures via logistic growth parameters r and K.",
+          "locator": "/graphs/0/nodes/1433",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Inoculate mid-log pre-culture 1:10 into 5 mL sterile syringes containing 3/4 seawater complete liquid medium (pH 7.5) and 1/4 oxygen-saturated Fluorinert FC-72 oxygen carrier, load triplicate syringes into separate high-pressure bottles (one HPB per timepoint to avoid decompression-recompression), incubate across hydrostatic pressures (0.1, 10, 22, 30, 40 MPa) and temperatures (4, 13, 20, 30, 37 C), measure OD600 (calibrated to DAPI epifluorescence direct cell counts on 0.2 um polycarbonate filters after sonication), and fit logistic growth rate r (h^-1) and carrying capacity K (OD600).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3688590/",
+        "title": "Effects of Hydrostatic Pressure on Growth and Luminescence of a Moderately-Piezophilic Luminous Bacteria Photobacterium phosphoreum ANT-2200",
+        "claim": "Mid-log cultures are inoculated 1:10 into 5 mL syringes with 3/4 SCW medium and 1/4 O2-saturated Fluorinert FC-72 inside dedicated per-timepoint high-pressure bottles at 0.1-40 MPa and 4-37 C, measured by OD600 calibrated to sonicated DAPI counts.",
+        "locator": "xml:#s2a",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Microbial exponential growth rate (r) and maximum biomass yield (K) as a function of hydrostatic pressure (MPa) and temperature (degC).",
+    "readout": "Logistic-model growth rate r (h^-1) and maximum population density K (OD600, calibrated against DAPI direct cell counts) mapped across 0.1-40 MPa and 4-37 C.",
+    "unit": "h^-1 (and OD600 at MPa)",
+    "interpretation": "Evaluate both growth rate r and maximum density K across atmospheric (0.1 MPa) and elevated hydrostatic pressures (10-40 MPa) because pressure effects can manifest primarily in biomass yield rather than exponential growth rate.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3688590/",
+        "title": "Effects of Hydrostatic Pressure on Growth and Luminescence of a Moderately-Piezophilic Luminous Bacteria Photobacterium phosphoreum ANT-2200",
+        "claim": "Mid-log cultures are inoculated 1:10 into 5 mL syringes with 3/4 SCW medium and 1/4 O2-saturated Fluorinert FC-72 inside dedicated per-timepoint high-pressure bottles at 0.1-40 MPa and 4-37 C, measured by OD600 calibrated to sonicated DAPI counts.",
+        "locator": "xml:#s2a",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3688590/",
+        "title": "Effects of Hydrostatic Pressure on Growth and Luminescence of a Moderately-Piezophilic Luminous Bacteria Photobacterium phosphoreum ANT-2200",
+        "claim": "Logistic fits yield r (h^-1) and K (OD600) across 0.1-40 MPa, demonstrating that pressure affinity cannot always be defined from growth rate r alone without K.",
+        "locator": "xml:#s3a",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Atmospheric-pressure reference condition (0.1 MPa) run identically in syringes with Fluorinert FC-72 across all tested temperatures, plus separate OD600-to-DAPI calibration verification at 0.1 MPa vs 22 MPa.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3688590/",
+          "title": "Effects of Hydrostatic Pressure on Growth and Luminescence of a Moderately-Piezophilic Luminous Bacteria Photobacterium phosphoreum ANT-2200",
+          "claim": "Mid-log cultures are inoculated 1:10 into 5 mL syringes with 3/4 SCW medium and 1/4 O2-saturated Fluorinert FC-72 inside dedicated per-timepoint high-pressure bottles at 0.1-40 MPa and 4-37 C, measured by OD600 calibrated to sonicated DAPI counts.",
+          "locator": "xml:#s2a",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3688590/",
+          "title": "Effects of Hydrostatic Pressure on Growth and Luminescence of a Moderately-Piezophilic Luminous Bacteria Photobacterium phosphoreum ANT-2200",
+          "claim": "Logistic fits yield r (h^-1) and K (OD600) across 0.1-40 MPa, demonstrating that pressure affinity cannot always be defined from growth rate r alone without K.",
+          "locator": "xml:#s3a",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact pressurization/depressurization ramp rates (MPa/min) and uninoculated pressurized medium blank checks are not specified in Section s2a."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:38:36Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/hydrostatic-pressure-growth-assay/2026-12-10T063836Z-assay-microbio-curation-1f45e6.yaml"
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "id": "AssayMech:cefoxitin-disk-diffusion-mrsa-screen-assay",
+  "name": "Cefoxitin 30 ug disc diffusion MRSA susceptibility screening assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Screen confirmed clinical Staphylococcus aureus isolates for methicillin resistance (MRSA versus MSSA) on Mueller-Hinton agar using a 30 ug cefoxitin disc according to CLSI disc diffusion procedures, classifying inhibition zone diameters <=21 mm as methicillin-resistant (MRSA) and >=22 mm as methicillin-sensitive (MSSA), paired with mecA PCR confirmation.",
+  "limitations": [
+    "Sec5 delegates disc diffusion execution to unspecified CLSI procedures without stating the CLSI edition year (unlike Sec6 citing CLSI M07 2012 and Sec8 citing CLSI 2021), inoculum turbidity standardization, Mueller-Hinton agar depth or supplier, incubation temperature, incubation duration, reading illumination, or replicate count.",
+    "Sec15 reports only aggregate totals (32 MRSA and 3 MSSA among 35 confirmed S. aureus clinical isolates) without per-isolate cefoxitin inhibition zone diameters (mm), without reporting whether any isolate was discordant between cefoxitin disc diffusion and mecA PCR, and without linking MRSA/MSSA classification to the nine clinical isolates tabulated in Sec16 Table 3.",
+    "Source-internal omissions and inconsistencies: Sec3 names S. aureus ATCC 25923 as a reference strain for the disc diffusion technique, yet neither Sec5 nor Sec15 reports a cefoxitin zone diameter for ATCC 25923 or any MRSA-positive disc-diffusion QC strain; additionally, Sec4 omits mannitol salt agar (MSA) from phenotypic identification methods even though Sec15 reports 37/40 isolates as mannitol fermenters on MSA.",
+    "Cefoxitin 30 ug disc diffusion is a phenotypic surrogate screen for mec-mediated methicillin resistance and does not by itself distinguish mecA from mecC or borderline beta-lactam resistance without molecular testing.",
+    "This record defines an operational antimicrobial disc diffusion screening assay and assigns no methicillin-resistance or cefoxitin-tolerance outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10920565/",
+      "title": "Sub-inhibitory concentrations of ceftriaxone induce morphological alterations and PIA-independent biofilm formation in Staphylococcus aureus",
+      "claim": "Forty clinical Staphylococcus isolates from Kasr El-Aini Teaching Hospital (July-October 2021) were collected alongside reference strains S. aureus ATCC 29213 (broth microdilution and biofilm), S. aureus ATCC 6538, and S. aureus ATCC 25923 (described as a reference strain for disc diffusion technique from Cairo MIRCEN).",
+      "locator": "xml:#Sec3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10920565/",
+      "title": "Sub-inhibitory concentrations of ceftriaxone induce morphological alterations and PIA-independent biofilm formation in Staphylococcus aureus",
+      "claim": "Isolates were subjected to Gram staining, catalase, tube coagulase tests, and species-confirmation PCR according to Martineau et al. (without listing mannitol salt agar).",
+      "locator": "xml:#Sec4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10920565/",
+      "title": "Sub-inhibitory concentrations of ceftriaxone induce morphological alterations and PIA-independent biofilm formation in Staphylococcus aureus",
+      "claim": "Cefoxitin disc diffusion was performed per CLSI procedures on Mueller-Hinton agar using a 30 ug cefoxitin disc (HiMedia, Mumbai, India), scoring inhibition zone diameter <=21 mm as methicillin-resistant and >=22 mm as methicillin-sensitive, with MRSA isolates further identified by mecA gene detection.",
+      "locator": "xml:#Sec5",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10920565/",
+      "title": "Sub-inhibitory concentrations of ceftriaxone induce morphological alterations and PIA-independent biofilm formation in Staphylococcus aureus",
+      "claim": "Antimicrobial stock solutions (ampicillin, ceftriaxone, norfloxacin, gentamicin) were prepared according to CLSI M07 2012 guidelines.",
+      "locator": "xml:#Sec6",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10920565/",
+      "title": "Sub-inhibitory concentrations of ceftriaxone induce morphological alterations and PIA-independent biofilm formation in Staphylococcus aureus",
+      "claim": "Broth microdilution MICs for ampicillin, ceftriaxone, norfloxacin, and gentamicin were determined according to CLSI Performance Standards for Antimicrobial Susceptibility Testing, 2021.",
+      "locator": "xml:#Sec8",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10920565/",
+      "title": "Sub-inhibitory concentrations of ceftriaxone induce morphological alterations and PIA-independent biofilm formation in Staphylococcus aureus",
+      "claim": "Of 40 clinical isolates (37 mannitol fermenters on MSA; 32 tube coagulase positive plus 3 coagulase-negative confirmed by SA442 108 bp PCR), 32 of 35 confirmed S. aureus isolates were identified as MRSA and 3 as MSSA by cefoxitin disc diffusion and mecA PCR (530 bp amplicon in Fig. 1B), without tabulating individual zone diameters.",
+      "locator": "xml:#Sec15",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10920565/",
+      "title": "Sub-inhibitory concentrations of ceftriaxone induce morphological alterations and PIA-independent biofilm formation in Staphylococcus aureus",
+      "claim": "Table 3 tabulates broth microdilution MICs and biofilm categories for 9 randomly selected clinical S. aureus isolates and ATCC 29213/ATCC 6538 without indicating which clinical isolates were MRSA versus MSSA.",
+      "locator": "xml:#Sec16",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000064",
+      "term_name": "tolerates",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO tolerates captures cefoxitin growth non-inhibition (inhibition zone diameter <=21 mm around a 30 ug cefoxitin disc, categorized as methicillin-resistant S. aureus / MRSA).",
+          "locator": "/graphs/0/nodes/1513",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000065",
+      "term_name": "does not tolerate",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO does not tolerate captures cefoxitin growth inhibition (inhibition zone diameter >=22 mm around a 30 ug cefoxitin disc, categorized as methicillin-sensitive S. aureus / MSSA).",
+          "locator": "/graphs/0/nodes/1514",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Confirm clinical Staphylococcus isolates as S. aureus by Gram staining, catalase, tube coagulase, and species-specific PCR (Sec3, Sec4, Sec15). Perform cefoxitin disc diffusion according to CLSI procedures on Mueller-Hinton agar using a 30 ug cefoxitin disc (HiMedia, Mumbai, India), measure the inhibition zone diameter (mm), classify <=21 mm as methicillin-resistant (MRSA) and >=22 mm as methicillin-sensitive (MSSA), and further confirm MRSA isolates by mecA gene PCR (530 bp amplicon; Sec5, Sec15).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10920565/",
+        "title": "Sub-inhibitory concentrations of ceftriaxone induce morphological alterations and PIA-independent biofilm formation in Staphylococcus aureus",
+        "claim": "Cefoxitin disc diffusion was performed per CLSI procedures on Mueller-Hinton agar using a 30 ug cefoxitin disc (HiMedia, Mumbai, India), scoring inhibition zone diameter <=21 mm as methicillin-resistant and >=22 mm as methicillin-sensitive, with MRSA isolates further identified by mecA gene detection.",
+        "locator": "xml:#Sec5",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10920565/",
+        "title": "Sub-inhibitory concentrations of ceftriaxone induce morphological alterations and PIA-independent biofilm formation in Staphylococcus aureus",
+        "claim": "Forty clinical Staphylococcus isolates from Kasr El-Aini Teaching Hospital (July-October 2021) were collected alongside reference strains S. aureus ATCC 29213 (broth microdilution and biofilm), S. aureus ATCC 6538, and S. aureus ATCC 25923 (described as a reference strain for disc diffusion technique from Cairo MIRCEN).",
+        "locator": "xml:#Sec3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10920565/",
+        "title": "Sub-inhibitory concentrations of ceftriaxone induce morphological alterations and PIA-independent biofilm formation in Staphylococcus aureus",
+        "claim": "Isolates were subjected to Gram staining, catalase, tube coagulase tests, and species-confirmation PCR according to Martineau et al. (without listing mannitol salt agar).",
+        "locator": "xml:#Sec4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10920565/",
+        "title": "Sub-inhibitory concentrations of ceftriaxone induce morphological alterations and PIA-independent biofilm formation in Staphylococcus aureus",
+        "claim": "Of 40 clinical isolates (37 mannitol fermenters on MSA; 32 tube coagulase positive plus 3 coagulase-negative confirmed by SA442 108 bp PCR), 32 of 35 confirmed S. aureus isolates were identified as MRSA and 3 as MSSA by cefoxitin disc diffusion and mecA PCR (530 bp amplicon in Fig. 1B), without tabulating individual zone diameters.",
+        "locator": "xml:#Sec15",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Staphylococcus aureus lawn growth inhibition around a 30 ug cefoxitin disc on Mueller-Hinton agar as a phenotypic surrogate for methicillin resistance (MRSA versus MSSA).",
+    "readout": "Quantitative inhibition zone diameter (mm) interpreted with CLSI categorical breakpoints (<=21 mm = methicillin-resistant / MRSA; >=22 mm = methicillin-sensitive / MSSA); individual zone diameters were omitted from Sec15, which reported 32 MRSA and 3 MSSA of 35 confirmed S. aureus isolates.",
+    "unit": "mm",
+    "interpretation": "An inhibition zone diameter <=21 mm around a 30 ug cefoxitin disc indicates growth non-inhibition (cefoxitin tolerance / presumptive MRSA), whereas >=22 mm indicates growth inhibition (cefoxitin non-tolerance / presumptive MSSA); mecA PCR (530 bp amplicon) confirms mecA-mediated methicillin resistance.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10920565/",
+        "title": "Sub-inhibitory concentrations of ceftriaxone induce morphological alterations and PIA-independent biofilm formation in Staphylococcus aureus",
+        "claim": "Cefoxitin disc diffusion was performed per CLSI procedures on Mueller-Hinton agar using a 30 ug cefoxitin disc (HiMedia, Mumbai, India), scoring inhibition zone diameter <=21 mm as methicillin-resistant and >=22 mm as methicillin-sensitive, with MRSA isolates further identified by mecA gene detection.",
+        "locator": "xml:#Sec5",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10920565/",
+        "title": "Sub-inhibitory concentrations of ceftriaxone induce morphological alterations and PIA-independent biofilm formation in Staphylococcus aureus",
+        "claim": "Of 40 clinical isolates (37 mannitol fermenters on MSA; 32 tube coagulase positive plus 3 coagulase-negative confirmed by SA442 108 bp PCR), 32 of 35 confirmed S. aureus isolates were identified as MRSA and 3 as MSSA by cefoxitin disc diffusion and mecA PCR (530 bp amplicon in Fig. 1B), without tabulating individual zone diameters.",
+        "locator": "xml:#Sec15",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "Although Sec3 notes S. aureus ATCC 25923 was obtained as a reference strain for the disc diffusion technique, neither Sec5 nor Sec15 reports cefoxitin zone diameters for ATCC 25923, any MRSA-positive disc-diffusion QC strain, or unmedicated blank discs (Fig. 1B positive control pertains solely to mecA PCR)."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "CLSI document edition year for disc diffusion (Sec5 omits it while Sec6 cites CLSI M07 2012 and Sec8 cites CLSI 2021), inoculum turbidity (McFarland standard), swabbing method, Mueller-Hinton agar brand and depth, incubation temperature and duration, zone-reading lighting criteria, replicate count, and per-isolate zone diameters (and MRSA/MSSA mapping for isolates in Sec16 Table 3) are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T15:58:26Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/cefoxitin-disk-diffusion-mrsa-screen-assay/2026-12-10T155826Z-assay-microbio-curation-99c428.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:38:08Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "history_file": "history/records/cefoxitin-disk-diffusion-mrsa-screen-assay/2026-12-10T163808Z-assay-microbio-curation-18816a.yaml"
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "id": "AssayMech:esculin-hydrolysis-spot-assay",
+  "name": "Rapid sodium chloride-esculin-ferric-citrate hydrolysis spot assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Rapidly screen Gram-positive catalase-negative cocci for salt-tolerant esculin hydrolysis by rubbing a 24 h blood-agar colony onto Whatman No. 2 filter paper impregnated with 0.2% esculin, 0.05% ammonium ferric citrate, and 5% NaCl (pH 5.6 +/- 0.2), incubating humidified aerobically at 37 C for 30-60 min (discarding after 90 min), and scoring black esculetin-iron complex formation.",
+  "limitations": [
+    "Strict reading-time cutoff is essential: all 182 Enterococcus isolates turned black within 30-60 min, whereas delayed false-positive blackening occurred among bile-esculin-positive Streptococcus isolates at 4-24 h (reported as 2 isolates at 24 h in Section sec2-8 prose and Table 3 body versus 2 isolates at 4 h and 3 at ~24 h in Table 3 footnote b); tests must therefore be discarded after 90 min.",
+    "This rapid spot assay specifically combines 5% NaCl tolerance with esculin hydrolysis for presumptive differentiation of Enterococcus from bile-esculin-positive streptococci and was validated against conventional bile esculin azide (BEA) agar and 6.5% NaCl broth.",
+    "Cold-stored reagent (4-6 C) forms a precipitate that must be gently heated back into solution before pipetting onto filter paper, and humidification (2-5 mL water in Petri dish) is required to prevent drying.",
+    "This record defines an operational rapid esculin hydrolysis assay and assigns no organism-level outcome."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6771325/",
+      "title": "Study of vancomycin and high-level aminoglycoside-resistant Enterococcus species and evaluation of a rapid spot test for enterococci from Central Referral Hospital, Sikkim, India",
+      "claim": "0.25 mL of 0.2% esculin, 0.05% ammonium ferric citrate, 5% NaCl phosphate-buffered solution (pH 5.6 +/- 0.2) is pipetted onto 1.8 x 1.8 cm Whatman No. 2 filter paper, inoculated with a 24 h blood-agar colony, and incubated humidified at 37 C with E. faecalis ATCC 29212/51299 (+) and S. aureus (-) controls.",
+      "locator": "xml:#sec2-6",
+      "source_license": "CC-BY-NC-SA-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6771325/",
+      "title": "Study of vancomycin and high-level aminoglycoside-resistant Enterococcus species and evaluation of a rapid spot test for enterococci from Central Referral Hospital, Sikkim, India",
+      "claim": "All 182 enterococcal isolates turned black within 30-60 min, whereas bile-esculin-positive streptococci turned positive only at 4-24 h, establishing a 90 min cutoff to prevent false positives.",
+      "locator": "xml:#sec2-8",
+      "source_license": "CC-BY-NC-SA-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000013",
+      "term_name": "hydrolyzes",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO hydrolyzes is an object property tested operationally for beta-glucosidase-mediated hydrolysis of 0.2% esculin to esculetin forming a black ferric complex.",
+          "locator": "/graphs/0/nodes/1468",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Dissolve 2 g esculin, 0.5 g ammonium ferric citrate, 50 g NaCl, 0.4 g K2HPO4, and 0.1 g KH2PO4 in 1,000 mL distilled water (pH 5.6 +/- 0.2; warm gently if cold-stored precipitate forms); pipette 0.25 mL onto a 1.8 x 1.8 cm Whatman No. 2 filter paper square on a microscope slide, rub a 24 h blood-agar colony onto the center, place on glass rods in an 11 cm Petri dish with 2-5 mL water to maintain humidity, incubate aerobically at 37 C for 30-60 min (maximum 90 min cutoff), and inspect for blackening.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6771325/",
+        "title": "Study of vancomycin and high-level aminoglycoside-resistant Enterococcus species and evaluation of a rapid spot test for enterococci from Central Referral Hospital, Sikkim, India",
+        "claim": "0.25 mL of 0.2% esculin, 0.05% ammonium ferric citrate, 5% NaCl phosphate-buffered solution (pH 5.6 +/- 0.2) is pipetted onto 1.8 x 1.8 cm Whatman No. 2 filter paper, inoculated with a 24 h blood-agar colony, and incubated humidified at 37 C with E. faecalis ATCC 29212/51299 (+) and S. aureus (-) controls.",
+        "locator": "xml:#sec2-6",
+        "source_license": "CC-BY-NC-SA-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6771325/",
+        "title": "Study of vancomycin and high-level aminoglycoside-resistant Enterococcus species and evaluation of a rapid spot test for enterococci from Central Referral Hospital, Sikkim, India",
+        "claim": "All 182 enterococcal isolates turned black within 30-60 min, whereas bile-esculin-positive streptococci turned positive only at 4-24 h, establishing a 90 min cutoff to prevent false positives.",
+        "locator": "xml:#sec2-8",
+        "source_license": "CC-BY-NC-SA-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Enzymatic hydrolysis of esculin to esculetin (chelating ferric citrate to form a black complex) in the presence of 5% NaCl.",
+    "readout": "Qualitative appearance of black coloration over the inoculated filter-paper spot within 30-60 min (discarded after 90 min).",
+    "interpretation": "Black spot formation within 30-60 min (validated against positive E. faecalis ATCC 29212/51299 and negative S. aureus controls) indicates rapid salt-tolerant esculin hydrolysis characteristic of Enterococcus; discard after 90 min to avoid delayed streptococcal false positives.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6771325/",
+        "title": "Study of vancomycin and high-level aminoglycoside-resistant Enterococcus species and evaluation of a rapid spot test for enterococci from Central Referral Hospital, Sikkim, India",
+        "claim": "0.25 mL of 0.2% esculin, 0.05% ammonium ferric citrate, 5% NaCl phosphate-buffered solution (pH 5.6 +/- 0.2) is pipetted onto 1.8 x 1.8 cm Whatman No. 2 filter paper, inoculated with a 24 h blood-agar colony, and incubated humidified at 37 C with E. faecalis ATCC 29212/51299 (+) and S. aureus (-) controls.",
+        "locator": "xml:#sec2-6",
+        "source_license": "CC-BY-NC-SA-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6771325/",
+        "title": "Study of vancomycin and high-level aminoglycoside-resistant Enterococcus species and evaluation of a rapid spot test for enterococci from Central Referral Hospital, Sikkim, India",
+        "claim": "All 182 enterococcal isolates turned black within 30-60 min, whereas bile-esculin-positive streptococci turned positive only at 4-24 h, establishing a 90 min cutoff to prevent false positives.",
+        "locator": "xml:#sec2-8",
+        "source_license": "CC-BY-NC-SA-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Positive control Enterococcus faecalis ATCC 29212 (or ATCC 51299) and negative control Staphylococcus aureus run in parallel; assay benchmarked against bile esculin azide (BEA) agar and 6.5% NaCl broth.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6771325/",
+          "title": "Study of vancomycin and high-level aminoglycoside-resistant Enterococcus species and evaluation of a rapid spot test for enterococci from Central Referral Hospital, Sikkim, India",
+          "claim": "0.25 mL of 0.2% esculin, 0.05% ammonium ferric citrate, 5% NaCl phosphate-buffered solution (pH 5.6 +/- 0.2) is pipetted onto 1.8 x 1.8 cm Whatman No. 2 filter paper, inoculated with a 24 h blood-agar colony, and incubated humidified at 37 C with E. faecalis ATCC 29212/51299 (+) and S. aureus (-) controls.",
+          "locator": "xml:#sec2-6",
+          "source_license": "CC-BY-NC-SA-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6771325/",
+          "title": "Study of vancomycin and high-level aminoglycoside-resistant Enterococcus species and evaluation of a rapid spot test for enterococci from Central Referral Hospital, Sikkim, India",
+          "claim": "All 182 enterococcal isolates turned black within 30-60 min, whereas bile-esculin-positive streptococci turned positive only at 4-24 h, establishing a 90 min cutoff to prevent false positives.",
+          "locator": "xml:#sec2-8",
+          "source_license": "CC-BY-NC-SA-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Note a minor internal wording discrepancy in Section sec2-8 between prose ('two streptococci ... 24 h later') and Table 3 footnote ('Two isolates were positive ... at 4 h and three ~24 h later'), preserved here without reconciliation."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:37:49Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/esculin-hydrolysis-spot-assay/2026-12-10T063749Z-assay-microbio-curation-44018d.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:18:22Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/esculin-hydrolysis-spot-assay/2026-12-10T071822Z-assay-microbio-curation-13c584.yaml"
+    }
+  ]
+}

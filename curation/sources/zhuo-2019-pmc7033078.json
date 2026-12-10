@@ -1,0 +1,25 @@
+{
+  "source_id": "zhuo-2019-pmc7033078",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7033078/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#Sec4": {
+      "section_title": "Chemotaxonomic characterisation",
+      "facts": [
+        "Cell-wall DAP isomer analysis followed Hasegawa et al. (1983), and cell-wall peptidoglycan was extracted and identified by TLC after hydrolysis with 6 M HCl at 100 °C for 18 h (Komagata and Suzuki 1987)."
+      ]
+    },
+    "xml:#Sec6": {
+      "section_title": "Results and discussion",
+      "facts": [
+        "Strain CHu50b-6-2T exhibited B1α-type peptidoglycan (printed verbatim as 'pepdidoglycan') and DAB as diagnostic diamino acid in Table 3 (footnote printed 'DAB, 4-diaminobutyric acid'), with comparative genus peptidoglycan types taken from literature and no Hasegawa DAP diagnostic outcome reported."
+      ]
+    },
+    "xml:#Sec7": {
+      "section_title": "Description of Lacisediminihabitans profunda gen. nov.",
+      "facts": [
+        "Genus description of Lacisediminihabitans reports B1α cell-wall peptidoglycan containing 2,4-diaminobutyric acid as the diagnostic diamino acid."
+      ]
+    }
+  }
+}

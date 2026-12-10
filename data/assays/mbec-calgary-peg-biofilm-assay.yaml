@@ -1,0 +1,220 @@
+{
+  "id": "AssayMech:mbec-calgary-peg-biofilm-assay",
+  "name": "Calgary Biofilm Device (96-peg lid) Minimum Biofilm Eradication Concentration (MBEC) assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Determine antimicrobial Minimum Biofilm Eradication Concentration (MBEC) and concurrent shed-planktonic MIC by cultivating biofilms for 24 h at 37 °C on 96-well polystyrene peg lids (NUNC-TSP), challenging rinsed pegs across serial two-fold antibiotic dilutions for 24 h, detaching surviving biofilm cells with DNase I (25 ug/mL, 30 min) and 10-min sonication, and enumerating survival by plate counts.",
+  "limitations": [
+    "Protocol was demonstrated in Pseudomonas aeruginosa PAO1 in defined BM2 succinate medium +/- 0.75% (w/v) exogenous salmon sperm DNA, incorporating a non-standard 25 ug/mL DNase I pre-sonication step specific to eDNA-rich biofilms.",
+    "Source-internal unit & arithmetic defects: (1) Tables 1-2 and s4g omit explicit concentration units for all reported MIC and MBEC numbers (ug/mL is only indirectly inferable from s2g NCCLS text); (2) s2g claims 8- and 64-fold MBEC increases with DNA whereas Table 1 PAO1 ratios span 4-, 8-, 64-, and 128-fold; (3) s4g states 0.75% DNA was non-toxic in 2 mM Mg2+ whereas s2e notes biofilm inhibition >=0.5% DNA.",
+    "Shaking speed (rpm), antibiotic dilution ranges, sonicator power/frequency, recovery agar medium/incubation time, and antibiotic-free growth or sterile-blank peg controls are omitted from s4g.",
+    "This record defines an operational peg-biofilm antimicrobial eradication assay and assigns no MBEC value to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2581603/",
+      "title": "Extracellular DNA Chelates Cations and Induces Antibiotic Resistance in Pseudomonas aeruginosa Biofilms",
+      "claim": "P. aeruginosa PAO1 biofilms were cultivated on NUNC-TSP pegs prior to washing and confocal fluorescence staining.",
+      "locator": "xml:#s4c",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2581603/",
+      "title": "Extracellular DNA Chelates Cations and Induces Antibiotic Resistance in Pseudomonas aeruginosa Biofilms",
+      "claim": "Biofilms were cultivated in 96-well format on polystyrene pegs (Nunc-TSP) in BM2 defined medium (20 mM succinate, 200 uL/well) with crystal violet biofilm quantification.",
+      "locator": "xml:#s4f",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2581603/",
+      "title": "Extracellular DNA Chelates Cations and Induces Antibiotic Resistance in Pseudomonas aeruginosa Biofilms",
+      "claim": "Calgary Biofilm Device peg-lid biofilms seeded at 1.5 x 10^6 CFU/well for 24 h at 37 °C were rinsed 2x in 0.9% NaCl, challenged 24 h in two-fold antibiotic dilutions (reading planktonic MIC by OD600), rinsed 2x, treated with 25 ug/mL DNase I (30 min), sonicated 10 min, and serially plated for MBEC (4 replicates).",
+      "locator": "xml:#s4g",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2581603/",
+      "title": "Extracellular DNA Chelates Cations and Induces Antibiotic Resistance in Pseudomonas aeruginosa Biofilms",
+      "claim": "Tables 1-2 report median planktonic MIC and biofilm MBEC values for polymyxin B, colistin, gentamicin, and tobramycin in PAO1 and PA3553::lux with and without 0.75% DNA (omitting explicit table units and exhibiting fold-change prose mismatches).",
+      "locator": "xml:#s2g",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2581603/",
+      "title": "Extracellular DNA Chelates Cations and Induces Antibiotic Resistance in Pseudomonas aeruginosa Biofilms",
+      "claim": "Defines the P. aeruginosa PAO1 parent strain and PA3553::lux (arnC) mutant used across biofilm assays.",
+      "locator": "xml:#s4a",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2581603/",
+      "title": "Extracellular DNA Chelates Cations and Induces Antibiotic Resistance in Pseudomonas aeruginosa Biofilms",
+      "claim": "Reports biofilm inhibition at >=0.5% exogenous DNA, contrasting with s4g's statement that 0.75% DNA was non-toxic in 2 mM Mg2+.",
+      "locator": "xml:#s2e",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1007077",
+      "term_name": "biofilm formation capability",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO biofilm formation capability underlies the pre-formed peg biofilms (quantified by crystal violet in s4f) whose antimicrobial eradication tolerance is tested in s4g.",
+          "locator": "/graphs/0/nodes/1439",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000064",
+      "term_name": "tolerates",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO tolerates captures microbial antimicrobial resistance/tolerance—non-inhibition of planktonic growth (elevated MIC) and survival of peg biofilms below the MBEC.",
+          "locator": "/graphs/0/nodes/1513",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000065",
+      "term_name": "does not tolerate",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO does not tolerate captures antimicrobial growth inhibition (susceptibility) measured concurrently via shed planktonic OD600 MIC (whereas MBEC measures complete biofilm eradication/killing rather than growth inhibition alone).",
+          "locator": "/graphs/0/nodes/1514",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Inoculate 96-well plates (200 uL BM2 defined succinate medium per well, 1.5 x 10^6 CFU/well) fitted with NUNC-TSP polystyrene peg lids and incubate with shaking at 37 °C for 24 h; rinse pegs twice in 0.9% NaCl, transfer to serial two-fold antibiotic challenge plates for 24 h (reading shed planktonic MIC by OD600), rinse pegs twice in 0.9% NaCl, treat with 25 ug/mL DNase I for 30 min, sonicate 10 min to detach survivors, and serially dilute/plate to identify MBEC (lowest concentration giving complete biofilm killing, median of 4 replicates).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2581603/",
+        "title": "Extracellular DNA Chelates Cations and Induces Antibiotic Resistance in Pseudomonas aeruginosa Biofilms",
+        "claim": "Calgary Biofilm Device peg-lid biofilms seeded at 1.5 x 10^6 CFU/well for 24 h at 37 °C were rinsed 2x in 0.9% NaCl, challenged 24 h in two-fold antibiotic dilutions (reading planktonic MIC by OD600), rinsed 2x, treated with 25 ug/mL DNase I (30 min), sonicated 10 min, and serially plated for MBEC (4 replicates).",
+        "locator": "xml:#s4g",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2581603/",
+        "title": "Extracellular DNA Chelates Cations and Induces Antibiotic Resistance in Pseudomonas aeruginosa Biofilms",
+        "claim": "P. aeruginosa PAO1 biofilms were cultivated on NUNC-TSP pegs prior to washing and confocal fluorescence staining.",
+        "locator": "xml:#s4c",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2581603/",
+        "title": "Extracellular DNA Chelates Cations and Induces Antibiotic Resistance in Pseudomonas aeruginosa Biofilms",
+        "claim": "Biofilms were cultivated in 96-well format on polystyrene pegs (Nunc-TSP) in BM2 defined medium (20 mM succinate, 200 uL/well) with crystal violet biofilm quantification.",
+        "locator": "xml:#s4f",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Complete eradication (zero viable CFU recovery) of surface-adhered 96-peg biofilms after 24-h antimicrobial challenge, alongside shed planktonic MIC (OD600).",
+    "readout": "Median Minimum Biofilm Eradication Concentration (MBEC) and concurrent planktonic MIC across 4 replicate experiments (Tables 1-2: e.g., PAO1 -DNA vs +DNA: polymyxin B MBEC 640 vs 2560, gentamicin 20 vs 1280, tobramycin 5 vs 640; explicit concentration unit omitted in source Tables 1-2).",
+    "interpretation": "MBEC defines the lowest antimicrobial concentration achieving complete killing of detached peg-biofilm cells, directly separating biofilm eradication tolerance from shed planktonic growth inhibition (MIC).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2581603/",
+        "title": "Extracellular DNA Chelates Cations and Induces Antibiotic Resistance in Pseudomonas aeruginosa Biofilms",
+        "claim": "Calgary Biofilm Device peg-lid biofilms seeded at 1.5 x 10^6 CFU/well for 24 h at 37 °C were rinsed 2x in 0.9% NaCl, challenged 24 h in two-fold antibiotic dilutions (reading planktonic MIC by OD600), rinsed 2x, treated with 25 ug/mL DNase I (30 min), sonicated 10 min, and serially plated for MBEC (4 replicates).",
+        "locator": "xml:#s4g",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2581603/",
+        "title": "Extracellular DNA Chelates Cations and Induces Antibiotic Resistance in Pseudomonas aeruginosa Biofilms",
+        "claim": "Tables 1-2 report median planktonic MIC and biofilm MBEC values for polymyxin B, colistin, gentamicin, and tobramycin in PAO1 and PA3553::lux with and without 0.75% DNA (omitting explicit table units and exhibiting fold-change prose mismatches).",
+        "locator": "xml:#s2g",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Paired -DNA versus +0.75% (w/v) exogenous DNA biofilms, high (2 mM) versus low (20 uM) Mg2+ cation controls, and isogenic PA3553::lux (arnC) genetic control tested in parallel (Tables 1-2).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2581603/",
+          "title": "Extracellular DNA Chelates Cations and Induces Antibiotic Resistance in Pseudomonas aeruginosa Biofilms",
+          "claim": "Calgary Biofilm Device peg-lid biofilms seeded at 1.5 x 10^6 CFU/well for 24 h at 37 °C were rinsed 2x in 0.9% NaCl, challenged 24 h in two-fold antibiotic dilutions (reading planktonic MIC by OD600), rinsed 2x, treated with 25 ug/mL DNase I (30 min), sonicated 10 min, and serially plated for MBEC (4 replicates).",
+          "locator": "xml:#s4g",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2581603/",
+          "title": "Extracellular DNA Chelates Cations and Induces Antibiotic Resistance in Pseudomonas aeruginosa Biofilms",
+          "claim": "Tables 1-2 report median planktonic MIC and biofilm MBEC values for polymyxin B, colistin, gentamicin, and tobramycin in PAO1 and PA3553::lux with and without 0.75% DNA (omitting explicit table units and exhibiting fold-change prose mismatches).",
+          "locator": "xml:#s2g",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2581603/",
+          "title": "Extracellular DNA Chelates Cations and Induces Antibiotic Resistance in Pseudomonas aeruginosa Biofilms",
+          "claim": "Defines the P. aeruginosa PAO1 parent strain and PA3553::lux (arnC) mutant used across biofilm assays.",
+          "locator": "xml:#s4a",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No antibiotic-free positive biofilm-growth peg control, sterile uninoculated blank peg control, or antimicrobial-neutralizing recovery broth was explicitly documented in s4g."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Explicit concentration units in Tables 1-2/s4g (omitted verbatim), shaking rpm, tested antibiotic concentration ranges, sonicator frequency/power, recovery agar medium, and colony-count incubation duration are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:39:34Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/mbec-calgary-peg-biofilm-assay/2026-12-10T133934Z-assay-microbio-curation-3f1201.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:13:55Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/mbec-calgary-peg-biofilm-assay/2026-12-10T141355Z-assay-microbio-curation-df4234.yaml"
+    }
+  ]
+}

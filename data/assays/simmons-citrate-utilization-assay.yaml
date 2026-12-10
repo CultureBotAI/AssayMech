@@ -1,0 +1,146 @@
+{
+  "id": "AssayMech:simmons-citrate-utilization-assay",
+  "name": "Simmons citrate agar sole-carbon-source utilization assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Test whether an organism can grow using trisodium citrate as its sole carbon source and ammonium salts as its sole nitrogen source on defined Simmons citrate agar, detecting citrate-driven medium alkalinization via a bromothymol blue indicator shift from green to blue.",
+  "limitations": [
+    "Heavy inoculation can carry over nutrients from prior rich media and yield false growth or weak color shifts; use a light inoculum.",
+    "Some citrate-utilizing strains grow visibly on Simmons citrate agar without strongly alkalinizing the medium within 24 h, whereas prolonged incubation or tight caps restricting O2 can alter results.",
+    "Kostiuk et al. (2023) used a defined dye-free minimal citrate agar formulation (2.0 g/L trisodium citrate, 0.2 g/L ammonium dihydrogen phosphate, 0.8 g/L disodium ammonium phosphate [reported verbatim in Section s4-1 without altering the unusual salt name], 0.2 g/L MgSO4.7H2O, 5.0 g/L NaCl, 1.5% agar) scored by growth, whereas Jui et al. (2024) used bromothymol-blue Simmons citrate agar at 37 C for 24-48 h without printing salt weights; the two recipes are kept distinct rather than merged.",
+    "This record defines an operational citrate utilization assay and assigns no organism-level result."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+      "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+      "claim": "Simmons citrate agar vials are inoculated and incubated at 37 C for 24-48 h; a positive reaction is indicated by medium pH elevation shifting bromothymol blue from green to blue.",
+      "locator": "xml:#s3-2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10100763/",
+      "title": "Vibrio cholerae Alkalizes Its Environment via Citrate Metabolism to Inhibit Enteric Growth In Vitro",
+      "claim": "Defined Simmons citrate agar composition specifies 0.2 g/L ammonium dihydrogen phosphate, 0.8 g/L disodium ammonium phosphate, 0.2 g/L MgSO4.7H2O, 5.0 g/L NaCl, 2.0 g/L trisodium citrate, and 1.5% (w/v) agar.",
+      "locator": "xml:#s4-1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10100763/",
+      "title": "Vibrio cholerae Alkalizes Its Environment via Citrate Metabolism to Inhibit Enteric Growth In Vitro",
+      "claim": "Results apply Simmons citrate agar to distinguish strains capable vs incapable of growing on citrate as a sole carbon source.",
+      "locator": "xml:#s2-2",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000006",
+      "term_name": "uses as carbon source",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO uses as carbon source is an object property tested operationally with trisodium citrate as the sole carbon source in Simmons citrate agar.",
+          "locator": "/graphs/0/nodes/1461",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000004",
+      "term_name": "builds base from",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO builds base from is an object property reflected operationally by alkaline pH elevation shifting bromothymol blue from green to blue.",
+          "locator": "/graphs/0/nodes/1459",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Two operational Simmons citrate agar variants are documented in the cited sources: (1) commercial/indicator-based Simmons citrate agar inoculated and incubated at 37 C for 24-48 h to score visible growth plus bromothymol blue green-to-blue alkalinization (Jui et al., 2024), and (2) defined dye-free sole-carbon citrate minimal agar containing 2.0 g/L trisodium citrate, 0.2 g/L ammonium dihydrogen phosphate, 0.8 g/L disodium ammonium phosphate (as reported verbatim), 0.2 g/L MgSO4.7H2O, 5.0 g/L NaCl, and 1.5% (w/v) agar scored by visible sole-carbon growth (Kostiuk et al., 2023).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+        "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+        "claim": "Simmons citrate agar vials are inoculated and incubated at 37 C for 24-48 h; a positive reaction is indicated by medium pH elevation shifting bromothymol blue from green to blue.",
+        "locator": "xml:#s3-2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10100763/",
+        "title": "Vibrio cholerae Alkalizes Its Environment via Citrate Metabolism to Inhibit Enteric Growth In Vitro",
+        "claim": "Defined Simmons citrate agar composition specifies 0.2 g/L ammonium dihydrogen phosphate, 0.8 g/L disodium ammonium phosphate, 0.2 g/L MgSO4.7H2O, 5.0 g/L NaCl, 2.0 g/L trisodium citrate, and 1.5% (w/v) agar.",
+        "locator": "xml:#s4-1",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Microbial utilization of trisodium citrate as sole carbon source accompanied by alkaline pH elevation.",
+    "readout": "Qualitative visible growth accompanied by bromothymol blue color change from green (neutral) to blue (alkaline) after 24-48 h at 37 C.",
+    "interpretation": "Alkalinization turning the medium from green to blue (with growth on defined sole-carbon-source citrate agar) indicates citrate utilization; absence of growth and unchanged green color indicates a negative reaction.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+        "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+        "claim": "Simmons citrate agar vials are inoculated and incubated at 37 C for 24-48 h; a positive reaction is indicated by medium pH elevation shifting bromothymol blue from green to blue.",
+        "locator": "xml:#s3-2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10100763/",
+        "title": "Vibrio cholerae Alkalizes Its Environment via Citrate Metabolism to Inhibit Enteric Growth In Vitro",
+        "claim": "Results apply Simmons citrate agar to distinguish strains capable vs incapable of growing on citrate as a sole carbon source.",
+        "locator": "xml:#s2-2",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "Neither cited study specified paired citrate-positive and citrate-negative reference control strains or uninoculated medium controls for the Simmons citrate test."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact bromothymol blue concentration and inoculum standardization density are not reported in the cited sections."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:41:32Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/simmons-citrate-utilization-assay/2026-12-10T064132Z-assay-microbio-curation-e32f8b.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:20:14Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/simmons-citrate-utilization-assay/2026-12-10T072014Z-assay-microbio-curation-1e236d.yaml"
+    }
+  ]
+}

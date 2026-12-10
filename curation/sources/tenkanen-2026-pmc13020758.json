@@ -1,0 +1,43 @@
+{
+  "source_id": "tenkanen-2026-pmc13020758",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13020758/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec005": {
+      "section_title": "In vivo activity test of the 16 novel PHA synthases",
+      "facts": [
+        "Nile red screening (four technical replicates/strain, Fig. 3B) yielded 26.4 +/- 1.6 RFU (PHACVAE1) and 59.8 +/- 11.1 RFU (PHACVAE2), significantly above PHA-negative control PhaA-PhaB1 (10.4 +/- 1.0 RFU; two-tailed paired Student's t-Test, p < 0.003; nonzero background attributed to lipid droplets) and comparable to positive controls PHA_Ls (38.8 +/- 5.4 RFU), PHA_Cn (31.3 +/- 5.4 RFU), and PHB_ctr2 (48.8 +/- 12.1 RFU); orthogonal 72-h shake-flask GC-MS confirmed 6.2 +/- 0.1% (PHA_VAE1) and 4.5 +/- 1.7% (PHA_VAE2) PHB of CDW versus 0.05-0.15% trace in PhaA-PhaB1/PHA_VAE3-16, below LOD in CEN.PK113-7D, and 6.7-13.3% in PHB_ctr1, PHA_Ls, and PHA_Jl."
+      ]
+    },
+    "xml:#sec007": {
+      "section_title": "Discussion",
+      "facts": [
+        "Discussion notes that Nile red screening corresponded well with GC-MS for identifying active PHA synthases, while precise in vivo enzyme comparison is confounded by monomer availability and GC-MS remains necessary to confirm polymer monomer composition."
+      ]
+    },
+    "xml:#sec019": {
+      "section_title": "Strain engineering.",
+      "facts": [
+        "Saccharomyces cerevisiae CEN.PK113-7D (H3887) was engineered via LiAc/PEG CRISPR/Cas9 EasyClone integration into PhaA-PhaB1 (H6135; phaA and phaB1 cloned into vectors pCfB3034, pCfB2903, and pCfB3039), pCfB3035-cloned PHA synthase genes (phaC1Cn, PhaCLs, PhaCJl, and PHACVAE1-PHACVAE16 transformed into H6135 to generate PHA_VAE1-VAE16), and triple-vector positive control PHB_ctr2 (pCfB3035, pCfB2904, pCfB2909)."
+      ]
+    },
+    "xml:#sec020": {
+      "section_title": "Nile red analysis.",
+      "facts": [
+        "For Nile red analysis (protocols.io DOI: 10.17504/protocols.io.5jyl8xwxrv2w/v1), strains inoculated from YPD plates were grown 16 h in 3 mL synthetic complete medium + 20 g/L glucose in 24-well plates (770 rpm, 30 °C), diluted with distilled water to OD600 = 2, and 100 uL mixed in black 96-well plates with 20 uL Nile red in DMSO (final 5 mg/L Nile red, 17% v/v DMSO), incubated 10 min at RT, and read at 550 nm excitation / 610 nm emission (Varioskan Flash) in four technical replicates."
+      ]
+    },
+    "xml:#sec021": {
+      "section_title": "Shake flask cultivation.",
+      "facts": [
+        "For orthogonal GC-MS biomass production, 50 mL cultures (250 mL flasks, synthetic complete + 20 g/L glucose, 30 °C, 220 rpm, starting OD600 = 0.2) were grown 72 h, harvested (6 min, 4000 rpm), and subjected to one distilled-water washing step that was omitted for replicates PHA_VAE3A-C, PHA_VAE4A-C, PHA_VAE5A-B, PHA_VAE6A, PHA_VAE7A, and PHA_VAE9A-B."
+      ]
+    },
+    "xml:#sec022": {
+      "section_title": "PHB quantitation with GC-MS.",
+      "facts": [
+        "Lyophilized 10 mg biomass samples (two replicates per strain) underwent 140-min 100 °C chloroform/methanol/H2SO4 methanolysis with 1,3-13C2-3-hydroxybutyric acid internal standard and HP-FFAP GC-MS quantification (91.5% recovery correction and 18 amu monomer-to-free-acid correction)."
+      ]
+    }
+  }
+}

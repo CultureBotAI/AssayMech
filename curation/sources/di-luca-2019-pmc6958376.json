@@ -1,0 +1,43 @@
+{
+  "source_id": "di-luca-2019-pmc6958376",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6958376/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec2dot3-jof-05-00103": {
+      "section_title": "2.3. Biofilm Formation on Porous Glass Beads",
+      "facts": [
+        "Biofilms were cultivated on porous VitraPor glass beads (2-4 mm) for 24, 48, or 72 h, with C. albicans biofilms prepared under the same conditions as a reference control."
+      ]
+    },
+    "xml:#sec2dot4-jof-05-00103": {
+      "section_title": "2.4. Characterization and Antifungal Assay by Isothermal Microcalorimetry (IMC)",
+      "facts": [
+        "Planktonic yeasts (5 x 10^5 CFU/mL) and washed drug-treated glass-bead biofilms (in 3 mL RPMI 1640, with uninoculated bead sterility controls) were monitored in triplicate at 37 °C for 48 h in a 48-channel TAM III isothermal microcalorimeter (noting Sabouraud vs Fig. 1-2 RPMI medium conflict)."
+      ]
+    },
+    "xml:#sec2dot5-jof-05-00103": {
+      "section_title": "2.5. Data Analysis",
+      "facts": [
+        "Defines IMC thermogram parameters: Pmax (uW), TTD (time to exceed 10 uW, h), Tmax (h), lag phase (h), cumulative heat Htot (J), and heat-derived growth rate (J/h)."
+      ]
+    },
+    "xml:#sec3dot1-jof-05-00103": {
+      "section_title": "3.1. Microcalorimetric Analysis of Candida spp.",
+      "facts": [
+        "Reports species-specific thermogenic profiles across 10 Candida species (Table 2; noting Delta-Tmax arithmetic discrepancy and 46 h endpoint for haemulonii-complex species)."
+      ]
+    },
+    "xml:#sec3dot3-jof-05-00103": {
+      "section_title": "3.3. Analysis of C. auris Biofilm Formation",
+      "facts": [
+        "Verifies C. albicans ATCC 90028 reference biofilm formation."
+      ]
+    },
+    "xml:#sec3dot4-jof-05-00103": {
+      "section_title": "3.4. Susceptibility Assay of Planktonic and Biofilm-embedded C. auris to Amphotericin B and Fluconazole by IMC",
+      "facts": [
+        "Reports planktonic and biofilm C. auris susceptibility against untreated growth controls (Table 4: AMB MHIC 0.5 ug/mL, MBFC 8 to >8 ug/mL; FLC MHIC >128 ug/mL, MBFC >256 ug/mL)."
+      ]
+    }
+  }
+}

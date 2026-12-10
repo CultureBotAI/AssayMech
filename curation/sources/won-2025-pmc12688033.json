@@ -1,0 +1,37 @@
+{
+  "source_id": "won-2025-pmc12688033",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12688033/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s10": {
+      "section_title": "Description of Flagellimonas rhodophyticola sp. nov.",
+      "facts": [
+        "Species description of Flagellimonas rhodophyticola sp. nov. (strain W118T) reports PE as the major polar lipid."
+      ]
+    },
+    "xml:#s2": {
+      "section_title": "Strain isolation",
+      "facts": [
+        "Strains S174T and W118T were routinely cultured in marine broth (MB, MBcell) at 25 °C for 3 days."
+      ]
+    },
+    "xml:#s6": {
+      "section_title": "Morphology and phenotypic characteristics",
+      "facts": [
+        "Table 2 summarizes polar lipids of strains S174T and W118T (PE, AL, L) alongside literature-cited Flagellimonas reference strains (polar lipid row lacks the in-study asterisk footnote)."
+      ]
+    },
+    "xml:#s7": {
+      "section_title": "Chemotaxonomic characteristics",
+      "facts": [
+        "Polar lipids from exponentially grown cells were separated by 2D-TLC (Minnikin et al. [35]) and visualized with ethanolic molybdophosphoric acid (total polar lipids), ninhydrin (aminolipids), Dittmer-Lester reagent (phospholipids), and alpha-naphthol/sulphuric acid (glycolipids), identifying PE against authentic standards (Sigma-Aldrich); both strains contained major PE plus two unidentified aminolipids and three unidentified lipids."
+      ]
+    },
+    "xml:#s9": {
+      "section_title": "Description of Flagellimonas ulvae sp. nov.",
+      "facts": [
+        "Species description of Flagellimonas ulvae sp. nov. (strain S174T) reports PE as the major polar lipid."
+      ]
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/ph-growth-range-assay.yaml",
+    "slug": "ph-growth-range-assay"
+  },
+  "session": {
+    "id": "2026-12-10T064049Z-assay-microbio-curation-82c2c8",
+    "timestamp": "2026-12-10T06:40:49Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "details": "Author operational microbiology characterization assay AssayMech:ph-growth-range-assay (pH-gradient microbial growth range assay) grounded in verified primary method source https://pmc.ncbi.nlm.nih.gov/articles/PMC12654729/ and pinned METPO metadata."
+    }
+  ]
+}

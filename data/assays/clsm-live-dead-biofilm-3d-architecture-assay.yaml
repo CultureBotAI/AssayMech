@@ -1,0 +1,210 @@
+{
+  "id": "AssayMech:clsm-live-dead-biofilm-3d-architecture-assay",
+  "name": "Confocal laser scanning microscopy (CLSM) SYTO 9/PI 3D biofilm architecture assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify three-dimensional bacterial biofilm architecture (cell biomass, average thickness, roughness coefficient, and surface-to-biovolume ratio) of Streptococcus mutans UA159 grown in sucrose-supplemented BHI (BHIS) on 35 mm glass-bottom dishes for 12 and 24 h by PBS washing, LIVE/DEAD BacLight SYTO 9 (0.5 umol/L) and propidium iodide (3 umol/L) staining, Leica SP8 CLSM Z-stack imaging (25x oil immersion, 2 um step), and Comstat2 3D morphometric analysis.",
+  "limitations": [
+    "Although biofilms are dual-stained with SYTO 9 (live) and propidium iodide (dead) in s0002-s2008, s0003-s2002 reports only aggregate Comstat2 architectural metrics (cell biomass, average thickness, roughness coefficient, surface-to-biovolume ratio) without tabulating live-to-dead biovolume ratios; furthermore, s0004 notes that complex BHI medium may contain endogenous D-amino acids from brain extract that could confound effective treatment concentrations.",
+    "At 12 h under 1% D-His treatment, the reported Comstat2 average biofilm thickness (0.29 +/- 0.03 um in s0003-s2002) is roughly sevenfold smaller than the 2 um axial Z-stack step interval configured in s0002-s2008, limiting vertical resolution of very thin biofilms.",
+    "Source-internal discrepancies: (1) s0002-s2008 Methods describes culturing S. mutans in BHIS with or without 1% D-His and omits 1% L-His, whereas s0003-s2002 Results and Fig. 2c-e report a 1% L-His enantiomer group analyzed by one-way ANOVA; (2) s0003-s2002 states 1% D-His induced a 90% reduction in 12-h cell biomass (0.24 +/- 0.04 vs control 3.89 +/- 0.78 um^3/um^2), whereas those reported means correspond to a 93.8% reduction.",
+    "This record defines an operational 3D confocal biofilm-imaging assay and assigns no biofilm-formation or antimicrobial-susceptibility outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12269051/",
+      "title": "d-Histidine inhibits Streptococcus mutans growth as a potential anti-caries agent",
+      "claim": "Streptococcus mutans UA159 was streaked onto BHI agar (37 °C, 5% CO2, 48 h), grown overnight in 10 mL BHI broth, and adjusted to 10^9 CFU/mL in sterile BHI by OD600 as the working inoculum.",
+      "locator": "xml:#s0002-s2001",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12269051/",
+      "title": "d-Histidine inhibits Streptococcus mutans growth as a potential anti-caries agent",
+      "claim": "D-amino acids (>98% HPLC purity) were dissolved freshly in sterile BHI (0.01%-1% w/v), adjusted to pH 7.4, and 0.22 um filter-sterilized.",
+      "locator": "xml:#s0002-s2002",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12269051/",
+      "title": "d-Histidine inhibits Streptococcus mutans growth as a potential anti-caries agent",
+      "claim": "BHIS medium was defined as BHI supplemented with 0.75% sucrose, inoculated at 10^6 CFU/mL, and incubated at 37 °C under 5% CO2 for the 96-well crystal violet biofilm assay.",
+      "locator": "xml:#s0002-s2007",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12269051/",
+      "title": "d-Histidine inhibits Streptococcus mutans growth as a potential anti-caries agent",
+      "claim": "For CLSM 3D biofilm analysis, S. mutans was cultured in BHIS with or without 1% D-His in 35 mm glass-bottom dishes (Cellvis) for 12 or 24 h, washed with PBS, stained with LIVE/DEAD BacLight (0.5 umol/L SYTO 9 and 3 umol/L propidium iodide), imaged on a Leica SP8 CLSM (25x oil immersion, 2 um Z-stack intervals), and analyzed in LAS X and Comstat2 for cell biomass, average thickness, roughness coefficient, and surface-to-biovolume ratio in triplicate.",
+      "locator": "xml:#s0002-s2008",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12269051/",
+      "title": "d-Histidine inhibits Streptococcus mutans growth as a potential anti-caries agent",
+      "claim": "At 12 h, 1% D-His reduced CLSM cell biomass (0.24 +/- 0.04 vs control 3.89 +/- 0.78 um^3/um^2, p < 0.001; stated as 90% reduction), reduced average thickness (0.29 +/- 0.03 vs 4.22 +/- 0.98 um, p < 0.001), increased roughness (1.87 +/- 0.02 vs 1.20 +/- 0.09 Ra*, p < 0.001), and increased surface-to-biovolume ratio (2.09 +/- 0.05 vs 0.76 +/- 0.06 um^2/um^3, p < 0.001); all parameters returned to control levels by 24 h, whereas 1% L-His promoted hyper-biofilm formation (Fig. 2c-e, three independent experiments, one-way ANOVA).",
+      "locator": "xml:#s0003-s2002",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12269051/",
+      "title": "d-Histidine inhibits Streptococcus mutans growth as a potential anti-caries agent",
+      "claim": "Discussion notes that BHI medium may contain small amounts of endogenous D-amino acids from brain extract that cannot be excluded and could interfere with effective D-His concentrations.",
+      "locator": "xml:#s0004",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1007077",
+      "term_name": "biofilm formation capability",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO biofilm formation capability captures surface-attached 3D bacterial biofilm development quantified by CLSM Z-stack biovolume, thickness, roughness, and surface-to-biovolume morphometry.",
+          "locator": "/graphs/0/nodes/1439",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Streak Streptococcus mutans UA159 onto BHI agar (37 °C, 5% CO2, 48 h), grow single colonies overnight in 10 mL BHI broth, and standardize the working inoculum to 10^9 CFU/mL by OD600 (s0002-s2001). Prepare fresh filter-sterilized (0.22 um) D-amino acid solutions in BHI adjusted to pH 7.4 (s0002-s2002) and culture S. mutans in BHIS (BHI + 0.75% sucrose, s0002-s2007) with or without 1% D-His (and 1% L-His comparator reported in s0003-s2002) in 35 mm glass-bottom dishes (Cellvis) for 12 or 24 h. Wash biofilms with PBS, stain with LIVE/DEAD BacLight Bacterial Viability Kit (0.5 umol/L SYTO 9 and 3 umol/L propidium iodide), acquire Z-stacks at 2 um intervals on a Leica SP8 confocal laser scanning microscope with a 25x oil immersion objective, and quantify cell biomass, average thickness, roughness coefficient, and surface-to-biovolume ratio using LAS X and Comstat2 across experiments performed in triplicate (s0002-s2008).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12269051/",
+        "title": "d-Histidine inhibits Streptococcus mutans growth as a potential anti-caries agent",
+        "claim": "For CLSM 3D biofilm analysis, S. mutans was cultured in BHIS with or without 1% D-His in 35 mm glass-bottom dishes (Cellvis) for 12 or 24 h, washed with PBS, stained with LIVE/DEAD BacLight (0.5 umol/L SYTO 9 and 3 umol/L propidium iodide), imaged on a Leica SP8 CLSM (25x oil immersion, 2 um Z-stack intervals), and analyzed in LAS X and Comstat2 for cell biomass, average thickness, roughness coefficient, and surface-to-biovolume ratio in triplicate.",
+        "locator": "xml:#s0002-s2008",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12269051/",
+        "title": "d-Histidine inhibits Streptococcus mutans growth as a potential anti-caries agent",
+        "claim": "Streptococcus mutans UA159 was streaked onto BHI agar (37 °C, 5% CO2, 48 h), grown overnight in 10 mL BHI broth, and adjusted to 10^9 CFU/mL in sterile BHI by OD600 as the working inoculum.",
+        "locator": "xml:#s0002-s2001",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12269051/",
+        "title": "d-Histidine inhibits Streptococcus mutans growth as a potential anti-caries agent",
+        "claim": "D-amino acids (>98% HPLC purity) were dissolved freshly in sterile BHI (0.01%-1% w/v), adjusted to pH 7.4, and 0.22 um filter-sterilized.",
+        "locator": "xml:#s0002-s2002",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12269051/",
+        "title": "d-Histidine inhibits Streptococcus mutans growth as a potential anti-caries agent",
+        "claim": "BHIS medium was defined as BHI supplemented with 0.75% sucrose, inoculated at 10^6 CFU/mL, and incubated at 37 °C under 5% CO2 for the 96-well crystal violet biofilm assay.",
+        "locator": "xml:#s0002-s2007",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12269051/",
+        "title": "d-Histidine inhibits Streptococcus mutans growth as a potential anti-caries agent",
+        "claim": "At 12 h, 1% D-His reduced CLSM cell biomass (0.24 +/- 0.04 vs control 3.89 +/- 0.78 um^3/um^2, p < 0.001; stated as 90% reduction), reduced average thickness (0.29 +/- 0.03 vs 4.22 +/- 0.98 um, p < 0.001), increased roughness (1.87 +/- 0.02 vs 1.20 +/- 0.09 Ra*, p < 0.001), and increased surface-to-biovolume ratio (2.09 +/- 0.05 vs 0.76 +/- 0.06 um^2/um^3, p < 0.001); all parameters returned to control levels by 24 h, whereas 1% L-His promoted hyper-biofilm formation (Fig. 2c-e, three independent experiments, one-way ANOVA).",
+        "locator": "xml:#s0003-s2002",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Three-dimensional spatial architecture and biovolume of surface-attached S. mutans biofilms stained with SYTO 9 and propidium iodide.",
+    "readout": "Four quantitative 3D Comstat2 morphometric parameters from 2 um Z-stacks (mean +/- SD, triplicate; one-way ANOVA): biofilm cell biomass (um^3/um^2; 12 h control 3.89 +/- 0.78 vs 1% D-His 0.24 +/- 0.04), average thickness (um; 12 h control 4.22 +/- 0.98 vs 1% D-His 0.29 +/- 0.03), roughness coefficient (Ra*; 12 h control 1.20 +/- 0.09 vs 1% D-His 1.87 +/- 0.02), and surface-to-biovolume ratio (um^2/um^3; 12 h control 0.76 +/- 0.06 vs 1% D-His 2.09 +/- 0.05); single unit omitted because four heterogeneous metrics carry distinct units.",
+    "interpretation": "Lower cell biomass and average thickness paired with elevated roughness coefficient (Ra*) and surface-to-biovolume ratio at 12 h indicate delayed, thinner, more porous/heterogeneous early biofilm architecture under 1% D-His relative to untreated BHIS controls, whereas return of all four metrics to control levels by 24 h indicates temporal recovery of biofilm architecture.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12269051/",
+        "title": "d-Histidine inhibits Streptococcus mutans growth as a potential anti-caries agent",
+        "claim": "For CLSM 3D biofilm analysis, S. mutans was cultured in BHIS with or without 1% D-His in 35 mm glass-bottom dishes (Cellvis) for 12 or 24 h, washed with PBS, stained with LIVE/DEAD BacLight (0.5 umol/L SYTO 9 and 3 umol/L propidium iodide), imaged on a Leica SP8 CLSM (25x oil immersion, 2 um Z-stack intervals), and analyzed in LAS X and Comstat2 for cell biomass, average thickness, roughness coefficient, and surface-to-biovolume ratio in triplicate.",
+        "locator": "xml:#s0002-s2008",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12269051/",
+        "title": "d-Histidine inhibits Streptococcus mutans growth as a potential anti-caries agent",
+        "claim": "At 12 h, 1% D-His reduced CLSM cell biomass (0.24 +/- 0.04 vs control 3.89 +/- 0.78 um^3/um^2, p < 0.001; stated as 90% reduction), reduced average thickness (0.29 +/- 0.03 vs 4.22 +/- 0.98 um, p < 0.001), increased roughness (1.87 +/- 0.02 vs 1.20 +/- 0.09 Ra*, p < 0.001), and increased surface-to-biovolume ratio (2.09 +/- 0.05 vs 0.76 +/- 0.06 um^2/um^3, p < 0.001); all parameters returned to control levels by 24 h, whereas 1% L-His promoted hyper-biofilm formation (Fig. 2c-e, three independent experiments, one-way ANOVA).",
+        "locator": "xml:#s0003-s2002",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Untreated S. mutans UA159 biofilms cultured in BHIS medium without D-His in 35 mm glass-bottom dishes for 12 and 24 h, washed with PBS, stained with SYTO 9/PI, and imaged identically in parallel.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12269051/",
+          "title": "d-Histidine inhibits Streptococcus mutans growth as a potential anti-caries agent",
+          "claim": "For CLSM 3D biofilm analysis, S. mutans was cultured in BHIS with or without 1% D-His in 35 mm glass-bottom dishes (Cellvis) for 12 or 24 h, washed with PBS, stained with LIVE/DEAD BacLight (0.5 umol/L SYTO 9 and 3 umol/L propidium iodide), imaged on a Leica SP8 CLSM (25x oil immersion, 2 um Z-stack intervals), and analyzed in LAS X and Comstat2 for cell biomass, average thickness, roughness coefficient, and surface-to-biovolume ratio in triplicate.",
+          "locator": "xml:#s0002-s2008",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12269051/",
+          "title": "d-Histidine inhibits Streptococcus mutans growth as a potential anti-caries agent",
+          "claim": "At 12 h, 1% D-His reduced CLSM cell biomass (0.24 +/- 0.04 vs control 3.89 +/- 0.78 um^3/um^2, p < 0.001; stated as 90% reduction), reduced average thickness (0.29 +/- 0.03 vs 4.22 +/- 0.98 um, p < 0.001), increased roughness (1.87 +/- 0.02 vs 1.20 +/- 0.09 Ra*, p < 0.001), and increased surface-to-biovolume ratio (2.09 +/- 0.05 vs 0.76 +/- 0.06 um^2/um^3, p < 0.001); all parameters returned to control levels by 24 h, whereas 1% L-His promoted hyper-biofilm formation (Fig. 2c-e, three independent experiments, one-way ANOVA).",
+          "locator": "xml:#s0003-s2002",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "Chiral enantiomer comparator (1% L-His in BHIS) evaluated at 12 and 24 h in CLSM Fig. 2c-e (s0003-s2002; omitted from s0002-s2008 Methods), demonstrating thickened hyper-biofilm architecture rather than early suppression.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12269051/",
+          "title": "d-Histidine inhibits Streptococcus mutans growth as a potential anti-caries agent",
+          "claim": "At 12 h, 1% D-His reduced CLSM cell biomass (0.24 +/- 0.04 vs control 3.89 +/- 0.78 um^3/um^2, p < 0.001; stated as 90% reduction), reduced average thickness (0.29 +/- 0.03 vs 4.22 +/- 0.98 um, p < 0.001), increased roughness (1.87 +/- 0.02 vs 1.20 +/- 0.09 Ra*, p < 0.001), and increased surface-to-biovolume ratio (2.09 +/- 0.05 vs 0.76 +/- 0.06 um^2/um^3, p < 0.001); all parameters returned to control levels by 24 h, whereas 1% L-His promoted hyper-biofilm formation (Fig. 2c-e, three independent experiments, one-way ANOVA).",
+          "locator": "xml:#s0003-s2002",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12269051/",
+          "title": "d-Histidine inhibits Streptococcus mutans growth as a potential anti-caries agent",
+          "claim": "For CLSM 3D biofilm analysis, S. mutans was cultured in BHIS with or without 1% D-His in 35 mm glass-bottom dishes (Cellvis) for 12 or 24 h, washed with PBS, stained with LIVE/DEAD BacLight (0.5 umol/L SYTO 9 and 3 umol/L propidium iodide), imaged on a Leica SP8 CLSM (25x oil immersion, 2 um Z-stack intervals), and analyzed in LAS X and Comstat2 for cell biomass, average thickness, roughness coefficient, and surface-to-biovolume ratio in triplicate.",
+          "locator": "xml:#s0002-s2008",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No uninoculated BHIS glass-bottom dish staining blank, no unstained biofilm autofluorescence control, and no dead-cell PI-positive control (e.g., ethanol-killed biofilm) were reported for CLSM imaging."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Sec s0002-s2008 omits glass-bottom dish culture volume, CLSM starting inoculum density (10^6 CFU/mL is given only for 96-well crystal violet plates in s0002-s2007), CLSM incubation temperature/CO2 atmosphere, number of PBS washes, SYTO 9/PI staining incubation duration and temperature, laser excitation/emission channels, number of random fields/Z-stacks captured per dish, and Comstat2 thresholding algorithm."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T15:58:54Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/clsm-live-dead-biofilm-3d-architecture-assay/2026-12-10T155854Z-assay-microbio-curation-405584.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:38:29Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "history_file": "history/records/clsm-live-dead-biofilm-3d-architecture-assay/2026-12-10T163829Z-assay-microbio-curation-fc32b9.yaml"
+    }
+  ]
+}

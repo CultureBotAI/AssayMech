@@ -1,0 +1,130 @@
+{
+  "id": "AssayMech:dna-gc-content-hplc-nucleoside-assay",
+  "name": "Nuclease P1 digestion reversed-phase HPLC-UV (270 nm) genomic DNA G+C content assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Determine genomic DNA base composition (mol% G+C) experimentally by extracting bacterial genomic DNA (Marmur/Saito-Miura), enzymatically digesting DNA into nucleotides with nuclease P1 (DNA-GC kit), and quantifying bases by reversed-phase HPLC with 270 nm UV-Vis detection.",
+  "limitations": [
+    "Record slug retains 'nucleoside' by historical convention, whereas the cited Seikagaku Kogyo DNA-GC kit digests genomic DNA with nuclease P1 alone into 5'-dNMP nucleotides (without alkaline phosphatase dephosphorylation to nucleosides).",
+    "Mobile-phase composition, flow rate, column temperature, injection volume, nuclease P1 digestion time/temperature, and nucleotide calibration standards are omitted from s2-2 (delegated to Katayama-Fujimura et al. and the Seikagaku Kogyo DNA-GC kit).",
+    "No reference calibration standard (e.g., equimolar dNMP mixture or reference-genome DNA of known G+C%) or replicate SD for the HPLC G+C measurement is explicitly reported.",
+    "Source-internal discrepancies: (1) s2-2 contains a garbled sentence stating that 5-replicate DNA-DNA hybridization (trimmed mean of 3) was used 'for calculating DNA G+C content' (conflating DDH relatedness with HPLC G+C); (2) s3/s3-1 misprints nuclease P1 as 'nucleoside P1' and s2-2 writes 'DAM medium No 92' instead of DSMZ medium No. 92.",
+    "This record defines an operational wet-lab DNA base-composition assay and assigns no G+C content to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12959844/",
+      "title": "Streptococcus mobilis sp. nov., isolated from a Helicobacter pylori-positive pre-neoplastic human stomach",
+      "claim": "Genomic DNA extracted by Marmur/Saito-Miura was digested with nuclease P1 (Seikagaku Kogyo DNA-GC kit) and analyzed by Shimadzu LC-10 HPLC on an RP Aqueous column with SPD-10AV UV-Vis detection at 270 nm (noting a garbled sentence conflating 5-replicate DDH with G+C calculation).",
+      "locator": "xml:#s2-2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12959844/",
+      "title": "Streptococcus mobilis sp. nov., isolated from a Helicobacter pylori-positive pre-neoplastic human stomach",
+      "claim": "HPLC analysis of nuclease P1-digested DNA (misprinted 'nucleoside P1') yielded a genomic DNA G+C content of 42.6 mol% for strain MT/JULY 2010T.",
+      "locator": "xml:#s3-1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12959844/",
+      "title": "Streptococcus mobilis sp. nov., isolated from a Helicobacter pylori-positive pre-neoplastic human stomach",
+      "claim": "Reports an in silico whole-genome sequencing DNA G+C content of 41.8 mol% for strain MT/JULY 2010T, providing an orthogonal genome reference alongside the 42.6 mol% HPLC value.",
+      "locator": "xml:#s3-3",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1000127",
+      "term_name": "GC content",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO GC content denotes the percentage of guanine and cytosine nucleotides in genomic DNA measured experimentally in mol% by this nuclease P1 HPLC assay (distinct from GC low/mid/high outcome bins).",
+          "locator": "/graphs/0/nodes/702",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Cultivate bacterial biomass (e.g., trypticase soy yeast extract medium at 37 °C for 72 h anaerobically), extract genomic DNA via Marmur / Saito-Miura procedures, digest DNA into nucleotides with nuclease P1 using a DNA-GC kit (Seikagaku Kogyo), and quantify base composition (mol% G+C) on a Shimadzu LC-10 HPLC fitted with a Nomura Chemical RP Aqueous column and SPD-10AV UV-Vis detector at 270 nm.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12959844/",
+        "title": "Streptococcus mobilis sp. nov., isolated from a Helicobacter pylori-positive pre-neoplastic human stomach",
+        "claim": "Genomic DNA extracted by Marmur/Saito-Miura was digested with nuclease P1 (Seikagaku Kogyo DNA-GC kit) and analyzed by Shimadzu LC-10 HPLC on an RP Aqueous column with SPD-10AV UV-Vis detection at 270 nm (noting a garbled sentence conflating 5-replicate DDH with G+C calculation).",
+        "locator": "xml:#s2-2",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Molar percentage of guanine plus cytosine bases in nuclease P1-digested microbial genomic DNA.",
+    "readout": "Genomic DNA G+C content in mol% determined by 270 nm HPLC-UV chromatography of nuclease P1-digested nucleotides (reported 42.6 mol% for Streptococcus sp. strain MT/JULY 2010T in s3-1, versus 41.8 mol% in silico WGS G+C content in s3-3).",
+    "unit": "mol%",
+    "interpretation": "Experimentally measured HPLC mol% G+C provides a chemotaxonomic genome-composition descriptor (observed 42.6 mol% by HPLC versus 41.8 mol% in silico WGS G+C in the cited strain; systematic offsets depend on nucleotide calibration and DNA purity).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12959844/",
+        "title": "Streptococcus mobilis sp. nov., isolated from a Helicobacter pylori-positive pre-neoplastic human stomach",
+        "claim": "Genomic DNA extracted by Marmur/Saito-Miura was digested with nuclease P1 (Seikagaku Kogyo DNA-GC kit) and analyzed by Shimadzu LC-10 HPLC on an RP Aqueous column with SPD-10AV UV-Vis detection at 270 nm (noting a garbled sentence conflating 5-replicate DDH with G+C calculation).",
+        "locator": "xml:#s2-2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12959844/",
+        "title": "Streptococcus mobilis sp. nov., isolated from a Helicobacter pylori-positive pre-neoplastic human stomach",
+        "claim": "HPLC analysis of nuclease P1-digested DNA (misprinted 'nucleoside P1') yielded a genomic DNA G+C content of 42.6 mol% for strain MT/JULY 2010T.",
+        "locator": "xml:#s3-1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12959844/",
+        "title": "Streptococcus mobilis sp. nov., isolated from a Helicobacter pylori-positive pre-neoplastic human stomach",
+        "claim": "Reports an in silico whole-genome sequencing DNA G+C content of 41.8 mol% for strain MT/JULY 2010T, providing an orthogonal genome reference alongside the 42.6 mol% HPLC value.",
+        "locator": "xml:#s3-3",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No equimolar nucleotide standard mix, reference bacterial genomic DNA control, or digestion blank was reported in s2-2."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Nuclease P1 incubation conditions, HPLC mobile phase, flow rate, column dimensions/temperature, injection volume, and replicate variance for HPLC G+C% (distinct from the garbled DDH sentence) are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:35:45Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/dna-gc-content-hplc-nucleoside-assay/2026-12-10T133545Z-assay-microbio-curation-587077.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:11:08Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/dna-gc-content-hplc-nucleoside-assay/2026-12-10T141108Z-assay-microbio-curation-6afbb8.yaml"
+    }
+  ]
+}

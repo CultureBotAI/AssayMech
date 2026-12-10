@@ -1,0 +1,25 @@
+{
+  "source_id": "lallemand2016",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5175475/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s1": {
+      "section_title": "Introduction",
+      "facts": [
+        "Defines standardized broth microdilution MIC (twofold dilutions, 16-20 h at 35 +/- 2 C) and highlights that antimicrobial degradation during incubation can distort measured MIC and MBC."
+      ]
+    },
+    "xml:#s2": {
+      "section_title": "Materials and methods",
+      "facts": [
+        "Defines MBC determination by subculturing non-turbid wells in triplicate onto TSA supplemented with MgSO4 and activated charcoal to neutralize drug carryover, defining MBC as >=99.9% killing of the initial inoculum."
+      ]
+    },
+    "xml:#s4": {
+      "section_title": "Discussion",
+      "facts": [
+        "Documents rapid thermal degradation of beta-lactams and macrolides in MHB at 37 C (e.g., 44.7% cefotaxime loss at 24 h; half-lives 27.4 h amoxicillin, 14.2 h clarithromycin)."
+      ]
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/catalase-h2o2-slide-assay.yaml",
+    "slug": "catalase-h2o2-slide-assay"
+  },
+  "session": {
+    "id": "2026-12-10T063650Z-assay-microbio-curation-e779fc",
+    "timestamp": "2026-12-10T06:36:50Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "details": "Author operational microbiology characterization assay AssayMech:catalase-h2o2-slide-assay (3% hydrogen peroxide slide catalase effervescence assay) grounded in verified primary method source https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/ and pinned METPO metadata."
+    }
+  ]
+}

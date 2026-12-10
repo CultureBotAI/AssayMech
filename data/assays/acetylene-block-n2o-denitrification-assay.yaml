@@ -1,0 +1,211 @@
+{
+  "id": "AssayMech:acetylene-block-n2o-denitrification-assay",
+  "name": "Acetylene-inhibition (C2H2 block) headspace GC N2O potential denitrification assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify potential anaerobic microbial denitrification rates by incubating river sediment (10 g) or periphyton biofilm (10 mL) in He-purged 150 mL rubber-stoppered flasks with KNO3 (2.16 g/L), glucose (7.5 g/L), glutamic acid (7.34 g/L), and 15 mL acetylene (inhibiting N2O reductase) at 25 °C in the dark, and measuring headspace N2O accumulation at 3 h and 6 h by gas chromatography.",
+  "limitations": [
+    "Measures potential denitrification enzyme activity (DEA) under non-limiting exogenous nitrate, glucose, and glutamate with acetylene blocking N2O-to-N2 reduction, NOT in situ native denitrification rates; acetylene also inhibits nitrification and can fail at low nitrate or high sulfide.",
+    "No killed/autoclaved abiotic control, acetylene-free control, GC detector type (ECD/TCD) or column details, or GC N2O calibration standards are reported; as a Data in Brief article, numerical N2O rates reside in external Zenodo CSV files and Fig. 2d plots rather than main XML tables.",
+    "Source-internal discrepancies: (1) periphyton unit is printed verbatim as 'ng cm2 h-1' (missing minus sign for ng cm^-2 h^-1); (2) injecting 15 mL C2H2 into ~120 mL headspace of a 150-mL flask is stated as '10% v/v' (10% of total flask volume, ~12% of headspace); (3) sec0004 gives two conflicting Zenodo IDs (20287475 vs 24005238).",
+    "This record defines an operational potential-denitrification GC assay and assigns no denitrification rate to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13831260/",
+      "title": "Dataset from controlled water-warming experiments investigating bacterial communities in river sediment and periphyton",
+      "claim": "Summarizes the river-warming mesocosm dataset and Fig. 2d mean +/- SE potential denitrification rates across n = 9 observations (3 weekly sampling times x 3 replicate aquaria per treatment; noting mismatched Zenodo accession numbers).",
+      "locator": "xml:#sec0004",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13831260/",
+      "title": "Dataset from controlled water-warming experiments investigating bacterial communities in river sediment and periphyton",
+      "claim": "Documents the 3-week mesocosm design (3 replicate aquaria per site and water-bath temperature, pebble biofilm inoculation, and glass-slide substrates for periphyton colonization).",
+      "locator": "xml:#sec0007",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13831260/",
+      "title": "Dataset from controlled water-warming experiments investigating bacterial communities in river sediment and periphyton",
+      "claim": "Describes collection and homogenization of upper 0-3 cm PVC-column sediment samples and razor-blade scraping of periphyton biofilms from glass slides (10 cm^2 mL^-1) prior to denitrification assays.",
+      "locator": "xml:#sec0008",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13831260/",
+      "title": "Dataset from controlled water-warming experiments investigating bacterial communities in river sediment and periphyton",
+      "claim": "Ten grams wet sediment or 10 mL periphyton suspension in 150-mL stoppered flasks with 10 mL KNO3 (2.16 g/L), 10 mL glucose (7.5 g/L)/glutamic acid (7.34 g/L), 3x He purge, and 15 mL C2H2 was shaken in the dark at 25 °C and headspace N2O measured at 3 h and 6 h by MTI GC (ng g^-1 wet sediment h^-1; periphyton typo 'ng cm2 h-1').",
+      "locator": "xml:#sec0010",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13831260/",
+      "title": "Dataset from controlled water-warming experiments investigating bacterial communities in river sediment and periphyton",
+      "claim": "Field collection sampled 40 L of surface river sediment (0-3 cm depth) sieved through a 2 mm mesh prior to mesocosm assembly.",
+      "locator": "xml:#sec0006",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1005038",
+      "term_name": "denitrification",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO denitrification denotes the biological process of reducing nitrate/nitrite to gaseous nitrogen oxides (N2O/N2) quantified via acetylene-blocked N2O accumulation.",
+          "locator": "/graphs/0/nodes/1420",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:1000802",
+      "term_name": "Anaerobic respiration",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO Anaerobic respiration encompasses anaerobic nitrate respiration measured under helium-purged anoxic headspace.",
+          "locator": "/graphs/0/nodes/1222",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000601",
+      "term_name": "denitrifies",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO denitrifies captures microbial respiratory reduction of nitrate to N2O assayed under acetylene block.",
+          "locator": "/graphs/0/nodes/1581",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000008",
+      "term_name": "uses as electron acceptor",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO uses as electron acceptor reflects nitrate (KNO3) serving as terminal electron acceptor during anoxic N2O production.",
+          "locator": "/graphs/0/nodes/1463",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Place 10 g sieved wet sediment (<=2 mm) or 10 mL periphyton biofilm suspension (2,000 ug Chl a) into a 150-mL rubber-stoppered glass flask with 10 mL KNO3 (2.16 g/L) and 10 mL nutrient solution (7.5 g/L glucose + 7.34 g/L glutamic acid), purge three times with helium to atmospheric pressure, inject 15 mL acetylene (stated 10% v/v) to block N2O reductase, incubate in the dark at 25 °C with gentle shaking, sample headspace at 3 h and 6 h, and quantify N2O accumulation on an MTI Analytical Instruments gas chromatograph.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13831260/",
+        "title": "Dataset from controlled water-warming experiments investigating bacterial communities in river sediment and periphyton",
+        "claim": "Ten grams wet sediment or 10 mL periphyton suspension in 150-mL stoppered flasks with 10 mL KNO3 (2.16 g/L), 10 mL glucose (7.5 g/L)/glutamic acid (7.34 g/L), 3x He purge, and 15 mL C2H2 was shaken in the dark at 25 °C and headspace N2O measured at 3 h and 6 h by MTI GC (ng g^-1 wet sediment h^-1; periphyton typo 'ng cm2 h-1').",
+        "locator": "xml:#sec0010",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13831260/",
+        "title": "Dataset from controlled water-warming experiments investigating bacterial communities in river sediment and periphyton",
+        "claim": "Documents the 3-week mesocosm design (3 replicate aquaria per site and water-bath temperature, pebble biofilm inoculation, and glass-slide substrates for periphyton colonization).",
+        "locator": "xml:#sec0007",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13831260/",
+        "title": "Dataset from controlled water-warming experiments investigating bacterial communities in river sediment and periphyton",
+        "claim": "Describes collection and homogenization of upper 0-3 cm PVC-column sediment samples and razor-blade scraping of periphyton biofilms from glass slides (10 cm^2 mL^-1) prior to denitrification assays.",
+        "locator": "xml:#sec0008",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13831260/",
+        "title": "Dataset from controlled water-warming experiments investigating bacterial communities in river sediment and periphyton",
+        "claim": "Field collection sampled 40 L of surface river sediment (0-3 cm depth) sieved through a 2 mm mesh prior to mesocosm assembly.",
+        "locator": "xml:#sec0006",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Anaerobic respiratory reduction of nitrate (NO3-) trapped at nitrous oxide (N2O) by acetylene inhibition of NosZ N2O reductase.",
+    "readout": "Potential denitrification N2O accumulation rate in ng g^-1 wet sediment h^-1 (sediment) or ng cm^-2 h^-1 (printed 'ng cm2 h-1' for periphyton; Fig. 2d means +/- SE across n = 9 mesocosm replicates; raw values in external Zenodo CSV).",
+    "unit": "ng g-1 wet sediment h-1",
+    "interpretation": "Two-point headspace N2O accumulation between 3 h and 6 h (linearity not independently verified without t = 0 or intermediate sampling) under He/C2H2 quantifies potential denitrifying enzyme activity in mixed microbial communities; abiotic controls are necessary to rule out chemical chemodenitrification.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13831260/",
+        "title": "Dataset from controlled water-warming experiments investigating bacterial communities in river sediment and periphyton",
+        "claim": "Ten grams wet sediment or 10 mL periphyton suspension in 150-mL stoppered flasks with 10 mL KNO3 (2.16 g/L), 10 mL glucose (7.5 g/L)/glutamic acid (7.34 g/L), 3x He purge, and 15 mL C2H2 was shaken in the dark at 25 °C and headspace N2O measured at 3 h and 6 h by MTI GC (ng g^-1 wet sediment h^-1; periphyton typo 'ng cm2 h-1').",
+        "locator": "xml:#sec0010",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13831260/",
+        "title": "Dataset from controlled water-warming experiments investigating bacterial communities in river sediment and periphyton",
+        "claim": "Summarizes the river-warming mesocosm dataset and Fig. 2d mean +/- SE potential denitrification rates across n = 9 observations (3 weekly sampling times x 3 replicate aquaria per treatment; noting mismatched Zenodo accession numbers).",
+        "locator": "xml:#sec0004",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No killed/autoclaved abiotic control flask, acetylene-free control, or N2O GC calibration standard protocol was reported."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "GC detector type, column, oven conditions, shaking speed, and main-text numerical N2O rate tables (stored externally on Zenodo) are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:32:14Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/acetylene-block-n2o-denitrification-assay/2026-12-10T133214Z-assay-microbio-curation-3bbec5.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:09:39Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/acetylene-block-n2o-denitrification-assay/2026-12-10T140939Z-assay-microbio-curation-231e3b.yaml"
+    }
+  ]
+}

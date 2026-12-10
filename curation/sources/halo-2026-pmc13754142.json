@@ -1,0 +1,31 @@
+{
+  "source_id": "halo-2026-pmc13754142",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13754142/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec011": {
+      "section_title": "Screening of endophytic fungal isolates for ACC deaminase activity",
+      "facts": [
+        "Endophytic fungal isolates were inoculated onto Foster (DF) minimal medium with 3.0 mM ACC as sole nitrogen source (physical medium state unstated); cell extracts were reacted with acidic DNPH at 30 °C for 30 min, basified with NaOH, and read at 540 nm on a BioTek Synergy MTX reader alongside ACC-free negative controls."
+      ]
+    },
+    "xml:#sec012": {
+      "section_title": "Qualitative assessment of presumptive IAA production",
+      "facts": [
+        "Defines the semi-quantitative 540 nm ACC deaminase scoring thresholds relative to the negative control (- <=0.2177, + >0.2177 to 0.30, ++ >0.30) and explicitly notes no quantitative alpha-ketobutyrate/mg-protein or HPLC assay was performed."
+      ]
+    },
+    "xml:#sec023": {
+      "section_title": "Diversity of plant growth-promoting biochemical traits among endophytic fungal isolates",
+      "facts": [
+        "Table 4 reports semi-quantitative ACC deaminase scores across 13 cowpea-root fungal isolates (1 ++, 5 +, 7 -) and shows the shared Control row (ACC-free negative control for the ACC deaminase column per sec011) scored '-'."
+      ]
+    },
+    "xml:#sec028": {
+      "section_title": "Supporting information",
+      "facts": [
+        "S2 Table caption confirms the ACC-free baseline absorbance reference (0.2177) and ordinal thresholds."
+      ]
+    }
+  }
+}

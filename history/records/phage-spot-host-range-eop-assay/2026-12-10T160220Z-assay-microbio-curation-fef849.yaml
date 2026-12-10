@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/phage-spot-host-range-eop-assay.yaml",
+    "slug": "phage-spot-host-range-eop-assay"
+  },
+  "session": {
+    "id": "2026-12-10T160220Z-assay-microbio-curation-fef849",
+    "timestamp": "2026-12-10T16:02:20Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "details": "Author Wave 3 operational microbiology characterization assay AssayMech:phage-spot-host-range-eop-assay (Bacteriophage spot-on-the-lawn host-range and efficiency of plating (EOP) assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC13340146/ and pinned METPO metadata."
+    }
+  ]
+}

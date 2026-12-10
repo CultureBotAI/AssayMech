@@ -1,0 +1,49 @@
+{
+  "source_id": "g-c-2026-pmc13492134",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13492134/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s1": {
+      "section_title": "INTRODUCTION",
+      "facts": [
+        "V. harveyi BB170 itself encodes luxS and can generate background bioluminescence under suboptimal conditions, risking false-positive AI-2 calls without rigorous controls."
+      ]
+    },
+    "xml:#s2-1": {
+      "section_title": "AI-2 production is restricted to subsp. animalis and requires an intact luxS gene",
+      "facts": [
+        "Across four F. nucleatum subspecies, only FNA strains (with intact luxS) and F. periodonticum induced robust BB170 RLU comparable to E. coli WT, whereas FNN, FNV, and FNP (in TSPC and Schaedler + vitamin K1) matched ΔluxS background unless complemented with FNA 7_1 luxS (Fig. 1C, Fig. 2C, Fig. S3)."
+      ]
+    },
+    "xml:#s2-2": {
+      "section_title": "luxS is dispensable for growth and biofilm formation in FNA",
+      "facts": [
+        "In-frame ΔluxS deletion in FNA strain 7_1 completely abolished BB170 bioluminescence (RLU, 3 independent experiments in technical triplicate) and trans-complementation (pLuxS) restored AI-2 activity to wild-type levels (Fig. 3C)."
+      ]
+    },
+    "xml:#s2-3": {
+      "section_title": "Deletion of luxS results in limited transcriptional changes in FNA",
+      "facts": [
+        "Growth-stage BB170 time-course assays normalized signal as RLU/OD600 (peaking in late-log FNA 7_1 vs negative FNN ATCC 23726, Fig. 4A), and 30 uM synthetic DPD elicited BB170 induction comparable to late-log FNA supernatants (Fig. S4)."
+      ]
+    },
+    "xml:#s3": {
+      "section_title": "DISCUSSION",
+      "facts": [
+        "Discussion notes BB170 residual-nutrient/borate background sensitivity, suggests luxS-deficient V. harveyi MM32 for low-level validation, and cites 'Fig. 3B and C' and 'Fig. 3D' for luxS-deletion and exogenous-AI-2 transcriptional results."
+      ]
+    },
+    "xml:#s4": {
+      "section_title": "MATERIALS AND METHODS",
+      "facts": [
+        "F. nucleatum and F. periodonticum strains were grown anaerobically in TSPC medium (TSB + 1% wt/vol Bacto Peptone + 1 mM fresh cysteine) in a Coy chamber (N2, H2, CO2; H2 >2%), while E. coli strains were cultured aerobically in LB."
+      ]
+    },
+    "xml:#s4-6": {
+      "section_title": "AI-2 assay",
+      "facts": [
+        "Stationary-phase cultures were centrifuged (12,000 x g, 5 min) and 0.22-um filtered; V. harveyi BB170 was diluted 1:5,000 in AB medium (printed as 0.3 M NaCl, 0.05 M MgSO4, 0.2% Casamino Acids, 10 uM KH2PO4, 1 uM L-arginine, 20% glycerol, 0.01 ug/mL riboflavin, 1 ug/mL thiamine) for 3-4 h at 30 °C, then 4.5 mL BB170 + 0.5 mL CS was incubated 4 h at 30 °C, and 200 uL read in black flat-bottomed 96-well plates (Greiner #655096) on a GloMax Navigator luminometer in triplicate, repeated three times with E. coli BL-21 positive and luxS-mutant negative controls."
+      ]
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "id": "AssayMech:carbohydrate-fermentation-durham-assay",
+  "name": "Phenol red carbohydrate fermentation broth with Durham tube assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Evaluate microbial fermentation of individual carbohydrates (glucose, sucrose, maltose, galactose, fructose, lactose, mannose, arabinose, xylose) by inoculating standardized cultures into 20 g/L test-carbohydrate YPD broth containing phenol red and an inverted Durham tube, monitoring gas trapping every 12 h over 72 h at 30 C.",
+  "limitations": [
+    "Because the cited protocol used yeast extract-peptone base adjusted to initial pH 4.5 (already below phenol red's neutral-to-acid color transition range) with a remarkably low printed concentration of '4 ug/L phenol red' (several orders of magnitude below typical indicator concentrations, preserved verbatim as a likely source unit typo), fermentation scoring in this protocol relies on visible gas trapping in the inverted Durham tube rather than acid indicator shift.",
+    "Note two internal discrepancies in Bitew et al. (2023) preserved without silent reconciliation: Methods Section sec0009 specifies 72 h incubation at 30 C across 9 sugars (excluding mannitol and starch), whereas Results Section sec0029 states 48 h incubation at 30 C and mentions mannitol and starch alongside the fermentation sugars.",
+    "Durham tubes can fail to retain very small amounts of dissolved CO2 or can trap air bubbles during autoclaving if tubes are not checked before inoculation.",
+    "Base medium nutrients (yeast extract and peptone) can support baseline growth without fermentable sugar, so carbohydrate-free uninoculated/base controls are essential.",
+    "This record defines an operational carbohydrate fermentation assay and assigns no fermentation profile to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10590766/",
+      "title": "Isolation, screening and identification of ethanol producing yeasts from Ethiopian fermented beverages",
+      "claim": "1 mL of 24 h culture (10^8 CFU/mL) is inoculated into 40 mL broth (10 g/L yeast extract, 10 g/L peptone, 20 g/L single carbohydrate, 4 ug/L phenol red, pH 4.5) with Durham tube, incubated at 30 C for 72 h, and inspected every 12 h for gas formation with or without color shift.",
+      "locator": "xml:#sec0009",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10590766/",
+      "title": "Isolation, screening and identification of ethanol producing yeasts from Ethiopian fermented beverages",
+      "claim": "Results compare sugar fermentation spectra against a reference yeast strain and distinguish fermentative capacity across hexoses, disaccharides, and pentoses.",
+      "locator": "xml:#sec0029",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000011",
+      "term_name": "ferments",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO ferments is an object property tested operationally across individual carbohydrates in Durham-tube broth.",
+          "locator": "/graphs/0/nodes/1466",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000005",
+      "term_name": "builds gas from",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO builds gas from is an object property detected directly by visible gas accumulation inside the inverted Durham tube.",
+          "locator": "/graphs/0/nodes/1460",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Prepare 40 mL YPD broth tubes containing 10 g/L yeast extract, 10 g/L peptone, 20 g/L single test carbohydrate (glucose, sucrose, maltose, galactose, fructose, lactose, mannose, arabinose, or xylose), and 4 ug/L phenol red (adjusted to pH 4.5 for yeast screening in the cited study) with inverted Durham tubes; inoculate 1 mL of 24 h culture standardized to 10^8 CFU/mL, incubate at 30 C for 72 h, and inspect every 12 h for trapped gas and color shift.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10590766/",
+        "title": "Isolation, screening and identification of ethanol producing yeasts from Ethiopian fermented beverages",
+        "claim": "1 mL of 24 h culture (10^8 CFU/mL) is inoculated into 40 mL broth (10 g/L yeast extract, 10 g/L peptone, 20 g/L single carbohydrate, 4 ug/L phenol red, pH 4.5) with Durham tube, incubated at 30 C for 72 h, and inspected every 12 h for gas formation with or without color shift.",
+        "locator": "xml:#sec0009",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Fermentative gas generation and acid-linked indicator shift from individual 20 g/L carbohydrates.",
+    "readout": "Qualitative presence or absence of visible gas trapped in the inverted Durham tube (checked every 12 h up to 72 h) with or without phenol red broth color change.",
+    "interpretation": "Visible gas trapped inside the Durham tube indicates carbohydrate fermentation under the tested conditions; absence of gas after 72 h indicates non-fermentation of that sugar (distinguished from aerobic assimilation).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10590766/",
+        "title": "Isolation, screening and identification of ethanol producing yeasts from Ethiopian fermented beverages",
+        "claim": "1 mL of 24 h culture (10^8 CFU/mL) is inoculated into 40 mL broth (10 g/L yeast extract, 10 g/L peptone, 20 g/L single carbohydrate, 4 ug/L phenol red, pH 4.5) with Durham tube, incubated at 30 C for 72 h, and inspected every 12 h for gas formation with or without color shift.",
+        "locator": "xml:#sec0009",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10590766/",
+        "title": "Isolation, screening and identification of ethanol producing yeasts from Ethiopian fermented beverages",
+        "claim": "Results compare sugar fermentation spectra against a reference yeast strain and distinguish fermentative capacity across hexoses, disaccharides, and pentoses.",
+        "locator": "xml:#sec0029",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Reference yeast strain (Sc ©DB) tested in parallel for carbohydrate fermentation spectrum comparison in Results.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10590766/",
+          "title": "Isolation, screening and identification of ethanol producing yeasts from Ethiopian fermented beverages",
+          "claim": "Results compare sugar fermentation spectra against a reference yeast strain and distinguish fermentative capacity across hexoses, disaccharides, and pentoses.",
+          "locator": "xml:#sec0029",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "Section 2.3.4 does not explicitly specify a sugar-free negative broth control or uninoculated Durham-tube sterility blank for the fermentation tubes."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact sterilization method for heat-labile sugars (autoclaving vs filter sterilization), minimum gas-bubble volume cutoff, and verification of the printed '4 ug/L phenol red' concentration and 72 h (#sec0009) vs 48 h (#sec0029) / 9-vs-11-sugar discrepancies are not resolved in the source."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:36:44Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/carbohydrate-fermentation-durham-assay/2026-12-10T063644Z-assay-microbio-curation-6f4470.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:17:42Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/carbohydrate-fermentation-durham-assay/2026-12-10T071742Z-assay-microbio-curation-5c832b.yaml"
+    }
+  ]
+}

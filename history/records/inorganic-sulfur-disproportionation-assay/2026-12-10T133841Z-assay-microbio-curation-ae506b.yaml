@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/inorganic-sulfur-disproportionation-assay.yaml",
+    "slug": "inorganic-sulfur-disproportionation-assay"
+  },
+  "session": {
+    "id": "2026-12-10T133841Z-assay-microbio-curation-ae506b",
+    "timestamp": "2026-12-10T13:38:41Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "details": "Author Wave 2 operational microbiology characterization assay AssayMech:inorganic-sulfur-disproportionation-assay (Anaerobic ferrihydrite-scavenged ion-chromatography and ferrozine inorganic sulfur disproportionation assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC13609358/ and pinned METPO metadata."
+    }
+  ]
+}

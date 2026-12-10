@@ -1,0 +1,19 @@
+{
+  "source_id": "najar2022",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9469766/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s2": {
+      "section_title": "Materials and Methods",
+      "facts": [
+        "HNO3-acidified autoclaved metal stocks (CuSO4, MnSO4, ZnCl2, HgCl2, CoCl2, stored <=1 month at 4 C) are tested in triplicate liquid tube dilutions incubated 24 h at 60 C and read at OD600 to determine MIC and EC50."
+      ]
+    },
+    "xml:#s3": {
+      "section_title": "Results",
+      "facts": [
+        "Results Table 3 reports heavy-metal MIC values (up to 25 mM CuSO4, 15 mM MnSO4, 15 mM ZnCl2, 10 mM CoCl2, 2.5 mM HgCl2) exceeding the Methods ranges, lists 30 isolates vs 27 stated in Methods, and prose states lowest Hg MIC 0.25 mM whereas Table 3 lists 0.1-0.2 mM; Table 4 omits units and reports physically impossible negative EC50 values (-0.4687 to -4.453) and EC50s exceeding Table 3 MICs."
+      ]
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "AssayMech:oxidase-tmpd-filter-paper-assay",
+  "name": "Tetramethyl-p-phenylenediamine (TMPD) filter-paper cytochrome c oxidase assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Detect microbial cytochrome c oxidase activity operationally by smearing a fresh bacterial colony onto filter paper moistened with N,N,N',N'-tetramethyl-p-phenylenediamine dihydrochloride (TMPD) reagent and observing indophenol-blue color development within 10-30 s.",
+  "limitations": [
+    "TMPD autoxidizes upon prolonged air exposure, so color changes developing after the 10-30 s observation window can yield false-positive reactions.",
+    "Colonies should be transferred with non-iron/non-nichrome applicators (e.g., wooden stick, plastic loop, or platinum loop) because reactive metal surfaces can catalytically oxidize TMPD.",
+    "The cited primary method does not specify exact TMPD concentration (typically 1% w/v in commercial reagents) or concurrent oxidase-positive and oxidase-negative reference control strains.",
+    "This record defines an operational oxidase protocol distinct from the conceptual METPO oxidase test class and assigns no organism outcome."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+      "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+      "claim": "Filter paper is saturated with tetramethyl-p-phenylenediamine dihydrochloride and smeared with fresh bacterial culture; color change to indophenol blue within 10-30 s indicates cytochrome c oxidase activity.",
+      "locator": "xml:#s3-2",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1007081",
+      "term_name": "oxidase test",
+      "entity_type": "CLASS",
+      "relation": "ASSAY_IDENTITY",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO oxidase test is the named assay class realized operationally by this TMPD filter-paper redox-colorimetric protocol, distinct from oxidase positive and oxidase negative outcome classes.",
+          "locator": "/graphs/0/nodes/1441",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Saturate a piece of filter paper with tetramethyl-p-phenylenediamine dihydrochloride (TMPD) reagent, smear fresh bacterial colony biomass onto the moistened paper, and observe for indophenol-blue coloration within 10-30 s.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+        "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+        "claim": "Filter paper is saturated with tetramethyl-p-phenylenediamine dihydrochloride and smeared with fresh bacterial culture; color change to indophenol blue within 10-30 s indicates cytochrome c oxidase activity.",
+        "locator": "xml:#s3-2",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Cytochrome c oxidase-mediated oxidation of TMPD to indophenol blue.",
+    "readout": "Qualitative visual color change to indophenol blue on TMPD-impregnated filter paper within 10-30 s.",
+    "interpretation": "Development of indophenol blue within 10-30 s indicates cytochrome c oxidase activity; delayed coloration beyond the reading window should not be scored positive due to spontaneous reagent autoxidation.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+        "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+        "claim": "Filter paper is saturated with tetramethyl-p-phenylenediamine dihydrochloride and smeared with fresh bacterial culture; color change to indophenol blue within 10-30 s indicates cytochrome c oxidase activity.",
+        "locator": "xml:#s3-2",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "The cited section does not report concurrent oxidase-positive (e.g., Pseudomonas aeruginosa) and oxidase-negative (e.g., Escherichia coli) control strains."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact TMPD reagent concentration, solvent, and applicator material are not specified in the cited section."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:40:38Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/oxidase-tmpd-filter-paper-assay/2026-12-10T064038Z-assay-microbio-curation-4d5446.yaml"
+    }
+  ]
+}

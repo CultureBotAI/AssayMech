@@ -1,0 +1,67 @@
+{
+  "source_id": "jui2024",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s3-2": {
+      "section_title": "Biochemical characterization of bacteria",
+      "facts": [
+        "Filter paper is saturated with tetramethyl-p-phenylenediamine dihydrochloride and smeared with fresh bacterial culture; color change to indophenol blue within 10-30 s indicates cytochrome c oxidase activity.",
+        "Colonies from a 24 h culture are incubated aerobically in broth for 18-24 h at 37 +/- 2 C; a 2 mL aliquot is mixed sequentially with 5% alpha-naphthol (reagent A) and 40% KOH (reagent B), where pink-to-red surface color indicates acetoin production.",
+        "Simmons citrate agar vials are inoculated and incubated at 37 C for 24-48 h; a positive reaction is indicated by medium pH elevation shifting bromothymol blue from green to blue."
+      ]
+    },
+    "xml:#s3-4": {
+      "section_title": "Screening for biosurfactant production",
+      "facts": [
+        "Isolates grown 3 days at 37 C/120 rpm in MSM (5% glucose, 2% crude oil) are centrifuged at 9,000 rpm for 10 min to prepare cell-free supernatant for biosurfactant screening.",
+        "Cell-free supernatant is obtained from 3-day MSM (5% glucose, 2% crude oil) cultures centrifuged at 9,000 rpm for 10 min.",
+        "Cell-free culture supernatant is prepared by centrifuging 3-day MSM (5% glucose, 2% crude oil) cultures at 9,000 rpm for 10 min."
+      ]
+    },
+    "xml:#s3-5": {
+      "section_title": "Oil spreading test",
+      "facts": [
+        "200 uL cell-free supernatant is placed onto a thin oil film over ~20 mL distilled water in a 90 mm Petri dish and clearing diameter is measured after 30 s with distilled water (-) and SDS (+) controls."
+      ]
+    },
+    "xml:#s3-6": {
+      "section_title": "Drop collapse test",
+      "facts": [
+        "2 uL petrol oil per 96-well plate well is equilibrated 1 h at 37 C, topped with 5 uL supernatant, and scored at 1 min vs distilled water control: collapsed drops are positive, beaded drops are negative."
+      ]
+    },
+    "xml:#s3-7": {
+      "section_title": "Emulsification activity",
+      "facts": [
+        "2 mL cell-free supernatant and 2 mL hydrocarbon oil are vortexed for 2 min and left standing 24 h at room temperature; E24 (%) = (height of emulsion layer / total height) x 100."
+      ]
+    },
+    "xml:#s3-9": {
+      "section_title": "Bacterial adhesion to hydrocarbon assay",
+      "facts": [
+        "Logarithmic-phase cells grown 3 d at 37 C and 150 rpm in LB are harvested at 9,000 rpm for 30 min at 4 C and resuspended in 25 mL PUM buffer (16.948 g/L K2HPO4, 1.8 g/L urea, 7.26 g/L KH2PO4, 0.2 g/L MgSO4.7H2O).",
+        "Cell suspension (6 mL) is combined with 3 mL petrol (referred to as crude oil/petrol oil in Results), pre-incubated 10 min at 37 C, vortexed 5 min, and settled 60 min; %BATH = (1 - ODb/ODa) x 100 at 400 nm versus petrol-free suspension."
+      ]
+    },
+    "xml:#s4-1": {
+      "section_title": "Isolation of biosurfactant-producing isolate",
+      "facts": [
+        "Screening results compare oil-spreading clearing diameters (Table 1 omits length units), drop-collapse qualitative scores, and BATH cell-surface hydrophobicity values across biosurfactant-producing isolates.",
+        "Table 2 reports E24 emulsification indices with Water (0%, 0%, 0%) and uninoculated Media (0%, 0%, 0%) negative controls across individual Petrol, Kerosene, and Diesel phases, with an internal prose-vs-Table-2 discrepancy (prose claims highest E24 on kerosene for B24 at 66.3% whereas Table 2 lists 66.9 +/- 0.3% under Petrol and 22.2 +/- 0.5% under Kerosene)."
+      ]
+    },
+    "xml:#s4-6": {
+      "section_title": "Characterization of biosurfactant",
+      "facts": [
+        "Discussion notes pairing E24 emulsification index with surface tension tensiometry and critical micelle concentration (CMC) to characterize biosurfactant surface activity."
+      ]
+    },
+    "xml:#s3-8": {
+      "section_title": "Surface tension measurement",
+      "facts": [
+        "Surface tension is measured with a tensiometer (Cambridge Instrument Co. Ltd, UK) operating on the Du Nouy ring principle, calibrated with distilled water (70 mN/m) and using fresh MSM media as negative control across triplicate measurements."
+      ]
+    }
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "id": "AssayMech:tributyrin-lipase-hydrolysis-assay",
+  "name": "Modified tributyrin agar lipolytic/esterase clearance plate assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Assess extracellular microbial lipolytic/esterase activity by inoculating 20 uL standardized bacterial culture into 6 mm agar wells cut in divalent-cation-modified 1% (v/v) tributyrin agar (mTBA supplemented with CaCl2 and MgSO4), incubating at 28 C for 12-48 h, and measuring clear hydrolysis zone diameters around wells.",
+  "limitations": [
+    "Tributyrin is a short-chain triglyceride (C4) hydrolyzed by both true lipases and non-lipase carboxylesterases; clearing on tributyrin agar establishes lipolytic/esterolytic activity rather than long-chain true lipase specificity.",
+    "Divalent cation supplementation (e.g., 2.5 mM Ca2+ and 5.0 mM Mg2+) significantly alters clearing zone size in a strain-dependent manner (strongly enhancing Pseudomonas aeruginosa clearance while shortening incubation from up to 7 days to 48-72 h) and slightly alters agar firmness.",
+    "The cited article contains an unresolved unit contradiction preserved without silently choosing one unit: Table 1 and Table 2 captions state 'mm' (e.g., 1.15-2.02), whereas Section sec0015 uses 0.6 cm (6 mm) diameter wells and Section sec0020 narrative prose states '2.02 cm' and '1.87 cm' for those same Table 2 values; measurement.unit is therefore omitted.",
+    "This record defines an operational lipolytic plate assay and assigns no organism-level lipolytic score."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6318097/",
+      "title": "Improved method for qualitative screening of lipolytic bacterial strains",
+      "claim": "Modified TBA (15 g agar, 3 g yeast extract, 5 g peptone, 1% v/v tributyrin, 0-10 mM CaCl2/MgSO4) with 0.6 cm wells receives 20 uL 24 h culture (~1-2 x 10^7 cells), incubated at 28 C and read at 12, 24, and 48 h across 22 replicates with four ATCC control strains.",
+      "locator": "xml:#sec0015",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6318097/",
+      "title": "Improved method for qualitative screening of lipolytic bacterial strains",
+      "claim": "Validation shows strain-dependent clearing enhancement by 2.5 mM Ca2+ and 5.0 mM Mg2+ and confirms clearing indicates lipase or esterase activity.",
+      "locator": "xml:#sec0020",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6318097/",
+      "title": "Improved method for qualitative screening of lipolytic bacterial strains",
+      "claim": "Discussion notes divalent cations reduce tributyrin screening time from up to 7 days down to 48-72 h and affect pigment production.",
+      "locator": "xml:#sec0025",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000013",
+      "term_name": "hydrolyzes",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO hydrolyzes is an object property assessed operationally for enzymatic hydrolysis of emulsified 1% (v/v) tributyrin.",
+          "locator": "/graphs/0/nodes/1468",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000302",
+      "term_name": "shows activity of",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO shows activity of is an object property screened operationally for extracellular lipase/esterase activity.",
+          "locator": "/graphs/0/nodes/1561",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Prepare modified tributyrin agar (15 g bacteriological agar, 3 g yeast extract, 5 g peptone, 1% v/v tributyrin, supplemented with 0-10 mM CaCl2 and/or MgSO4, optimally 2.5 mM Ca2+ + 5.0 mM Mg2+ for P. aeruginosa), cut 0.6 cm diameter wells with sterile Pasteur pipettes, load 20 uL of 24 h TSB culture (~1-2 x 10^7 cells), incubate at 28 C, and measure transparent clearing zones around wells at 12, 24, and 48 h alongside four ATCC control strains.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6318097/",
+        "title": "Improved method for qualitative screening of lipolytic bacterial strains",
+        "claim": "Modified TBA (15 g agar, 3 g yeast extract, 5 g peptone, 1% v/v tributyrin, 0-10 mM CaCl2/MgSO4) with 0.6 cm wells receives 20 uL 24 h culture (~1-2 x 10^7 cells), incubated at 28 C and read at 12, 24, and 48 h across 22 replicates with four ATCC control strains.",
+        "locator": "xml:#sec0015",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6318097/",
+        "title": "Improved method for qualitative screening of lipolytic bacterial strains",
+        "claim": "Validation shows strain-dependent clearing enhancement by 2.5 mM Ca2+ and 5.0 mM Mg2+ and confirms clearing indicates lipase or esterase activity.",
+        "locator": "xml:#sec0020",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Extracellular lipolytic/esterolytic hydrolysis of emulsified 1% (v/v) tributyrin in opaque solid agar.",
+    "readout": "Clear zone (halo) diameter around 0.6 cm agar wells measured at 12, 24, and 48 h across replicates and compared statistically by factorial ANOVA/Tukey test (unit omitted here because Tables 1-2 label captions 'mm' whereas narrative prose in Section sec0020 reports '2.02 cm' and '1.87 cm' around 0.6 cm wells).",
+    "interpretation": "Transparent halo clearing around inoculated wells indicates tributyrin hydrolysis (esterase and/or lipase activity); confirm true long-chain lipase activity separately if required.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6318097/",
+        "title": "Improved method for qualitative screening of lipolytic bacterial strains",
+        "claim": "Modified TBA (15 g agar, 3 g yeast extract, 5 g peptone, 1% v/v tributyrin, 0-10 mM CaCl2/MgSO4) with 0.6 cm wells receives 20 uL 24 h culture (~1-2 x 10^7 cells), incubated at 28 C and read at 12, 24, and 48 h across 22 replicates with four ATCC control strains.",
+        "locator": "xml:#sec0015",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6318097/",
+        "title": "Improved method for qualitative screening of lipolytic bacterial strains",
+        "claim": "Validation shows strain-dependent clearing enhancement by 2.5 mM Ca2+ and 5.0 mM Mg2+ and confirms clearing indicates lipase or esterase activity.",
+        "locator": "xml:#sec0020",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6318097/",
+        "title": "Improved method for qualitative screening of lipolytic bacterial strains",
+        "claim": "Discussion notes divalent cations reduce tributyrin screening time from up to 7 days down to 48-72 h and affect pigment production.",
+        "locator": "xml:#sec0025",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Four ATCC reference control strains tested in parallel (22 replicates per treatment): Pseudomonas aeruginosa ATCC 27853, Bacillus subtilis ATCC 6633, Staphylococcus aureus ATCC 6538, and Proteus mirabilis ATCC 12453, compared against unmodified TBA (0 mM Ca2+/Mg2+).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6318097/",
+          "title": "Improved method for qualitative screening of lipolytic bacterial strains",
+          "claim": "Modified TBA (15 g agar, 3 g yeast extract, 5 g peptone, 1% v/v tributyrin, 0-10 mM CaCl2/MgSO4) with 0.6 cm wells receives 20 uL 24 h culture (~1-2 x 10^7 cells), incubated at 28 C and read at 12, 24, and 48 h across 22 replicates with four ATCC control strains.",
+          "locator": "xml:#sec0015",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6318097/",
+          "title": "Improved method for qualitative screening of lipolytic bacterial strains",
+          "claim": "Validation shows strain-dependent clearing enhancement by 2.5 mM Ca2+ and 5.0 mM Mg2+ and confirms clearing indicates lipase or esterase activity.",
+          "locator": "xml:#sec0020",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No uninoculated blank well or confirmed lipolysis-negative control strain was included (all four ATCC reference strains cleared mTBA, including P. mirabilis)."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Base volume of distilled water for the dry agar/peptone/yeast-extract weights (implied 1 L) and reconciliation of cm vs mm halo units between Section sec0020 text and Tables 1-2 require clarification."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:42:05Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/tributyrin-lipase-hydrolysis-assay/2026-12-10T064205Z-assay-microbio-curation-c04c41.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:20:34Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/tributyrin-lipase-hydrolysis-assay/2026-12-10T072034Z-assay-microbio-curation-cbede3.yaml"
+    }
+  ]
+}

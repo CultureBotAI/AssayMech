@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/calcofluor-white-fungal-cell-wall-stain-assay.yaml",
+    "slug": "calcofluor-white-fungal-cell-wall-stain-assay"
+  },
+  "session": {
+    "id": "2026-12-10T163800Z-assay-microbio-curation-bab906",
+    "timestamp": "2026-12-10T16:38:00Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "details": "Remediate confirmed independent adversarial review findings on Wave 3 record calcofluor-white-fungal-cell-wall-stain-assay: fixed sub-field evidence locator bindings, removed cross-section bleeds and unverified dispersion/reagent wording, retained missing source sections (S0003/Sec13/s4-10), narrowed METPO:2000043 scope on methylotrophic-methanol-sole-carbon-growth-assay, and synchronized source projections and catalogue SHA-256 digests."
+    }
+  ]
+}

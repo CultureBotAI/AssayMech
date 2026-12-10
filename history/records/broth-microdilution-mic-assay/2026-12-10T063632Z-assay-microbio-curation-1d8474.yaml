@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/broth-microdilution-mic-assay.yaml",
+    "slug": "broth-microdilution-mic-assay"
+  },
+  "session": {
+    "id": "2026-12-10T063632Z-assay-microbio-curation-1d8474",
+    "timestamp": "2026-12-10T06:36:32Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "details": "Author operational microbiology characterization assay AssayMech:broth-microdilution-mic-assay (Broth microdilution minimum inhibitory concentration (MIC) and MBC assay) grounded in verified primary method source https://pmc.ncbi.nlm.nih.gov/articles/PMC8939351/ and pinned METPO metadata."
+    }
+  ]
+}

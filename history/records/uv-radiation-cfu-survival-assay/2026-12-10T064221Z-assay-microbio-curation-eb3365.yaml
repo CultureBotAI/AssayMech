@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/uv-radiation-cfu-survival-assay.yaml",
+    "slug": "uv-radiation-cfu-survival-assay"
+  },
+  "session": {
+    "id": "2026-12-10T064221Z-assay-microbio-curation-eb3365",
+    "timestamp": "2026-12-10T06:42:21Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "details": "Author operational microbiology characterization assay AssayMech:uv-radiation-cfu-survival-assay (Artificial UVB (313 nm) dose-response microbial CFU survival assay) grounded in verified primary method source https://pmc.ncbi.nlm.nih.gov/articles/PMC5483449/ and pinned METPO metadata."
+    }
+  ]
+}

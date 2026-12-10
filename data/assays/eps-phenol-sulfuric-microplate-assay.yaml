@@ -1,0 +1,163 @@
+{
+  "id": "AssayMech:eps-phenol-sulfuric-microplate-assay",
+  "name": "Ethanol-precipitated exopolysaccharide (EPS) phenol-sulfuric acid 490 nm microplate assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify extracellular bacterial polysaccharides (EPS) by precipitating 2 mL cell-free culture supernatant overnight at -20 °C with 3 volumes pre-chilled absolute ethanol, pelleting at 16,800 x g (30 min, 4 °C), dissolving in 100 uL ultrapure water, reacting 50 uL with 30 uL 5% (w/v) phenol and 150 uL concentrated H2SO4 in a 96-well plate, and reading 490 nm absorbance against a glucose standard.",
+  "limitations": [
+    "The phenol-sulfuric acid microassay quantifies total sugars collectively (without resolving monomer composition or separating non-EPS medium polysaccharides without dialyzed/minimal media.",
+    "Supernatant clarification method, carbon source/OD at mid-log harvest in AMS medium, color-development incubation temperature and duration after adding concentrated H2SO4, glucose standard range, reagent blank, and numeric EPS values/units (plotted only in Fig. 3A graphic) are omitted from the XML.",
+    "Tested in a single species (Methylobacterium oryzae CBMB20 WT, Delta-morI, Delta-morR, and complemented derivatives); note an unrelated Fig. 3C/3D growth-curve panel swap between s2-3 prose and Fig. 3 caption.",
+    "This record defines an operational colorimetric polysaccharide quantification assay and assigns no EPS yield to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12502750/",
+      "title": "The role of MorI/MorR quorum sensing in Methylobacterium oryzae CBMB20: modulating bacterial functions for enhanced adaptability",
+      "claim": "M. oryzae CBMB20 wild-type, quorum-sensing mutant, and complemented strains were cultivated at 28 °C in AMS minimal medium.",
+      "locator": "xml:#s4-1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12502750/",
+      "title": "The role of MorI/MorR quorum sensing in Methylobacterium oryzae CBMB20: modulating bacterial functions for enhanced adaptability",
+      "claim": "Two milliliters cell-free mid-log supernatant was precipitated overnight at -20 °C with 3 volumes pre-chilled absolute ethanol, pelleted at 16,800 x g (30 min, 4 °C), resuspended in 100 uL ultrapure water, reacted (50 uL + 30 uL 5% w/v phenol + 150 uL conc. H2SO4) in 96-well plates, and read at 490 nm on a BioTek H1 reader calibrated against glucose.",
+      "locator": "xml:#s4-6",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12502750/",
+      "title": "The role of MorI/MorR quorum sensing in Methylobacterium oryzae CBMB20: modulating bacterial functions for enhanced adaptability",
+      "claim": "Assays were performed in triplicate and repeated at least twice.",
+      "locator": "xml:#s4-8",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12502750/",
+      "title": "The role of MorI/MorR quorum sensing in Methylobacterium oryzae CBMB20: modulating bacterial functions for enhanced adaptability",
+      "claim": "Delta-morI and Delta-morR mutants exhibited significantly higher EPS than WT CBMB20, largely restored in complemented strains (Fig. 3A; numeric units reside only in figure graphic).",
+      "locator": "xml:#s2-3",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000202",
+      "term_name": "produces",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO produces captures microbial biosynthesis and extracellular secretion of ethanol-precipitable exopolysaccharides quantified at 490 nm.",
+          "locator": "/graphs/0/nodes/1522",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Grow cells at 28 °C in ammonium mineral salts (AMS) minimal medium to mid-log phase, precipitate 2 mL cell-free supernatant with 3 volumes (6 mL) pre-chilled absolute ethanol overnight at -20 °C, centrifuge at 16,800 x g for 30 min at 4 °C, resuspend pellet in 100 uL Milli-Q water, combine 50 uL EPS solution + 30 uL 5% (w/v) phenol + 150 uL concentrated H2SO4 in a 96-well microplate (vortexed), and read absorbance at 490 nm on a BioTek H1 reader against a glucose standard in triplicate (repeated >=2 times).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12502750/",
+        "title": "The role of MorI/MorR quorum sensing in Methylobacterium oryzae CBMB20: modulating bacterial functions for enhanced adaptability",
+        "claim": "Two milliliters cell-free mid-log supernatant was precipitated overnight at -20 °C with 3 volumes pre-chilled absolute ethanol, pelleted at 16,800 x g (30 min, 4 °C), resuspended in 100 uL ultrapure water, reacted (50 uL + 30 uL 5% w/v phenol + 150 uL conc. H2SO4) in 96-well plates, and read at 490 nm on a BioTek H1 reader calibrated against glucose.",
+        "locator": "xml:#s4-6",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12502750/",
+        "title": "The role of MorI/MorR quorum sensing in Methylobacterium oryzae CBMB20: modulating bacterial functions for enhanced adaptability",
+        "claim": "M. oryzae CBMB20 wild-type, quorum-sensing mutant, and complemented strains were cultivated at 28 °C in AMS minimal medium.",
+        "locator": "xml:#s4-1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12502750/",
+        "title": "The role of MorI/MorR quorum sensing in Methylobacterium oryzae CBMB20: modulating bacterial functions for enhanced adaptability",
+        "claim": "Assays were performed in triplicate and repeated at least twice.",
+        "locator": "xml:#s4-8",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Total ethanol-precipitated extracellular microbial sugars quantified colorimetrically via the phenol-sulfuric acid microassay at 490 nm.",
+    "readout": "490 nm microplate absorbance calibrated against a glucose standard curve (Fig. 3A shows significantly elevated EPS in Delta-morI and Delta-morR mutants relative to WT M. oryzae CBMB20 and restoration in complemented strains; explicit y-axis concentration unit is omitted from XML text).",
+    "interpretation": "Elevated 490 nm absorbance relative to glucose standards and wild-type comparators indicates increased total ethanol-precipitable extracellular carbohydrate, subject to confirmation that medium sugars do not co-precipitate.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12502750/",
+        "title": "The role of MorI/MorR quorum sensing in Methylobacterium oryzae CBMB20: modulating bacterial functions for enhanced adaptability",
+        "claim": "Two milliliters cell-free mid-log supernatant was precipitated overnight at -20 °C with 3 volumes pre-chilled absolute ethanol, pelleted at 16,800 x g (30 min, 4 °C), resuspended in 100 uL ultrapure water, reacted (50 uL + 30 uL 5% w/v phenol + 150 uL conc. H2SO4) in 96-well plates, and read at 490 nm on a BioTek H1 reader calibrated against glucose.",
+        "locator": "xml:#s4-6",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12502750/",
+        "title": "The role of MorI/MorR quorum sensing in Methylobacterium oryzae CBMB20: modulating bacterial functions for enhanced adaptability",
+        "claim": "Delta-morI and Delta-morR mutants exhibited significantly higher EPS than WT CBMB20, largely restored in complemented strains (Fig. 3A; numeric units reside only in figure graphic).",
+        "locator": "xml:#s2-3",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Wild-type M. oryzae CBMB20 biological baseline and genetically complemented Delta-morI/Delta-morR comparator strains assayed alongside a glucose calibration standard.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12502750/",
+          "title": "The role of MorI/MorR quorum sensing in Methylobacterium oryzae CBMB20: modulating bacterial functions for enhanced adaptability",
+          "claim": "Two milliliters cell-free mid-log supernatant was precipitated overnight at -20 °C with 3 volumes pre-chilled absolute ethanol, pelleted at 16,800 x g (30 min, 4 °C), resuspended in 100 uL ultrapure water, reacted (50 uL + 30 uL 5% w/v phenol + 150 uL conc. H2SO4) in 96-well plates, and read at 490 nm on a BioTek H1 reader calibrated against glucose.",
+          "locator": "xml:#s4-6",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12502750/",
+          "title": "The role of MorI/MorR quorum sensing in Methylobacterium oryzae CBMB20: modulating bacterial functions for enhanced adaptability",
+          "claim": "Delta-morI and Delta-morR mutants exhibited significantly higher EPS than WT CBMB20, largely restored in complemented strains (Fig. 3A; numeric units reside only in figure graphic).",
+          "locator": "xml:#s2-3",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No uninoculated AMS medium ethanol-precipitation blank or water + phenol + H2SO4 spectrophotometric reagent blank was explicitly documented."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Cell-free supernatant filtration/centrifugation parameters, harvest OD600 and carbon source in AMS, post-H2SO4 incubation temperature/duration, glucose standard concentration range, and numeric EPS units/values in XML text are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:36:19Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/eps-phenol-sulfuric-microplate-assay/2026-12-10T133619Z-assay-microbio-curation-331dc1.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:11:33Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/eps-phenol-sulfuric-microplate-assay/2026-12-10T141133Z-assay-microbio-curation-47242c.yaml"
+    }
+  ]
+}

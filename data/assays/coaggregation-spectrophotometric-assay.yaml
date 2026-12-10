@@ -1,0 +1,169 @@
+{
+  "id": "AssayMech:coaggregation-spectrophotometric-assay",
+  "name": "Spectrophotometric bacterial co-aggregation sedimentation assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify inter-strain bacterial co-aggregation between chicken-derived lactic acid bacteria (LAB) and enteropathogens (Escherichia coli ATCC 25922 and Salmonella enterica serovar Typhimurium ATCC 13311) in PBS (pH 7.2, initial OD600 = 0.6 +/- 0.05) by mixing equal suspension volumes, vortexing for 30 s, incubating at 37 °C for 4 h, measuring supernatant OD600 (Ax+y), and calculating percentage co-aggregation.",
+  "limitations": [
+    "Equation (3) in sec2dot2dot3-microorganisms-10-02515 defines Ax and Ay as the INITIAL OD600 of LAB and pathogen suspensions rather than the 4-h post-incubation single-strain auto-aggregation absorbances; using initial t = 0 OD600 values confounds heterotypic co-aggregation with homotypic self-sedimentation (auto-aggregation, which reached 30.17% for L. salivarius 2-9 in sec3dot1dot2-microorganisms-10-02515), and no 4-h pathogen-only auto-aggregation control was reported.",
+    "Per-strain numeric co-aggregation percentages for the six LAB strains with E. coli ATCC 25922 and S. Typhimurium ATCC 13311 are omitted from sec3dot1dot3-microorganisms-10-02515 prose and presented only graphically in the Figure 3 float (aggregate ranges 10.23-36.23% and 11.71-39.35% appear only in the Abstract); additionally, sec4-microorganisms-10-02515 reports that cell surface properties including co-aggregation did not correlate positively with in vitro Caco-2 epithelial adhesion.",
+    "Source-internal inconsistencies: sec2dot1-microorganisms-10-02515 states pellets were adjusted to 10^8 CFU/mL for different assays and lists three pathogens including S. aureus ATCC 6538, whereas sec2dot2-microorganisms-10-02515 adjusts suspensions to OD600 = 0.6 +/- 0.05 without verifying equivalence to 10^8 CFU/mL across taxa and omits S. aureus ATCC 6538 from co-aggregation testing.",
+    "This record defines an operational spectrophotometric inter-strain co-aggregation assay and assigns no co-aggregation, adhesion, or probiotic outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9788042/",
+      "title": "Probiotic Properties of Chicken-Derived Highly Adherent Lactic Acid Bacteria and Inhibition of Enteropathogenic Bacteria in Caco-2 Cells",
+      "claim": "Six chicken-intestine LAB strains (P. pentosaceus 2-5, L. salivarius 2-9, 2-13, 3-8, E. faecalis 2-28, L. reuteri L-3) were grown in MRS (37 °C, 18-24 h) and three pathogens (E. coli ATCC 25922, S. Typhimurium ATCC 13311, S. aureus ATCC 6538) in LB (37 °C, 200 rpm); cells were centrifuged (4 °C, 6000 rpm, 10 min) and washed twice with pre-cooled PBS (pH 7.2) before adjusting pellets to 10^8 CFU/mL for different assays.",
+      "locator": "xml:#sec2dot1-microorganisms-10-02515",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9788042/",
+      "title": "Probiotic Properties of Chicken-Derived Highly Adherent Lactic Acid Bacteria and Inhibition of Enteropathogenic Bacteria in Caco-2 Cells",
+      "claim": "For cell surface property assays (Reuben et al. with slight modifications), pellets of LAB and pathogenic bacteria (E. coli ATCC 25922 and S. Typhimurium ATCC 13311) were resuspended in PBS to OD600 = 0.6 +/- 0.05 (Ax).",
+      "locator": "xml:#sec2dot2-microorganisms-10-02515",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9788042/",
+      "title": "Probiotic Properties of Chicken-Derived Highly Adherent Lactic Acid Bacteria and Inhibition of Enteropathogenic Bacteria in Caco-2 Cells",
+      "claim": "Auto-aggregation was measured separately on 4 mL LAB suspensions alone (vortexed 20 s, 4 h at 37 °C) using [(Ax - At)/Ax] x 100 without reporting parallel pathogen auto-aggregation.",
+      "locator": "xml:#sec2dot2dot2-microorganisms-10-02515",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9788042/",
+      "title": "Probiotic Properties of Chicken-Derived Highly Adherent Lactic Acid Bacteria and Inhibition of Enteropathogenic Bacteria in Caco-2 Cells",
+      "claim": "Equal volumes of LAB suspension (Ax) and pathogen suspension (Ay) were mixed, vortexed 30 s, and incubated at 37 °C for 4 h; supernatant OD600 (Ax+y) was measured and co-aggregation (%) was calculated by Equation (3) as [1 - 2 * Ax+y / (Ax + Ay)] x 100, defining Ax and Ay as the initial OD600 of LAB and pathogenic bacteria.",
+      "locator": "xml:#sec2dot2dot3-microorganisms-10-02515",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9788042/",
+      "title": "Probiotic Properties of Chicken-Derived Highly Adherent Lactic Acid Bacteria and Inhibition of Enteropathogenic Bacteria in Caco-2 Cells",
+      "claim": "Data were expressed as mean +/- SD of three independent experiments.",
+      "locator": "xml:#sec2dot8-microorganisms-10-02515",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9788042/",
+      "title": "Probiotic Properties of Chicken-Derived Highly Adherent Lactic Acid Bacteria and Inhibition of Enteropathogenic Bacteria in Caco-2 Cells",
+      "claim": "LAB monoculture auto-aggregation reached 30.17% for L. salivarius 2-9 and 13.61%-17.25% for the other five LAB strains.",
+      "locator": "xml:#sec3dot1dot2-microorganisms-10-02515",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9788042/",
+      "title": "Probiotic Properties of Chicken-Derived Highly Adherent Lactic Acid Bacteria and Inhibition of Enteropathogenic Bacteria in Caco-2 Cells",
+      "claim": "All six LAB strains co-aggregated with E. coli ATCC 25922 and S. Typhimurium ATCC 13311 (Figure 3 referenced; no numeric values printed in prose); all strains except L. reuteri L-3 showed higher co-aggregation with S. Typhimurium ATCC 13311 than with E. coli ATCC 25922, and L. salivarius 2-9 showed significantly higher co-aggregation than P. pentosaceus 2-5 or L. reuteri L-3.",
+      "locator": "xml:#sec3dot1dot3-microorganisms-10-02515",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9788042/",
+      "title": "Probiotic Properties of Chicken-Derived Highly Adherent Lactic Acid Bacteria and Inhibition of Enteropathogenic Bacteria in Caco-2 Cells",
+      "claim": "Discussion notes that P. pentosaceus 2-5 and L. reuteri L-3 exhibited lower cell surface property values (including co-aggregation) than L. salivarius 2-9 despite significantly stronger Caco-2 cell adhesion, showing no positive correlation between cell surface properties and epithelial adhesion in this study.",
+      "locator": "xml:#sec4-microorganisms-10-02515",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Cultivate six chicken-derived LAB strains (Pediococcus pentosaceus 2-5, Lactobacillus salivarius 2-9, 2-13, 3-8, Enterococcus faecalis 2-28, Lactobacillus reuteri L-3) in MRS medium at 37 °C for 18-24 h and test pathogens (E. coli ATCC 25922 and S. enterica serovar Typhimurium ATCC 13311) in LB medium at 37 °C and 200 rpm; harvest cells by centrifugation (4 °C, 6000 rpm, 10 min) and wash twice with pre-cooled PBS (pH 7.2) (sec2dot1-microorganisms-10-02515). Resuspend LAB and pathogen pellets in PBS to initial OD600 = 0.6 +/- 0.05 (Ax and Ay; sec2dot2-microorganisms-10-02515). Mix equal volumes of LAB suspension (Ax) and pathogen suspension (Ay), vortex for 30 s, incubate at 37 °C for 4 h, measure supernatant OD600 (Ax+y), and compute co-aggregation (%) = [1 - 2 * Ax+y / (Ax + Ay)] x 100 across three independent experiments (sec2dot2dot3-microorganisms-10-02515, sec2dot8-microorganisms-10-02515).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9788042/",
+        "title": "Probiotic Properties of Chicken-Derived Highly Adherent Lactic Acid Bacteria and Inhibition of Enteropathogenic Bacteria in Caco-2 Cells",
+        "claim": "Equal volumes of LAB suspension (Ax) and pathogen suspension (Ay) were mixed, vortexed 30 s, and incubated at 37 °C for 4 h; supernatant OD600 (Ax+y) was measured and co-aggregation (%) was calculated by Equation (3) as [1 - 2 * Ax+y / (Ax + Ay)] x 100, defining Ax and Ay as the initial OD600 of LAB and pathogenic bacteria.",
+        "locator": "xml:#sec2dot2dot3-microorganisms-10-02515",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9788042/",
+        "title": "Probiotic Properties of Chicken-Derived Highly Adherent Lactic Acid Bacteria and Inhibition of Enteropathogenic Bacteria in Caco-2 Cells",
+        "claim": "Six chicken-intestine LAB strains (P. pentosaceus 2-5, L. salivarius 2-9, 2-13, 3-8, E. faecalis 2-28, L. reuteri L-3) were grown in MRS (37 °C, 18-24 h) and three pathogens (E. coli ATCC 25922, S. Typhimurium ATCC 13311, S. aureus ATCC 6538) in LB (37 °C, 200 rpm); cells were centrifuged (4 °C, 6000 rpm, 10 min) and washed twice with pre-cooled PBS (pH 7.2) before adjusting pellets to 10^8 CFU/mL for different assays.",
+        "locator": "xml:#sec2dot1-microorganisms-10-02515",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9788042/",
+        "title": "Probiotic Properties of Chicken-Derived Highly Adherent Lactic Acid Bacteria and Inhibition of Enteropathogenic Bacteria in Caco-2 Cells",
+        "claim": "For cell surface property assays (Reuben et al. with slight modifications), pellets of LAB and pathogenic bacteria (E. coli ATCC 25922 and S. Typhimurium ATCC 13311) were resuspended in PBS to OD600 = 0.6 +/- 0.05 (Ax).",
+        "locator": "xml:#sec2dot2-microorganisms-10-02515",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9788042/",
+        "title": "Probiotic Properties of Chicken-Derived Highly Adherent Lactic Acid Bacteria and Inhibition of Enteropathogenic Bacteria in Caco-2 Cells",
+        "claim": "Data were expressed as mean +/- SD of three independent experiments.",
+        "locator": "xml:#sec2dot8-microorganisms-10-02515",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Reduction in upper-suspension optical turbidity (OD600) due to sedimentation of mixed LAB and enteropathogen cell suspensions after 4 h at 37 °C in PBS (pH 7.2).",
+    "readout": "Quantitative percentage co-aggregation (%) calculated as [1 - 2 * Ax+y / (Ax + Ay)] x 100 (mean +/- SD of three independent experiments; plotted graphically in the Figure 3 float without tabulated numerical values in sec3dot1dot3-microorganisms-10-02515 prose).",
+    "unit": "%",
+    "interpretation": "Higher percentage reduction in mixed-suspension supernatant OD600 after 4 h indicates greater apparent co-sedimentation between LAB and pathogen strains (with five of six LAB strains showing higher co-aggregation with S. Typhimurium ATCC 13311 than with E. coli ATCC 25922, and L. salivarius 2-9 exceeding P. pentosaceus 2-5 and L. reuteri L-3); because Equation (3) normalizes to initial t = 0 absorbances rather than 4-h monoculture supernatants, separating true heterotypic co-aggregation from homotypic auto-aggregation requires parallel 4-h single-strain controls.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9788042/",
+        "title": "Probiotic Properties of Chicken-Derived Highly Adherent Lactic Acid Bacteria and Inhibition of Enteropathogenic Bacteria in Caco-2 Cells",
+        "claim": "Equal volumes of LAB suspension (Ax) and pathogen suspension (Ay) were mixed, vortexed 30 s, and incubated at 37 °C for 4 h; supernatant OD600 (Ax+y) was measured and co-aggregation (%) was calculated by Equation (3) as [1 - 2 * Ax+y / (Ax + Ay)] x 100, defining Ax and Ay as the initial OD600 of LAB and pathogenic bacteria.",
+        "locator": "xml:#sec2dot2dot3-microorganisms-10-02515",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9788042/",
+        "title": "Probiotic Properties of Chicken-Derived Highly Adherent Lactic Acid Bacteria and Inhibition of Enteropathogenic Bacteria in Caco-2 Cells",
+        "claim": "All six LAB strains co-aggregated with E. coli ATCC 25922 and S. Typhimurium ATCC 13311 (Figure 3 referenced; no numeric values printed in prose); all strains except L. reuteri L-3 showed higher co-aggregation with S. Typhimurium ATCC 13311 than with E. coli ATCC 25922, and L. salivarius 2-9 showed significantly higher co-aggregation than P. pentosaceus 2-5 or L. reuteri L-3.",
+        "locator": "xml:#sec3dot1dot3-microorganisms-10-02515",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9788042/",
+        "title": "Probiotic Properties of Chicken-Derived Highly Adherent Lactic Acid Bacteria and Inhibition of Enteropathogenic Bacteria in Caco-2 Cells",
+        "claim": "Discussion notes that P. pentosaceus 2-5 and L. reuteri L-3 exhibited lower cell surface property values (including co-aggregation) than L. salivarius 2-9 despite significantly stronger Caco-2 cell adhesion, showing no positive correlation between cell surface properties and epithelial adhesion in this study.",
+        "locator": "xml:#sec4-microorganisms-10-02515",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No parallel 4-h pathogen-only auto-aggregation controls (sec2dot2dot2-microorganisms-10-02515 measured 4-h auto-aggregation for LAB only and did not incorporate post-incubation monoculture OD600 into Equation 3), no PBS optical blank cuvette, and no known co-aggregating or non-coaggregating reference strain controls were reported for the co-aggregation assay."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact mixed suspension volume ('an equal volume' without mL value), pathogen growth duration in LB (sec2dot1-microorganisms-10-02515 specifies 18-24 h only for LAB in MRS), centrifuge rotor radius or RCF corresponding to 6000 rpm, test-tube geometry, whether the 4-h incubation was static or agitated, supernatant sampling depth and volume, spectrophotometer model, and per-strain numeric co-aggregation percentages (omitted from sec3dot1dot3-microorganisms-10-02515 prose; aggregate ranges appear only in the Abstract) are missing."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO contains no active phenotype class or object property for inter-strain bacterial co-aggregation."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T15:59:05Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/coaggregation-spectrophotometric-assay/2026-12-10T155905Z-assay-microbio-curation-828471.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:38:37Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "history_file": "history/records/coaggregation-spectrophotometric-assay/2026-12-10T163837Z-assay-microbio-curation-da7d1f.yaml"
+    }
+  ]
+}

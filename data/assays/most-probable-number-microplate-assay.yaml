@@ -1,0 +1,206 @@
+{
+  "id": "AssayMech:most-probable-number-microplate-assay",
+  "name": "Miniaturized 96-well Most Probable Number (MPN) liquid-dilution enumeration assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Estimate low-abundance viable microbial concentrations in water samples by splitting concentrated pellets into three 1 mL replicate columns of a deep-well 96-well plate, performing serial 10-fold liquid dilutions in selective enrichment broth under controlled microaerobic incubation, scoring positive growth/detection wells (via metabolic indicator TTC or target-specific qPCR), and computing Most Probable Number (MPN) statistical estimates.",
+  "limitations": [
+    "MPN is a statistical extinction-dilution probability estimate with wider confidence intervals than high-count agar plating and can be biased by competing background microbiota (Section sec3-1 prose summarizes spike recoveries as 0.5%-71% at 37 C and 9%-171% at 42 C due to Arcobacter competition, whereas Table 2 lists 0.1%-71.2% at 37 C and 9.3%-177% at 42 C; also Section sec2-5 describes spiking 'a random water sample' while Section sec3-1 writes 'autoclaved irrigation water' despite live Arcobacter butzleri >2,400 MPN in Table 2 — both internal discrepancies are preserved without reconciliation).",
+    "Liquid enrichment without downstream target-specific confirmation (such as qPCR or selective subculture) scores total culturable broth growth rather than a single target species; even with TTC metabolic dye (150 ug/mL), non-target tolerant organisms can reduce TTC.",
+    "Matrix-spike validation showed recovery varies across environmental water samples and depends on centrifugation capture efficiency and enrichment temperature.",
+    "This record defines an operational miniaturized MPN enumeration assay and assigns no microbial concentration to any sample."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4984289/",
+      "title": "Evaluation of Various Campylobacter-Specific Quantitative PCR (qPCR) Assays for Detection and Enumeration of Campylobacteraceae in Irrigation Water and Wastewater via a Miniaturized Most-Probable-Number–qPCR Assay",
+      "claim": "Known C. jejuni ATCC 29428 suspensions (~100 to 10^5 CFU, concomitantly plate-counted) are spiked into water samples before centrifugation to measure assay recovery.",
+      "locator": "xml:#sec2-5",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4984289/",
+      "title": "Evaluation of Various Campylobacter-Specific Quantitative PCR (qPCR) Assays for Detection and Enumeration of Campylobacteraceae in Irrigation Water and Wastewater via a Miniaturized Most-Probable-Number–qPCR Assay",
+      "claim": "Samples are split into three 1 mL aliquots in deep-well 96-well plates, serially diluted to 10^-3 in Bolton broth, incubated 42-44 h microaerobically at 37 C or 42 C (optionally transferred 1:3 to 150 ug/mL TTC secondary plates).",
+      "locator": "xml:#sec2-6",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4984289/",
+      "title": "Evaluation of Various Campylobacter-Specific Quantitative PCR (qPCR) Assays for Detection and Enumeration of Campylobacteraceae in Irrigation Water and Wastewater via a Miniaturized Most-Probable-Number–qPCR Assay",
+      "claim": "Validation across 16 sampling dates demonstrates detection down to ~1 CFU after enrichment, with recovery 0.5%-71% at 37 C vs 9%-171% at 42 C due to reduced competing microbiota.",
+      "locator": "xml:#sec3-1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4984289/",
+      "title": "Evaluation of Various Campylobacter-Specific Quantitative PCR (qPCR) Assays for Detection and Enumeration of Campylobacteraceae in Irrigation Water and Wastewater via a Miniaturized Most-Probable-Number–qPCR Assay",
+      "locator": "xml:#sec2-8",
+      "claim": "Duplexed 100-copy internal amplification control (IAC) plasmid spiked into Campylobacter qPCR wells detects PCR inhibition.",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4984289/",
+      "title": "Evaluation of Various Campylobacter-Specific Quantitative PCR (qPCR) Assays for Detection and Enumeration of Campylobacteraceae in Irrigation Water and Wastewater via a Miniaturized Most-Probable-Number–qPCR Assay",
+      "locator": "xml:#sec2-10",
+      "claim": "Wells are scored positive by TTC indicator change and/or Campylobacter qPCR (CT < 35 with no IAC inhibition) and converted via standard three-tube MPN tables to MPN/300 mL (irrigation water) or MPN/100 mL (wastewater).",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4984289/",
+      "title": "Evaluation of Various Campylobacter-Specific Quantitative PCR (qPCR) Assays for Detection and Enumeration of Campylobacteraceae in Irrigation Water and Wastewater via a Miniaturized Most-Probable-Number–qPCR Assay",
+      "locator": "xml:#sec3-4",
+      "claim": "MPN enumeration results compare TTC positivity (0 to >2,400 MPN/300 mL) with specific qPCR assays, demonstrating nontarget Arcobacter butzleri drove most TTC reduction.",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000517",
+      "term_name": "grows in",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO grows in is an object property quantified statistically across serial liquid-dilution extinction series in selective enrichment broth.",
+          "locator": "/graphs/0/nodes/1579",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Split concentrated sample pellet into three 1 mL aliquots across three replicate series in a 1 mL deep-well 96-well plate, serially dilute 10-fold (to 10^-3 for irrigation water) in selective Bolton enrichment broth, incubate microaerobically (AnaeroPack-MicroAero jars) for 42-44 h at 37 C or 42 C (optionally subculturing 1:3 into a secondary 0.2 mL 96-well plate with 150 ug/mL TTC for 18-20 h at 37 C), score positive wells by TTC and/or qPCR (CT < 35 with no IAC inhibition), and calculate MPN/300 mL (irrigation water) or MPN/100 mL (wastewater) using standard three-tube MPN tables.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4984289/",
+        "title": "Evaluation of Various Campylobacter-Specific Quantitative PCR (qPCR) Assays for Detection and Enumeration of Campylobacteraceae in Irrigation Water and Wastewater via a Miniaturized Most-Probable-Number–qPCR Assay",
+        "claim": "Known C. jejuni ATCC 29428 suspensions (~100 to 10^5 CFU, concomitantly plate-counted) are spiked into water samples before centrifugation to measure assay recovery.",
+        "locator": "xml:#sec2-5",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4984289/",
+        "title": "Evaluation of Various Campylobacter-Specific Quantitative PCR (qPCR) Assays for Detection and Enumeration of Campylobacteraceae in Irrigation Water and Wastewater via a Miniaturized Most-Probable-Number–qPCR Assay",
+        "claim": "Samples are split into three 1 mL aliquots in deep-well 96-well plates, serially diluted to 10^-3 in Bolton broth, incubated 42-44 h microaerobically at 37 C or 42 C (optionally transferred 1:3 to 150 ug/mL TTC secondary plates).",
+        "locator": "xml:#sec2-6",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4984289/",
+        "title": "Evaluation of Various Campylobacter-Specific Quantitative PCR (qPCR) Assays for Detection and Enumeration of Campylobacteraceae in Irrigation Water and Wastewater via a Miniaturized Most-Probable-Number–qPCR Assay",
+        "locator": "xml:#sec2-8",
+        "claim": "Duplexed 100-copy internal amplification control (IAC) plasmid spiked into Campylobacter qPCR wells detects PCR inhibition.",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4984289/",
+        "title": "Evaluation of Various Campylobacter-Specific Quantitative PCR (qPCR) Assays for Detection and Enumeration of Campylobacteraceae in Irrigation Water and Wastewater via a Miniaturized Most-Probable-Number–qPCR Assay",
+        "locator": "xml:#sec2-10",
+        "claim": "Wells are scored positive by TTC indicator change and/or Campylobacter qPCR (CT < 35 with no IAC inhibition) and converted via standard three-tube MPN tables to MPN/300 mL (irrigation water) or MPN/100 mL (wastewater).",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Statistical Most Probable Number (MPN) of culturable target organisms surviving enrichment in serial liquid-dilution replicates.",
+    "readout": "Pattern of positive vs negative wells across three-replicate 10-fold dilution columns (qPCR CT < 35 without IAC inhibition and/or TTC redox change) converted via standard three-tube MPN tables to MPN/300 mL (irrigation water) or MPN/100 mL (wastewater).",
+    "unit": "MPN/300 mL (or MPN/100 mL)",
+    "interpretation": "Evaluate MPN together with matrix-spike recovery percentages and confirmation assay specificity (qPCR vs non-selective TTC redox dye); incubation temperature strongly affects selectivity against competing flora.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4984289/",
+        "title": "Evaluation of Various Campylobacter-Specific Quantitative PCR (qPCR) Assays for Detection and Enumeration of Campylobacteraceae in Irrigation Water and Wastewater via a Miniaturized Most-Probable-Number–qPCR Assay",
+        "claim": "Samples are split into three 1 mL aliquots in deep-well 96-well plates, serially diluted to 10^-3 in Bolton broth, incubated 42-44 h microaerobically at 37 C or 42 C (optionally transferred 1:3 to 150 ug/mL TTC secondary plates).",
+        "locator": "xml:#sec2-6",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4984289/",
+        "title": "Evaluation of Various Campylobacter-Specific Quantitative PCR (qPCR) Assays for Detection and Enumeration of Campylobacteraceae in Irrigation Water and Wastewater via a Miniaturized Most-Probable-Number–qPCR Assay",
+        "claim": "Validation across 16 sampling dates demonstrates detection down to ~1 CFU after enrichment, with recovery 0.5%-71% at 37 C vs 9%-171% at 42 C due to reduced competing microbiota.",
+        "locator": "xml:#sec3-1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4984289/",
+        "title": "Evaluation of Various Campylobacter-Specific Quantitative PCR (qPCR) Assays for Detection and Enumeration of Campylobacteraceae in Irrigation Water and Wastewater via a Miniaturized Most-Probable-Number–qPCR Assay",
+        "locator": "xml:#sec2-10",
+        "claim": "Wells are scored positive by TTC indicator change and/or Campylobacter qPCR (CT < 35 with no IAC inhibition) and converted via standard three-tube MPN tables to MPN/300 mL (irrigation water) or MPN/100 mL (wastewater).",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4984289/",
+        "title": "Evaluation of Various Campylobacter-Specific Quantitative PCR (qPCR) Assays for Detection and Enumeration of Campylobacteraceae in Irrigation Water and Wastewater via a Miniaturized Most-Probable-Number–qPCR Assay",
+        "locator": "xml:#sec3-4",
+        "claim": "MPN enumeration results compare TTC positivity (0 to >2,400 MPN/300 mL) with specific qPCR assays, demonstrating nontarget Arcobacter butzleri drove most TTC reduction.",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Concomitantly enumerated matrix spikes of Campylobacter jejuni ATCC 29428 (~100 to 10^5 CFU spiked into irrigation water prior to centrifugation) to quantify percent recovery, plus a duplexed 100-copy internal amplification control (IAC) plasmid in qPCR wells to rule out PCR inhibition.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4984289/",
+          "title": "Evaluation of Various Campylobacter-Specific Quantitative PCR (qPCR) Assays for Detection and Enumeration of Campylobacteraceae in Irrigation Water and Wastewater via a Miniaturized Most-Probable-Number–qPCR Assay",
+          "claim": "Known C. jejuni ATCC 29428 suspensions (~100 to 10^5 CFU, concomitantly plate-counted) are spiked into water samples before centrifugation to measure assay recovery.",
+          "locator": "xml:#sec2-5",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4984289/",
+          "title": "Evaluation of Various Campylobacter-Specific Quantitative PCR (qPCR) Assays for Detection and Enumeration of Campylobacteraceae in Irrigation Water and Wastewater via a Miniaturized Most-Probable-Number–qPCR Assay",
+          "claim": "Validation across 16 sampling dates demonstrates detection down to ~1 CFU after enrichment, with recovery 0.5%-71% at 37 C vs 9%-171% at 42 C due to reduced competing microbiota.",
+          "locator": "xml:#sec3-1",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4984289/",
+          "title": "Evaluation of Various Campylobacter-Specific Quantitative PCR (qPCR) Assays for Detection and Enumeration of Campylobacteraceae in Irrigation Water and Wastewater via a Miniaturized Most-Probable-Number–qPCR Assay",
+          "locator": "xml:#sec2-8",
+          "claim": "Duplexed 100-copy internal amplification control (IAC) plasmid spiked into Campylobacter qPCR wells detects PCR inhibition.",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "Section sec2-6 details spiked positive recovery controls but does not explicitly mention uninoculated sterile-broth negative wells inside each 96-well MPN plate."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Section sec2-10 specifies standard three-tube MPN tables for MPN/300 mL and MPN/100 mL without citing the exact published table reference or confidence-interval algorithm."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:39:51Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/most-probable-number-microplate-assay/2026-12-10T063951Z-assay-microbio-curation-da5025.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:19:25Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/most-probable-number-microplate-assay/2026-12-10T071925Z-assay-microbio-curation-56806c.yaml"
+    }
+  ]
+}

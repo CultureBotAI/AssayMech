@@ -1,0 +1,218 @@
+{
+  "id": "AssayMech:nile-red-pha-granule-fluorescence-assay",
+  "name": "Nile red whole-cell microplate fluorometric polyhydroxyalkanoate (PHA) granule screening assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Screen whole microbial cells for intracellular polyhydroxyalkanoate (PHA/PHB) granule accumulation by diluting 16-h synthetic complete glucose cultures (30 °C, 770 rpm) in distilled water to OD600 = 2, staining 100 uL suspensions in black 96-well plates with 20 uL Nile red in DMSO (final 5 mg/L Nile red, 17% v/v DMSO) for 10 min at room temperature, and measuring fluorescence at 550 nm excitation / 610 nm emission in relative fluorescence units (RFU).",
+  "limitations": [
+    "Nile red is a lipophilic fluorophore that binds neutral lipid droplets and other hydrophobic intracellular structures in addition to PHA granules (producing 10.4 +/- 1.0 RFU nonzero background in the PHA-synthase-negative parent strain PhaA-PhaB1 in sec005), so elevated RFU is a presumptive screen requiring orthogonal chromatographic confirmation (e.g., lyophilized-biomass methanolysis GC-MS in sec022) to confirm polymer identity and monomer composition (sec005, sec007).",
+    "Source-internal design, control-mismatch, and statistical discrepancies: (1) sec005 reports Nile red positive controls PHA_Ls (38.8 +/- 5.4 RFU), PHA_Cn (31.3 +/- 5.4 RFU), and PHB_ctr2 (48.8 +/- 12.1 RFU) alongside negative control PhaA-PhaB1 (10.4 +/- 1.0 RFU) without reporting Nile red values for PHA_Jl, PHB_ctr1, or wild-type CEN.PK113-7D in text, whereas orthogonal 72-h GC-MS validation reports PHB_ctr1, PHA_Ls, PHA_Jl, PhaA-PhaB1, and CEN.PK113-7D (omitting PHA_Cn and PHB_ctr2); (2) sec005 applies a 'two-tailed paired Student's t-Test' (p < 0.003) across four technical replicates of distinct strains without explaining pairing or biological replication for the 24-well Nile red screen; (3) Nile red RFU did not rank monotonically with 72-h GC-MS % CDW (PHA_VAE2 gave 59.8 +/- 11.1 RFU vs 26.4 +/- 1.6 RFU for PHA_VAE1, yet 4.5 +/- 1.7% vs 6.2 +/- 0.1% PHB of CDW); (4) orthogonal GC-MS replication contradicts across sections (sec005 Fig. 3C / sec021 report 3 biological replicates or 3 flasks, and 1 for PHA_Jl, whereas sec022 states 'Two replicates were analyzed of each strain').",
+    "Applied in the primary study to heterologous bacterial class I PHA synthases expressed in engineered Saccharomyces cerevisiae CEN.PK113-7D derivatives (sec019); in the separate 72-h shake-flask GC-MS validation (sec021), a distilled-water pellet-washing step was inconsistently omitted for a subset of replicates (PHA_VAE3A-C, PHA_VAE4A-C, PHA_VAE5A-B, PHA_VAE6A, PHA_VAE7A, PHA_VAE9A-B).",
+    "This record defines an operational Nile red whole-cell PHA fluorescence screening assay and assigns no PHA-accumulation outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13020758/",
+      "title": "PHA synthase variant design using a conditional variational autoencoder",
+      "claim": "Nile red screening (four technical replicates/strain, Fig. 3B) yielded 26.4 +/- 1.6 RFU (PHACVAE1) and 59.8 +/- 11.1 RFU (PHACVAE2), significantly above PHA-negative control PhaA-PhaB1 (10.4 +/- 1.0 RFU; two-tailed paired Student's t-Test, p < 0.003; nonzero background attributed to lipid droplets) and comparable to positive controls PHA_Ls (38.8 +/- 5.4 RFU), PHA_Cn (31.3 +/- 5.4 RFU), and PHB_ctr2 (48.8 +/- 12.1 RFU); orthogonal 72-h shake-flask GC-MS confirmed 6.2 +/- 0.1% (PHA_VAE1) and 4.5 +/- 1.7% (PHA_VAE2) PHB of CDW versus 0.05-0.15% trace in PhaA-PhaB1/PHA_VAE3-16, below LOD in CEN.PK113-7D, and 6.7-13.3% in PHB_ctr1, PHA_Ls, and PHA_Jl.",
+      "locator": "xml:#sec005",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13020758/",
+      "title": "PHA synthase variant design using a conditional variational autoencoder",
+      "claim": "Discussion notes that Nile red screening corresponded well with GC-MS for identifying active PHA synthases, while precise in vivo enzyme comparison is confounded by monomer availability and GC-MS remains necessary to confirm polymer monomer composition.",
+      "locator": "xml:#sec007",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13020758/",
+      "title": "PHA synthase variant design using a conditional variational autoencoder",
+      "claim": "Saccharomyces cerevisiae CEN.PK113-7D (H3887) was engineered via LiAc/PEG CRISPR/Cas9 EasyClone integration into PhaA-PhaB1 (H6135; phaA and phaB1 cloned into vectors pCfB3034, pCfB2903, and pCfB3039), pCfB3035-cloned PHA synthase genes (phaC1Cn, PhaCLs, PhaCJl, and PHACVAE1-PHACVAE16 transformed into H6135 to generate PHA_VAE1-VAE16), and triple-vector positive control PHB_ctr2 (pCfB3035, pCfB2904, pCfB2909).",
+      "locator": "xml:#sec019",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13020758/",
+      "title": "PHA synthase variant design using a conditional variational autoencoder",
+      "claim": "For Nile red analysis (protocols.io DOI: 10.17504/protocols.io.5jyl8xwxrv2w/v1), strains inoculated from YPD plates were grown 16 h in 3 mL synthetic complete medium + 20 g/L glucose in 24-well plates (770 rpm, 30 °C), diluted with distilled water to OD600 = 2, and 100 uL mixed in black 96-well plates with 20 uL Nile red in DMSO (final 5 mg/L Nile red, 17% v/v DMSO), incubated 10 min at RT, and read at 550 nm excitation / 610 nm emission (Varioskan Flash) in four technical replicates.",
+      "locator": "xml:#sec020",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13020758/",
+      "title": "PHA synthase variant design using a conditional variational autoencoder",
+      "claim": "For orthogonal GC-MS biomass production, 50 mL cultures (250 mL flasks, synthetic complete + 20 g/L glucose, 30 °C, 220 rpm, starting OD600 = 0.2) were grown 72 h, harvested (6 min, 4000 rpm), and subjected to one distilled-water washing step that was omitted for replicates PHA_VAE3A-C, PHA_VAE4A-C, PHA_VAE5A-B, PHA_VAE6A, PHA_VAE7A, and PHA_VAE9A-B.",
+      "locator": "xml:#sec021",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13020758/",
+      "title": "PHA synthase variant design using a conditional variational autoencoder",
+      "claim": "Lyophilized 10 mg biomass samples (two replicates per strain) underwent 140-min 100 °C chloroform/methanol/H2SO4 methanolysis with 1,3-13C2-3-hydroxybutyric acid internal standard and HP-FFAP GC-MS quantification (91.5% recovery correction and 18 amu monomer-to-free-acid correction).",
+      "locator": "xml:#sec022",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000210",
+      "term_name": "accumulates",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO accumulates captures intracellular polyhydroxyalkanoate (PHA/PHB) polymer granule accumulation screened in whole cells by Nile red microplate fluorometry.",
+          "locator": "/graphs/0/nodes/1530",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Inoculate engineered Saccharomyces cerevisiae strains (carrying integrated 3HB-CoA precursor genes phaA/phaB1 with test or reference PHA synthase genes; sec019) from YPD plates into 3 mL synthetic complete medium containing 20 g/L glucose in 24-well plates and incubate 16 h at 30 °C and 770 rpm (sec020). Dilute each culture with distilled water to OD600 = 2, transfer 100 uL diluted suspension into a black 96-well plate, mix with 20 uL Nile red dissolved in DMSO (final 5 mg/L Nile red and 17% v/v DMSO), incubate 10 min at room temperature, and measure fluorescence in four technical replicates per culture on a Varioskan Flash reader (Thermo Scientific) at 550 nm excitation and 610 nm emission (protocols.io DOI: 10.17504/protocols.io.5jyl8xwxrv2w/v1; sec020). Confirm presumptive PHA-positive strains orthogonally by 72-h shake-flask cultivation (50 mL synthetic complete + 20 g/L glucose, 30 °C, 220 rpm, starting OD600 = 0.2; sec021), lyophilization, acid methanolysis (10 mg dry biomass, 140 min at 100 °C in chloroform/methanol/H2SO4 with 1,3-13C2-3-hydroxybutyric acid internal standard), and HP-FFAP GC-MS quantification (sec022).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13020758/",
+        "title": "PHA synthase variant design using a conditional variational autoencoder",
+        "claim": "For Nile red analysis (protocols.io DOI: 10.17504/protocols.io.5jyl8xwxrv2w/v1), strains inoculated from YPD plates were grown 16 h in 3 mL synthetic complete medium + 20 g/L glucose in 24-well plates (770 rpm, 30 °C), diluted with distilled water to OD600 = 2, and 100 uL mixed in black 96-well plates with 20 uL Nile red in DMSO (final 5 mg/L Nile red, 17% v/v DMSO), incubated 10 min at RT, and read at 550 nm excitation / 610 nm emission (Varioskan Flash) in four technical replicates.",
+        "locator": "xml:#sec020",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13020758/",
+        "title": "PHA synthase variant design using a conditional variational autoencoder",
+        "claim": "Saccharomyces cerevisiae CEN.PK113-7D (H3887) was engineered via LiAc/PEG CRISPR/Cas9 EasyClone integration into PhaA-PhaB1 (H6135; phaA and phaB1 cloned into vectors pCfB3034, pCfB2903, and pCfB3039), pCfB3035-cloned PHA synthase genes (phaC1Cn, PhaCLs, PhaCJl, and PHACVAE1-PHACVAE16 transformed into H6135 to generate PHA_VAE1-VAE16), and triple-vector positive control PHB_ctr2 (pCfB3035, pCfB2904, pCfB2909).",
+        "locator": "xml:#sec019",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13020758/",
+        "title": "PHA synthase variant design using a conditional variational autoencoder",
+        "claim": "For orthogonal GC-MS biomass production, 50 mL cultures (250 mL flasks, synthetic complete + 20 g/L glucose, 30 °C, 220 rpm, starting OD600 = 0.2) were grown 72 h, harvested (6 min, 4000 rpm), and subjected to one distilled-water washing step that was omitted for replicates PHA_VAE3A-C, PHA_VAE4A-C, PHA_VAE5A-B, PHA_VAE6A, PHA_VAE7A, and PHA_VAE9A-B.",
+        "locator": "xml:#sec021",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13020758/",
+        "title": "PHA synthase variant design using a conditional variational autoencoder",
+        "claim": "Lyophilized 10 mg biomass samples (two replicates per strain) underwent 140-min 100 °C chloroform/methanol/H2SO4 methanolysis with 1,3-13C2-3-hydroxybutyric acid internal standard and HP-FFAP GC-MS quantification (91.5% recovery correction and 18 amu monomer-to-free-acid correction).",
+        "locator": "xml:#sec022",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Intracellular polyhydroxyalkanoate (PHA/PHB) granule accumulation stained in whole cells by lipophilic Nile red dye.",
+    "readout": "Whole-cell microplate fluorescence at 550 nm excitation / 610 nm emission after 10-min staining (5 mg/L Nile red, 17% v/v DMSO) of OD600 = 2 suspensions, reported as mean +/- SD Relative Fluorescence Units (RFU; four technical replicates per culture), with orthogonal GC-MS PHB confirmation in % of cell dry weight (CDW).",
+    "unit": "RFU",
+    "interpretation": "Significantly elevated 550/610 nm Nile red fluorescence above the PHA-synthase-negative parent control (PhaA-PhaB1, 10.4 +/- 1.0 RFU) and comparable to native PHA-synthase positive controls (31.3-48.8 RFU) indicates presumptive intracellular PHA granule accumulation; quantitative polymer content and monomer composition require GC-MS verification.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13020758/",
+        "title": "PHA synthase variant design using a conditional variational autoencoder",
+        "claim": "For Nile red analysis (protocols.io DOI: 10.17504/protocols.io.5jyl8xwxrv2w/v1), strains inoculated from YPD plates were grown 16 h in 3 mL synthetic complete medium + 20 g/L glucose in 24-well plates (770 rpm, 30 °C), diluted with distilled water to OD600 = 2, and 100 uL mixed in black 96-well plates with 20 uL Nile red in DMSO (final 5 mg/L Nile red, 17% v/v DMSO), incubated 10 min at RT, and read at 550 nm excitation / 610 nm emission (Varioskan Flash) in four technical replicates.",
+        "locator": "xml:#sec020",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13020758/",
+        "title": "PHA synthase variant design using a conditional variational autoencoder",
+        "claim": "Nile red screening (four technical replicates/strain, Fig. 3B) yielded 26.4 +/- 1.6 RFU (PHACVAE1) and 59.8 +/- 11.1 RFU (PHACVAE2), significantly above PHA-negative control PhaA-PhaB1 (10.4 +/- 1.0 RFU; two-tailed paired Student's t-Test, p < 0.003; nonzero background attributed to lipid droplets) and comparable to positive controls PHA_Ls (38.8 +/- 5.4 RFU), PHA_Cn (31.3 +/- 5.4 RFU), and PHB_ctr2 (48.8 +/- 12.1 RFU); orthogonal 72-h shake-flask GC-MS confirmed 6.2 +/- 0.1% (PHA_VAE1) and 4.5 +/- 1.7% (PHA_VAE2) PHB of CDW versus 0.05-0.15% trace in PhaA-PhaB1/PHA_VAE3-16, below LOD in CEN.PK113-7D, and 6.7-13.3% in PHB_ctr1, PHA_Ls, and PHA_Jl.",
+        "locator": "xml:#sec005",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13020758/",
+        "title": "PHA synthase variant design using a conditional variational autoencoder",
+        "claim": "Discussion notes that Nile red screening corresponded well with GC-MS for identifying active PHA synthases, while precise in vivo enzyme comparison is confounded by monomer availability and GC-MS remains necessary to confirm polymer monomer composition.",
+        "locator": "xml:#sec007",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13020758/",
+        "title": "PHA synthase variant design using a conditional variational autoencoder",
+        "claim": "Lyophilized 10 mg biomass samples (two replicates per strain) underwent 140-min 100 °C chloroform/methanol/H2SO4 methanolysis with 1,3-13C2-3-hydroxybutyric acid internal standard and HP-FFAP GC-MS quantification (91.5% recovery correction and 18 amu monomer-to-free-acid correction).",
+        "locator": "xml:#sec022",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "PHA-synthase-negative parent strain PhaA-PhaB1 (H6135; CEN.PK113-7D carrying three copies of phaA and phaB1 without a PHA synthase) assayed in parallel in the Nile red microplate screen to measure non-specific intracellular lipid-droplet background (10.4 +/- 1.0 RFU).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13020758/",
+          "title": "PHA synthase variant design using a conditional variational autoencoder",
+          "claim": "Nile red screening (four technical replicates/strain, Fig. 3B) yielded 26.4 +/- 1.6 RFU (PHACVAE1) and 59.8 +/- 11.1 RFU (PHACVAE2), significantly above PHA-negative control PhaA-PhaB1 (10.4 +/- 1.0 RFU; two-tailed paired Student's t-Test, p < 0.003; nonzero background attributed to lipid droplets) and comparable to positive controls PHA_Ls (38.8 +/- 5.4 RFU), PHA_Cn (31.3 +/- 5.4 RFU), and PHB_ctr2 (48.8 +/- 12.1 RFU); orthogonal 72-h shake-flask GC-MS confirmed 6.2 +/- 0.1% (PHA_VAE1) and 4.5 +/- 1.7% (PHA_VAE2) PHB of CDW versus 0.05-0.15% trace in PhaA-PhaB1/PHA_VAE3-16, below LOD in CEN.PK113-7D, and 6.7-13.3% in PHB_ctr1, PHA_Ls, and PHA_Jl.",
+          "locator": "xml:#sec005",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13020758/",
+          "title": "PHA synthase variant design using a conditional variational autoencoder",
+          "claim": "Saccharomyces cerevisiae CEN.PK113-7D (H3887) was engineered via LiAc/PEG CRISPR/Cas9 EasyClone integration into PhaA-PhaB1 (H6135; phaA and phaB1 cloned into vectors pCfB3034, pCfB2903, and pCfB3039), pCfB3035-cloned PHA synthase genes (phaC1Cn, PhaCLs, PhaCJl, and PHACVAE1-PHACVAE16 transformed into H6135 to generate PHA_VAE1-VAE16), and triple-vector positive control PHB_ctr2 (pCfB3035, pCfB2904, pCfB2909).",
+          "locator": "xml:#sec019",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "Native bacterial PHA-synthase positive control strains PHA_Ls (Legionella shakespearei, 38.8 +/- 5.4 RFU), PHA_Cn (Cupriavidus necator, 31.3 +/- 5.4 RFU), and PHB_ctr2 (triple-locus C. necator pathway, 48.8 +/- 12.1 RFU) assayed in parallel in the Nile red screen.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13020758/",
+          "title": "PHA synthase variant design using a conditional variational autoencoder",
+          "claim": "Nile red screening (four technical replicates/strain, Fig. 3B) yielded 26.4 +/- 1.6 RFU (PHACVAE1) and 59.8 +/- 11.1 RFU (PHACVAE2), significantly above PHA-negative control PhaA-PhaB1 (10.4 +/- 1.0 RFU; two-tailed paired Student's t-Test, p < 0.003; nonzero background attributed to lipid droplets) and comparable to positive controls PHA_Ls (38.8 +/- 5.4 RFU), PHA_Cn (31.3 +/- 5.4 RFU), and PHB_ctr2 (48.8 +/- 12.1 RFU); orthogonal 72-h shake-flask GC-MS confirmed 6.2 +/- 0.1% (PHA_VAE1) and 4.5 +/- 1.7% (PHA_VAE2) PHB of CDW versus 0.05-0.15% trace in PhaA-PhaB1/PHA_VAE3-16, below LOD in CEN.PK113-7D, and 6.7-13.3% in PHB_ctr1, PHA_Ls, and PHA_Jl.",
+          "locator": "xml:#sec005",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13020758/",
+          "title": "PHA synthase variant design using a conditional variational autoencoder",
+          "claim": "Saccharomyces cerevisiae CEN.PK113-7D (H3887) was engineered via LiAc/PEG CRISPR/Cas9 EasyClone integration into PhaA-PhaB1 (H6135; phaA and phaB1 cloned into vectors pCfB3034, pCfB2903, and pCfB3039), pCfB3035-cloned PHA synthase genes (phaC1Cn, PhaCLs, PhaCJl, and PHACVAE1-PHACVAE16 transformed into H6135 to generate PHA_VAE1-VAE16), and triple-vector positive control PHB_ctr2 (pCfB3035, pCfB2904, pCfB2909).",
+          "locator": "xml:#sec019",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No cell-free Nile red + 17% v/v DMSO reagent blank, unstained cell autofluorescence control, or wild-type CEN.PK113-7D (lacking PhaA-PhaB1) Nile red measurement is reported in sec005 or sec020, and only four technical replicates (without stated independent biological replicates) were used in the Nile red microplate assay."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Synthetic complete medium formulation, starting inoculum density from YPD plates into 24-well plates, room-temperature bounds, light-protection conditions during 10-min staining, Varioskan Flash gain/bandwidth/read-height settings, and numeric RFU values for inactive variants PHA_VAE3-PHA_VAE16 are omitted from sec005 and sec020."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T16:01:51Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/nile-red-pha-granule-fluorescence-assay/2026-12-10T160151Z-assay-microbio-curation-674e0d.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:40:28Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "history_file": "history/records/nile-red-pha-granule-fluorescence-assay/2026-12-10T164028Z-assay-microbio-curation-825798.yaml"
+    }
+  ]
+}

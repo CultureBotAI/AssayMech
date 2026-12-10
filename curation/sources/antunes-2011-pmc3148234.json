@@ -1,0 +1,25 @@
+{
+  "source_id": "antunes-2011-pmc3148234",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3148234/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s2b": {
+      "section_title": "Bacterial strains and culture conditions",
+      "facts": [
+        "Four Acinetobacter baumannii strains (AYE, ACICU, ATCC 17978, SDF) were grown in TSBD for phenotypic characterization."
+      ]
+    },
+    "xml:#s2l": {
+      "section_title": "Assay for resistance to desiccation",
+      "facts": [
+        "Washed cells (20 uL, ~2 x 10^7 CFU, OD600 = 1 in distilled water) were dried on sterile 13 mm glass coverslips at 31% RH (saturated CaCl2) in an airtight box, recovered via 15 s vortexing in 2 mL water, 2,000 x g 10-min centrifugation, 200 uL saline resuspension, LB spread plating, and 48-h 37 °C LB broth confirmation for <10 CFU samples."
+      ]
+    },
+    "xml:#s3h": {
+      "section_title": "Resistance to human serum and desiccation",
+      "facts": [
+        "Fig. 7B specifies 22 °C desiccation temperature, 10 CFU/coverslip detection limit, and survival durations ranging from <10 days (SDF) to 40-70 days (ATCC 17978, ACICU) and >100 days (AYE)."
+      ]
+    }
+  }
+}

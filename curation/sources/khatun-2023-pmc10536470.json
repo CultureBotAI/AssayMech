@@ -1,0 +1,37 @@
+{
+  "source_id": "khatun-2023-pmc10536470",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10536470/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec2-2": {
+      "section_title": "Bacterial Strains and Growth Conditions",
+      "facts": [
+        "Pseudomonas aeruginosa PAO1 was routinely cultivated in Luria-Bertani (LB) broth."
+      ]
+    },
+    "xml:#sec2-7-1": {
+      "section_title": "Supernatant preparation",
+      "facts": [
+        "For supernatant preparation, overnight P. aeruginosa PAO1 cultures were adjusted to OD600nm of 0.5 in LB medium (optionally supplemented with 20 nM AI-2) and incubated with AidC (100-200 ug/mL) or AidC (200 ug/mL) plus QQ-2 (30 ug/mL) for 18 hr, centrifuged at 10,000 rpm for 15 min, passed through a 0.22-um Millipore syringe filter, and used immediately or stored at -80 °C."
+      ]
+    },
+    "xml:#sec2-7-2": {
+      "section_title": "Elastase assay",
+      "facts": [
+        "Each 1 mL elastase reaction mixture contained 10 mg elastin-Congo red, 0.1 M Tris-HCl (pH 7.5), 1 mM CaCl2, and 100 uL culture supernatant, incubated at 37 °C for 2 hr with continuous rotation, centrifuged at 12,000 rpm for 10 min to sediment insoluble substrate, and measured for supernatant absorbance at 495 nm."
+      ]
+    },
+    "xml:#sec3-4": {
+      "section_title": "Effect of AidC on Virulence Factor Production in P. Aeruginosa",
+      "facts": [
+        "Incubation of P. aeruginosa PAO1 with 100, 150, or 200 ug/mL AidC did not affect growth (Fig. 2a) while reducing 18-hr elastase production in culture supernatants by more than fourfold at the 200 ug enzyme treatment compared with the control culture (Fig. 2c)."
+      ]
+    },
+    "xml:#sec3-7": {
+      "section_title": "Effect of AI-2 and Double Enzyme Treatment on Virulence Factor Production",
+      "facts": [
+        "Adding 20 nM AI-2 to P. aeruginosa PAO1 exerted a slight effect on elastase activity (prose mis-cites Fig. 5c, whereas Fig. 5 caption assigns panel b to elastase and panel c to pyocyanin and prints '20 nm AI-2'), and combined AidC (200 ug/mL) plus QQ-2 (30 ug/mL) added to log-phase cultures reduced protease, elastase, and pyocyanin yields compared with untreated/AI-2-supplemented comparators (Fig. 5a-c)."
+      ]
+    }
+  }
+}

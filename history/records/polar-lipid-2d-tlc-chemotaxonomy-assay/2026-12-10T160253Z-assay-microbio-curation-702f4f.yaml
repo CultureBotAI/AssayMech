@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/polar-lipid-2d-tlc-chemotaxonomy-assay.yaml",
+    "slug": "polar-lipid-2d-tlc-chemotaxonomy-assay"
+  },
+  "session": {
+    "id": "2026-12-10T160253Z-assay-microbio-curation-702f4f",
+    "timestamp": "2026-12-10T16:02:53Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "details": "Author Wave 3 operational microbiology characterization assay AssayMech:polar-lipid-2d-tlc-chemotaxonomy-assay (Two-dimensional thin-layer chromatography (2D-TLC) cellular polar lipid chemotaxonomy assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC12688033/ and pinned METPO metadata."
+    }
+  ]
+}

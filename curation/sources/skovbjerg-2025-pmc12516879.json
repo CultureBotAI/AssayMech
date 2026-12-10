@@ -1,0 +1,31 @@
+{
+  "source_id": "skovbjerg-2025-pmc12516879",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12516879/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#Sec16": {
+      "section_title": "Association between pneumococcal carriage and antibiotic exposure",
+      "facts": [
+        "Confirmed S. pneumoniae carriage was identified in 64/102 (63%) included children without pre-sampling hospital antibiotics and 78/270 (29%; 2 missing) excluded children (Table 3)."
+      ]
+    },
+    "xml:#Sec17": {
+      "section_title": "Antibiotic susceptibility of the colonising pneumococci",
+      "facts": [
+        "Sixty-two pneumococcal isolates from included children underwent antimicrobial susceptibility testing (Table 4), reflecting an unexplained two-isolate discrepancy relative to Table 3's 64 isolates."
+      ]
+    },
+    "xml:#Sec5": {
+      "section_title": "Nasopharyngeal swab collection",
+      "facts": [
+        "Pediatric nasopharyngeal swabs collected in 1.5 mL STGG medium and stored at -80 °C supplied clinical specimens for pneumococcal culture."
+      ]
+    },
+    "xml:#Sec6": {
+      "section_title": "NP sample culture",
+      "facts": [
+        "Thirty-microliter aliquots were three-quadrant streaked onto 7% sheep blood agar with 5 ug/mL gentamicin, fitted with an Oxoid optochin disk, and incubated 18-24 h at 35-37 °C in ~5% CO2 (re-incubated 18-24 h if negative); colonies with typical morphology and zone >=14 mm were confirmed on fresh SBG-agar with a second optochin disk, reflexing <14 mm or indeterminate zones to bile solubility."
+      ]
+    }
+  }
+}

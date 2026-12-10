@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/auramine-o-fluorescence-acid-fast-stain.yaml",
+    "slug": "auramine-o-fluorescence-acid-fast-stain"
+  },
+  "session": {
+    "id": "2026-12-10T063555Z-assay-microbio-curation-88b857",
+    "timestamp": "2026-12-10T06:35:55Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "details": "Author operational microbiology characterization assay AssayMech:auramine-o-fluorescence-acid-fast-stain (Auramine O LED fluorescence acid-fast microscopy assay) grounded in verified primary method source https://pmc.ncbi.nlm.nih.gov/articles/PMC6481031/ and pinned METPO metadata."
+    }
+  ]
+}

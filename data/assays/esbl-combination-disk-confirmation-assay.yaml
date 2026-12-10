@@ -1,0 +1,187 @@
+{
+  "id": "AssayMech:esbl-combination-disk-confirmation-assay",
+  "name": "CLSI cephalosporin-clavulanate combination disk ESBL confirmation assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Confirm extended-spectrum beta-lactamase (ESBL) production phenotypically by CLSI combination disk diffusion comparing ceftazidime and cefotaxime disks alone versus paired disks containing clavulanic acid, scoring a >=5 mm inhibition zone diameter increase as ESBL-positive with ATCC 700603 and ATCC 25922 controls.",
+  "limitations": [
+    "The primary study evaluated a narrow veterinary cohort of 19 companion-animal UTI Escherichia coli ST131 isolates pre-screened on CHROMagar ESBL and did not publish raw inhibition zone diameters (mm) or delta-zone values.",
+    "Disk antibiotic/clavulanate loadings (standardly 30 ug and 30/10 ug), Mueller-Hinton agar base, McFarland inoculum density, incubation temperature/time, and CLSI edition year are omitted from sec008.",
+    "Source-internal discrepancies: 14/19 isolates were cefotaxime-resistant in Table 1 yet only 5 ESBL + 1 AmpC producers (6/19) were explained in sec021/Table 2, and IncB/O replicon prevalence conflicts across Abstract (69%), Discussion (78.9%), and Table 2 (14/19 = 73.7%).",
+    "This record defines an operational phenotypic ESBL confirmation assay and assigns no beta-lactamase outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13196923/",
+      "title": "Characteristics of Escherichia coli ST131 strains isolated from dogs and cats with urinary tract infections in a teaching hospital in Taiwan",
+      "claim": "Isolates screened on CHROMagar ESBL were confirmed by CLSI combination disk diffusion using ceftazidime and cefotaxime disks with and without clavulanic acid, scoring >=5 mm zone increase as ESBL-positive with K. pneumoniae ATCC 700603 (+) and E. coli ATCC 25922 (-) controls.",
+      "locator": "xml:#sec008",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13196923/",
+      "title": "Characteristics of Escherichia coli ST131 strains isolated from dogs and cats with urinary tract infections in a teaching hospital in Taiwan",
+      "claim": "Five of 19 (26.3%) companion-animal (15 canine, 4 feline) UTI E. coli ST131 isolates—all five recovered from dogs—carried ESBL genes (blaCTX-M and/or blaTEM), alongside one canine AmpC producer (blaCMY-178) in Table 2 (phenotypic combination-disk counts are not reported separately from PCR gene carriage).",
+      "locator": "xml:#sec021",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13196923/",
+      "title": "Characteristics of Escherichia coli ST131 strains isolated from dogs and cats with urinary tract infections in a teaching hospital in Taiwan",
+      "claim": "Table 1 reports 15 canine and 4 feline UTI E. coli ST131 isolates with 14/19 cefotaxime-resistant.",
+      "locator": "xml:#sec019",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13196923/",
+      "title": "Characteristics of Escherichia coli ST131 strains isolated from dogs and cats with urinary tract infections in a teaching hospital in Taiwan",
+      "claim": "Discussion cites 78.9% IncB/O replicon prevalence, conflicting with Abstract (69%) and Table 2 (14/19 = 73.7%).",
+      "locator": "xml:#sec022",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000302",
+      "term_name": "shows activity of",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO shows activity of captures clavulanate-inhibitable extended-spectrum beta-lactamase enzymatic activity detected operationally by >=5 mm zone potentiation.",
+          "locator": "/graphs/0/nodes/1561",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000064",
+      "term_name": "tolerates",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO tolerates captures bacterial non-inhibition (resistance) to third-generation cephalosporins alone mediated by ESBL activity prior to clavulanate inhibition.",
+          "locator": "/graphs/0/nodes/1513",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000065",
+      "term_name": "does not tolerate",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO does not tolerate captures restored bacterial growth inhibition (susceptibility) to ceftazidime or cefotaxime when clavulanic acid inhibits ESBL activity (>=5 mm zone expansion).",
+          "locator": "/graphs/0/nodes/1514",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Pre-screen isolates on CHROMagar ESBL medium, then perform CLSI combination disk diffusion using ceftazidime, ceftazidime-clavulanic acid, cefotaxime, and cefotaxime-clavulanic acid disks alongside Klebsiella pneumoniae ATCC 700603 (positive) and E. coli ATCC 25922 (negative) QC controls; score an inhibition zone increase >=5 mm with clavulanic acid as confirmed ESBL production.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13196923/",
+        "title": "Characteristics of Escherichia coli ST131 strains isolated from dogs and cats with urinary tract infections in a teaching hospital in Taiwan",
+        "claim": "Isolates screened on CHROMagar ESBL were confirmed by CLSI combination disk diffusion using ceftazidime and cefotaxime disks with and without clavulanic acid, scoring >=5 mm zone increase as ESBL-positive with K. pneumoniae ATCC 700603 (+) and E. coli ATCC 25922 (-) controls.",
+        "locator": "xml:#sec008",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Clavulanic-acid restoration of ceftazidime or cefotaxime growth inhibition indicating extended-spectrum beta-lactamase (ESBL) activity.",
+    "readout": "Increase in inhibition zone diameter (mm) for cephalosporin-clavulanic acid versus cephalosporin alone, scored positive at >=5 mm (cohort outcome in sec021/Table 2: 5/19 [26.3%] companion-animal UTI E. coli ST131 isolates [15 canine, 4 feline; all 5 ESBL-positive recovered from dogs] carried ESBL genes alongside 1 canine AmpC producer; phenotypic combination-disk counts are not reported separately from PCR gene carriage).",
+    "unit": "mm",
+    "interpretation": "A >=5 mm zone expansion with clavulanic acid for either ceftazidime or cefotaxime confirms phenotypic ESBL production when ATCC 700603 and ATCC 25922 QC controls perform as expected; co-produced AmpC beta-lactamases can mask clavulanate potentiation and require separate confirmation.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13196923/",
+        "title": "Characteristics of Escherichia coli ST131 strains isolated from dogs and cats with urinary tract infections in a teaching hospital in Taiwan",
+        "claim": "Isolates screened on CHROMagar ESBL were confirmed by CLSI combination disk diffusion using ceftazidime and cefotaxime disks with and without clavulanic acid, scoring >=5 mm zone increase as ESBL-positive with K. pneumoniae ATCC 700603 (+) and E. coli ATCC 25922 (-) controls.",
+        "locator": "xml:#sec008",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13196923/",
+        "title": "Characteristics of Escherichia coli ST131 strains isolated from dogs and cats with urinary tract infections in a teaching hospital in Taiwan",
+        "claim": "Five of 19 (26.3%) companion-animal (15 canine, 4 feline) UTI E. coli ST131 isolates—all five recovered from dogs—carried ESBL genes (blaCTX-M and/or blaTEM), alongside one canine AmpC producer (blaCMY-178) in Table 2 (phenotypic combination-disk counts are not reported separately from PCR gene carriage).",
+        "locator": "xml:#sec021",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Klebsiella pneumoniae ATCC 700603 included as the ESBL-positive quality-control strain.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13196923/",
+          "title": "Characteristics of Escherichia coli ST131 strains isolated from dogs and cats with urinary tract infections in a teaching hospital in Taiwan",
+          "claim": "Isolates screened on CHROMagar ESBL were confirmed by CLSI combination disk diffusion using ceftazidime and cefotaxime disks with and without clavulanic acid, scoring >=5 mm zone increase as ESBL-positive with K. pneumoniae ATCC 700603 (+) and E. coli ATCC 25922 (-) controls.",
+          "locator": "xml:#sec008",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "Escherichia coli ATCC 25922 included as the ESBL-negative quality-control strain.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13196923/",
+          "title": "Characteristics of Escherichia coli ST131 strains isolated from dogs and cats with urinary tract infections in a teaching hospital in Taiwan",
+          "claim": "Isolates screened on CHROMagar ESBL were confirmed by CLSI combination disk diffusion using ceftazidime and cefotaxime disks with and without clavulanic acid, scoring >=5 mm zone increase as ESBL-positive with K. pneumoniae ATCC 700603 (+) and E. coli ATCC 25922 (-) controls.",
+          "locator": "xml:#sec008",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact disk masses (e.g., 30 ug cephalosporin / 10 ug clavulanate), disk vendor, Mueller-Hinton agar details, inoculum density, incubation temperature/time, QC zone diameters, and per-isolate raw zone/delta-zone values in mm are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:36:31Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/esbl-combination-disk-confirmation-assay/2026-12-10T133631Z-assay-microbio-curation-92d7d4.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:11:42Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/esbl-combination-disk-confirmation-assay/2026-12-10T141142Z-assay-microbio-curation-5edb73.yaml"
+    }
+  ]
+}

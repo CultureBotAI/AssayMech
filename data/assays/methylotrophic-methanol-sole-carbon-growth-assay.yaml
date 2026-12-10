@@ -1,0 +1,290 @@
+{
+  "id": "AssayMech:methylotrophic-methanol-sole-carbon-growth-assay",
+  "name": "Methylotrophic yeast buffered minimal methanol growth-kinetics and HPLC-RI substrate-consumption assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify aerobic methylotrophic microbial growth kinetics (maximum specific growth rate umax in h^-1 and 48-h endpoint OD600) in buffered minimal methanol medium (BMM; pH 6, 25 °C) in 24-deep-well plates and shake flasks, paired with aerobic exponential methanol-fed bioreactor cultivations (pH 5, 25 °C, DO 30%) measuring gravimetric dry cell weight, biomass yield on methanol (YX/S), specific methanol uptake rate (qS), and HPLC-RI methanol depletion with carbon/electron balance verification.",
+  "limitations": [
+    "Neither the 24-deep-well BMM screen (Sec14) nor the shake-flask growth-kinetics protocol (Sec15) includes a methanol-free no-carbon-source negative control or an uninoculated methanol-evaporation blank, and Sec14 specifies '1.34% yeast nitrogen base (YNB)' without stating whether amino acids were excluded.",
+    "Growth and 3-HP production of engineered beta-alanine-pathway strains in fed-batch bioreactors failed in biotin-only defined mineral medium and required supplementation with a Delft vitamin solution containing pantothenate (B5), pyridoxine (B6), and niacin (B3) (Sec8), showing cofactor sensitivity of the bioreactor format.",
+    "Source-internal batch-variability and typographical discrepancies: (1) across Sec4, Sec5, and Sec6 under the same 24-deep-well BMM protocol, 48-h 3-HP titers for PpCbeta20 varied across 1.04 +/- 0.01, 1.05 +/- 0.01, and 1.24 +/- 0.03 g L^-1 and for PpCbeta21 across 1.18 +/- 0.03 and 1.29 +/- 0.01 g L^-1; (2) Sec6 contains a typographical error printing 'DO600 = 2.2' instead of 'OD600 = 2.2'; (3) in fed-batch bioreactors (Sec16, Sec18, Sec8), gravimetric DCW was measured directly on only three samples per run (other timepoints interpolated via linear regression against OD600), elemental biomass composition (CH1.88O0.63N0.20S0.004, 5.9% ash) was assumed from prior literature at u = 0.035 h^-1, and no parental wild-type CBS7435 bioreactor fed-batch comparator was run in parallel.",
+    "This record defines an operational methylotrophic growth and methanol-consumption assay and assigns no methanol-utilization outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10655335/",
+      "title": "Engineering the synthetic β-alanine pathway in Komagataella phaffii for conversion of methanol into 3-hydroxypropionic acid",
+      "claim": "In 24-deep-well plates with minimal medium containing 11.9 g L^-1 (1.5% v/v) methanol, engineered PpCbeta10 and PpCbeta20 plus parental reference CBS7435 grew to OD600 2.4 with complete methanol depletion by 48 h, producing 0.93 +/- 0.03 and 1.04 +/- 0.01 g L^-1 3-HP respectively.",
+      "locator": "xml:#Sec4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10655335/",
+      "title": "Engineering the synthetic β-alanine pathway in Komagataella phaffii for conversion of methanol into 3-hydroxypropionic acid",
+      "claim": "In 48-h BMM cultivations, all tested strains reached endpoint OD600 2.3-2.5, with 3-HP titers of 0.89 +/- 0.02 (PpCbeta10), 0.92 +/- 0.01 (PpCbeta11), 1.05 +/- 0.01 (PpCbeta20), and 1.18 +/- 0.03 g L^-1 (PpCbeta21).",
+      "locator": "xml:#Sec5",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10655335/",
+      "title": "Engineering the synthetic β-alanine pathway in Komagataella phaffii for conversion of methanol into 3-hydroxypropionic acid",
+      "claim": "In 48-h BMM deep-well cultivations comparing PseFDH(V9) strains, PpCbeta20, PpCbeta21, and PpCbeta20-P reached endpoint OD600 2.4-2.6 whereas PpCbeta21-P reached 'DO600 = 2.2' (verbatim typo for OD600), with 3-HP titers of 1.24 +/- 0.03 (PpCbeta20), 1.12 +/- 0.01 (PpCbeta20-P), 1.29 +/- 0.01 (PpCbeta21), and 1.22 +/- 0.01 g L^-1 (PpCbeta21-P).",
+      "locator": "xml:#Sec6",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10655335/",
+      "title": "Engineering the synthetic β-alanine pathway in Komagataella phaffii for conversion of methanol into 3-hydroxypropionic acid",
+      "claim": "Shake-flask BMM growth kinetics using a representative clone of each strain measured umax = 0.14 h^-1 for reference CBS7435 versus 0.11 (PpCbeta20, PpCbeta20-P), 0.10 (PpCbeta21), 0.09 (PpCbeta10), 0.08 (PpCbeta21-P), and 0.06 h^-1 (PpCbeta11).",
+      "locator": "xml:#Sec7",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10655335/",
+      "title": "Engineering the synthetic β-alanine pathway in Komagataella phaffii for conversion of methanol into 3-hydroxypropionic acid",
+      "claim": "Biotin-only mineral medium failed to support methanol fed-batch growth/production until supplemented with a Delft vitamin solution (B5, B6, B3); duplicate aerobic methanol fed-batch runs (39.3 h, ~125 g L^-1 total methanol added, pre-programmed u = 0.03 h^-1, triplicate biomass analyses) yielded u = 0.026-0.029 h^-1, YX/S = 0.21-0.28 gDCW gMetOH^-1, qS = 0.103-0.124 gMetOH gDCW^-1 h^-1, and 19.0-21.4 g L^-1 3-HP with no HPLC-detectable residual methanol (Table 1), although 1H NMR detected traces of methanol and mM-range by-products below the HPLC limit of detection (ethanol, 2-oxoisocaproate, 3-methyl-2-oxopentanoate, 3-hydroxyisobutyrate, pyruvate, acetate).",
+      "locator": "xml:#Sec8",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10655335/",
+      "title": "Engineering the synthetic β-alanine pathway in Komagataella phaffii for conversion of methanol into 3-hydroxypropionic acid",
+      "claim": "24-deep-well screening precultured K. phaffii overnight in YPG (30 °C, 220 rpm, 20° slope, 2.5 cm orbit), inoculated at OD600 = 0.1 into 2 mL BMM (100 mM potassium phosphate pH 6, 1.34% YNB, 0.4 mg L^-1 biotin, 0.5% v/v pure methanol; three transformants/strain in triplicate plus CBS7435 negative control), incubated 48 h at 25 °C, 80% RH, 220 rpm with a 1% v/v methanol pulse at 24 h, and read endpoint OD600 in duplicate (Multiskan FC).",
+      "locator": "xml:#Sec14",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10655335/",
+      "title": "Engineering the synthetic β-alanine pathway in Komagataella phaffii for conversion of methanol into 3-hydroxypropionic acid",
+      "claim": "Shake-flask growth kinetics adapted overnight YPG cultures (30 °C, 180 rpm) from OD600 = 0.2 for 12 h in 25 mL BMM (250 mL flasks, 25 °C, 180 rpm, 80% RH), reinoculated fresh 25 mL BMM at OD600 = 0.2 for 24 h under identical conditions, and sampled every 3 h for duplicate OD600 microplate reads (SPECTROstar Nano).",
+      "locator": "xml:#Sec15",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10655335/",
+      "title": "Engineering the synthetic β-alanine pathway in Komagataella phaffii for conversion of methanol into 3-hydroxypropionic acid",
+      "claim": "Duplicate 1.3 L DASGIP fed-batch cultivations (500 mL initial glycerol batch at pH 5, 28 °C, 1 vvm, DO 30%; 25 °C methanol fed-batch after 1 and 2 g L^-1 methanol pulses and 6-h constant feed, pre-programmed exponential u = 0.03 h^-1) were sampled every 5.5 h for triplicate OD600, triplicate gravimetric DCW (2 mL filtered on glass microfiber filters washed with 10 mL 9 g L^-1 NaCl, dried 24 h at 105 °C; directly measured on 3 samples and interpolated for others by linear regression with OD600), and 0.2 um filtered supernatant for HPLC/NMR.",
+      "locator": "xml:#Sec16",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10655335/",
+      "title": "Engineering the synthetic β-alanine pathway in Komagataella phaffii for conversion of methanol into 3-hydroxypropionic acid",
+      "claim": "Methanol and 3-HP in centrifuged 0.2 um-filtered supernatants were quantified by HPLC-RI (Dionex Ultimate3000, ICSep ICE-COREGEL 87H3 column, 6 mM H2SO4 at 0.6 mL min^-1), supplemented by 600 MHz 1H NOESY-presat NMR exometabolome profiling with 1 mM TSP internal standard.",
+      "locator": "xml:#Sec17",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10655335/",
+      "title": "Engineering the synthetic β-alanine pathway in Komagataella phaffii for conversion of methanol into 3-hydroxypropionic acid",
+      "claim": "Fed-batch growth rate u, specific rates, and yields were computed via Matlab smoothing-spline interpolation and linear regression of accumulated state variables, verifying carbon and electron mass balances (<6% C-balance deviation, 95% confidence chi-square h-index test) assuming literature methanol-grown biomass composition CH1.88O0.63N0.20S0.004 with 5.9% ash.",
+      "locator": "xml:#Sec18",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000006",
+      "term_name": "uses as carbon source",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO uses as carbon source applies strictly to the closed-carbon-balance (<6% C-balance deviation) fed-batch mineral-medium bioreactor arm with ~125 g L^-1 methanol feed and HPLC-RI depletion verification (the uncontrolled BMM flask/deep-well screening arm lacks a methanol-free negative control and cannot independently isolate methanol as sole carbon source).",
+          "locator": "/graphs/0/nodes/1461",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "For 24-deep-well screening, grow overnight Komagataella phaffii precultures in YPG (30 °C, 220 rpm, 20° sloped shaker, 2.5 cm orbit), inoculate at OD600 = 0.1 into 2 mL buffered minimal methanol medium (BMM: 100 mM potassium phosphate pH 6, 1.34% YNB, 0.4 mg L^-1 biotin, 0.5% v/v pure methanol; three transformants per strain in triplicate plus parental CBS7435), incubate 48 h at 25 °C, 80% relative humidity, and 220 rpm with a 1% v/v pure methanol pulse at 24 h (total 11.9 g L^-1 / 1.5% v/v), and read endpoint OD600 in duplicate in 96-well plates (Multiskan FC) (Sec14, Sec4). For shake-flask growth kinetics (umax), adapt overnight YPG cultures for 12 h in 25 mL BMM (250 mL flasks, starting OD600 = 0.2, 25 °C, 180 rpm, 80% RH), reinoculate into 25 mL fresh BMM at OD600 = 0.2 for 24 h, and sample every 3 h for duplicate OD600 microplate readings (SPECTROstar Nano) (Sec15). For bioreactor fed-batch verification (duplicate 1.3 L DASGIP vessels, 500 mL initial glycerol batch at pH 5, 28 °C, 1 vvm, DO 30%), follow glycerol exhaustion with two methanol pulses (1 and 2 g L^-1), a 6-h constant transition feed, and a 39.3-h exponential pure-methanol feed (25 °C, pre-programmed u = 0.03 h^-1, vitamin-supplemented mineral salts, ~125 g L^-1 total methanol), sampling every 5.5 h for triplicate OD600, triplicate gravimetric DCW (glass microfiber filters washed with 9 g L^-1 NaCl, dried 24 h at 105 °C), HPLC-RI methanol/3-HP quantification (ICSep ICE-COREGEL 87H3, 6 mM H2SO4, 0.6 mL min^-1), 600 MHz 1H NMR exometabolome profiling, and carbon/electron balance checking (Sec16, Sec17, Sec18, Sec8).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10655335/",
+        "title": "Engineering the synthetic β-alanine pathway in Komagataella phaffii for conversion of methanol into 3-hydroxypropionic acid",
+        "claim": "24-deep-well screening precultured K. phaffii overnight in YPG (30 °C, 220 rpm, 20° slope, 2.5 cm orbit), inoculated at OD600 = 0.1 into 2 mL BMM (100 mM potassium phosphate pH 6, 1.34% YNB, 0.4 mg L^-1 biotin, 0.5% v/v pure methanol; three transformants/strain in triplicate plus CBS7435 negative control), incubated 48 h at 25 °C, 80% RH, 220 rpm with a 1% v/v methanol pulse at 24 h, and read endpoint OD600 in duplicate (Multiskan FC).",
+        "locator": "xml:#Sec14",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10655335/",
+        "title": "Engineering the synthetic β-alanine pathway in Komagataella phaffii for conversion of methanol into 3-hydroxypropionic acid",
+        "claim": "Shake-flask growth kinetics adapted overnight YPG cultures (30 °C, 180 rpm) from OD600 = 0.2 for 12 h in 25 mL BMM (250 mL flasks, 25 °C, 180 rpm, 80% RH), reinoculated fresh 25 mL BMM at OD600 = 0.2 for 24 h under identical conditions, and sampled every 3 h for duplicate OD600 microplate reads (SPECTROstar Nano).",
+        "locator": "xml:#Sec15",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10655335/",
+        "title": "Engineering the synthetic β-alanine pathway in Komagataella phaffii for conversion of methanol into 3-hydroxypropionic acid",
+        "claim": "Duplicate 1.3 L DASGIP fed-batch cultivations (500 mL initial glycerol batch at pH 5, 28 °C, 1 vvm, DO 30%; 25 °C methanol fed-batch after 1 and 2 g L^-1 methanol pulses and 6-h constant feed, pre-programmed exponential u = 0.03 h^-1) were sampled every 5.5 h for triplicate OD600, triplicate gravimetric DCW (2 mL filtered on glass microfiber filters washed with 10 mL 9 g L^-1 NaCl, dried 24 h at 105 °C; directly measured on 3 samples and interpolated for others by linear regression with OD600), and 0.2 um filtered supernatant for HPLC/NMR.",
+        "locator": "xml:#Sec16",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10655335/",
+        "title": "Engineering the synthetic β-alanine pathway in Komagataella phaffii for conversion of methanol into 3-hydroxypropionic acid",
+        "claim": "Methanol and 3-HP in centrifuged 0.2 um-filtered supernatants were quantified by HPLC-RI (Dionex Ultimate3000, ICSep ICE-COREGEL 87H3 column, 6 mM H2SO4 at 0.6 mL min^-1), supplemented by 600 MHz 1H NOESY-presat NMR exometabolome profiling with 1 mM TSP internal standard.",
+        "locator": "xml:#Sec17",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10655335/",
+        "title": "Engineering the synthetic β-alanine pathway in Komagataella phaffii for conversion of methanol into 3-hydroxypropionic acid",
+        "claim": "Fed-batch growth rate u, specific rates, and yields were computed via Matlab smoothing-spline interpolation and linear regression of accumulated state variables, verifying carbon and electron mass balances (<6% C-balance deviation, 95% confidence chi-square h-index test) assuming literature methanol-grown biomass composition CH1.88O0.63N0.20S0.004 with 5.9% ash.",
+        "locator": "xml:#Sec18",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10655335/",
+        "title": "Engineering the synthetic β-alanine pathway in Komagataella phaffii for conversion of methanol into 3-hydroxypropionic acid",
+        "claim": "In 24-deep-well plates with minimal medium containing 11.9 g L^-1 (1.5% v/v) methanol, engineered PpCbeta10 and PpCbeta20 plus parental reference CBS7435 grew to OD600 2.4 with complete methanol depletion by 48 h, producing 0.93 +/- 0.03 and 1.04 +/- 0.01 g L^-1 3-HP respectively.",
+        "locator": "xml:#Sec4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10655335/",
+        "title": "Engineering the synthetic β-alanine pathway in Komagataella phaffii for conversion of methanol into 3-hydroxypropionic acid",
+        "claim": "Biotin-only mineral medium failed to support methanol fed-batch growth/production until supplemented with a Delft vitamin solution (B5, B6, B3); duplicate aerobic methanol fed-batch runs (39.3 h, ~125 g L^-1 total methanol added, pre-programmed u = 0.03 h^-1, triplicate biomass analyses) yielded u = 0.026-0.029 h^-1, YX/S = 0.21-0.28 gDCW gMetOH^-1, qS = 0.103-0.124 gMetOH gDCW^-1 h^-1, and 19.0-21.4 g L^-1 3-HP with no HPLC-detectable residual methanol (Table 1), although 1H NMR detected traces of methanol and mM-range by-products below the HPLC limit of detection (ethanol, 2-oxoisocaproate, 3-methyl-2-oxopentanoate, 3-hydroxyisobutyrate, pyruvate, acetate).",
+        "locator": "xml:#Sec8",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Aerobic methylotrophic microbial growth kinetics, biomass yield, and methanol consumption on buffered minimal methanol medium and exponentially methanol-fed defined mineral bioreactor cultures.",
+    "readout": "Primary kinetic readout: shake-flask maximum specific growth rate (umax in h^-1 from 3-h OD600 time courses; reference CBS7435 0.14 h^-1 vs engineered strains 0.06-0.11 h^-1), 48-h deep-well endpoint OD600 (2.2-2.6), and fed-batch bioreactor specific growth rate (u = 0.026-0.029 h^-1; unit 'h^-1' scopes to umax/u), alongside secondary mass-balance readouts of biomass yield on methanol (YX/S = 0.21-0.28 gDCW gMetOH^-1), specific methanol uptake rate (qS = 0.103-0.124 gMetOH gDCW^-1 h^-1), gravimetric DCW (g L^-1), and HPLC-RI supernatant methanol and 3-HP concentrations (g L^-1).",
+    "unit": "h^-1",
+    "interpretation": "Sustained exponential biomass increase (positive umax and u) coupled with HPLC-RI methanol depletion and closed carbon/electron mass balances (<6% deviation, 95% chi-square consistency) demonstrates aerobic methylotrophic growth and sole-carbon methanol assimilation; deep-well and shake-flask OD600 screens alone do not exclude non-methanol carryover without a carbon-free control.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10655335/",
+        "title": "Engineering the synthetic β-alanine pathway in Komagataella phaffii for conversion of methanol into 3-hydroxypropionic acid",
+        "claim": "In 24-deep-well plates with minimal medium containing 11.9 g L^-1 (1.5% v/v) methanol, engineered PpCbeta10 and PpCbeta20 plus parental reference CBS7435 grew to OD600 2.4 with complete methanol depletion by 48 h, producing 0.93 +/- 0.03 and 1.04 +/- 0.01 g L^-1 3-HP respectively.",
+        "locator": "xml:#Sec4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10655335/",
+        "title": "Engineering the synthetic β-alanine pathway in Komagataella phaffii for conversion of methanol into 3-hydroxypropionic acid",
+        "claim": "In 48-h BMM cultivations, all tested strains reached endpoint OD600 2.3-2.5, with 3-HP titers of 0.89 +/- 0.02 (PpCbeta10), 0.92 +/- 0.01 (PpCbeta11), 1.05 +/- 0.01 (PpCbeta20), and 1.18 +/- 0.03 g L^-1 (PpCbeta21).",
+        "locator": "xml:#Sec5",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10655335/",
+        "title": "Engineering the synthetic β-alanine pathway in Komagataella phaffii for conversion of methanol into 3-hydroxypropionic acid",
+        "claim": "In 48-h BMM deep-well cultivations comparing PseFDH(V9) strains, PpCbeta20, PpCbeta21, and PpCbeta20-P reached endpoint OD600 2.4-2.6 whereas PpCbeta21-P reached 'DO600 = 2.2' (verbatim typo for OD600), with 3-HP titers of 1.24 +/- 0.03 (PpCbeta20), 1.12 +/- 0.01 (PpCbeta20-P), 1.29 +/- 0.01 (PpCbeta21), and 1.22 +/- 0.01 g L^-1 (PpCbeta21-P).",
+        "locator": "xml:#Sec6",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10655335/",
+        "title": "Engineering the synthetic β-alanine pathway in Komagataella phaffii for conversion of methanol into 3-hydroxypropionic acid",
+        "claim": "Shake-flask BMM growth kinetics using a representative clone of each strain measured umax = 0.14 h^-1 for reference CBS7435 versus 0.11 (PpCbeta20, PpCbeta20-P), 0.10 (PpCbeta21), 0.09 (PpCbeta10), 0.08 (PpCbeta21-P), and 0.06 h^-1 (PpCbeta11).",
+        "locator": "xml:#Sec7",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10655335/",
+        "title": "Engineering the synthetic β-alanine pathway in Komagataella phaffii for conversion of methanol into 3-hydroxypropionic acid",
+        "claim": "Biotin-only mineral medium failed to support methanol fed-batch growth/production until supplemented with a Delft vitamin solution (B5, B6, B3); duplicate aerobic methanol fed-batch runs (39.3 h, ~125 g L^-1 total methanol added, pre-programmed u = 0.03 h^-1, triplicate biomass analyses) yielded u = 0.026-0.029 h^-1, YX/S = 0.21-0.28 gDCW gMetOH^-1, qS = 0.103-0.124 gMetOH gDCW^-1 h^-1, and 19.0-21.4 g L^-1 3-HP with no HPLC-detectable residual methanol (Table 1), although 1H NMR detected traces of methanol and mM-range by-products below the HPLC limit of detection (ethanol, 2-oxoisocaproate, 3-methyl-2-oxopentanoate, 3-hydroxyisobutyrate, pyruvate, acetate).",
+        "locator": "xml:#Sec8",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10655335/",
+        "title": "Engineering the synthetic β-alanine pathway in Komagataella phaffii for conversion of methanol into 3-hydroxypropionic acid",
+        "claim": "Shake-flask growth kinetics adapted overnight YPG cultures (30 °C, 180 rpm) from OD600 = 0.2 for 12 h in 25 mL BMM (250 mL flasks, 25 °C, 180 rpm, 80% RH), reinoculated fresh 25 mL BMM at OD600 = 0.2 for 24 h under identical conditions, and sampled every 3 h for duplicate OD600 microplate reads (SPECTROstar Nano).",
+        "locator": "xml:#Sec15",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10655335/",
+        "title": "Engineering the synthetic β-alanine pathway in Komagataella phaffii for conversion of methanol into 3-hydroxypropionic acid",
+        "claim": "Duplicate 1.3 L DASGIP fed-batch cultivations (500 mL initial glycerol batch at pH 5, 28 °C, 1 vvm, DO 30%; 25 °C methanol fed-batch after 1 and 2 g L^-1 methanol pulses and 6-h constant feed, pre-programmed exponential u = 0.03 h^-1) were sampled every 5.5 h for triplicate OD600, triplicate gravimetric DCW (2 mL filtered on glass microfiber filters washed with 10 mL 9 g L^-1 NaCl, dried 24 h at 105 °C; directly measured on 3 samples and interpolated for others by linear regression with OD600), and 0.2 um filtered supernatant for HPLC/NMR.",
+        "locator": "xml:#Sec16",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10655335/",
+        "title": "Engineering the synthetic β-alanine pathway in Komagataella phaffii for conversion of methanol into 3-hydroxypropionic acid",
+        "claim": "Methanol and 3-HP in centrifuged 0.2 um-filtered supernatants were quantified by HPLC-RI (Dionex Ultimate3000, ICSep ICE-COREGEL 87H3 column, 6 mM H2SO4 at 0.6 mL min^-1), supplemented by 600 MHz 1H NOESY-presat NMR exometabolome profiling with 1 mM TSP internal standard.",
+        "locator": "xml:#Sec17",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10655335/",
+        "title": "Engineering the synthetic β-alanine pathway in Komagataella phaffii for conversion of methanol into 3-hydroxypropionic acid",
+        "claim": "Fed-batch growth rate u, specific rates, and yields were computed via Matlab smoothing-spline interpolation and linear regression of accumulated state variables, verifying carbon and electron mass balances (<6% C-balance deviation, 95% confidence chi-square h-index test) assuming literature methanol-grown biomass composition CH1.88O0.63N0.20S0.004 with 5.9% ash.",
+        "locator": "xml:#Sec18",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Wild-type parental strain Komagataella phaffii CBS7435 cultivated in parallel as a negative control for heterologous 3-HP biosynthesis and as the wild-type methylotrophic growth comparator in 24-deep-well BMM screens (Sec14, Sec4) and shake-flask growth-kinetics assays (umax = 0.14 h^-1, Sec7).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10655335/",
+          "title": "Engineering the synthetic β-alanine pathway in Komagataella phaffii for conversion of methanol into 3-hydroxypropionic acid",
+          "claim": "24-deep-well screening precultured K. phaffii overnight in YPG (30 °C, 220 rpm, 20° slope, 2.5 cm orbit), inoculated at OD600 = 0.1 into 2 mL BMM (100 mM potassium phosphate pH 6, 1.34% YNB, 0.4 mg L^-1 biotin, 0.5% v/v pure methanol; three transformants/strain in triplicate plus CBS7435 negative control), incubated 48 h at 25 °C, 80% RH, 220 rpm with a 1% v/v methanol pulse at 24 h, and read endpoint OD600 in duplicate (Multiskan FC).",
+          "locator": "xml:#Sec14",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10655335/",
+          "title": "Engineering the synthetic β-alanine pathway in Komagataella phaffii for conversion of methanol into 3-hydroxypropionic acid",
+          "claim": "In 24-deep-well plates with minimal medium containing 11.9 g L^-1 (1.5% v/v) methanol, engineered PpCbeta10 and PpCbeta20 plus parental reference CBS7435 grew to OD600 2.4 with complete methanol depletion by 48 h, producing 0.93 +/- 0.03 and 1.04 +/- 0.01 g L^-1 3-HP respectively.",
+          "locator": "xml:#Sec4",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10655335/",
+          "title": "Engineering the synthetic β-alanine pathway in Komagataella phaffii for conversion of methanol into 3-hydroxypropionic acid",
+          "claim": "Shake-flask BMM growth kinetics using a representative clone of each strain measured umax = 0.14 h^-1 for reference CBS7435 versus 0.11 (PpCbeta20, PpCbeta20-P), 0.10 (PpCbeta21), 0.09 (PpCbeta10), 0.08 (PpCbeta21-P), and 0.06 h^-1 (PpCbeta11).",
+          "locator": "xml:#Sec7",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No methanol-free no-carbon-source basal-medium negative control, uninoculated methanol-volatilization control, non-methylotrophic yeast negative control, or wild-type CBS7435 bioreactor fed-batch comparator was reported in Sec14, Sec15, or Sec16."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "YNB formulation (presence/absence of amino acids or ammonium sulfate) in Sec14, number of biological/technical flask replicates per strain in Sec15 (Sec7 specifies 'a representative clone from each strain'), HPLC column temperature, injection volume, calibration range, and limit of detection in Sec17, and exact numerical replicate OD600 time-series tables (deferred to Additional files 2, 4, 6) are omitted from the main text."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T16:01:23Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/methylotrophic-methanol-sole-carbon-growth-assay/2026-12-10T160123Z-assay-microbio-curation-cac2ec.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:40:15Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "history_file": "history/records/methylotrophic-methanol-sole-carbon-growth-assay/2026-12-10T164015Z-assay-microbio-curation-a82178.yaml"
+    }
+  ]
+}

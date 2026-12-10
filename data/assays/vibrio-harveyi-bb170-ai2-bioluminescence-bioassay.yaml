@@ -1,0 +1,215 @@
+{
+  "id": "AssayMech:vibrio-harveyi-bb170-ai2-bioluminescence-bioassay",
+  "name": "Vibrio harveyi BB170 autoinducer-2 (AI-2) cell-free supernatant bioluminescence bioassay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Detect extracellular autoinducer-2 (AI-2) bioactivity in 0.22-um-filtered bacterial cell-free culture supernatants by mixing 0.5 mL supernatant with 4.5 mL of a 1:5,000-diluted 3-4 h Vibrio harveyi BB170 reporter culture in autoinducer bioassay (AB) medium, incubating 4 h at 30 °C, and quantifying bioluminescence (RLU) in 200 uL aliquots in black flat-bottomed 96-well microplates.",
+  "limitations": [
+    "Because the reporter strain Vibrio harveyi BB170 retains an endogenous functional luxS gene, residual nutrients (e.g., elevated glucose), trace borate, or suboptimal assay timing can stimulate reporter growth and endogenous AI-2 self-induction, producing false-positive luminescence signals if controls are not rigorously matched (s1, s3); luxS-deficient reporters such as V. harveyi MM32 are noted in s3 for low-level validation.",
+    "The bioassay measures heterologous reporter bioluminescence as a functional proxy for extracellular AI-2-like activity rather than directly quantifying 4,5-dihydroxy-2,3-pentanedione (DPD) chemically, and raw numeric RLU values are plotted graphically (Figs. 1C, 3C, 4A) rather than tabulated.",
+    "Source-internal protocol and reporting discrepancies: (1) s4-6 specifies stationary-phase supernatants with raw RLU readouts (s2-1 Fig. 1C, s2-2 Fig. 3C), whereas s2-3 Fig. 4A samples across exponential-to-stationary growth stages and normalizes output to RLU/OD600; (2) s4-6 names E. coli BL-21 and its luxS mutant as controls whereas s2-1 Fig. 1C writes 'E. coli wild type (WT) and its ΔluxS mutant' without strain designation; (3) s4-6 prints AB medium concentrations of 10 uM KH2PO4, 1 uM L-arginine, and 20% glycerol without clarifying deviations from standard formulations; and (4) s3 Discussion mis-cites 'Fig. 3B and C' and 'Fig. 3D' for RNA-seq results that appear in Fig. 4B-D (s2-3).",
+    "This record defines an operational heterologous bioluminescence bioassay and assigns no AI-2 production or quorum-sensing outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13492134/",
+      "title": "AI-2 production in Fusobacterium nucleatum is subspecies-specific and uncoupled from quorum sensing",
+      "claim": "V. harveyi BB170 itself encodes luxS and can generate background bioluminescence under suboptimal conditions, risking false-positive AI-2 calls without rigorous controls.",
+      "locator": "xml:#s1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13492134/",
+      "title": "AI-2 production in Fusobacterium nucleatum is subspecies-specific and uncoupled from quorum sensing",
+      "claim": "F. nucleatum and F. periodonticum strains were grown anaerobically in TSPC medium (TSB + 1% wt/vol Bacto Peptone + 1 mM fresh cysteine) in a Coy chamber (N2, H2, CO2; H2 >2%), while E. coli strains were cultured aerobically in LB.",
+      "locator": "xml:#s4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13492134/",
+      "title": "AI-2 production in Fusobacterium nucleatum is subspecies-specific and uncoupled from quorum sensing",
+      "claim": "Stationary-phase cultures were centrifuged (12,000 x g, 5 min) and 0.22-um filtered; V. harveyi BB170 was diluted 1:5,000 in AB medium (printed as 0.3 M NaCl, 0.05 M MgSO4, 0.2% Casamino Acids, 10 uM KH2PO4, 1 uM L-arginine, 20% glycerol, 0.01 ug/mL riboflavin, 1 ug/mL thiamine) for 3-4 h at 30 °C, then 4.5 mL BB170 + 0.5 mL CS was incubated 4 h at 30 °C, and 200 uL read in black flat-bottomed 96-well plates (Greiner #655096) on a GloMax Navigator luminometer in triplicate, repeated three times with E. coli BL-21 positive and luxS-mutant negative controls.",
+      "locator": "xml:#s4-6",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13492134/",
+      "title": "AI-2 production in Fusobacterium nucleatum is subspecies-specific and uncoupled from quorum sensing",
+      "claim": "Across four F. nucleatum subspecies, only FNA strains (with intact luxS) and F. periodonticum induced robust BB170 RLU comparable to E. coli WT, whereas FNN, FNV, and FNP (in TSPC and Schaedler + vitamin K1) matched ΔluxS background unless complemented with FNA 7_1 luxS (Fig. 1C, Fig. 2C, Fig. S3).",
+      "locator": "xml:#s2-1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13492134/",
+      "title": "AI-2 production in Fusobacterium nucleatum is subspecies-specific and uncoupled from quorum sensing",
+      "claim": "In-frame ΔluxS deletion in FNA strain 7_1 completely abolished BB170 bioluminescence (RLU, 3 independent experiments in technical triplicate) and trans-complementation (pLuxS) restored AI-2 activity to wild-type levels (Fig. 3C).",
+      "locator": "xml:#s2-2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13492134/",
+      "title": "AI-2 production in Fusobacterium nucleatum is subspecies-specific and uncoupled from quorum sensing",
+      "claim": "Growth-stage BB170 time-course assays normalized signal as RLU/OD600 (peaking in late-log FNA 7_1 vs negative FNN ATCC 23726, Fig. 4A), and 30 uM synthetic DPD elicited BB170 induction comparable to late-log FNA supernatants (Fig. S4).",
+      "locator": "xml:#s2-3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13492134/",
+      "title": "AI-2 production in Fusobacterium nucleatum is subspecies-specific and uncoupled from quorum sensing",
+      "claim": "Discussion notes BB170 residual-nutrient/borate background sensitivity, suggests luxS-deficient V. harveyi MM32 for low-level validation, and cites 'Fig. 3B and C' and 'Fig. 3D' for luxS-deletion and exogenous-AI-2 transcriptional results.",
+      "locator": "xml:#s3",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Propagate anaerobic test strains (Fusobacterium nucleatum and F. periodonticum) in TSPC medium (tryptic soy broth with 1% wt/vol Bacto Peptone and 1 mM freshly prepared cysteine) in a Coy anaerobic chamber (N2/H2/CO2 with >2% H2), and aerobic E. coli controls in LB medium (s4). Harvest stationary-phase cultures (or timed growth-phase aliquots for kinetics, s2-3), centrifuge at 12,000 x g for 5 min, and pass supernatant through a 0.22-um Millipore filter to obtain cell-free supernatant (CS; s4-6). Dilute V. harveyi BB170 1:5,000 in fresh autoinducer bioassay (AB) medium (printed as 0.3 M NaCl, 0.05 M MgSO4, 0.2% Casamino Acids, 10 uM KH2PO4, 1 uM L-arginine, 20% glycerol, 0.01 ug/mL riboflavin, and 1 ug/mL thiamine) and culture at 30 °C for 3-4 h; combine 4.5 mL BB170 culture with 0.5 mL CS and incubate at 30 °C for 4 h (s4-6). Transfer 200 uL aliquots into black flat-bottomed 96-well microplates (Greiner Bio-One #655096) and measure bioluminescence on a GloMax Navigator Microplate Luminometer in technical triplicate across three independent experiments (s4-6, s2-1, s2-2).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13492134/",
+        "title": "AI-2 production in Fusobacterium nucleatum is subspecies-specific and uncoupled from quorum sensing",
+        "claim": "Stationary-phase cultures were centrifuged (12,000 x g, 5 min) and 0.22-um filtered; V. harveyi BB170 was diluted 1:5,000 in AB medium (printed as 0.3 M NaCl, 0.05 M MgSO4, 0.2% Casamino Acids, 10 uM KH2PO4, 1 uM L-arginine, 20% glycerol, 0.01 ug/mL riboflavin, 1 ug/mL thiamine) for 3-4 h at 30 °C, then 4.5 mL BB170 + 0.5 mL CS was incubated 4 h at 30 °C, and 200 uL read in black flat-bottomed 96-well plates (Greiner #655096) on a GloMax Navigator luminometer in triplicate, repeated three times with E. coli BL-21 positive and luxS-mutant negative controls.",
+        "locator": "xml:#s4-6",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13492134/",
+        "title": "AI-2 production in Fusobacterium nucleatum is subspecies-specific and uncoupled from quorum sensing",
+        "claim": "F. nucleatum and F. periodonticum strains were grown anaerobically in TSPC medium (TSB + 1% wt/vol Bacto Peptone + 1 mM fresh cysteine) in a Coy chamber (N2, H2, CO2; H2 >2%), while E. coli strains were cultured aerobically in LB.",
+        "locator": "xml:#s4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13492134/",
+        "title": "AI-2 production in Fusobacterium nucleatum is subspecies-specific and uncoupled from quorum sensing",
+        "claim": "Across four F. nucleatum subspecies, only FNA strains (with intact luxS) and F. periodonticum induced robust BB170 RLU comparable to E. coli WT, whereas FNN, FNV, and FNP (in TSPC and Schaedler + vitamin K1) matched ΔluxS background unless complemented with FNA 7_1 luxS (Fig. 1C, Fig. 2C, Fig. S3).",
+        "locator": "xml:#s2-1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13492134/",
+        "title": "AI-2 production in Fusobacterium nucleatum is subspecies-specific and uncoupled from quorum sensing",
+        "claim": "In-frame ΔluxS deletion in FNA strain 7_1 completely abolished BB170 bioluminescence (RLU, 3 independent experiments in technical triplicate) and trans-complementation (pLuxS) restored AI-2 activity to wild-type levels (Fig. 3C).",
+        "locator": "xml:#s2-2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13492134/",
+        "title": "AI-2 production in Fusobacterium nucleatum is subspecies-specific and uncoupled from quorum sensing",
+        "claim": "Growth-stage BB170 time-course assays normalized signal as RLU/OD600 (peaking in late-log FNA 7_1 vs negative FNN ATCC 23726, Fig. 4A), and 30 uM synthetic DPD elicited BB170 induction comparable to late-log FNA supernatants (Fig. S4).",
+        "locator": "xml:#s2-3",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Heterologous Vibrio harveyi BB170 bioluminescence induction elicited by extracellular AI-2-like signaling activity in 0.22-um-filtered bacterial cell-free culture supernatants.",
+    "readout": "Microplate luminometer light output reported as relative luminescence units (RLU, mean +/- SD) for stationary-phase endpoint assays (s2-1 Fig. 1C, s2-2 Fig. 3C) and culture-density-normalized RLU/OD600 for growth-phase time-course assays (s2-3 Fig. 4A); synthetic DPD (30 uM) was also calibrated against peak FNA supernatant activity (s2-3).",
+    "interpretation": "Robust bioluminescence induction comparable to luxS-proficient E. coli BL-21 positive controls—and abolished by isogenic luxS deletion and restored by in trans luxS complementation—indicates LuxS-dependent extracellular AI-2 activity, whereas background-level signals matching ΔluxS negative controls indicate no detectable AI-2 under tested conditions; biological signaling function in the producer requires independent genetic/transcriptomic testing.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13492134/",
+        "title": "AI-2 production in Fusobacterium nucleatum is subspecies-specific and uncoupled from quorum sensing",
+        "claim": "Stationary-phase cultures were centrifuged (12,000 x g, 5 min) and 0.22-um filtered; V. harveyi BB170 was diluted 1:5,000 in AB medium (printed as 0.3 M NaCl, 0.05 M MgSO4, 0.2% Casamino Acids, 10 uM KH2PO4, 1 uM L-arginine, 20% glycerol, 0.01 ug/mL riboflavin, 1 ug/mL thiamine) for 3-4 h at 30 °C, then 4.5 mL BB170 + 0.5 mL CS was incubated 4 h at 30 °C, and 200 uL read in black flat-bottomed 96-well plates (Greiner #655096) on a GloMax Navigator luminometer in triplicate, repeated three times with E. coli BL-21 positive and luxS-mutant negative controls.",
+        "locator": "xml:#s4-6",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13492134/",
+        "title": "AI-2 production in Fusobacterium nucleatum is subspecies-specific and uncoupled from quorum sensing",
+        "claim": "Across four F. nucleatum subspecies, only FNA strains (with intact luxS) and F. periodonticum induced robust BB170 RLU comparable to E. coli WT, whereas FNN, FNV, and FNP (in TSPC and Schaedler + vitamin K1) matched ΔluxS background unless complemented with FNA 7_1 luxS (Fig. 1C, Fig. 2C, Fig. S3).",
+        "locator": "xml:#s2-1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13492134/",
+        "title": "AI-2 production in Fusobacterium nucleatum is subspecies-specific and uncoupled from quorum sensing",
+        "claim": "In-frame ΔluxS deletion in FNA strain 7_1 completely abolished BB170 bioluminescence (RLU, 3 independent experiments in technical triplicate) and trans-complementation (pLuxS) restored AI-2 activity to wild-type levels (Fig. 3C).",
+        "locator": "xml:#s2-2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13492134/",
+        "title": "AI-2 production in Fusobacterium nucleatum is subspecies-specific and uncoupled from quorum sensing",
+        "claim": "Growth-stage BB170 time-course assays normalized signal as RLU/OD600 (peaking in late-log FNA 7_1 vs negative FNN ATCC 23726, Fig. 4A), and 30 uM synthetic DPD elicited BB170 induction comparable to late-log FNA supernatants (Fig. S4).",
+        "locator": "xml:#s2-3",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Cell-free supernatant from E. coli BL-21 (wild type) served as the AI-2-producing positive control and its isogenic luxS deletion mutant served as the AI-2-negative control in the V. harveyi BB170 bioassay.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13492134/",
+          "title": "AI-2 production in Fusobacterium nucleatum is subspecies-specific and uncoupled from quorum sensing",
+          "claim": "Stationary-phase cultures were centrifuged (12,000 x g, 5 min) and 0.22-um filtered; V. harveyi BB170 was diluted 1:5,000 in AB medium (printed as 0.3 M NaCl, 0.05 M MgSO4, 0.2% Casamino Acids, 10 uM KH2PO4, 1 uM L-arginine, 20% glycerol, 0.01 ug/mL riboflavin, 1 ug/mL thiamine) for 3-4 h at 30 °C, then 4.5 mL BB170 + 0.5 mL CS was incubated 4 h at 30 °C, and 200 uL read in black flat-bottomed 96-well plates (Greiner #655096) on a GloMax Navigator luminometer in triplicate, repeated three times with E. coli BL-21 positive and luxS-mutant negative controls.",
+          "locator": "xml:#s4-6",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13492134/",
+          "title": "AI-2 production in Fusobacterium nucleatum is subspecies-specific and uncoupled from quorum sensing",
+          "claim": "Across four F. nucleatum subspecies, only FNA strains (with intact luxS) and F. periodonticum induced robust BB170 RLU comparable to E. coli WT, whereas FNN, FNV, and FNP (in TSPC and Schaedler + vitamin K1) matched ΔluxS background unless complemented with FNA 7_1 luxS (Fig. 1C, Fig. 2C, Fig. S3).",
+          "locator": "xml:#s2-1",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "Isogenic F. nucleatum subsp. animalis 7_1 ΔluxS in-frame deletion mutant (completely abolishing BB170 signal) and trans-complemented pLuxS strain (restoring WT signal), plus luxS-lacking FNN ATCC 23726 as negative comparator in time-course assays.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13492134/",
+          "title": "AI-2 production in Fusobacterium nucleatum is subspecies-specific and uncoupled from quorum sensing",
+          "claim": "In-frame ΔluxS deletion in FNA strain 7_1 completely abolished BB170 bioluminescence (RLU, 3 independent experiments in technical triplicate) and trans-complementation (pLuxS) restored AI-2 activity to wild-type levels (Fig. 3C).",
+          "locator": "xml:#s2-2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13492134/",
+          "title": "AI-2 production in Fusobacterium nucleatum is subspecies-specific and uncoupled from quorum sensing",
+          "claim": "Growth-stage BB170 time-course assays normalized signal as RLU/OD600 (peaking in late-log FNA 7_1 vs negative FNN ATCC 23726, Fig. 4A), and 30 uM synthetic DPD elicited BB170 induction comparable to late-log FNA supernatants (Fig. S4).",
+          "locator": "xml:#s2-3",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No sterile uninoculated growth-medium blank (TSPC or Schaedler broth without bacterial growth) or AB-medium-only V. harveyi BB170 baseline control was reported in s4-6 to quantify medium-induced reporter self-induction, and a luxS-deficient reporter strain (such as V. harveyi MM32 discussed in s3) was not run in parallel."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Pre-dilution V. harveyi BB170 inoculum medium and growth phase, shaking/aeration rate during the 3-4 h and 4 h 30 °C incubations, luminometer integration time, stationary-phase harvest time/OD600 for endpoint supernatants, and tabulated numeric RLU values are omitted; verify printed AB medium concentrations (10 uM KH2PO4, 1 uM L-arginine, 20% glycerol in s4-6)."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO deprecated both METPO:1000261 (obsolete quorum sensing) and METPO:1000038 (obsolete bioluminescence) and contains no active phenotype class or object property for autoinducer-2 (AI-2) quorum-sensing signal bioactivity or heterologous V. harveyi BB170 bioluminescence reporter induction."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T16:03:51Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/vibrio-harveyi-bb170-ai2-bioluminescence-bioassay/2026-12-10T160351Z-assay-microbio-curation-a7657f.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:41:34Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "history_file": "history/records/vibrio-harveyi-bb170-ai2-bioluminescence-bioassay/2026-12-10T164134Z-assay-microbio-curation-2af14e.yaml"
+    }
+  ]
+}

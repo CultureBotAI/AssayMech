@@ -1,0 +1,162 @@
+{
+  "id": "AssayMech:epithelial-cell-adhesion-cfu-assay",
+  "name": "Caco-2 intestinal epithelial cell bacterial adhesion Triton X-100 lysis CFU assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify bacterial adherence to human colorectal adenocarcinoma Caco-2 monolayers (37 °C, 5% CO2) by co-incubating at MOI 50 for 3 h, removing non-adherent bacteria with three PBS washes, lysing host cells in 1% Triton X-100 in PBS, and serially diluting and plating lysates onto selective agar to calculate percentage adhesion rate alongside parallel confocal immunofluorescence imaging.",
+  "limitations": [
+    "Host-cell lysis with 1% Triton X-100 without a parallel gentamicin-protection step recovers total cell-associated bacteria (surface-adherent plus any internalized/invaded cells), so CFU counts do not strictly distinguish extracellular epithelial attachment from intracellular invasion.",
+    "Section s4-9 omits Caco-2 growth medium, fetal bovine serum/antibiotic composition and pre-infection antibiotic washout, culture plate format, cell seeding density and monolayer differentiation duration, bacterial pre-culture phase and inoculum CFU verification, contact centrifugation (if any), PBS wash and 1% Triton X-100 lysis volumes/duration, selective agar antibiotic formulation and incubation conditions, and the exact mathematical formula used to compute adhesion rate (%).",
+    "Source-internal reporting discrepancies in s2-3: prose reports numerical mean adhesion rates for only 7 named strains/variants (omitting numeric values and SDs for the remaining PilV variants plotted in Fig. 3B) (BW25113 0.04%, WT IncI2 0.38%, delta-pilV-shufflon-rci 0.04%, PilV-A' 6.00%, PilV-E 5.46%, PilV-C 2.93%, PilV-B 2.46%) without prose standard deviations, whereas the Fig. 3 XML alt-text claims PilV-E and PilV-A' show adherence 'exceeding 6%'; moreover, multicopy pACYC184-pilV complementation yielded up to 6.00% adhesion versus 0.38% for WT IncI2 without an empty-pACYC184 vector control reported in s2-3 or s4-9.",
+    "This record defines an operational eukaryotic cell-adhesion CFU assay and assigns no organism-level adhesion or pathogenicity outcome."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13729200/",
+      "title": "Discovery and functional characterization of a novel PilV variant in a mcr-1-positive IncI2 plasmid",
+      "claim": "Bacterial strains were cultured in LB broth at 37 °C with shaking at 220 rpm or on LB agar at 37 °C, using polymyxin B (2 mg/L), ampicillin (100 mg/L), meropenem (2 mg/L), chloramphenicol (50 mg/L), or sodium azide (100 mg/L) for genetic manipulations and selection.",
+      "locator": "xml:#s4-1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13729200/",
+      "title": "Discovery and functional characterization of a novel PilV variant in a mcr-1-positive IncI2 plasmid",
+      "claim": "Wild-type IncI2, markerless lambda-Red delta-pilV-shufflon-rci deletion derivatives, and pACYC184-pilV complementation plasmids carrying individual PilV variants were constructed and introduced into E. coli BW25113.",
+      "locator": "xml:#s4-3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13729200/",
+      "title": "Discovery and functional characterization of a novel PilV variant in a mcr-1-positive IncI2 plasmid",
+      "claim": "Caco-2 human colorectal adenocarcinoma cells (37 °C, humidified 5% CO2) were incubated with bacteria at MOI 50 for 3 h, non-adherent bacteria were removed by washing three times with PBS, cells were lysed with 1% Triton X-100 in PBS, and lysates were serially diluted and plated on selective media for CFU counting in three biological replicates; parallel confocal microscopy (Leica TCS SP8; 2,048 x 2,048 pixels; z-step 0.22 um) imaged DAPI, rhodamine-phalloidin, and FITC anti-E. coli O/K antibody.",
+      "locator": "xml:#s4-9",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13729200/",
+      "title": "Discovery and functional characterization of a novel PilV variant in a mcr-1-positive IncI2 plasmid",
+      "claim": "Data were presented as mean +/- SD and analyzed in GraphPad Prism 10.5.0 using unpaired t-tests for two-group comparisons (significance threshold P < 0.05).",
+      "locator": "xml:#s4-13",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13729200/",
+      "title": "Discovery and functional characterization of a novel PilV variant in a mcr-1-positive IncI2 plasmid",
+      "claim": "Caco-2 adhesion rates were 0.04% for plasmid-free E. coli BW25113, 0.38% with wild-type IncI2, and 0.04% after deleting pilV-shufflon-rci; individual PilV complementation yielded 6.00% (PilV-A'), 5.46% (PilV-E), 2.93% (PilV-C), and 2.46% (PilV-B) across three biological replicates compared against delta-pilV-shufflon-rci by unpaired t-tests (Fig. 3A-B; Fig. 3 alt-text inconsistently states PilV-E and PilV-A' exceed 6%).",
+      "locator": "xml:#s2-3",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Cultivate E. coli BW25113 carrying wild-type IncI2, markerless delta-pilV-shufflon-rci deletion, or pACYC184-pilV complementation variants in LB broth/agar at 37 °C (s4-1, s4-3). Culture human colorectal adenocarcinoma Caco-2 cells at 37 °C in a humidified 5% CO2 incubator, incubate with bacteria at an MOI of 50 (50 bacteria per cell) for 3 h, remove non-adherent bacteria by washing three times with PBS, lyse Caco-2 cells with 1% Triton X-100 in PBS, and serially dilute and plate lysates on selective agar for CFU counting across three biological replicates (s4-9). Visualize adherence in parallel by confocal laser scanning microscopy (Leica TCS SP8; 2,048 x 2,048 pixels; z-step 0.22 um) after staining nuclei with DAPI, F-actin with rhodamine-conjugated phalloidin, and E. coli with FITC-conjugated anti-E. coli serotype O/K polyclonal antibody (s4-9), performing two-group statistical comparisons via unpaired t-tests in GraphPad Prism 10.5.0 (s4-13).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13729200/",
+        "title": "Discovery and functional characterization of a novel PilV variant in a mcr-1-positive IncI2 plasmid",
+        "claim": "Bacterial strains were cultured in LB broth at 37 °C with shaking at 220 rpm or on LB agar at 37 °C, using polymyxin B (2 mg/L), ampicillin (100 mg/L), meropenem (2 mg/L), chloramphenicol (50 mg/L), or sodium azide (100 mg/L) for genetic manipulations and selection.",
+        "locator": "xml:#s4-1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13729200/",
+        "title": "Discovery and functional characterization of a novel PilV variant in a mcr-1-positive IncI2 plasmid",
+        "claim": "Wild-type IncI2, markerless lambda-Red delta-pilV-shufflon-rci deletion derivatives, and pACYC184-pilV complementation plasmids carrying individual PilV variants were constructed and introduced into E. coli BW25113.",
+        "locator": "xml:#s4-3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13729200/",
+        "title": "Discovery and functional characterization of a novel PilV variant in a mcr-1-positive IncI2 plasmid",
+        "claim": "Caco-2 human colorectal adenocarcinoma cells (37 °C, humidified 5% CO2) were incubated with bacteria at MOI 50 for 3 h, non-adherent bacteria were removed by washing three times with PBS, cells were lysed with 1% Triton X-100 in PBS, and lysates were serially diluted and plated on selective media for CFU counting in three biological replicates; parallel confocal microscopy (Leica TCS SP8; 2,048 x 2,048 pixels; z-step 0.22 um) imaged DAPI, rhodamine-phalloidin, and FITC anti-E. coli O/K antibody.",
+        "locator": "xml:#s4-9",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13729200/",
+        "title": "Discovery and functional characterization of a novel PilV variant in a mcr-1-positive IncI2 plasmid",
+        "claim": "Data were presented as mean +/- SD and analyzed in GraphPad Prism 10.5.0 using unpaired t-tests for two-group comparisons (significance threshold P < 0.05).",
+        "locator": "xml:#s4-13",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Viable cell-associated bacterial adherence to human Caco-2 intestinal epithelial monolayers after 3 h co-incubation at MOI 50 and three PBS washes.",
+    "readout": "Quantitative percentage adhesion rate (%) derived from selective-agar CFU counts of 1% Triton X-100 PBS cell lysates across three biological replicates (e.g., BW25113 0.04%, WT IncI2 0.38%, delta-pilV-shufflon-rci 0.04%, PilV-A' 6.00%, PilV-E 5.46%, PilV-C 2.93%, PilV-B 2.46% in s2-3), supported qualitatively by three-channel confocal microscopy.",
+    "unit": "%",
+    "interpretation": "Elevated percentage CFU recovery from Triton X-100-lysed Caco-2 monolayers after three PBS washes relative to plasmid-free BW25113 and isogenic delta-pilV-shufflon-rci comparators indicates enhanced epithelial cell association mediated by the tested adhesin variant; confirming purely extracellular adherence requires parallel gentamicin-protection or differential immunostaining assays.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13729200/",
+        "title": "Discovery and functional characterization of a novel PilV variant in a mcr-1-positive IncI2 plasmid",
+        "claim": "Caco-2 human colorectal adenocarcinoma cells (37 °C, humidified 5% CO2) were incubated with bacteria at MOI 50 for 3 h, non-adherent bacteria were removed by washing three times with PBS, cells were lysed with 1% Triton X-100 in PBS, and lysates were serially diluted and plated on selective media for CFU counting in three biological replicates; parallel confocal microscopy (Leica TCS SP8; 2,048 x 2,048 pixels; z-step 0.22 um) imaged DAPI, rhodamine-phalloidin, and FITC anti-E. coli O/K antibody.",
+        "locator": "xml:#s4-9",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13729200/",
+        "title": "Discovery and functional characterization of a novel PilV variant in a mcr-1-positive IncI2 plasmid",
+        "claim": "Caco-2 adhesion rates were 0.04% for plasmid-free E. coli BW25113, 0.38% with wild-type IncI2, and 0.04% after deleting pilV-shufflon-rci; individual PilV complementation yielded 6.00% (PilV-A'), 5.46% (PilV-E), 2.93% (PilV-C), and 2.46% (PilV-B) across three biological replicates compared against delta-pilV-shufflon-rci by unpaired t-tests (Fig. 3A-B; Fig. 3 alt-text inconsistently states PilV-E and PilV-A' exceed 6%).",
+        "locator": "xml:#s2-3",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Plasmid-free E. coli BW25113 (0.04% adhesion), wild-type IncI2-bearing BW25113 (0.38% adhesion), and the isogenic markerless delta-pilV-shufflon-rci deletion strain (0.04% adhesion) assayed in parallel in three biological replicates as genetic baseline comparators for individual PilV complementation variants.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13729200/",
+          "title": "Discovery and functional characterization of a novel PilV variant in a mcr-1-positive IncI2 plasmid",
+          "claim": "Wild-type IncI2, markerless lambda-Red delta-pilV-shufflon-rci deletion derivatives, and pACYC184-pilV complementation plasmids carrying individual PilV variants were constructed and introduced into E. coli BW25113.",
+          "locator": "xml:#s4-3",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13729200/",
+          "title": "Discovery and functional characterization of a novel PilV variant in a mcr-1-positive IncI2 plasmid",
+          "claim": "Caco-2 adhesion rates were 0.04% for plasmid-free E. coli BW25113, 0.38% with wild-type IncI2, and 0.04% after deleting pilV-shufflon-rci; individual PilV complementation yielded 6.00% (PilV-A'), 5.46% (PilV-E), 2.93% (PilV-C), and 2.46% (PilV-B) across three biological replicates compared against delta-pilV-shufflon-rci by unpaired t-tests (Fig. 3A-B; Fig. 3 alt-text inconsistently states PilV-E and PilV-A' exceed 6%).",
+          "locator": "xml:#s2-3",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO (commit 800c9d27913158efdf466edf2cd710dbf1ce893f) has no active phenotype class or object property for bacterial adhesion to host epithelial monolayers; METPO:1007077 (biofilm formation capability) applies to abiotic biofilms and METPO:1004000 (pathogenic to host) would over-infer host disease from in vitro adherence of E. coli K-12 BW25113."
+    },
+    {
+      "scope": "controls",
+      "reason": "No empty pACYC184 complementation vector control, no uninfected Caco-2 lysate sterility control, no Triton X-100 bacterial survival control, and no gentamicin-protection invasion control were reported for the Caco-2 adhesion assay in s4-9 or s2-3."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Caco-2 culture medium/serum formulation, well format, seeding density, monolayer confluence/differentiation state, inoculum growth phase and CFU verification for MOI 50, PBS wash volume, 1% Triton X-100 lysis volume and duration, selective plating medium and incubation parameters, explicit adhesion-rate denominator formula, and tabulated values/SDs for the remaining PilV variants plotted in Fig. 3B are omitted (s4-9, s2-3)."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T16:00:04Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/epithelial-cell-adhesion-cfu-assay/2026-12-10T160004Z-assay-microbio-curation-4f6c92.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:39:19Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "history_file": "history/records/epithelial-cell-adhesion-cfu-assay/2026-12-10T163919Z-assay-microbio-curation-984171.yaml"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "id": "AssayMech:hippurate-hydrolysis-ninhydrin-assay",
+  "name": "Sodium hippurate hydrolysis ninhydrin overlay assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Detect bacterial hippuricase (hippurate hydrolase) activity by washing fresh broth-grown cells three times in PBS (pH ~7.4), incubating the washed cell pellet with 400 uL of 1% sodium hippurate at 37 C for 2 h, slowly overlaying 200 uL of 3.5% ninhydrin reagent down the tube wall, re-incubating at 37 C for 20 min, and observing purple color development from liberated glycine.",
+  "limitations": [
+    "Three thorough PBS washes of the harvested cell pellet are critical prior to adding sodium hippurate; residual amino acids or peptides carried over from rich broth media react directly with ninhydrin and produce false-positive purple color.",
+    "Over-incubation with ninhydrin beyond ~20-30 min can yield false-positive darkening even in hippuricase-negative isolates, while hippuricase-negative Campylobacter jejuni variants exist and require complementary molecular confirmation.",
+    "The cited STAR Protocols workflow does not explicitly report concurrent hippurate-positive and hippurate-negative reference control strains or an uninoculated reagent blank in Sub-step 5c.",
+    "This record defines an operational hippurate hydrolysis assay and assigns no organism-level identification."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9096145/",
+      "title": "A combined protocol for isolation of T6SS-positive Campylobacter jejuni and assessment of interspecies interaction",
+      "claim": "Cells grown to OD600 ~0.6 are pelleted (5,000 x g, 6 min), washed 3x in 1 mL PBS (pH ~7.4) to prevent medium-derived false positives, incubated in 400 uL 1% sodium hippurate (2 h, 37 C), overlaid slowly with 200 uL 3.5% ninhydrin, re-incubated 20 min at 37 C, and scored for purple color.",
+      "locator": "xml:#sec3.2",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9096145/",
+      "title": "A combined protocol for isolation of T6SS-positive Campylobacter jejuni and assessment of interspecies interaction",
+      "locator": "xml:#sec2",
+      "claim": "Materials and equipment defines 3.5% (w/v) ninhydrin (0.7 g in 10 mL acetone + 10 mL butanol, stored at 4 C in dark bottles) and 1% (w/v) sodium hippurate (0.2 g in 19.8 mL 1x PBS, stored at -20 C up to 3 days).",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9096145/",
+      "title": "A combined protocol for isolation of T6SS-positive Campylobacter jejuni and assessment of interspecies interaction",
+      "locator": "xml:#sec6",
+      "claim": "Troubleshooting Problem 3 emphasizes at least three 1x PBS cell washes to avoid amino-acid false positives in both negative controls and test samples.",
+      "source_license": "CC-BY-NC-ND-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000013",
+      "term_name": "hydrolyzes",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO hydrolyzes is an object property tested operationally for enzymatic cleavage of 1% sodium hippurate into benzoic acid and glycine.",
+          "locator": "/graphs/0/nodes/1468",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000302",
+      "term_name": "shows activity of",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO shows activity of is an object property assessed operationally for bacterial hippuricase enzyme activity.",
+          "locator": "/graphs/0/nodes/1561",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Grow fresh colonies in 5 mL Mueller-Hinton broth (18-24 h to OD600 ~0.6 at 37 C under appropriate atmosphere), harvest cells at 5,000 x g for 6 min, wash pellet three times with 1 mL 1x PBS (pH ~7.4) to eliminate medium amino acids, resuspend pellet in 400 uL of 1% (w/v) sodium hippurate in 1x PBS (0.2 g in 19.8 mL 1x PBS, stored at -20 C <=3 d), incubate 2 h at 37 C, slowly overlay 200 uL of 3.5% (w/v) ninhydrin in 1:1 acetone:butanol (0.7 g in 10 mL acetone + 10 mL butanol, stored dark at 4 C) down the tube side, re-incubate at 37 C for 20 min, and score purple color formation.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9096145/",
+        "title": "A combined protocol for isolation of T6SS-positive Campylobacter jejuni and assessment of interspecies interaction",
+        "claim": "Cells grown to OD600 ~0.6 are pelleted (5,000 x g, 6 min), washed 3x in 1 mL PBS (pH ~7.4) to prevent medium-derived false positives, incubated in 400 uL 1% sodium hippurate (2 h, 37 C), overlaid slowly with 200 uL 3.5% ninhydrin, re-incubated 20 min at 37 C, and scored for purple color.",
+        "locator": "xml:#sec3.2",
+        "source_license": "CC-BY-NC-ND-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9096145/",
+        "title": "A combined protocol for isolation of T6SS-positive Campylobacter jejuni and assessment of interspecies interaction",
+        "locator": "xml:#sec2",
+        "claim": "Materials and equipment defines 3.5% (w/v) ninhydrin (0.7 g in 10 mL acetone + 10 mL butanol, stored at 4 C in dark bottles) and 1% (w/v) sodium hippurate (0.2 g in 19.8 mL 1x PBS, stored at -20 C up to 3 days).",
+        "source_license": "CC-BY-NC-ND-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9096145/",
+        "title": "A combined protocol for isolation of T6SS-positive Campylobacter jejuni and assessment of interspecies interaction",
+        "locator": "xml:#sec6",
+        "claim": "Troubleshooting Problem 3 emphasizes at least three 1x PBS cell washes to avoid amino-acid false positives in both negative controls and test samples.",
+        "source_license": "CC-BY-NC-ND-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Hippuricase-catalyzed hydrolysis of sodium hippurate liberating free glycine, detected via oxidative deamination by ninhydrin.",
+    "readout": "Qualitative visual development of deep purple coloration after 20 min incubation at 37 C with 3.5% ninhydrin overlay.",
+    "interpretation": "Purple color formation in thoroughly PBS-washed cells indicates hippurate hydrolysis to glycine (hippuricase-positive); unchanged colorless or pale yellow solution indicates negative hippurate hydrolysis.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9096145/",
+        "title": "A combined protocol for isolation of T6SS-positive Campylobacter jejuni and assessment of interspecies interaction",
+        "claim": "Cells grown to OD600 ~0.6 are pelleted (5,000 x g, 6 min), washed 3x in 1 mL PBS (pH ~7.4) to prevent medium-derived false positives, incubated in 400 uL 1% sodium hippurate (2 h, 37 C), overlaid slowly with 200 uL 3.5% ninhydrin, re-incubated 20 min at 37 C, and scored for purple color.",
+        "locator": "xml:#sec3.2",
+        "source_license": "CC-BY-NC-ND-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "Sub-step 5c of the cited protocol emphasizes three PBS washes to prevent false positives but does not specify concurrent positive (e.g., C. jejuni), negative (e.g., C. coli), or uninoculated hippurate+ninhydrin blank tubes."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:38:25Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/hippurate-hydrolysis-ninhydrin-assay/2026-12-10T063825Z-assay-microbio-curation-23efb5.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:18:43Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/hippurate-hydrolysis-ninhydrin-assay/2026-12-10T071843Z-assay-microbio-curation-9ad15b.yaml"
+    }
+  ]
+}

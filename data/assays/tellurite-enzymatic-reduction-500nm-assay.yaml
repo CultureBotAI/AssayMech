@@ -1,0 +1,236 @@
+{
+  "id": "AssayMech:tellurite-enzymatic-reduction-500nm-assay",
+  "name": "Cell-free extract NADH/NADPH-dependent potassium tellurite (K2TeO3) 500 nm reduction assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify enzymatic bacterial tellurite [Te(IV)] reduction to elemental tellurium (Te^0) in 200 uL microplate reactions at 37 °C containing 20 uL sonicated soluble crude extract, 50 mM Tris-HCl (pH 7.0-9.0), 1 mM NADH or NADPH, 1 mM beta-mercaptoethanol, and 1 mM K2TeO3 aerobically or anaerobically (100% N2) by monitoring absorbance at 500 nm against extract-free abiotic and denatured-extract controls.",
+  "limitations": [
+    "Measures cell-free soluble crude-extract enzymatic tellurite reduction rather than intact-cell tellurite uptake or resistance (whole-cell MICs were measured separately); demonstrated across 3 Exiguobacterium isolates (MF03, MF06, MF08).",
+    "Total kinetic run duration, microplate read interval, exact protein mass in the 20 uL extract aliquot, and whether plotted U values in Figs. 1c/2c were normalized per mg protein are omitted from XML text (numeric values reside only in graphical plots / supplementary files; denatured control data 'not shown').",
+    "Source-internal minor conflict: companion in vitro nanostructure biosynthesis duration is 18 h in Sec13 vs 16 h in Sec14 (which also prints typo '1 mM mM K2TeO3').",
+    "This record defines an operational cell-free metalloid-reduction enzymatic assay and assigns no tellurite-reduction capability to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7260758/",
+      "title": "In vitro biosynthesis of Ag, Au and Te-containing nanostructures by Exiguobacterium cell-free extracts",
+      "claim": "Exiguobacterium MF03, MF06, and MF08 were cultured in LB at 37 °C (150 rpm) aerobically or anaerobically (Coy chamber, 100% N2).",
+      "locator": "xml:#Sec9",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7260758/",
+      "title": "In vitro biosynthesis of Ag, Au and Te-containing nanostructures by Exiguobacterium cell-free extracts",
+      "claim": "Cells harvested at OD600 = 0.6 (+/- 1/8 MIC K2TeO3 pretreatment) were sonicated on ice in 50 mM Tris-HCl (pH 7-9) + 0.1 mM PMSF and clarified at 14,000 x g (10 min, 4 °C) for soluble crude extracts.",
+      "locator": "xml:#Sec11",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7260758/",
+      "title": "In vitro biosynthesis of Ag, Au and Te-containing nanostructures by Exiguobacterium cell-free extracts",
+      "claim": "Triplicate 200 uL reactions (20 uL extract, 50 mM Tris-HCl pH 7-9, 1 mM NADH/NADPH, 1 mM beta-mercaptoethanol, 1 mM K2TeO3) were monitored at 37 °C and 500 nm on a Tecan INFINITE M200 Pro with extract-free abiotic controls (1 U = 0.001 Delta A500/min).",
+      "locator": "xml:#Sec13",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7260758/",
+      "title": "In vitro biosynthesis of Ag, Au and Te-containing nanostructures by Exiguobacterium cell-free extracts",
+      "claim": "In vitro tellurite nanostructure synthesis (200 ug/mL extract protein + 1 mM K2TeO3) likewise included extract-free abiotic controls ruling out non-enzymatic Te(IV) reduction.",
+      "locator": "xml:#Sec14",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7260758/",
+      "title": "In vitro biosynthesis of Ag, Au and Te-containing nanostructures by Exiguobacterium cell-free extracts",
+      "claim": "MF03 and MF08 displayed enzymatic Te(IV) reduction (enhanced by 1/8 MIC K2TeO3 pretreatment) while MF06 was inactive; 1% SDS and 90 °C (10 min) denatured-extract negative controls were conducted with data 'not shown' (no explicit quantitative abolition reported in text).",
+      "locator": "xml:#Sec4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7260758/",
+      "title": "In vitro biosynthesis of Ag, Au and Te-containing nanostructures by Exiguobacterium cell-free extracts",
+      "claim": "TEM morphology and SEM-EDS chemical composition confirmed tellurium-containing nanostructures generated in vitro from crude extracts + 1 mM K2TeO3 (e.g., 25.5% Te aerobically for MF03; EDS confirms elemental Te presence rather than Te^0 oxidation state).",
+      "locator": "xml:#Sec5",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7260758/",
+      "title": "In vitro biosynthesis of Ag, Au and Te-containing nanostructures by Exiguobacterium cell-free extracts",
+      "claim": "Crude-extract total protein concentration was quantified via the Bradford assay at 595 nm.",
+      "locator": "xml:#Sec12",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000017",
+      "term_name": "reduces",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO reduces captures enzymatic reduction of soluble tellurite [Te(IV), K2TeO3] to insoluble black elemental tellurium (Te^0) monitored at 500 nm.",
+          "locator": "/graphs/0/nodes/1472",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000302",
+      "term_name": "shows activity of",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO shows activity of captures NADH/NADPH-dependent tellurite reductase enzymatic activity in bacterial soluble crude extracts.",
+          "locator": "/graphs/0/nodes/1561",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Grow bacteria aerobically or anaerobically (Coy chamber, 100% N2) in LB at 37 °C to OD600 = 0.6 (+/- 1/8 MIC K2TeO3 pretreatment), harvest pellets (9,000 x g, 5 min, 4 °C; no cell washing reported) and lyse directly by ice sonication (4 x 20 s, 60% amplitude) in 50 mM Tris-HCl (pH 7.0, 8.0, or 9.0) + 0.1 mM PMSF, clarify (14,000 x g, 10 min, 4 °C), quantify protein by Bradford (595 nm), and run 200 uL triplicate reactions at 37 °C with 20 uL crude extract, 50 mM Tris-HCl, 1 mM NADH or NADPH, 1 mM beta-mercaptoethanol, and 1 mM K2TeO3 on a Tecan INFINITE M200 Pro at 500 nm alongside extract-free abiotic and SDS/heat-denatured controls.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7260758/",
+        "title": "In vitro biosynthesis of Ag, Au and Te-containing nanostructures by Exiguobacterium cell-free extracts",
+        "claim": "Triplicate 200 uL reactions (20 uL extract, 50 mM Tris-HCl pH 7-9, 1 mM NADH/NADPH, 1 mM beta-mercaptoethanol, 1 mM K2TeO3) were monitored at 37 °C and 500 nm on a Tecan INFINITE M200 Pro with extract-free abiotic controls (1 U = 0.001 Delta A500/min).",
+        "locator": "xml:#Sec13",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7260758/",
+        "title": "In vitro biosynthesis of Ag, Au and Te-containing nanostructures by Exiguobacterium cell-free extracts",
+        "claim": "Cells harvested at OD600 = 0.6 (+/- 1/8 MIC K2TeO3 pretreatment) were sonicated on ice in 50 mM Tris-HCl (pH 7-9) + 0.1 mM PMSF and clarified at 14,000 x g (10 min, 4 °C) for soluble crude extracts.",
+        "locator": "xml:#Sec11",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7260758/",
+        "title": "In vitro biosynthesis of Ag, Au and Te-containing nanostructures by Exiguobacterium cell-free extracts",
+        "claim": "Exiguobacterium MF03, MF06, and MF08 were cultured in LB at 37 °C (150 rpm) aerobically or anaerobically (Coy chamber, 100% N2).",
+        "locator": "xml:#Sec9",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7260758/",
+        "title": "In vitro biosynthesis of Ag, Au and Te-containing nanostructures by Exiguobacterium cell-free extracts",
+        "claim": "Crude-extract total protein concentration was quantified via the Bradford assay at 595 nm.",
+        "locator": "xml:#Sec12",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "NADH- or NADPH-driven enzymatic reduction of soluble Te(IV) (K2TeO3) to dark elemental Te^0 colloidal/nanostructure suspensions absorbing at 500 nm.",
+    "readout": "Tellurite-reducing enzymatic activity in U (defined as enzyme producing +0.001 absorbance units/min at 500 nm; plotted in Figs. 1c & 2c for Exiguobacterium acetylicum MF03 [max pH 9.0, NADPH, anaerobic] and E. profundum MF08 [max pH 9.0, NADH, anaerobic], zero activity in E. aurantiacum MF06; tellurium-containing nanostructures confirmed by TEM morphology and SEM-EDS in Sec5).",
+    "unit": "U",
+    "interpretation": "500 nm absorbance increase above extract-free abiotic controls (with 1% SDS and 90 °C denatured-extract controls conducted, 'data not shown') indicates enzymatic tellurite reduction, with tellurium-containing nanostructure formation supported by TEM morphology and SEM-EDS elemental composition.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7260758/",
+        "title": "In vitro biosynthesis of Ag, Au and Te-containing nanostructures by Exiguobacterium cell-free extracts",
+        "claim": "Triplicate 200 uL reactions (20 uL extract, 50 mM Tris-HCl pH 7-9, 1 mM NADH/NADPH, 1 mM beta-mercaptoethanol, 1 mM K2TeO3) were monitored at 37 °C and 500 nm on a Tecan INFINITE M200 Pro with extract-free abiotic controls (1 U = 0.001 Delta A500/min).",
+        "locator": "xml:#Sec13",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7260758/",
+        "title": "In vitro biosynthesis of Ag, Au and Te-containing nanostructures by Exiguobacterium cell-free extracts",
+        "claim": "MF03 and MF08 displayed enzymatic Te(IV) reduction (enhanced by 1/8 MIC K2TeO3 pretreatment) while MF06 was inactive; 1% SDS and 90 °C (10 min) denatured-extract negative controls were conducted with data 'not shown' (no explicit quantitative abolition reported in text).",
+        "locator": "xml:#Sec4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7260758/",
+        "title": "In vitro biosynthesis of Ag, Au and Te-containing nanostructures by Exiguobacterium cell-free extracts",
+        "claim": "TEM morphology and SEM-EDS chemical composition confirmed tellurium-containing nanostructures generated in vitro from crude extracts + 1 mM K2TeO3 (e.g., 25.5% Te aerobically for MF03; EDS confirms elemental Te presence rather than Te^0 oxidation state).",
+        "locator": "xml:#Sec5",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Extract-free abiotic reaction controls run in every condition to exclude non-enzymatic chemical reduction of K2TeO3 by NADH/NADPH or beta-mercaptoethanol.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7260758/",
+          "title": "In vitro biosynthesis of Ag, Au and Te-containing nanostructures by Exiguobacterium cell-free extracts",
+          "claim": "Triplicate 200 uL reactions (20 uL extract, 50 mM Tris-HCl pH 7-9, 1 mM NADH/NADPH, 1 mM beta-mercaptoethanol, 1 mM K2TeO3) were monitored at 37 °C and 500 nm on a Tecan INFINITE M200 Pro with extract-free abiotic controls (1 U = 0.001 Delta A500/min).",
+          "locator": "xml:#Sec13",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7260758/",
+          "title": "In vitro biosynthesis of Ag, Au and Te-containing nanostructures by Exiguobacterium cell-free extracts",
+          "claim": "In vitro tellurite nanostructure synthesis (200 ug/mL extract protein + 1 mM K2TeO3) likewise included extract-free abiotic controls ruling out non-enzymatic Te(IV) reduction.",
+          "locator": "xml:#Sec14",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "Denatured-extract negative controls (crude extracts treated with 1% SDS or heated at 90 °C for 10 min prior to assay; data 'not shown' in Sec4) and uninduced vs 1/8 MIC K2TeO3-pretreated comparators.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7260758/",
+          "title": "In vitro biosynthesis of Ag, Au and Te-containing nanostructures by Exiguobacterium cell-free extracts",
+          "claim": "MF03 and MF08 displayed enzymatic Te(IV) reduction (enhanced by 1/8 MIC K2TeO3 pretreatment) while MF06 was inactive; 1% SDS and 90 °C (10 min) denatured-extract negative controls were conducted with data 'not shown' (no explicit quantitative abolition reported in text).",
+          "locator": "xml:#Sec4",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7260758/",
+          "title": "In vitro biosynthesis of Ag, Au and Te-containing nanostructures by Exiguobacterium cell-free extracts",
+          "claim": "Cells harvested at OD600 = 0.6 (+/- 1/8 MIC K2TeO3 pretreatment) were sonicated on ice in 50 mM Tris-HCl (pH 7-9) + 0.1 mM PMSF and clarified at 14,000 x g (10 min, 4 °C) for soluble crude extracts.",
+          "locator": "xml:#Sec11",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "Denatured-extract control outcomes are 'not shown', abiotic control readings are unpublished, and no cofactor-free (minus NADH/NADPH) or substrate-free (minus K2TeO3) optical extract blank was reported."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Kinetic plate-reader run duration, measurement interval, exact protein mass per 20 uL extract aliquot, protein-normalization basis of plotted U values, and numerical activity tables (graphical only) are omitted from XML text."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:43:29Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/tellurite-enzymatic-reduction-500nm-assay/2026-12-10T134329Z-assay-microbio-curation-4af157.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:16:58Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/tellurite-enzymatic-reduction-500nm-assay/2026-12-10T141658Z-assay-microbio-curation-79a126.yaml"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "source_id": "vaas2012",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3334903/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s1": {
+      "section_title": "Introduction",
+      "facts": [
+        "Phenotype MicroArray measures NADH-driven electron flow reducing tetrazolium dye to purple color recorded every 15 min across up to ~2,000 physiological challenges."
+      ]
+    },
+    "xml:#s2a": {
+      "section_title": "Organisms studied and PM measurements conducted",
+      "facts": [
+        "Reference E. coli and P. aeruginosa strains are suspended in pooled GEN III inoculation medium A and run across 96-well GEN III MicroPlates for 91 h in 10 technical x 2 biological replicates plus culture-age trials."
+      ]
+    },
+    "xml:#s2c": {
+      "section_title": "Parameter estimation from respiration curves",
+      "facts": [
+        "Contrasts native OmniLog summary formulas (which lack confidence intervals) against model-fitting and smoothing-spline estimation."
+      ]
+    },
+    "xml:#s3b": {
+      "section_title": "Parameter estimation from respiration curves",
+      "facts": [
+        "Benchmarking across 10,944 curves shows 1.4%-6.4% un-fittable parametric models vs 0% spline failures and notes 0 < A < 100 indicates approximately negative reactions."
+      ]
+    },
+    "xml:#s4b": {
+      "section_title": "Parameter estimation from respiration curves",
+      "facts": [
+        "Discussion confirms smoothing splines outperform rigid sigmoidal models and that A and AUC are more robust than lambda and mu on non-sigmoidal curves."
+      ]
+    },
+    "xml:#s2d": {
+      "section_title": "Detecting significant differences",
+      "facts": [
+        "Experimental design section describes comparing technical, biological, and experimental replications using 95% confidence intervals derived from curve parameters."
+      ]
+    },
+    "xml:#s3c": {
+      "section_title": "Detecting significant differences",
+      "facts": [
+        "Comparison of GEN III negative control well A01 against non-reactive wells demonstrates that A01 can display reproducible, strain-specific growth-like curves higher than typical negative wells on the same plate, warning against blindly subtracting A01 as a plate-wide error baseline."
+      ]
+    }
+  }
+}

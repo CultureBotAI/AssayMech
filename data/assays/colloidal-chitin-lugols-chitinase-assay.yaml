@@ -1,0 +1,157 @@
+{
+  "id": "AssayMech:colloidal-chitin-lugols-chitinase-assay",
+  "name": "Colloidal chitin agar Lugol's iodine chitinase hydrolysis plate assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Screen microbial isolates qualitatively for extracellular chitinase activity on 1% (w/v) colloidal chitin mineral-peptone-yeast-extract agar incubated 3-5 days at 30 °C, followed by flooding with Lugol's iodine to visualize clear hydrolysis zones around colonies.",
+  "limitations": [
+    "The cited primary study tested only a single rhizosphere isolate (Bacillus amyloliquefaciens F2) with no positive or negative reference strains, no uninoculated agar control, and no quantitative halo diameter or chitinolytic index reported.",
+    "Source-internal protocol defect: Sec24 colloidal chitin preparation instructs drying 'the filtrate' after filtering acid-precipitated chitin through cloth (whereas precipitated colloidal chitin is the solid retentate) and omits any water-washing or pH-neutralization step after concentrated HCl treatment.",
+    "Initial agar pH, chitin source/purity, Lugol's iodine concentration/soak time, and post-staining rinse step are omitted from Sec24; note also a published correction reference (sec023) and erroneous machine-generated XML figure alt-text (sec48).",
+    "This record defines an operational qualitative plate hydrolysis assay and assigns no chitinase activity to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13727561/",
+      "title": "Biocontrol potential of a rhizosphere-associated Bacillus amyloliquefaciens F2 isolate against Fusarium oxysporum f. sp. cubense Tropical Race 4 in Pakistan",
+      "claim": "Hydrolytic enzyme plate assays were conducted in triplicate using single colonies of isolate F2 pre-grown on TSA.",
+      "locator": "xml:#sec19",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13727561/",
+      "title": "Biocontrol potential of a rhizosphere-associated Bacillus amyloliquefaciens F2 isolate against Fusarium oxysporum f. sp. cubense Tropical Race 4 in Pakistan",
+      "claim": "Colloidal chitin (1 g/100 mL) was incorporated with 0.5 g peptone, 0.5 g yeast extract, 0.1 g KH2PO4, 0.01 g MgSO4, and 1.2 g agar per 100 mL; streaked plates were incubated 3-5 days at 30 °C and flooded with Lugol's iodine to visualize clear hydrolysis halos (noting omission of HCl neutralization and 'filtrate' wording).",
+      "locator": "xml:#sec24",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13727561/",
+      "title": "Biocontrol potential of a rhizosphere-associated Bacillus amyloliquefaciens F2 isolate against Fusarium oxysporum f. sp. cubense Tropical Race 4 in Pakistan",
+      "claim": "Isolate F2 tested positive ('+') for chitinase halo clearance on colloidal chitin agar (Table 4, Fig. 6E).",
+      "locator": "xml:#sec38",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000013",
+      "term_name": "hydrolyzes",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO hydrolyzes captures extracellular enzymatic hydrolysis of insoluble colloidal chitin on solid agar plates.",
+          "locator": "/graphs/0/nodes/1468",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000007",
+      "term_name": "degrades",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO degrades reflects microbial polymer degradation of colloidal chitin visualized by Lugol's iodine clearance halos.",
+          "locator": "/graphs/0/nodes/1462",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000302",
+      "term_name": "shows activity of",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO shows activity of captures extracellular chitinase activity qualitatively detected around agar-streaked colonies.",
+          "locator": "/graphs/0/nodes/1561",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Prepare colloidal chitin by dissolving 1 g chitin flakes in 20 mL concentrated HCl (~4 h stirring), precipitating in 250 mL chilled distilled water (4-5 h stirring), collecting and drying; formulate agar (g/100 mL: 1 colloidal chitin, 0.5 peptone, 0.5 yeast extract, 0.1 KH2PO4, 0.01 MgSO4, 1.2 agar), streak single TSA colonies in triplicate, incubate 3-5 days at 30 °C, flood with Lugol's iodine, and score clear halos around colonies.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13727561/",
+        "title": "Biocontrol potential of a rhizosphere-associated Bacillus amyloliquefaciens F2 isolate against Fusarium oxysporum f. sp. cubense Tropical Race 4 in Pakistan",
+        "claim": "Colloidal chitin (1 g/100 mL) was incorporated with 0.5 g peptone, 0.5 g yeast extract, 0.1 g KH2PO4, 0.01 g MgSO4, and 1.2 g agar per 100 mL; streaked plates were incubated 3-5 days at 30 °C and flooded with Lugol's iodine to visualize clear hydrolysis halos (noting omission of HCl neutralization and 'filtrate' wording).",
+        "locator": "xml:#sec24",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13727561/",
+        "title": "Biocontrol potential of a rhizosphere-associated Bacillus amyloliquefaciens F2 isolate against Fusarium oxysporum f. sp. cubense Tropical Race 4 in Pakistan",
+        "claim": "Hydrolytic enzyme plate assays were conducted in triplicate using single colonies of isolate F2 pre-grown on TSA.",
+        "locator": "xml:#sec19",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Extracellular microbial hydrolysis of suspended colloidal chitin in solid agar media.",
+    "readout": "Qualitative visual presence or absence of a clear hydrolysis halo surrounding colonies after flooding with Lugol's iodine (isolate F2 scored '+' in Table 4 and shown in Fig. 6E).",
+    "interpretation": "A clear zone contrasting with iodine-stained background chitin indicates presumptive extracellular chitinase hydrolysis; standardized pH-neutralized colloidal chitin and positive/negative control strains are needed for reliable comparison.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13727561/",
+        "title": "Biocontrol potential of a rhizosphere-associated Bacillus amyloliquefaciens F2 isolate against Fusarium oxysporum f. sp. cubense Tropical Race 4 in Pakistan",
+        "claim": "Colloidal chitin (1 g/100 mL) was incorporated with 0.5 g peptone, 0.5 g yeast extract, 0.1 g KH2PO4, 0.01 g MgSO4, and 1.2 g agar per 100 mL; streaked plates were incubated 3-5 days at 30 °C and flooded with Lugol's iodine to visualize clear hydrolysis halos (noting omission of HCl neutralization and 'filtrate' wording).",
+        "locator": "xml:#sec24",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13727561/",
+        "title": "Biocontrol potential of a rhizosphere-associated Bacillus amyloliquefaciens F2 isolate against Fusarium oxysporum f. sp. cubense Tropical Race 4 in Pakistan",
+        "claim": "Isolate F2 tested positive ('+') for chitinase halo clearance on colloidal chitin agar (Table 4, Fig. 6E).",
+        "locator": "xml:#sec38",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No chitinase-positive control strain, chitinase-negative control strain, or uninoculated chitin agar plate blank was reported."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Colloidal chitin washing/neutralization after concentrated HCl precipitation (plus retentate vs 'filtrate' error), final agar pH, Lugol's iodine strength/contact duration, and quantitative halo diameters (mm) are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:35:09Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/colloidal-chitin-lugols-chitinase-assay/2026-12-10T133509Z-assay-microbio-curation-bc64fa.yaml"
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "id": "AssayMech:novobiocin-disk-susceptibility-assay",
+  "name": "5 ug novobiocin disk diffusion susceptibility assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Differentiate novobiocin-susceptible from novobiocin-resistant staphylococci on Mueller-Hinton agar inoculated with 100 uL of a 0.5 McFarland TSB suspension using a 5 ug novobiocin disk incubated at 35 °C for 18 h, scoring zones <16 mm as resistant and >=16 mm as susceptible.",
+  "limitations": [
+    "The primary study evaluated 108 Staphylococcus hominis isolates (106 clinical plus 2 ATCC prototype strains) (subsp. hominis and subsp. novobiosepticus) and did not publish individual numeric zone diameters (mm) in main text or tables.",
+    "Although prototype reference strains ATCC 27844T (susceptible) and ATCC 700236T (resistant) were included in the tested strain panel, no separate disk-diffusion QC strain (e.g., S. aureus ATCC 25923) or QC zone range was reported.",
+    "Disk diameter (typically 6 mm), lawn-spreading method, incubation atmosphere, and zone-measurement caliper are omitted from s2b.",
+    "This record defines an operational diagnostic disk susceptibility assay and assigns no novobiocin susceptibility result to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3679023/",
+      "title": "Multilocus Sequence Typing and Further Genetic Characterization of the Enigmatic Pathogen, Staphylococcus hominis",
+      "claim": "Evaluated 108 S. hominis isolates comprising 106 clinical isolates (68 USA, 17 Spain, 5 Brazil, 16 diverse) plus prototype reference strains ATCC 27844T and ATCC 700236T.",
+      "locator": "xml:#s2a",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3679023/",
+      "title": "Multilocus Sequence Typing and Further Genetic Characterization of the Enigmatic Pathogen, Staphylococcus hominis",
+      "claim": "Colonies grown in 1 mL TSB to 0.5 McFarland turbidity were inoculated (100 uL) onto Oxoid Mueller-Hinton agar with a 5 ug Remel novobiocin disk (co-placed with a 1 ug Oxoid oxacillin disk) and incubated at 35 °C for 18 h, defining <16 mm as novobiocin-resistant per the manufacturer's recommendation.",
+      "locator": "xml:#s2b",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3679023/",
+      "title": "Multilocus Sequence Typing and Further Genetic Characterization of the Enigmatic Pathogen, Staphylococcus hominis",
+      "claim": "Tables 1-2 report 70 novobiocin-sensitive and 38 novobiocin-resistant S. hominis isolates (37/37 subsp. novobiosepticus and 1/71 subsp. hominis), showing 100% concordance with the gyrB G431T (R144L) SNP.",
+      "locator": "xml:#s3a",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000064",
+      "term_name": "tolerates",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO tolerates captures staphylococcal resistance (uninhibited growth, <16 mm inhibition zone) to 5 ug novobiocin in this disk diffusion assay.",
+          "locator": "/graphs/0/nodes/1513",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000065",
+      "term_name": "does not tolerate",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO does not tolerate captures staphylococcal susceptibility (growth inhibition, >=16 mm inhibition zone) to 5 ug novobiocin in this disk diffusion assay.",
+          "locator": "/graphs/0/nodes/1514",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Grow single colonies in 1 mL tryptic soy broth (TSB) to turbidity matching a 0.5 McFarland standard, inoculate 100 uL onto Mueller-Hinton agar (Oxoid), apply a 5 ug novobiocin disk (Remel; co-placed with a 1 ug Oxoid oxacillin disk), incubate at 35 °C for 18 h, and measure the inhibition zone diameter (<16 mm resistant; >=16 mm susceptible).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3679023/",
+        "title": "Multilocus Sequence Typing and Further Genetic Characterization of the Enigmatic Pathogen, Staphylococcus hominis",
+        "claim": "Colonies grown in 1 mL TSB to 0.5 McFarland turbidity were inoculated (100 uL) onto Oxoid Mueller-Hinton agar with a 5 ug Remel novobiocin disk (co-placed with a 1 ug Oxoid oxacillin disk) and incubated at 35 °C for 18 h, defining <16 mm as novobiocin-resistant per the manufacturer's recommendation.",
+        "locator": "xml:#s2b",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3679023/",
+        "title": "Multilocus Sequence Typing and Further Genetic Characterization of the Enigmatic Pathogen, Staphylococcus hominis",
+        "claim": "Evaluated 108 S. hominis isolates comprising 106 clinical isolates (68 USA, 17 Spain, 5 Brazil, 16 diverse) plus prototype reference strains ATCC 27844T and ATCC 700236T.",
+        "locator": "xml:#s2a",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Bacterial growth inhibition around a 5 ug novobiocin disk on Mueller-Hinton agar reflecting DNA gyrase B (GyrB) novobiocin sensitivity or resistance.",
+    "readout": "Inhibition zone diameter in mm interpreted against the <16 mm resistant / >=16 mm susceptible breakpoint (cohort readout: 70/108 sensitive, 38/108 resistant with 100% concordance to the gyrB G431T SNP in Tables 1-2).",
+    "unit": "mm",
+    "interpretation": "Zones <16 mm indicate novobiocin resistance and zones >=16 mm indicate susceptibility per the manufacturer's (Remel) 5 ug disk recommendation; genetic or biochemical confirmation is needed when separating closely related coagulase-negative Staphylococcus taxa.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3679023/",
+        "title": "Multilocus Sequence Typing and Further Genetic Characterization of the Enigmatic Pathogen, Staphylococcus hominis",
+        "claim": "Colonies grown in 1 mL TSB to 0.5 McFarland turbidity were inoculated (100 uL) onto Oxoid Mueller-Hinton agar with a 5 ug Remel novobiocin disk (co-placed with a 1 ug Oxoid oxacillin disk) and incubated at 35 °C for 18 h, defining <16 mm as novobiocin-resistant per the manufacturer's recommendation.",
+        "locator": "xml:#s2b",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3679023/",
+        "title": "Multilocus Sequence Typing and Further Genetic Characterization of the Enigmatic Pathogen, Staphylococcus hominis",
+        "claim": "Tables 1-2 report 70 novobiocin-sensitive and 38 novobiocin-resistant S. hominis isolates (37/37 subsp. novobiosepticus and 1/71 subsp. hominis), showing 100% concordance with the gyrB G431T (R144L) SNP.",
+        "locator": "xml:#s3a",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No dedicated CLSI disk-diffusion QC control strain (e.g., S. aureus ATCC 25923) or measured QC zone diameters were documented for the novobiocin disk plates (ATCC 27844T and 700236T were explicitly called controls only for carbohydrate agar tests)."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Disk diameter, lawn-spreading technique, incubation atmosphere, zone-measuring device, and per-isolate zone diameters in mm are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:40:25Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/novobiocin-disk-susceptibility-assay/2026-12-10T134025Z-assay-microbio-curation-b4d1ac.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:14:39Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/novobiocin-disk-susceptibility-assay/2026-12-10T141439Z-assay-microbio-curation-677d44.yaml"
+    }
+  ]
+}

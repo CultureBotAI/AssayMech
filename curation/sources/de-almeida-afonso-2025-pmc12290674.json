@@ -1,0 +1,55 @@
+{
+  "source_id": "de-almeida-afonso-2025-pmc12290674",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12290674/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec2.4": {
+      "section_title": "Determination of Cellular Biomass",
+      "facts": [
+        "Specifies filtration using 90 mm diameter filter paper with 4-7 um particle retention."
+      ]
+    },
+    "xml:#sec2.6": {
+      "section_title": "Acid Phosphatase Activity Assay",
+      "facts": [
+        "Crude enzyme was reacted with 5 mM p-nitrophenyl phosphate disodium salt in 50 mM sodium acetate buffer (pH 5.0) at 40 °C for 15 min, stopped with 1 mL 0.1 M NaOH, and measured at 405 nm (defining 1 U verbatim as 1 uM p-NP formed per minute)."
+      ]
+    },
+    "xml:#sec2.7.2": {
+      "section_title": "FES",
+      "facts": [
+        "Uninoculated pearl millet solid-state fermentation controls without T. harzianum cells were maintained at each sampling time point."
+      ]
+    },
+    "xml:#sec2.7.3": {
+      "section_title": "Enzyme Extraction",
+      "facts": [
+        "Enzymes were extracted from solid fermented medium with 100 mL pH 5.0 sodium acetate buffer (0.005 M in text) or 1% Tween 80, stirred with a glass rod, and filtered to obtain crude extract."
+      ]
+    },
+    "xml:#sec2.8": {
+      "section_title": "Central Composite Design",
+      "facts": [
+        "Specifies that all experiments in the central composite design study were performed in triplicate."
+      ]
+    },
+    "xml:#sec3.2": {
+      "section_title": "Evaluation of the Use of Sodium Acetate Buffer (0.05M) at pH 5 and Tween 80 (1%) in Water for the Extraction of Acid Phosphatase",
+      "facts": [
+        "Time-course AcPase activities reached up to 11.00 U/mL (sodium acetate buffer, printed '0.05 M' in sec3.2 heading and Table 2 vs 0.005 M in sec2.7.3) and 18.21 U/mL (1% Tween 80) over 9 days (Table 2; noting Tween 80 may rupture fungal cells and release intracellular/cell-associated enzyme)."
+      ]
+    },
+    "xml:#sec3.3": {
+      "section_title": "Evaluation of the Combined Influence of Millet Mass, Moisture, and Initial Millet Concentration",
+      "facts": [
+        "Central composite design fermentation runs produced 12.24 to 36.67 U/mL AcPase activity (Table 3)."
+      ]
+    },
+    "xml:#sec3.3.3": {
+      "section_title": "Simultaneous Evaluation of CCD Responses",
+      "facts": [
+        "Validation under optimal fermentation conditions yielded 36.09 +/- 0.61 U/mL AcPase activity."
+      ]
+    }
+  }
+}

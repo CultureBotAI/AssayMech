@@ -1,0 +1,179 @@
+{
+  "id": "AssayMech:clark-electrode-oxygen-respiration-assay",
+  "name": "Hansatech Clark-type polarographic oxygraph microbial oxygen-respiration assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Measure aerobic respiratory electron-transport oxygen consumption rates (nmol O2 min^-1 mg^-1 membrane protein) of isolated bacterial membrane vesicles using a Hansatech Clark-type polarographic oxygen electrode equilibrated at 37 °C and zero-calibrated with sodium dithionite (Na2S2O4) upon adding 500 uM NADH or malate over a 3-min window.",
+  "limitations": [
+    "Assayed isolated inverted/respiratory membrane fractions (prepared by cell disruption at 0.83 kbar and 222,000 x g ultracentrifugation) of a single mycobacterial species (Mycobacterium smegmatis WT, ascF-fs mutant, and complemented strain) rather than intact whole-cell bacterial respiration.",
+    "Chamber reaction buffer composition, total oxygraph chamber volume, membrane protein concentration added to the Hansatech chamber, stirring speed, and no-substrate/cyanide-inhibited background drift rates are deferred to prior reference [28].",
+    "Main-text prose reports specific rates for WT (81 and 49.6 nmol O2 min^-1 mg^-1), whereas mutant and complemented comparisons in Fig. 3A are normalized to 100% WT activity (mean +/- SD, n = 3).",
+    "This record defines an operational Clark-electrode polarographic respirometry assay and assigns no respiratory rate to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13456599/",
+      "title": "AscF in the mycobacterial CIII–CIV supercomplex lacks metal and nucleotide binding but links malate oxidation to respiration",
+      "claim": "M. smegmatis membrane fractions were prepared by cell disruption (0.83 kbar) in 50 mM MOPS/2 mM MgCl2 pH 7.5 + lysozyme/DNase I/protease inhibitors, 222,000 x g ultracentrifugation (1 h, 4 °C), and BCA protein quantification.",
+      "locator": "xml:#feb270414-sec-0011",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13456599/",
+      "title": "AscF in the mycobacterial CIII–CIV supercomplex lacks metal and nucleotide binding but links malate oxidation to respiration",
+      "claim": "Membrane oxygen respiration was measured in a Hansatech Clark-type oxygraph aerated at 37 °C and zero-calibrated with Na2S2O4, adding 500 uM NADH or malate and calculating rates from 1.5 to 2.5 min over a 3-min trace.",
+      "locator": "xml:#feb270414-sec-0012",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13456599/",
+      "title": "AscF in the mycobacterial CIII–CIV supercomplex lacks metal and nucleotide binding but links malate oxidation to respiration",
+      "claim": "Wild-type M. smegmatis membrane vesicles consumed 81 nmol O2 min^-1 mg^-1 (NADH) and 49.6 nmol O2 min^-1 mg^-1 (malate); ascF-fs retained ~60% NADH respiration but lost malate-driven respiration, which genetic complementation restored (Fig. 3A, n = 3).",
+      "locator": "xml:#feb270414-sec-0019",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1000801",
+      "term_name": "Aerobic respiration",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO Aerobic respiration denotes cellular respiration using molecular oxygen as terminal electron acceptor quantified directly by polarographic O2 consumption.",
+          "locator": "/graphs/0/nodes/1221",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000019",
+      "term_name": "uses for respiration",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO uses for respiration captures substrate-driven (NADH or malate) aerobic respiratory chain activity consuming O2.",
+          "locator": "/graphs/0/nodes/1474",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000009",
+      "term_name": "uses as electron donor",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO uses as electron donor captures NADH and malate oxidation feeding electrons through the respiratory supercomplex to O2.",
+          "locator": "/graphs/0/nodes/1464",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Harvest bacterial cells (6,000 x g, 20 min), disrupt in ice-cold 50 mM MOPS / 2 mM MgCl2 (pH 7.5) with protease inhibitors, lysozyme (1.2 mg/mL), and DNase I (1500 U), isolate membrane vesicles by ultracentrifugation (222,000 x g, 1 h, 4 °C), quantify protein by BCA assay, aerate a Hansatech Clark-type oxygraph at 37 °C, calibrate zero O2 with sodium dithionite (Na2S2O4), add 500 uM NADH or malate, record O2 consumption for 3 min in three independent experiments, and calculate specific rate over 1.5-2.5 min.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13456599/",
+        "title": "AscF in the mycobacterial CIII–CIV supercomplex lacks metal and nucleotide binding but links malate oxidation to respiration",
+        "claim": "Membrane oxygen respiration was measured in a Hansatech Clark-type oxygraph aerated at 37 °C and zero-calibrated with Na2S2O4, adding 500 uM NADH or malate and calculating rates from 1.5 to 2.5 min over a 3-min trace.",
+        "locator": "xml:#feb270414-sec-0012",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13456599/",
+        "title": "AscF in the mycobacterial CIII–CIV supercomplex lacks metal and nucleotide binding but links malate oxidation to respiration",
+        "claim": "M. smegmatis membrane fractions were prepared by cell disruption (0.83 kbar) in 50 mM MOPS/2 mM MgCl2 pH 7.5 + lysozyme/DNase I/protease inhibitors, 222,000 x g ultracentrifugation (1 h, 4 °C), and BCA protein quantification.",
+        "locator": "xml:#feb270414-sec-0011",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Polarographic dissolved molecular oxygen (O2) consumption rate driven by substrate oxidation in bacterial respiratory membrane fractions.",
+    "readout": "Specific oxygen consumption rate in nmol O2 min^-1 mg^-1 membrane protein (WT M. smegmatis: 81 nmol O2 min^-1 mg^-1 with 500 uM NADH and 49.6 nmol O2 min^-1 mg^-1 with 500 uM malate; Fig. 3A normalized % WT across n = 3 independent experiments: ascF-fs ~60% with NADH, undetectable with malate, restored by genetic complementation).",
+    "unit": "nmol O2 min-1 mg-1",
+    "interpretation": "Linear O2 depletion over 1.5-2.5 min following substrate addition in a Na2S2O4-calibrated Clark oxygraph quantifies aerobic respiratory electron-transport chain activity for specific electron donors.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13456599/",
+        "title": "AscF in the mycobacterial CIII–CIV supercomplex lacks metal and nucleotide binding but links malate oxidation to respiration",
+        "claim": "Membrane oxygen respiration was measured in a Hansatech Clark-type oxygraph aerated at 37 °C and zero-calibrated with Na2S2O4, adding 500 uM NADH or malate and calculating rates from 1.5 to 2.5 min over a 3-min trace.",
+        "locator": "xml:#feb270414-sec-0012",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13456599/",
+        "title": "AscF in the mycobacterial CIII–CIV supercomplex lacks metal and nucleotide binding but links malate oxidation to respiration",
+        "claim": "Wild-type M. smegmatis membrane vesicles consumed 81 nmol O2 min^-1 mg^-1 (NADH) and 49.6 nmol O2 min^-1 mg^-1 (malate); ascF-fs retained ~60% NADH respiration but lost malate-driven respiration, which genetic complementation restored (Fig. 3A, n = 3).",
+        "locator": "xml:#feb270414-sec-0019",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Two-point oxygen electrode calibration using air-saturated buffer at 37 °C (100% O2) and sodium dithionite Na2S2O4 (0% O2), paired with wild-type positive control, ascF-fs frameshift knockout, and genetically complemented M. smegmatis membrane comparators.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13456599/",
+          "title": "AscF in the mycobacterial CIII–CIV supercomplex lacks metal and nucleotide binding but links malate oxidation to respiration",
+          "claim": "Membrane oxygen respiration was measured in a Hansatech Clark-type oxygraph aerated at 37 °C and zero-calibrated with Na2S2O4, adding 500 uM NADH or malate and calculating rates from 1.5 to 2.5 min over a 3-min trace.",
+          "locator": "xml:#feb270414-sec-0012",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13456599/",
+          "title": "AscF in the mycobacterial CIII–CIV supercomplex lacks metal and nucleotide binding but links malate oxidation to respiration",
+          "claim": "Wild-type M. smegmatis membrane vesicles consumed 81 nmol O2 min^-1 mg^-1 (NADH) and 49.6 nmol O2 min^-1 mg^-1 (malate); ascF-fs retained ~60% NADH respiration but lost malate-driven respiration, which genetic complementation restored (Fig. 3A, n = 3).",
+          "locator": "xml:#feb270414-sec-0019",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No membrane-free buffer + substrate chemical O2-consumption blank or respiratory-inhibitor (e.g., KCN/azide) negative control was reported inline in feb270414-sec-0012."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Oxygraph chamber volume, assay buffer composition, membrane protein concentration in the oxygraph chamber, stirring speed, and unnormalized numeric rates for mutant/complemented strains are omitted (deferred to ref. [28] and Fig. 3A)."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:34:58Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/clark-electrode-oxygen-respiration-assay/2026-12-10T133458Z-assay-microbio-curation-f37fbf.yaml"
+    }
+  ]
+}

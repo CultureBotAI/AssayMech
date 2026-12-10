@@ -1,0 +1,171 @@
+{
+  "id": "AssayMech:kirby-bauer-disk-diffusion-assay",
+  "name": "Antimicrobial disk diffusion susceptibility assay (Kirby-Bauer / CLSI)",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Assess bacterial growth inhibition around defined antimicrobial-impregnated paper disks by swabbing a standardized culture lawn onto Mueller-Hinton (MH) agar, placing disks within 15 min (maximum three disks per plate in the cited protocol), incubating at 35 C for 16-20 h alongside QC and sterility controls, and measuring inhibition-zone diameters in millimeters.",
+  "limitations": [
+    "Categorical susceptibility interpretation (Susceptible / Intermediate / Resistant) requires taxon-specific validated breakpoints: in the cited study, disk diffusion zones for Bacillus cereus group isolates correlated poorly with broth microdilution MICs (R^2 from 3.9 x 10^-5 to 0.1238), and applying CLSI M100 Staphylococcus spp. breakpoints yielded up to 35% very major errors (ampicillin) and 34% major errors (rifampicin).",
+    "Zone diameter depends on agar depth, inoculum density, disk storage stability (-20 C), and disk spacing (<=3 disks per plate to prevent overlapping zones).",
+    "Colonies growing inside inhibition zones, double zones, or faint growth edges (e.g., trimethoprim-sulfamethoxazole) require explicit CLSI reading rules rather than simple outer-edge measurement.",
+    "This record defines an operational disk-diffusion protocol and assigns no susceptibility outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8939351/",
+      "title": "Comparative Analysis of Bacillus cereus Group Isolates' Resistance Using Disk Diffusion and Broth Microdilution and the Correlation between Antimicrobial Resistance Phenotypes and Genotypes",
+      "claim": "Swabbed MH agar lawns receive up to 3 defined-mass antibiotic disks within 15 min, incubated at 35 C for 16-20 h with B. cereus ATCC 14579 QC and uninoculated MH sterility controls, and inhibition zones are measured in mm.",
+      "locator": "xml:#s3-2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8939351/",
+      "title": "Comparative Analysis of Bacillus cereus Group Isolates' Resistance Using Disk Diffusion and Broth Microdilution and the Correlation between Antimicrobial Resistance Phenotypes and Genotypes",
+      "claim": "Shows poor correlation (R^2 = 3.9 x 10^-5 to 0.1238) between disk diffusion zones and broth microdilution MICs in B. cereus group isolates.",
+      "locator": "xml:#s2-2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8939351/",
+      "title": "Comparative Analysis of Bacillus cereus Group Isolates' Resistance Using Disk Diffusion and Broth Microdilution and the Correlation between Antimicrobial Resistance Phenotypes and Genotypes",
+      "claim": "Demonstrates high minor (up to 35%), major (up to 34%), and very major (up to 35%) error rates when applying Staphylococcus spp. breakpoints to B. cereus disk diffusion.",
+      "locator": "xml:#s2-3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8939351/",
+      "title": "Comparative Analysis of Bacillus cereus Group Isolates' Resistance Using Disk Diffusion and Broth Microdilution and the Correlation between Antimicrobial Resistance Phenotypes and Genotypes",
+      "locator": "xml:#s3-1",
+      "claim": "Overnight BHI broth cultures grown 15-18 h at 32 C are adjusted to 1-2 x 10^8 (density units omitted in s3-1, CFU/mL in s3-3) for disk diffusion.",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000064",
+      "term_name": "tolerates",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO tolerates is an object property assessed operationally by absence or narrowing of antimicrobial growth-inhibition zones around defined antibiotic disks.",
+          "locator": "/graphs/0/nodes/1513",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000065",
+      "term_name": "does not tolerate",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO does not tolerate is an object property assessed operationally by clear growth-inhibition zones exceeding taxon-validated susceptible breakpoints.",
+          "locator": "/graphs/0/nodes/1514",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Swab a bacterial suspension adjusted to 1-2 x 10^8 (from 15-18 h BHI broth culture at 32 C, Section s3-1) into a confluent lawn on Mueller-Hinton (MH) agar, place defined-mass antibiotic disks (stored at -20 C; e.g., ampicillin 10 ug, ceftriaxone 30 ug, ciprofloxacin 5 ug, erythromycin 15 ug, gentamicin 10 ug, rifampicin 5 ug, tetracycline 30 ug, trimethoprim-sulfamethoxazole 1.25/23.75 ug, vancomycin 30 ug) within 15 min using sterile forceps (max 3 disks/plate to avoid zone overlap), incubate at 35 C for 16-20 h with reference QC strain and uninoculated MH sterility plate, and measure inhibition zone diameters (mm) with a ruler.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8939351/",
+        "title": "Comparative Analysis of Bacillus cereus Group Isolates' Resistance Using Disk Diffusion and Broth Microdilution and the Correlation between Antimicrobial Resistance Phenotypes and Genotypes",
+        "claim": "Swabbed MH agar lawns receive up to 3 defined-mass antibiotic disks within 15 min, incubated at 35 C for 16-20 h with B. cereus ATCC 14579 QC and uninoculated MH sterility controls, and inhibition zones are measured in mm.",
+        "locator": "xml:#s3-2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8939351/",
+        "title": "Comparative Analysis of Bacillus cereus Group Isolates' Resistance Using Disk Diffusion and Broth Microdilution and the Correlation between Antimicrobial Resistance Phenotypes and Genotypes",
+        "locator": "xml:#s3-1",
+        "claim": "Overnight BHI broth cultures grown 15-18 h at 32 C are adjusted to 1-2 x 10^8 (density units omitted in s3-1, CFU/mL in s3-3) for disk diffusion.",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Antimicrobial diffusion-gradient inhibition of confluent bacterial lawn growth on Mueller-Hinton agar.",
+    "readout": "Diameter of the circular zone of growth inhibition around each antimicrobial disk measured in millimeters (mm).",
+    "unit": "mm",
+    "interpretation": "Translate zone diameters (mm) into S/I/R categories ONLY using CLSI/EUCAST breakpoints explicitly validated for the tested organism group; never extrapolate unrelated genus breakpoints (e.g., Staphylococcus breakpoints for Bacillus cereus).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8939351/",
+        "title": "Comparative Analysis of Bacillus cereus Group Isolates' Resistance Using Disk Diffusion and Broth Microdilution and the Correlation between Antimicrobial Resistance Phenotypes and Genotypes",
+        "claim": "Shows poor correlation (R^2 = 3.9 x 10^-5 to 0.1238) between disk diffusion zones and broth microdilution MICs in B. cereus group isolates.",
+        "locator": "xml:#s2-2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8939351/",
+        "title": "Comparative Analysis of Bacillus cereus Group Isolates' Resistance Using Disk Diffusion and Broth Microdilution and the Correlation between Antimicrobial Resistance Phenotypes and Genotypes",
+        "claim": "Demonstrates high minor (up to 35%), major (up to 34%), and very major (up to 35%) error rates when applying Staphylococcus spp. breakpoints to B. cereus disk diffusion.",
+        "locator": "xml:#s2-3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8939351/",
+        "title": "Comparative Analysis of Bacillus cereus Group Isolates' Resistance Using Disk Diffusion and Broth Microdilution and the Correlation between Antimicrobial Resistance Phenotypes and Genotypes",
+        "claim": "Swabbed MH agar lawns receive up to 3 defined-mass antibiotic disks within 15 min, incubated at 35 C for 16-20 h with B. cereus ATCC 14579 QC and uninoculated MH sterility controls, and inhibition zones are measured in mm.",
+        "locator": "xml:#s3-2",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Batch quality-control reference strain (Bacillus cereus type strain ATCC 14579 in the cited study) and an uninoculated Mueller-Hinton agar sterility control plate included in every test batch.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8939351/",
+          "title": "Comparative Analysis of Bacillus cereus Group Isolates' Resistance Using Disk Diffusion and Broth Microdilution and the Correlation between Antimicrobial Resistance Phenotypes and Genotypes",
+          "claim": "Swabbed MH agar lawns receive up to 3 defined-mass antibiotic disks within 15 min, incubated at 35 C for 16-20 h with B. cereus ATCC 14579 QC and uninoculated MH sterility controls, and inhibition zones are measured in mm.",
+          "locator": "xml:#s3-2",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact Mueller-Hinton agar plate depth, plate diameter, and CFU/mL unit specification on the 1-2 x 10^8 density in Section s3-1 (deferred to CLSI M100 / Section s3-3) are not restated in Section s3-2."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:38:59Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/kirby-bauer-disk-diffusion-assay/2026-12-10T063859Z-assay-microbio-curation-a3b8b7.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:18:53Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/kirby-bauer-disk-diffusion-assay/2026-12-10T071853Z-assay-microbio-curation-93a7c9.yaml"
+    }
+  ]
+}

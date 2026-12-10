@@ -1,0 +1,43 @@
+{
+  "source_id": "abouelfetouh-2019-pmc6868752",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6868752/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#Sec12": {
+      "section_title": "Phenotypic detection of carbapenemases",
+      "facts": [
+        "CarbAcineto NP detected 71/74 isolates (printed 95.94%; 4 [5.4%] red-to-yellow in <15 min and 67 [90.5%] by 2 h), with 2 (2.7%) non-interpretable (A87, A89) and 1 (1.4%) negative (A2) in Table 3; prose prints 21 isolates (24.3%) positive in all phenotypic tests whereas Table 3 counts 21/74 (28.4%)."
+      ]
+    },
+    "xml:#Sec13": {
+      "section_title": "Molecular detection of genes encoding different carbapenemases and insertion sequences",
+      "facts": [
+        "PCR detected blaVIM (100%, 74/74), blaNDM-1 (12.1%, 9/74), blaOXA-51 (100%), blaOXA-23 (100%), blaOXA-58 (1.4%, A81), and ISAba1 (100%), with zero blaKPC, blaIMP, blaSIM, blaSPM, blaGIM, or blaOXA-40."
+      ]
+    },
+    "xml:#Sec14": {
+      "section_title": "Discussion",
+      "facts": [
+        "Discussion reports 95.9% CarbAcineto NP sensitivity, attributes rapid <15 min conversion in four isolates (including A81) to high enzyme activity and the false-negative A2 result to possible low zinc or very low carbapenemase activity, and states 9/9 blaNDM positives gave 100% MBL sensitivity despite 74/74 isolates harboring blaVIM."
+      ]
+    },
+    "xml:#Sec3": {
+      "section_title": "Bacterial isolates",
+      "facts": [
+        "Seventy-four clinical carbapenem-resistant A. baumannii isolates (non-duplicate across hospital wards in 2010 and 2015) were identified by phenotypic/growth methods, Vitek, blaOXA-51 PCR, and MALDI-TOF MS, with carbapenem resistance confirmed by CLSI 2018 disc diffusion and agar dilution MIC."
+      ]
+    },
+    "xml:#Sec5": {
+      "section_title": "Modified Hodge test (MHT)",
+      "facts": [
+        "Klebsiella pneumoniae ATCC 10031 was reported as a negative control specifically for the Modified Hodge test (MHT) rather than the CarbAcineto NP assay."
+      ]
+    },
+    "xml:#Sec8": {
+      "section_title": "CarbAcineto NP test",
+      "facts": [
+        "Two to three LB agar colonies per isolate were suspended in two Eppendorf tubes (A and B) containing 100 uL 5 M NaCl and 100 uL revealing solution (phenol red from 2 mL 0.5% wt/vol phenol red + 16.6 mL distilled water adjusted to pH 7.8 with 1 N NaOH, plus 0.1 mmol/L ZnSO4) with 6 mg/mL imipenem in tube B only; after up to 2 h at 37 °C, carbapenemase activity was detected by red-to-yellow/orange color change in tube B from imipenem hydrolysis to a carboxylic derivative lowering pH."
+      ]
+    }
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "id": "AssayMech:subsurface-agar-stab-twitching-motility-assay",
+  "name": "Subsurface 1% LB agar-plastic stab crystal-violet twitching motility assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify type IV pilus-mediated bacterial twitching motility at the agar-plastic interface by stab-inoculating single colonies through 1% LB agar in cell-culture-treated plates to the plastic bottom, incubating 18 h at 37 °C, removing the agar, staining the plate with 1% crystal violet (10-15 min), and measuring scanned twitching zone areas via ImageJ.",
+  "limitations": [
+    "Demonstrated exclusively in Pseudomonas aeruginosa PAO1 wild-type and type IVa pilus (pilA/pilT/pilU/pilY1) mutant/complemented derivatives; agar pour volume/thickness, crystal violet solvent, incubator humidity, carbenicillin/pHERD20T selection concentration, and absolute ImageJ area units (e.g., mm^2) are omitted from s4-5.",
+    "Results in XML text report relative zone sizes (% of wild type) without tabulated raw area values (plotted graphically in Figs. 2-5).",
+    "Source-internal minor typos: s2-2 paragraph 4 prints 'P22A' for mutant 'P22L' (correct everywhere else), and s3/s2-4 contain minor figure-panel cross-reference mismatches (Fig. 2B vs 2A; Fig. 4A vs 4B).",
+    "This record defines an operational subsurface twitching motility assay and assigns no motility outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12607626/",
+      "title": "Separation of Pseudomonas aeruginosa type IV pilus-dependent twitching motility and surface-sensing responses",
+      "claim": "P. aeruginosa PAO1 and mutant/plasmid strains were pre-grown overnight at 37 °C on 1.5% LB agar and induced with 0.02%-0.2% (w/v) L-arabinose / 30 mg/L gentamicin where required.",
+      "locator": "xml:#s4-1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12607626/",
+      "title": "Separation of Pseudomonas aeruginosa type IV pilus-dependent twitching motility and surface-sensing responses",
+      "claim": "Single colonies were stab-inoculated through 1% LB agar in OmniTray cell-culture-treated plates to the agar-plastic interface, incubated 18 h at 37 °C, de-agarized, stained with 1% crystal violet (10-15 min), dH2O-washed, flatbed-scanned, and measured in ImageJ.",
+      "locator": "xml:#s4-5",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12607626/",
+      "title": "Separation of Pseudomonas aeruginosa type IV pilus-dependent twitching motility and surface-sensing responses",
+      "claim": "Quantified twitching zones as % of WT PAO1 (PilY1 S59G ~21%, G1120D ~73%, PilA G54R ~10%, G124E ~60%) against Delta-pilU and empty-vector controls (noting minor P22A typo for P22L).",
+      "locator": "xml:#s2-2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12607626/",
+      "title": "Separation of Pseudomonas aeruginosa type IV pilus-dependent twitching motility and surface-sensing responses",
+      "claim": "Empty-vector pBADGr control baseline confirmed specificity of inducible PilA twitching phenotypes.",
+      "locator": "xml:#s2-3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12607626/",
+      "title": "Separation of Pseudomonas aeruginosa type IV pilus-dependent twitching motility and surface-sensing responses",
+      "claim": "Scored 19/19 A34 substitutions motile in pilA vs 15/19 in pilU pilA across n = 6 replicates with WT, pilA, and on-plate A34T controls.",
+      "locator": "xml:#s2-4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12607626/",
+      "title": "Separation of Pseudomonas aeruginosa type IV pilus-dependent twitching motility and surface-sensing responses",
+      "claim": "Confirmed abolished twitching in Delta-pilT and catalytically inactive PilT E204A negative controls versus complemented PilT.",
+      "locator": "xml:#s2-5",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12607626/",
+      "title": "Separation of Pseudomonas aeruginosa type IV pilus-dependent twitching motility and surface-sensing responses",
+      "claim": "Discussion contains minor figure-panel cross-reference mismatch citing Fig. 2B instead of Fig. 2A for pilU twitching motility.",
+      "locator": "xml:#s3",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1000701",
+      "term_name": "motility",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO motility encompasses type IV pilus-driven surface twitching motility quantified via subsurface agar-plastic zone expansion (distinct from motile/non-motile outcome classes).",
+          "locator": "/graphs/0/nodes/1211",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Stab-inoculate single overnight colonies (from 1.5% LB agar) with a micropipette tip through 1% LB agar (supplemented with 30 mg/L gentamicin and 0.02%-0.2% L-arabinose when inducing plasmids) to the bottom of cell-culture-treated OmniTray plates, incubate 18 h at 37 °C (biological duplicate x 3 technical replicates, n = 6), remove the agar layer, stain plastic-adhered interstitial zones with 1% crystal violet for 10-15 min, wash with dH2O, scan on a flatbed scanner, and measure twitching zones in ImageJ.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12607626/",
+        "title": "Separation of Pseudomonas aeruginosa type IV pilus-dependent twitching motility and surface-sensing responses",
+        "claim": "Single colonies were stab-inoculated through 1% LB agar in OmniTray cell-culture-treated plates to the agar-plastic interface, incubated 18 h at 37 °C, de-agarized, stained with 1% crystal violet (10-15 min), dH2O-washed, flatbed-scanned, and measured in ImageJ.",
+        "locator": "xml:#s4-5",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12607626/",
+        "title": "Separation of Pseudomonas aeruginosa type IV pilus-dependent twitching motility and surface-sensing responses",
+        "claim": "P. aeruginosa PAO1 and mutant/plasmid strains were pre-grown overnight at 37 °C on 1.5% LB agar and induced with 0.02%-0.2% (w/v) L-arabinose / 30 mg/L gentamicin where required.",
+        "locator": "xml:#s4-1",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Type IV pilus-dependent bacterial colony expansion at the agar-plastic interface of cell-culture-treated OmniTray plates.",
+    "readout": "Crystal-violet-stained twitching zone area measured by ImageJ and reported as percentage (%) of wild-type PAO1 zone size (e.g., PilY1 S59G ~21%, G1120D ~73%, PilA G54R ~10%, G124E ~60%; absolute area unit omitted from XML).",
+    "unit": "%",
+    "interpretation": "Expanded crystal-violet-stained interstitial zones relative to non-twitching pilin/retraction-ATPase knockout controls (Delta-pilA, Delta-pilT, Delta-pilU) confirm functional type IV pilus-mediated twitching motility.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12607626/",
+        "title": "Separation of Pseudomonas aeruginosa type IV pilus-dependent twitching motility and surface-sensing responses",
+        "claim": "Single colonies were stab-inoculated through 1% LB agar in OmniTray cell-culture-treated plates to the agar-plastic interface, incubated 18 h at 37 °C, de-agarized, stained with 1% crystal violet (10-15 min), dH2O-washed, flatbed-scanned, and measured in ImageJ.",
+        "locator": "xml:#s4-5",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12607626/",
+        "title": "Separation of Pseudomonas aeruginosa type IV pilus-dependent twitching motility and surface-sensing responses",
+        "claim": "Quantified twitching zones as % of WT PAO1 (PilY1 S59G ~21%, G1120D ~73%, PilA G54R ~10%, G124E ~60%) against Delta-pilU and empty-vector controls (noting minor P22A typo for P22L).",
+        "locator": "xml:#s2-2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12607626/",
+        "title": "Separation of Pseudomonas aeruginosa type IV pilus-dependent twitching motility and surface-sensing responses",
+        "claim": "Scored 19/19 A34 substitutions motile in pilA vs 15/19 in pilU pilA across n = 6 replicates with WT, pilA, and on-plate A34T controls.",
+        "locator": "xml:#s2-4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12607626/",
+        "title": "Separation of Pseudomonas aeruginosa type IV pilus-dependent twitching motility and surface-sensing responses",
+        "claim": "Confirmed abolished twitching in Delta-pilT and catalytically inactive PilT E204A negative controls versus complemented PilT.",
+        "locator": "xml:#s2-5",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Wild-type P. aeruginosa PAO1 positive motility control, complemented pilU/pilT strains, and on-plate A34T reference control included across twitching assays.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12607626/",
+          "title": "Separation of Pseudomonas aeruginosa type IV pilus-dependent twitching motility and surface-sensing responses",
+          "claim": "Quantified twitching zones as % of WT PAO1 (PilY1 S59G ~21%, G1120D ~73%, PilA G54R ~10%, G124E ~60%) against Delta-pilU and empty-vector controls (noting minor P22A typo for P22L).",
+          "locator": "xml:#s2-2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12607626/",
+          "title": "Separation of Pseudomonas aeruginosa type IV pilus-dependent twitching motility and surface-sensing responses",
+          "claim": "Scored 19/19 A34 substitutions motile in pilA vs 15/19 in pilU pilA across n = 6 replicates with WT, pilA, and on-plate A34T controls.",
+          "locator": "xml:#s2-4",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12607626/",
+          "title": "Separation of Pseudomonas aeruginosa type IV pilus-dependent twitching motility and surface-sensing responses",
+          "claim": "Confirmed abolished twitching in Delta-pilT and catalytically inactive PilT E204A negative controls versus complemented PilT.",
+          "locator": "xml:#s2-5",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "Non-twitching genetic negative controls (Delta-pilA, Delta-pilT, Delta-pilU, and catalytically inactive PilT E204A Walker B mutant) plus empty-vector controls (pHERD20T, pBADGr).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12607626/",
+          "title": "Separation of Pseudomonas aeruginosa type IV pilus-dependent twitching motility and surface-sensing responses",
+          "claim": "Quantified twitching zones as % of WT PAO1 (PilY1 S59G ~21%, G1120D ~73%, PilA G54R ~10%, G124E ~60%) against Delta-pilU and empty-vector controls (noting minor P22A typo for P22L).",
+          "locator": "xml:#s2-2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12607626/",
+          "title": "Separation of Pseudomonas aeruginosa type IV pilus-dependent twitching motility and surface-sensing responses",
+          "claim": "Empty-vector pBADGr control baseline confirmed specificity of inducible PilA twitching phenotypes.",
+          "locator": "xml:#s2-3",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12607626/",
+          "title": "Separation of Pseudomonas aeruginosa type IV pilus-dependent twitching motility and surface-sensing responses",
+          "claim": "Scored 19/19 A34 substitutions motile in pilA vs 15/19 in pilU pilA across n = 6 replicates with WT, pilA, and on-plate A34T controls.",
+          "locator": "xml:#s2-4",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12607626/",
+          "title": "Separation of Pseudomonas aeruginosa type IV pilus-dependent twitching motility and surface-sensing responses",
+          "claim": "Confirmed abolished twitching in Delta-pilT and catalytically inactive PilT E204A negative controls versus complemented PilT.",
+          "locator": "xml:#s2-5",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No uninoculated agar-plate crystal-violet staining blank was reported."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Agar pour volume/thickness per OmniTray, crystal violet solvent, incubator humidity control, pHERD20T selection antibiotic details, absolute ImageJ area unit (mm^2 vs pixels), and tabulated numerical zone values are omitted from XML."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:42:53Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/subsurface-agar-stab-twitching-motility-assay/2026-12-10T134253Z-assay-microbio-curation-46090d.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:16:32Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/subsurface-agar-stab-twitching-motility-assay/2026-12-10T141632Z-assay-microbio-curation-c718f1.yaml"
+    }
+  ]
+}

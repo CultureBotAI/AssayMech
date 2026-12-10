@@ -1,0 +1,185 @@
+{
+  "id": "AssayMech:bacteriocin-cfs-agar-well-diffusion-assay",
+  "name": "pH-neutralized, heat- and catalase-treated CFS agar well-diffusion bacteriocin screening assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Screen bacterial cell-free supernatants (CFS) for antimicrobial and presumptive bacteriocin activity by comparing untreated, 6 N NaOH pH 7-neutralized, boiled (100 °C, 10 min), and catalase-treated (0.5 mg/mL) 0.22 um-filtered supernatants (100 uL) in agar wells against indicator pathogen lawns at 37 °C and measuring inhibition zones in mm.",
+  "limitations": [
+    "Critically, NO protease-inactivation control (e.g., proteinase K, trypsin, or pronase) was performed in Sec45; consequently, antimicrobial activity surviving pH 7 neutralization, boiling, and catalase treatment establishes only presumptive non-acid, non-H2O2 antimicrobial/bacteriocin-like activity rather than proving a proteinaceous bacteriocin.",
+    "No sterile uninoculated MRS broth negative blank well or positive antibiotic/nisin control was included; agar well diameter (mm), catalase incubation time/temperature prior to filtration, and agar formulation in Sec45 are omitted.",
+    "Source-internal discrepancies: (1) Sec27 vs Sec45 differ in centrifugation unit (6000 rpm vs 6000 g), CFS filtration, and lawn seeding; (2) Table 8 categorical bins (+ <14, ++ 15-19, +++ >20 mm) leave 14-15 and 19-20 mm undefined, and Table 8 is placed inside Sec21 with a title omitting catalase; (3) Abstract quotes 12.5 +/- 0.71 mm min for 6 selected strains whereas Table 1's 12.5 belongs to unselected strain c13; (4) Sec18 claims heat treatment did not affect pathogen inhibition, contradicting Table 8 where c14 jumps from +/++ to +++ across all 6 pathogens and I2 drops +++ to ++ on E. coli (with shifted empty XML cells on heat/catalase E. coli rows).",
+    "This record defines an operational agar well-diffusion CFS characterization assay and assigns no bacteriocin production to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6852909/",
+      "title": "Isolation, characterization, and assessment of lactic acid bacteria toward their selection as poultry probiotics",
+      "claim": "Initial screening added 100 uL overnight MRS CFS (6,000 rpm, 10 min) to wells on MHA spread with 200 uL of 10^7 CFU/mL BHI indicator pathogens and incubated 24 h at 37 °C in triplicate.",
+      "locator": "xml:#Sec27",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6852909/",
+      "title": "Isolation, characterization, and assessment of lactic acid bacteria toward their selection as poultry probiotics",
+      "claim": "CFS from 6 selected LAB strains (6,000 g, 10 min) was treated by boiling (10 min), neutralizing to pH 7 (6 N NaOH), or adding 0.5 mg/mL catalase, filter-sterilized (0.22 um), and tested (100 uL/well) against 6 ATCC indicator pathogens overnight at 37 °C.",
+      "locator": "xml:#Sec45",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6852909/",
+      "title": "Isolation, characterization, and assessment of lactic acid bacteria toward their selection as poultry probiotics",
+      "claim": "Table 1 reports quantitative inhibition zone diameters of 11.5 +/- 2.12 to 20.0 +/- 0 mm across 18 active LAB isolates (n = 3).",
+      "locator": "xml:#Sec5",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6852909/",
+      "title": "Isolation, characterization, and assessment of lactic acid bacteria toward their selection as poultry probiotics",
+      "claim": "Four of 6 strains lost activity upon pH 7 neutralization (organic acids), whereas strains I8 and I13 retained inhibition after neutralization, heat treatment (100 °C, 10 min), and catalase.",
+      "locator": "xml:#Sec18",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6852909/",
+      "title": "Isolation, characterization, and assessment of lactic acid bacteria toward their selection as poultry probiotics",
+      "claim": "Contains Table 8 scoring categorical inhibition bins (+ <14, ++ 15-19, +++ >20 mm) across untreated, pH 7, boiled, and catalase-treated CFS.",
+      "locator": "xml:#Sec21",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000202",
+      "term_name": "produces",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO produces captures secretion of diffusible antimicrobial / presumptive bacteriocin-like inhibitory substances into cell-free culture supernatants.",
+          "locator": "/graphs/0/nodes/1522",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "For initial screening (Sec27), centrifuge overnight 37 °C MRS cultures (6,000 rpm, 10 min) and load 100 uL CFS into wells bored in Mueller-Hinton agar spread with 200 uL (10^7 CFU/mL) indicator pathogens (37 °C, 24 h, n = 3). For substance characterization (Sec45), split CFS (6,000 g, 10 min) into untreated, boiled (100 °C, 10 min), pH 7-neutralized (6 N NaOH), and catalase-treated (0.5 mg/mL) aliquots, filter-sterilize (0.22 um), load 100 uL into wells on 1% (v/v) indicator-seeded agar, incubate overnight at 37 °C, and score inhibition zone diameters (mm).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6852909/",
+        "title": "Isolation, characterization, and assessment of lactic acid bacteria toward their selection as poultry probiotics",
+        "claim": "CFS from 6 selected LAB strains (6,000 g, 10 min) was treated by boiling (10 min), neutralizing to pH 7 (6 N NaOH), or adding 0.5 mg/mL catalase, filter-sterilized (0.22 um), and tested (100 uL/well) against 6 ATCC indicator pathogens overnight at 37 °C.",
+        "locator": "xml:#Sec45",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6852909/",
+        "title": "Isolation, characterization, and assessment of lactic acid bacteria toward their selection as poultry probiotics",
+        "claim": "Initial screening added 100 uL overnight MRS CFS (6,000 rpm, 10 min) to wells on MHA spread with 200 uL of 10^7 CFU/mL BHI indicator pathogens and incubated 24 h at 37 °C in triplicate.",
+        "locator": "xml:#Sec27",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Growth inhibition of six ATCC indicator pathogens around agar wells by untreated versus pH-neutralized, boiled, and catalase-treated cell-free supernatants.",
+    "readout": "Inhibition zone diameter in mm (Table 1 screening: 11.5 +/- 2.12 to 20.0 +/- 0 mm across 18/57 LAB isolates; Table 8 CFS characterization: categorical mm bins showing pH-7-resistant activity retained only in strains I8 and I13, unaffected by boiling or catalase).",
+    "unit": "mm",
+    "interpretation": "Inhibition persisting after pH 7.0 neutralization and catalase digestion excludes organic-acid acidification and H2O2 as sole causes, indicating a heat-stable presumptive bacteriocin-like substance; confirmatory protease sensitivity is required to establish peptide identity.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6852909/",
+        "title": "Isolation, characterization, and assessment of lactic acid bacteria toward their selection as poultry probiotics",
+        "claim": "Initial screening added 100 uL overnight MRS CFS (6,000 rpm, 10 min) to wells on MHA spread with 200 uL of 10^7 CFU/mL BHI indicator pathogens and incubated 24 h at 37 °C in triplicate.",
+        "locator": "xml:#Sec27",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6852909/",
+        "title": "Isolation, characterization, and assessment of lactic acid bacteria toward their selection as poultry probiotics",
+        "claim": "Table 1 reports quantitative inhibition zone diameters of 11.5 +/- 2.12 to 20.0 +/- 0 mm across 18 active LAB isolates (n = 3).",
+        "locator": "xml:#Sec5",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6852909/",
+        "title": "Isolation, characterization, and assessment of lactic acid bacteria toward their selection as poultry probiotics",
+        "claim": "Four of 6 strains lost activity upon pH 7 neutralization (organic acids), whereas strains I8 and I13 retained inhibition after neutralization, heat treatment (100 °C, 10 min), and catalase.",
+        "locator": "xml:#Sec18",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6852909/",
+        "title": "Isolation, characterization, and assessment of lactic acid bacteria toward their selection as poultry probiotics",
+        "claim": "Contains Table 8 scoring categorical inhibition bins (+ <14, ++ 15-19, +++ >20 mm) across untreated, pH 7, boiled, and catalase-treated CFS.",
+        "locator": "xml:#Sec21",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Untreated cell-free supernatant (CFS) assayed in parallel against pH 7-neutralized (6 N NaOH), heat-treated (100 °C, 10 min), and catalase-treated (0.5 mg/mL) CFS aliquots to partition organic acid, H2O2, and presumptive bacteriocin-like effects.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6852909/",
+          "title": "Isolation, characterization, and assessment of lactic acid bacteria toward their selection as poultry probiotics",
+          "claim": "CFS from 6 selected LAB strains (6,000 g, 10 min) was treated by boiling (10 min), neutralizing to pH 7 (6 N NaOH), or adding 0.5 mg/mL catalase, filter-sterilized (0.22 um), and tested (100 uL/well) against 6 ATCC indicator pathogens overnight at 37 °C.",
+          "locator": "xml:#Sec45",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6852909/",
+          "title": "Isolation, characterization, and assessment of lactic acid bacteria toward their selection as poultry probiotics",
+          "claim": "Four of 6 strains lost activity upon pH 7 neutralization (organic acids), whereas strains I8 and I13 retained inhibition after neutralization, heat treatment (100 °C, 10 min), and catalase.",
+          "locator": "xml:#Sec18",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6852909/",
+          "title": "Isolation, characterization, and assessment of lactic acid bacteria toward their selection as poultry probiotics",
+          "claim": "Contains Table 8 scoring categorical inhibition bins (+ <14, ++ 15-19, +++ >20 mm) across untreated, pH 7, boiled, and catalase-treated CFS.",
+          "locator": "xml:#Sec21",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No protease-inactivation control (e.g., proteinase K/trypsin), sterile uninoculated MRS broth negative blank well, or positive reference bacteriocin/antibiotic well was performed."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Agar well diameter (mm), agar medium base in Sec45, catalase incubation temperature/duration prior to 0.22 um filtration, and continuous mm measurements for Table 8 treatments are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:33:47Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/bacteriocin-cfs-agar-well-diffusion-assay/2026-12-10T133347Z-assay-microbio-curation-38ca64.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:10:37Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/bacteriocin-cfs-agar-well-diffusion-assay/2026-12-10T141037Z-assay-microbio-curation-57d06f.yaml"
+    }
+  ]
+}

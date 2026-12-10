@@ -1,0 +1,61 @@
+{
+  "source_id": "la-scola-2009-pmc2777307",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2777307/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s2a": {
+      "section_title": "Blood Culture System and Identification of Isolates",
+      "facts": [
+        "Positive Bactec Plus aerobic and Lytic 10 anaerobic blood-culture bottles were identified in parallel by reference agar subculture plus VITEK 2/API ANA/colony MALDI-TOF."
+      ]
+    },
+    "xml:#s2b1": {
+      "section_title": "Protocol 1",
+      "facts": [
+        "Protocol 1 centrifuged 1 mL broth at 500 rpm (15 min) and 14,000 rpm (20 min), washed in 1 mL water, extracted with 5 uL acetonitrile + 5 uL 20% TFA (15 min RT), and spotted 2 uL (4x) with 2 uL saturated alpha-HCCA."
+      ]
+    },
+    "xml:#s2b2": {
+      "section_title": "Protocol 2",
+      "facts": [
+        "Protocol 2 shortened spins to 5 min and extracted washed pellets with 5 uL formic acid (5 min RT) followed by 5 uL acetonitrile prior to 2 uL alpha-HCCA spotting."
+      ]
+    },
+    "xml:#s2c": {
+      "section_title": "Mass Spectrometry",
+      "facts": [
+        "Bruker Autoflex II (337-nm N2 laser, positive linear mode, 2-20 kDa, 675 shots/spot) acquired spectra matched in BioTyper v2.0 (2,881 reference species; up to 100 peaks across 3-15 kDa)."
+      ]
+    },
+    "xml:#s2d": {
+      "section_title": "Criteria for Identification of Isolates",
+      "facts": [
+        "Species-level identification required >=2/4 replicate spots scoring >=1.9 or all 4/4 spots scoring >=1.2."
+      ]
+    },
+    "xml:#s3a": {
+      "section_title": "Positive Blood Culture Bottles",
+      "facts": [
+        "Out of 599 positive bottles (584 analyzable: 562 monomicrobial, 22 polymicrobial), overall identification rates were established."
+      ]
+    },
+    "xml:#s3b": {
+      "section_title": "Concordant MALDI-TOF Identification (Table 1)",
+      "facts": [
+        "Table 1 reports 59% concordant monomicrobial identification for Protocol 1 (94% Gram-negative, 37% Gram-positive) and 76% for Protocol 2 (87% Gram-negative, 67% Gram-positive; noting Table 1 caption and percentage arithmetic errors)."
+      ]
+    },
+    "xml:#s3c": {
+      "section_title": "Erroneous MALDI-TOF Identification",
+      "facts": [
+        "Reports 1 monomicrobial erroneous identification in prose (S. marcescens misidentified as A. hydrophila) and 2 erroneous identifications among 22 polymicrobial blood-culture bottles in Table 2."
+      ]
+    },
+    "xml:#s4": {
+      "section_title": "Discussion",
+      "facts": [
+        "Discussion reports a 99.2% positive predictive value (PPV), low sensitivity on viridans streptococci, and 88% Gram-negative Protocol 2 rate (vs 87% in Table 1)."
+      ]
+    }
+  }
+}

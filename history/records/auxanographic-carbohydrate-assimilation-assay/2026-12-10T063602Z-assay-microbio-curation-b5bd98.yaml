@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/auxanographic-carbohydrate-assimilation-assay.yaml",
+    "slug": "auxanographic-carbohydrate-assimilation-assay"
+  },
+  "session": {
+    "id": "2026-12-10T063602Z-assay-microbio-curation-b5bd98",
+    "timestamp": "2026-12-10T06:36:02Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "details": "Author operational microbiology characterization assay AssayMech:auxanographic-carbohydrate-assimilation-assay (Auxanographic yeast-nitrogen-base (YNB) agar sole-carbohydrate assimilation assay) grounded in verified primary method source https://pmc.ncbi.nlm.nih.gov/articles/PMC10590766/ and pinned METPO metadata."
+    }
+  ]
+}

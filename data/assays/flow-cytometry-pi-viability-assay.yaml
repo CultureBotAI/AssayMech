@@ -1,0 +1,189 @@
+{
+  "id": "AssayMech:flow-cytometry-pi-viability-assay",
+  "name": "Propidium iodide (35 uM) single-dye flow cytometry microbial membrane-integrity viability assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify membrane-compromised (dead) and membrane-intact (live) bacterial subpopulations by staining ~5 x 10^7 PBS-washed cells in the dark for 15 min with 35 uM propidium iodide (excluding SYBR Green I to avoid spectral spillover), acquiring 50,000 events on a BD FACSCanto II (488-nm excitation), and calibrating against 0%-100% heat-killed standards.",
+  "limitations": [
+    "Validated exclusively in the spirochete Borrelia burgdorferi (strains 297, OY617, Delta-bbi29) and measures cytoplasmic membrane permeability to propidium iodide rather than metabolic activity or colony-forming culturability.",
+    "Isopropyl alcohol (30%-70%) caused irreversible cell clumping in B. burgdorferi and could not be used to prepare dead-cell standards (55 °C 30 min heat-killing or 100 mM H2O2 4 h were used instead).",
+    "Centrifugation speed/duration, staining temperature, and exact PI emission bandpass filter wavelength are omitted from s4-4; note a minor phrasing slip in s2-2 initially mentioning 'SYBR/PI-stained standard samples' before immediately clarifying that SYBR Green I was excluded from flow cytometry.",
+    "This record defines an operational flow-cytometric viability assay and assigns no stress-survival outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13689468/",
+      "title": "Comparative evaluation of viability assays and functional analysis of bbi29 in Borrelia burgdorferi",
+      "claim": "B. burgdorferi 297 live/dead standard mixtures (0%, 20%, 50%, 80%, 100% dead) were prepared at 5 x 10^8 cells/mL in 1x PBS via 55 °C 30-min water bath or 100 mM H2O2 4-h killing.",
+      "locator": "xml:#s4-1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13689468/",
+      "title": "Comparative evaluation of viability assays and functional analysis of bbi29 in Borrelia burgdorferi",
+      "claim": "Cells (~5 x 10^7) were stained 15 min in the dark with 35 uM PI (plus unstained controls) and 50,000 events analyzed in triplicate on a BD FACSCanto II (488 nm, PI > 10^3 dead gate).",
+      "locator": "xml:#s4-4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13689468/",
+      "title": "Comparative evaluation of viability assays and functional analysis of bbi29 in Borrelia burgdorferi",
+      "claim": "SYBR Green I was excluded from flow cytometry due to spillover into the PI channel; PI-only standards gave 7.1%, 26.0%, 48.9%, 76.8%, and 96.2% dead (R^2 = 0.9970 vs expected and vs fluorescence microscopy).",
+      "locator": "xml:#s2-2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13689468/",
+      "title": "Comparative evaluation of viability assays and functional analysis of bbi29 in Borrelia burgdorferi",
+      "claim": "Oxidative (20-60 mM H2O2, 4 h) and osmotic (1 M NaCl, 0-90 min) survival was normalized to untreated/t0 controls.",
+      "locator": "xml:#s4-6",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13689468/",
+      "title": "Comparative evaluation of viability assays and functional analysis of bbi29 in Borrelia burgdorferi",
+      "claim": "PI flow cytometry quantified dose- and time-dependent survival declines under H2O2 (up to 60 mM) and 1 M NaCl (0-90 min), showing no significant difference between WT OY617 and Delta-bbi29 spirochetes (P > 0.05, Fig. 6).",
+      "locator": "xml:#s2-4",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Wash ~5 x 10^7 bacterial cells in 1x PBS, stain in the dark for 15 min with 35 uM propidium iodide (PI) alone (omitting SYBR Green I due to channel spillover), centrifuge and resuspend in 1x PBS, and acquire 50,000 events in triplicate on a BD FACSCanto II (FSC 775 V threshold 11,000; SSC 720 V threshold 5,000; 488-nm laser PI at 489 V), gating SSC vs PI and scoring PI fluorescence > 10^3 as dead cells calibrated against 0%, 20%, 50%, 80%, and 100% heat-killed (55 °C, 30 min) mixtures.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13689468/",
+        "title": "Comparative evaluation of viability assays and functional analysis of bbi29 in Borrelia burgdorferi",
+        "claim": "Cells (~5 x 10^7) were stained 15 min in the dark with 35 uM PI (plus unstained controls) and 50,000 events analyzed in triplicate on a BD FACSCanto II (488 nm, PI > 10^3 dead gate).",
+        "locator": "xml:#s4-4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13689468/",
+        "title": "Comparative evaluation of viability assays and functional analysis of bbi29 in Borrelia burgdorferi",
+        "claim": "B. burgdorferi 297 live/dead standard mixtures (0%, 20%, 50%, 80%, 100% dead) were prepared at 5 x 10^8 cells/mL in 1x PBS via 55 °C 30-min water bath or 100 mM H2O2 4-h killing.",
+        "locator": "xml:#s4-1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13689468/",
+        "title": "Comparative evaluation of viability assays and functional analysis of bbi29 in Borrelia burgdorferi",
+        "claim": "Oxidative (20-60 mM H2O2, 4 h) and osmotic (1 M NaCl, 0-90 min) survival was normalized to untreated/t0 controls.",
+        "locator": "xml:#s4-6",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Loss of bacterial cytoplasmic membrane integrity permitting intracellular entry and nucleic-acid intercalation of propidium iodide at single-cell resolution.",
+    "readout": "Percentage (%) of PI-positive (dead, PI intensity > 10^3) cells and percent survival (surviving treated / surviving untreated control) across 50,000 gated events (0/20/50/80/100% heat-killed standards measured 7.1%, 26.0%, 48.9%, 76.8%, 96.2%; R^2 = 0.9970).",
+    "unit": "%",
+    "interpretation": "Single-dye 35 uM PI flow cytometry quantifies membrane-damaged bacterial fractions linearly across 0%-100% live/dead ratios without dual-dye fluorescence spillover; viable-but-non-culturable or transiently permeabilized cells require complementary culturability or metabolic assays.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13689468/",
+        "title": "Comparative evaluation of viability assays and functional analysis of bbi29 in Borrelia burgdorferi",
+        "claim": "Cells (~5 x 10^7) were stained 15 min in the dark with 35 uM PI (plus unstained controls) and 50,000 events analyzed in triplicate on a BD FACSCanto II (488 nm, PI > 10^3 dead gate).",
+        "locator": "xml:#s4-4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13689468/",
+        "title": "Comparative evaluation of viability assays and functional analysis of bbi29 in Borrelia burgdorferi",
+        "claim": "SYBR Green I was excluded from flow cytometry due to spillover into the PI channel; PI-only standards gave 7.1%, 26.0%, 48.9%, 76.8%, and 96.2% dead (R^2 = 0.9970 vs expected and vs fluorescence microscopy).",
+        "locator": "xml:#s2-2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13689468/",
+        "title": "Comparative evaluation of viability assays and functional analysis of bbi29 in Borrelia burgdorferi",
+        "claim": "Oxidative (20-60 mM H2O2, 4 h) and osmotic (1 M NaCl, 0-90 min) survival was normalized to untreated/t0 controls.",
+        "locator": "xml:#s4-6",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13689468/",
+        "title": "Comparative evaluation of viability assays and functional analysis of bbi29 in Borrelia burgdorferi",
+        "claim": "PI flow cytometry quantified dose- and time-dependent survival declines under H2O2 (up to 60 mM) and 1 M NaCl (0-90 min), showing no significant difference between WT OY617 and Delta-bbi29 spirochetes (P > 0.05, Fig. 6).",
+        "locator": "xml:#s2-4",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Unstained cell negative control (PBS-washed cells without PI) establishing autofluorescence baseline.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13689468/",
+          "title": "Comparative evaluation of viability assays and functional analysis of bbi29 in Borrelia burgdorferi",
+          "claim": "Cells (~5 x 10^7) were stained 15 min in the dark with 35 uM PI (plus unstained controls) and 50,000 events analyzed in triplicate on a BD FACSCanto II (488 nm, PI > 10^3 dead gate).",
+          "locator": "xml:#s4-4",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "Five-point live/dead calibration standards (0%, 20%, 50%, 80%, and 100% dead cells killed at 55 °C for 30 min or 100 mM H2O2 for 4 h) verifying linearity (R^2 = 0.9970).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13689468/",
+          "title": "Comparative evaluation of viability assays and functional analysis of bbi29 in Borrelia burgdorferi",
+          "claim": "B. burgdorferi 297 live/dead standard mixtures (0%, 20%, 50%, 80%, 100% dead) were prepared at 5 x 10^8 cells/mL in 1x PBS via 55 °C 30-min water bath or 100 mM H2O2 4-h killing.",
+          "locator": "xml:#s4-1",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13689468/",
+          "title": "Comparative evaluation of viability assays and functional analysis of bbi29 in Borrelia burgdorferi",
+          "claim": "SYBR Green I was excluded from flow cytometry due to spillover into the PI channel; PI-only standards gave 7.1%, 26.0%, 48.9%, 76.8%, and 96.2% dead (R^2 = 0.9970 vs expected and vs fluorescence microscopy).",
+          "locator": "xml:#s2-2",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "Untreated negative control group without H2O2 (explicitly stated for ROS in s4-6) and t = 0 min baseline sample for 1 M NaCl osmotic shock (inferred denominator for % survival; exact untreated vs t0 osmotic normalization not explicitly restated in s4-6).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13689468/",
+          "title": "Comparative evaluation of viability assays and functional analysis of bbi29 in Borrelia burgdorferi",
+          "claim": "Oxidative (20-60 mM H2O2, 4 h) and osmotic (1 M NaCl, 0-90 min) survival was normalized to untreated/t0 controls.",
+          "locator": "xml:#s4-6",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO commit 800c9d27913158efdf466edf2cd710dbf1ce893f has no single-cell membrane-integrity flow cytometry phenotype class."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Wash centrifugation speed/duration, staining temperature, and exact PI emission filter bandpass wavelengths are omitted from s4-4."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:37:16Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/flow-cytometry-pi-viability-assay/2026-12-10T133716Z-assay-microbio-curation-d90c5c.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:12:18Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/flow-cytometry-pi-viability-assay/2026-12-10T141218Z-assay-microbio-curation-4849f7.yaml"
+    }
+  ]
+}

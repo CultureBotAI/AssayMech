@@ -1,0 +1,61 @@
+{
+  "source_id": "miller-2026-pmc13786953",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13786953/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec2.1": {
+      "section_title": "Bacterial Culture Preparation",
+      "facts": [
+        "WT S. oneidensis MR-1 (Δbfe excluded due to diminished FccA) was grown in LB (~18 h, 30 °C, 250 rpm), washed in M5 minimal medium (10 mM HEPES, printed 'NH4SO4', riboflavin-free), subcultured in M5 + 20 mM d,l-lactate + 0.01% w/v casamino acids (18-19 h to OD600 ~0.55), washed twice in carbon-free M5, resuspended anaerobically at OD600 = 3.78, and 9 mL injected into 170 mL BES (target OD600 = 0.2); abiotic controls received sterile medium."
+      ]
+    },
+    "xml:#sec2.2": {
+      "section_title": "Bioelectrochemical System Set-up",
+      "facts": [
+        "Two-chamber jacketed (30 °C) glass BESs separated by CMI-7000S cation-exchange membrane used a 50 x 25 mm carbon-felt working electrode on Ti wire, graphite-rod counter electrode in PBS, and saturated Ag/AgCl reference electrode; working chambers contained 150.8 mL M5 base (100 mM HEPES, pH 7.2, printed 'NH4SO4') + riboflavin-free vitamins/minerals + 40 mM sodium fumarate (cathodic) or 20 mM d,l-lactate (anodic), N2-bubbled >=12 h (leaving ~1% residual O2)."
+      ]
+    },
+    "xml:#sec2.3": {
+      "section_title": "Riboflavin Preparation",
+      "facts": [
+        "Anaerobic 170 uM riboflavin stocks were N2-bubbled >=12 h (and pre-reduced at -0.697 V vs saturated Ag/AgCl for cathodic BESs); 2 mL additions replaced 2 mL removed for OD600/HPLC (restoring 168 to 170 mL, +2 uM RF), with a final +3 uM RF addition."
+      ]
+    },
+    "xml:#sec2.4": {
+      "section_title": "Anaerobic Riboflavin Injection",
+      "facts": [
+        "Riboflavin injection syringes were N2-flushed 3-4x; adequacy against O2 intrusion was supported by absent injection currents in abiotic controls (Fig. S1), no injection-induced acetate in biotic no-potential controls (Fig. S2), and clear (unoxidized) reduced riboflavin."
+      ]
+    },
+    "xml:#sec2.5": {
+      "section_title": "Potentiometric Techniques",
+      "facts": [
+        "A 16-channel BioLogic VMP potentiostat ran chronoamperometry at -0.697 V (cathodic) and +0.303 V (anodic) vs saturated Ag/AgCl and CV at 2.0 mV·s^-1 from +0.303 to -0.697 V; biotic no-potential controls switched the channel off ~5 min post-inoculation."
+      ]
+    },
+    "xml:#sec2.6": {
+      "section_title": "HPLC Analysis and Total Flavin Fluorescence",
+      "facts": [
+        "Approximately 1 mL culture samples collected at 0, 22, and 44 h were centrifuged (>16,000 RCF, 10 min) for HPLC (7-point 0.5-40 mM combined standards of d,l-lactate, sodium fumarate, acetate, succinate; method cited to Gruenberg and TerAvest 2023) and total flavin fluorescence (200 uL in black flat-bottomed 96-well plates, BioTek Synergy H1, background-subtracted)."
+      ]
+    },
+    "xml:#sec3.1": {
+      "section_title": "Inward and Outward Electron Transfer Differ in Their Dependence on Supplemental Riboflavin",
+      "facts": [
+        "Without RF, outward ET peaked at 6.72 +/- 0.145 mA (6.26 h) with lactate-to-acetate conversion while inward ET remained unchanged until RF injection at ~22.5 h, peaking at -4.76 +/- 0.315 mA (26.22 h) with fumarate-to-succinate conversion (absent in abiotic Fig. S1 and no-potential Fig. S2 controls); peak current density (μA·cm^-2) and 20-h charge increased significantly post-RF for inward ET (p = 0.031, 0.027); prose cites 48 h vs Fig. 3 caption 44.7 h (525 nm flavin fluorescence) and mis-cites Fig. 2B as Fig. 2C (rendered 'Figure C' in stripped JATS text) and Fig. 2AB (rendered 'Figure AB') for the first riboflavin injection."
+      ]
+    },
+    "xml:#sec3.2": {
+      "section_title": "Inward and Outward Electron Transfer Use Distinct Electron Transfer Mechanisms",
+      "facts": [
+        "Combined chronoamperometry and turnover CV (2.0 mV·s^-1, 3 biological replicates, RF at ~2 h) showed featureless abiotic CV0 aside from a 0.1 V carbon-felt impurity peak, 1 pre-RF / 2 post-RF ET sites for outward ET (midpoint potentials -0.435 and 0.142 V vs Ag/AgCl; peak 4.67 mA), and 0 pre-RF / 1 post-RF site for inward ET (-0.455 V vs Ag/AgCl; peak -3.00 mA), explicitly cautioning qualitative-only kinetic interpretation."
+      ]
+    },
+    "xml:#sec4": {
+      "section_title": "Discussion",
+      "facts": [
+        "Interprets outward ET as proceeding via OMC-bound (0.142 V) or freely diffusing flavin (-0.435 V) while inward ET relies on diffusive flavin (-0.455 V), and notes all BES groups lacked amino acids for active growth (OD600 dropped in outward ET by 22 h, leaving 22 h flavin rise ambiguous between secretion and cell lysis)."
+      ]
+    }
+  }
+}

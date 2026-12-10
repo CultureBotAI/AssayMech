@@ -1,0 +1,43 @@
+{
+  "source_id": "noe-2026-pmc13055311",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13055311/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s2-1": {
+      "section_title": "Bacterial strains and growth conditions",
+      "facts": [
+        "Defines B. cenocepacia K56-2, SCBC075, and Delta-purM mutants propagated in Lennox LB broth/agar with 40 ug/mL (broth) or 80 ug/mL (agar) adenine supplementation."
+      ]
+    },
+    "xml:#s2-2": {
+      "section_title": "Construction of purM deletion mutants",
+      "facts": [
+        "Preliminary auxotrophy screen patched colonies onto unsupplemented M9G versus M9GAT agar."
+      ]
+    },
+    "xml:#s2-5": {
+      "section_title": "Growth analysis of B. cenocepacia K56-2, SCBC075, and derivative strains",
+      "facts": [
+        "Two microliters of OD600 = 0.5-0.6 LB suspensions were inoculated into 200 uL of LB, LB+adenine, M9G, M9GA (40 ug/mL adenine), M9GT (0.0005% thiamine), and M9GAT in 96-well plates and read hourly at 600 nm for 24 h on a BioTek Epoch 2."
+      ]
+    },
+    "xml:#s3-1": {
+      "section_title": "Successful deletion of the purM gene in Burkholderia cenocepacia using a sucrose-optimized pEDL1005 allelic exchange system",
+      "facts": [
+        "Agar-patching confirmed growth failure on M9G rescued on M9GAT."
+      ]
+    },
+    "xml:#s3-3": {
+      "section_title": "Deletion of purM confers adenine auxotrophy and impairs growth of Burkholderia cenocepacia K56-2 and SCBC075 in purine-limited media",
+      "facts": [
+        "Delta-purM mutants failed to grow in M9G and M9GT across 3 independent experiments, showed restored growth with 40 ug/mL adenine (M9GA/M9GAT), and K56-2 Delta-purM::purM restored WT prototrophy (noting Fig. 5D/E panel swap between prose and caption)."
+      ]
+    },
+    "xml:#s4": {
+      "section_title": "DISCUSSION",
+      "facts": [
+        "Discussion notes delayed recovery of K56-2 Delta-purM despite supplementation with both adenine and thiamine (contrasting with s3-3 'markedly restored')."
+      ]
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": "AssayMech:voges-proskauer-barritt-assay",
+  "name": "Barritt's reagent (alpha-naphthol and KOH) Voges-Proskauer acetoin assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Detect bacterial acetoin (acetylmethylcarbinol) production from glucose via the 2,3-butanediol pathway by incubating colonies aerobically in glucose broth at 37 +/- 2 C for 18-24 h, transferring a 2 mL aliquot, and sequentially adding 5% alpha-naphthol (reagent A) and 40% KOH (reagent B) to observe pink-to-red surface color development.",
+  "limitations": [
+    "Conversion of acetoin to diacetyl requires atmospheric oxygen and strong alkali; insufficient aeration or mixing after adding reagents A and B can delay or suppress red-complex formation.",
+    "Reagent addition order (5% alpha-naphthol followed by 40% KOH) and observation timing are critical because prolonged standing (>1 h) can produce a copper-like false-positive surface color from reagent interaction alone.",
+    "The cited primary study did not specify exact reagent drop volumes, post-reagent observation duration, or concurrent VP-positive and VP-negative control strains.",
+    "This record defines an operational Voges-Proskauer protocol distinct from the conceptual METPO Voges-Proskauer test class and assigns no organism-level outcome."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+      "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+      "claim": "Colonies from a 24 h culture are incubated aerobically in broth for 18-24 h at 37 +/- 2 C; a 2 mL aliquot is mixed sequentially with 5% alpha-naphthol (reagent A) and 40% KOH (reagent B), where pink-to-red surface color indicates acetoin production.",
+      "locator": "xml:#s3-2",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1005016",
+      "term_name": "Voges-Proskauer test",
+      "entity_type": "CLASS",
+      "relation": "ASSAY_IDENTITY",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO Voges-Proskauer test is the named assay class realized operationally by this Barritt's reagent protocol, distinct from Voges-Proskauer test positive and negative outcome classes.",
+          "locator": "/graphs/0/nodes/1406",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000202",
+      "term_name": "produces",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO produces is an object property tested operationally for microbial production of the neutral fermentation intermediate acetoin.",
+          "locator": "/graphs/0/nodes/1522",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Inoculate colonies from a 24 h culture into glucose-containing broth, incubate aerobically at 37 +/- 2 C for 18-24 h, transfer 2 mL of broth to a sterile test tube, add 5% alpha-naphthol solution (reagent A) and mix, then add 40% KOH solution (reagent B) and mix to oxidize acetoin to diacetyl in the presence of atmospheric O2, and observe the medium surface for pink-to-red complex formation.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+        "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+        "claim": "Colonies from a 24 h culture are incubated aerobically in broth for 18-24 h at 37 +/- 2 C; a 2 mL aliquot is mixed sequentially with 5% alpha-naphthol (reagent A) and 40% KOH (reagent B), where pink-to-red surface color indicates acetoin production.",
+        "locator": "xml:#s3-2",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Accumulation of acetoin (converted chemically to diacetyl under alkaline aerobic conditions) from glucose fermentation.",
+    "readout": "Qualitative visual pink-to-red coloration at the broth surface after sequential addition of 5% alpha-naphthol and 40% KOH.",
+    "interpretation": "A pink-to-red ring or layer at the medium surface indicates acetoin production (VP-positive), whereas absence of red coloration indicates a VP-negative result under the tested culture conditions.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+        "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+        "claim": "Colonies from a 24 h culture are incubated aerobically in broth for 18-24 h at 37 +/- 2 C; a 2 mL aliquot is mixed sequentially with 5% alpha-naphthol (reagent A) and 40% KOH (reagent B), where pink-to-red surface color indicates acetoin production.",
+        "locator": "xml:#s3-2",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "The cited study did not report parallel VP-positive, VP-negative, or uninoculated broth control tubes."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact volumes of 5% alpha-naphthol and 40% KOH added to the 2 mL broth aliquot, solvent for alpha-naphthol, and exact reading window after mixing are not stated in the cited section."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:42:32Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/voges-proskauer-barritt-assay/2026-12-10T064232Z-assay-microbio-curation-61b323.yaml"
+    }
+  ]
+}

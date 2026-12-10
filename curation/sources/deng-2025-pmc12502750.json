@@ -1,0 +1,31 @@
+{
+  "source_id": "deng-2025-pmc12502750",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12502750/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s2-3": {
+      "section_title": "The MorI/R QS system controls a range of biological functions",
+      "facts": [
+        "Delta-morI and Delta-morR mutants exhibited significantly higher EPS than WT CBMB20, largely restored in complemented strains (Fig. 3A; numeric units reside only in figure graphic)."
+      ]
+    },
+    "xml:#s4-1": {
+      "section_title": "Bacterial strains and culture conditions",
+      "facts": [
+        "M. oryzae CBMB20 wild-type, quorum-sensing mutant, and complemented strains were cultivated at 28 °C in AMS minimal medium."
+      ]
+    },
+    "xml:#s4-6": {
+      "section_title": "Exopolysaccharide assays",
+      "facts": [
+        "Two milliliters cell-free mid-log supernatant was precipitated overnight at -20 °C with 3 volumes pre-chilled absolute ethanol, pelleted at 16,800 x g (30 min, 4 °C), resuspended in 100 uL ultrapure water, reacted (50 uL + 30 uL 5% w/v phenol + 150 uL conc. H2SO4) in 96-well plates, and read at 490 nm on a BioTek H1 reader calibrated against glucose."
+      ]
+    },
+    "xml:#s4-8": {
+      "section_title": "Statistical analysis",
+      "facts": [
+        "Assays were performed in triplicate and repeated at least twice."
+      ]
+    }
+  }
+}

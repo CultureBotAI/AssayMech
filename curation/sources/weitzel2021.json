@@ -1,0 +1,37 @@
+{
+  "source_id": "weitzel2021",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8312684/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#S1": {
+      "section_title": "Introduction",
+      "facts": [
+        "Standardized plate counts (ISO/IDF/USP) quantify culturable viability with 15%-30% CV and 0.2-0.5 Log10 critical differences, and no single plating medium suits all taxa."
+      ]
+    },
+    "xml:#S3": {
+      "section_title": "Details for the Example",
+      "facts": [
+        "Example enumeration workflow plates serial dilutions in triplicate spanning +/- 2 Log10 around target release specification and uses a 25-250 colonies/plate counting range reported in CFU/g and Log10 CFU/g."
+      ]
+    },
+    "xml:#S4.SS2.SSS1": {
+      "section_title": "Bias",
+      "facts": [
+        "Explains why direct bias/accuracy assessment is generally omitted for CFU assays due to scarce certified proliferation standards and dynamic analyte viability."
+      ]
+    },
+    "xml:#S4.SS2.SSS2.Px1": {
+      "section_title": "Precision From Replicating Steps in an Analytical Procedure",
+      "facts": [
+        "Details replicated dilution series and triplicate plating to partition sample-preparation variance from plating/counting variance."
+      ]
+    },
+    "xml:#S4.SS2.SSS3": {
+      "section_title": "Quality Risk Management (QRM)",
+      "facts": [
+        "Categorizes plate-count measurement risks into technical/operational, matrix, and intrinsic distributional uncertainty per ISO 19036:2019."
+      ]
+    }
+  }
+}

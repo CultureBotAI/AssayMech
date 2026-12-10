@@ -1,0 +1,202 @@
+{
+  "id": "AssayMech:auxotrophy-minimal-medium-rescue-assay",
+  "name": "96-well M9 minimal-medium nutrient-omission and growth-factor rescue auxotrophy assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Test bacterial biosynthetic auxotrophy and specific growth-factor requirements by inoculating 2 uL of OD600 = 0.5-0.6 suspension into 200 uL unsupplemented M9 glucose minimal medium (M9G) versus M9G supplemented with 40 ug/mL adenine, 0.0005% thiamine, or both in 96-well plates, monitoring hourly OD600 for 24 h on a BioTek Epoch 2 reader alongside prototrophic WT and genetically complemented controls.",
+  "limitations": [
+    "Incubation temperature and agitation settings inside the BioTek Epoch 2 reader during the 24-h run are omitted from s2-5 (37 °C is stated only for overnight LB preculture), and cells were diluted 1:100 directly from LB into M9G without a minimal-medium wash (1% LB carryover).",
+    "No uninoculated medium blank subtraction, basal M9 salt recipe, % basis (w/v vs v/v) for 0.0005% thiamine, agar-patch incubation temp/time, or tabulated numerical OD600 values (figures only) are reported.",
+    "Source-internal contradictions: (1) s3-3 prose swaps Fig. 5 panels D and E relative to Fig. 5 caption (text assigns D = M9GT / E = M9GA matching Fig. 4, while Fig. 5 caption prints D = M9GA / E = M9GT); (2) s3-3 says K56-2 Delta-purM growth was 'markedly restored' vs s4 noting 'delayed recovery despite supplementation with both adenine and thiamine'; (3) Table 1 omits complemented strain K56-2 Delta-purM::purM.",
+    "This record defines an operational auxotrophy rescue assay and assigns no auxotrophic phenotype to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13055311/",
+      "title": "Functional analysis of purM in Burkholderia cenocepacia using a trimethoprim-selectable allelic exchange and mini-Tn7 complementation approach",
+      "claim": "Defines B. cenocepacia K56-2, SCBC075, and Delta-purM mutants propagated in Lennox LB broth/agar with 40 ug/mL (broth) or 80 ug/mL (agar) adenine supplementation.",
+      "locator": "xml:#s2-1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13055311/",
+      "title": "Functional analysis of purM in Burkholderia cenocepacia using a trimethoprim-selectable allelic exchange and mini-Tn7 complementation approach",
+      "claim": "Preliminary auxotrophy screen patched colonies onto unsupplemented M9G versus M9GAT agar.",
+      "locator": "xml:#s2-2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13055311/",
+      "title": "Functional analysis of purM in Burkholderia cenocepacia using a trimethoprim-selectable allelic exchange and mini-Tn7 complementation approach",
+      "claim": "Two microliters of OD600 = 0.5-0.6 LB suspensions were inoculated into 200 uL of LB, LB+adenine, M9G, M9GA (40 ug/mL adenine), M9GT (0.0005% thiamine), and M9GAT in 96-well plates and read hourly at 600 nm for 24 h on a BioTek Epoch 2.",
+      "locator": "xml:#s2-5",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13055311/",
+      "title": "Functional analysis of purM in Burkholderia cenocepacia using a trimethoprim-selectable allelic exchange and mini-Tn7 complementation approach",
+      "claim": "Agar-patching confirmed growth failure on M9G rescued on M9GAT.",
+      "locator": "xml:#s3-1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13055311/",
+      "title": "Functional analysis of purM in Burkholderia cenocepacia using a trimethoprim-selectable allelic exchange and mini-Tn7 complementation approach",
+      "claim": "Delta-purM mutants failed to grow in M9G and M9GT across 3 independent experiments, showed restored growth with 40 ug/mL adenine (M9GA/M9GAT), and K56-2 Delta-purM::purM restored WT prototrophy (noting Fig. 5D/E panel swap between prose and caption).",
+      "locator": "xml:#s3-3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13055311/",
+      "title": "Functional analysis of purM in Burkholderia cenocepacia using a trimethoprim-selectable allelic exchange and mini-Tn7 complementation approach",
+      "claim": "Discussion notes delayed recovery of K56-2 Delta-purM despite supplementation with both adenine and thiamine (contrasting with s3-3 'markedly restored').",
+      "locator": "xml:#s4",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000018",
+      "term_name": "requires for growth",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO requires for growth captures obligate dependence of auxotrophic bacteria on exogenous growth factors (e.g., adenine, thiamine) for proliferation in minimal medium.",
+          "locator": "/graphs/0/nodes/1473",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000002",
+      "term_name": "assimilates",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO assimilates reflects uptake and biosynthetic salvage of exogenous purine/vitamin supplements rescuing growth in minimal medium.",
+          "locator": "/graphs/0/nodes/1457",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Grow precultures overnight at 37 °C in Lennox LB, adjust to OD600 = 0.5-0.6 in LB, inoculate 2 uL into 200 uL per well of 96-well round-bottom plates across LB, LB + 40 ug/mL adenine, M9 + 20 mM glucose (M9G), M9G + 40 ug/mL adenine (M9GA), M9G + 0.0005% thiamine (M9GT), and M9GAT (alongside WT prototrophs and complemented strains), and monitor OD600 every 1 h for 24 h on a BioTek Epoch 2 microplate spectrophotometer across 3 independent experiments (complemented by M9G vs M9GAT agar patching).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13055311/",
+        "title": "Functional analysis of purM in Burkholderia cenocepacia using a trimethoprim-selectable allelic exchange and mini-Tn7 complementation approach",
+        "claim": "Two microliters of OD600 = 0.5-0.6 LB suspensions were inoculated into 200 uL of LB, LB+adenine, M9G, M9GA (40 ug/mL adenine), M9GT (0.0005% thiamine), and M9GAT in 96-well plates and read hourly at 600 nm for 24 h on a BioTek Epoch 2.",
+        "locator": "xml:#s2-5",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13055311/",
+        "title": "Functional analysis of purM in Burkholderia cenocepacia using a trimethoprim-selectable allelic exchange and mini-Tn7 complementation approach",
+        "claim": "Defines B. cenocepacia K56-2, SCBC075, and Delta-purM mutants propagated in Lennox LB broth/agar with 40 ug/mL (broth) or 80 ug/mL (agar) adenine supplementation.",
+        "locator": "xml:#s2-1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13055311/",
+        "title": "Functional analysis of purM in Burkholderia cenocepacia using a trimethoprim-selectable allelic exchange and mini-Tn7 complementation approach",
+        "claim": "Preliminary auxotrophy screen patched colonies onto unsupplemented M9G versus M9GAT agar.",
+        "locator": "xml:#s2-2",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Growth failure in unsupplemented M9 glucose minimal medium and restoration of exponential OD600 proliferation upon exogenous growth-factor supplementation.",
+    "readout": "Hourly dimensionless OD600 growth curves over 24 h (Figs. 4-5, n = 3 independent experiments; both Burkholderia cenocepacia Delta-purM mutants failed to grow in M9G and M9GT, were rescued by 40 ug/mL adenine in M9GA/M9GAT, and genetic complementation restored M9G prototrophy) plus qualitative agar-patch growth/no-growth.",
+    "interpretation": "Absence of growth in unsupplemented minimal medium paired with growth restoration upon adding a single defined metabolite (and full prototrophy in wild-type and genetically complemented controls) establishes specific nutrient auxotrophy.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13055311/",
+        "title": "Functional analysis of purM in Burkholderia cenocepacia using a trimethoprim-selectable allelic exchange and mini-Tn7 complementation approach",
+        "claim": "Two microliters of OD600 = 0.5-0.6 LB suspensions were inoculated into 200 uL of LB, LB+adenine, M9G, M9GA (40 ug/mL adenine), M9GT (0.0005% thiamine), and M9GAT in 96-well plates and read hourly at 600 nm for 24 h on a BioTek Epoch 2.",
+        "locator": "xml:#s2-5",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13055311/",
+        "title": "Functional analysis of purM in Burkholderia cenocepacia using a trimethoprim-selectable allelic exchange and mini-Tn7 complementation approach",
+        "claim": "Delta-purM mutants failed to grow in M9G and M9GT across 3 independent experiments, showed restored growth with 40 ug/mL adenine (M9GA/M9GAT), and K56-2 Delta-purM::purM restored WT prototrophy (noting Fig. 5D/E panel swap between prose and caption).",
+        "locator": "xml:#s3-3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13055311/",
+        "title": "Functional analysis of purM in Burkholderia cenocepacia using a trimethoprim-selectable allelic exchange and mini-Tn7 complementation approach",
+        "claim": "Agar-patching confirmed growth failure on M9G rescued on M9GAT.",
+        "locator": "xml:#s3-1",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Prototrophic wild-type parent strains (B. cenocepacia K56-2 WT and SCBC075 WT), genetically complemented K56-2 Delta-purM::purM, and matched unsupplemented M9G/LB versus supplemented media.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13055311/",
+          "title": "Functional analysis of purM in Burkholderia cenocepacia using a trimethoprim-selectable allelic exchange and mini-Tn7 complementation approach",
+          "claim": "Two microliters of OD600 = 0.5-0.6 LB suspensions were inoculated into 200 uL of LB, LB+adenine, M9G, M9GA (40 ug/mL adenine), M9GT (0.0005% thiamine), and M9GAT in 96-well plates and read hourly at 600 nm for 24 h on a BioTek Epoch 2.",
+          "locator": "xml:#s2-5",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13055311/",
+          "title": "Functional analysis of purM in Burkholderia cenocepacia using a trimethoprim-selectable allelic exchange and mini-Tn7 complementation approach",
+          "claim": "Delta-purM mutants failed to grow in M9G and M9GT across 3 independent experiments, showed restored growth with 40 ug/mL adenine (M9GA/M9GAT), and K56-2 Delta-purM::purM restored WT prototrophy (noting Fig. 5D/E panel swap between prose and caption).",
+          "locator": "xml:#s3-3",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No uninoculated sterile medium blank well subtraction was documented, and SCBC075 lacked a complemented strain."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "24-h microplate reader incubation temperature and shaking settings, cell-washing step before M9G inoculation (avoiding 1% LB carryover), basal M9 recipe, thiamine % basis, agar-patch conditions, and numerical OD600 tables are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:33:22Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/auxotrophy-minimal-medium-rescue-assay/2026-12-10T133322Z-assay-microbio-curation-5a9a11.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:10:22Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/auxotrophy-minimal-medium-rescue-assay/2026-12-10T141022Z-assay-microbio-curation-494ba2.yaml"
+    }
+  ]
+}

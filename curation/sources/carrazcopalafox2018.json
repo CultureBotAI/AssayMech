@@ -1,0 +1,25 @@
+{
+  "source_id": "carrazcopalafox2018",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6318097/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec0015": {
+      "section_title": "Experimental procedures",
+      "facts": [
+        "Modified TBA (15 g agar, 3 g yeast extract, 5 g peptone, 1% v/v tributyrin, 0-10 mM CaCl2/MgSO4) with 0.6 cm wells receives 20 uL 24 h culture (~1-2 x 10^7 cells), incubated at 28 C and read at 12, 24, and 48 h across 22 replicates with four ATCC control strains."
+      ]
+    },
+    "xml:#sec0020": {
+      "section_title": "Validation",
+      "facts": [
+        "Validation shows strain-dependent clearing enhancement by 2.5 mM Ca2+ and 5.0 mM Mg2+ and confirms clearing indicates lipase or esterase activity."
+      ]
+    },
+    "xml:#sec0025": {
+      "section_title": "Discussion",
+      "facts": [
+        "Discussion notes divalent cations reduce tributyrin screening time from up to 7 days down to 48-72 h and affect pigment production."
+      ]
+    }
+  }
+}

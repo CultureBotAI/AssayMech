@@ -1,0 +1,37 @@
+{
+  "source_id": "fulweiler2015",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4428210/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec1": {
+      "section_title": "Introduction",
+      "facts": [
+        "ARA exploits nitrogenase reduction of C2H2 to C2H4 using a theoretical 3:1 molar conversion to N2 fixed, but exhibits experimental artifacts in active communities."
+      ]
+    },
+    "xml:#sec12": {
+      "section_title": "ARA Impacts on Sulfate Reducing Bacteria and N-Fixation",
+      "facts": [
+        "Demonstrates species-specific acetylene up-/down-regulation of sulfate-reducing bacteria, introducing uncorrectable bias into sediment N-fixation estimates."
+      ]
+    },
+    "xml:#sec13": {
+      "section_title": "ARA Impacts on the Active Microbial Community",
+      "facts": [
+        "Documents significant 7 h acetylene-induced shifts in active microbial communities including repression of strictly aerobic methanotrophs (Methylomicrobium)."
+      ]
+    },
+    "xml:#sec5": {
+      "section_title": "ARA Measurements",
+      "facts": [
+        "Duplicate sediment halves in 40 mL sealed vials (with seawater-alone and 40 mM Na2MoO4 controls) are evacuated, Ar-flushed, injected with 10 mL C2H2, incubated 7 h, and quantified on a Shimadzu GC-FID with an 80/100-mesh Porapak N column using a 3:1 conversion."
+      ]
+    },
+    "xml:#sec8": {
+      "section_title": "Net N 2  Fluxes and N-Fixation Estimates",
+      "facts": [
+        "Table 1 reports ARA results as 'ARA N2 Flux, umol m^-2 h^-1' (moles of N2, distinct from MIMS 'Net N2-N flux, umol m^-2 h^-1'), shows ~70% rate reduction upon 40 mM molybdate addition, and records 'n.a.' for all no-acetylene control sub-cores (which were reserved for 16S rRNA community analysis rather than assayed by GC-FID for background ethylene)."
+      ]
+    }
+  }
+}

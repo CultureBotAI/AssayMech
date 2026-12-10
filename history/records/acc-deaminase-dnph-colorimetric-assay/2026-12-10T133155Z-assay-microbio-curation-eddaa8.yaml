@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/acc-deaminase-dnph-colorimetric-assay.yaml",
+    "slug": "acc-deaminase-dnph-colorimetric-assay"
+  },
+  "session": {
+    "id": "2026-12-10T133155Z-assay-microbio-curation-eddaa8",
+    "timestamp": "2026-12-10T13:31:55Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "details": "Author Wave 2 operational microbiology characterization assay AssayMech:acc-deaminase-dnph-colorimetric-assay (Dworkin-Foster ACC sole-nitrogen DNPH 540 nm ACC deaminase colorimetric assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC13754142/ and pinned METPO metadata."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source_id": "lo-scrudato-2012-pmc3380833",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3380833/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s2c": {
+      "section_title": "A chromosomally encoded inducible competence system allows quantification of gene expression",
+      "facts": [
+        "Introduces the chromosomal mini-Tn7-araC-PBAD-tfoX competence-induction system (A1552-TntfoX) induced with 0.02% L-arabinose."
+      ]
+    },
+    "xml:#s2d": {
+      "section_title": "Induction of natural competence is dependent on the cAMP level within cells",
+      "facts": [
+        "Contains Table 1 (strain/plasmid list, noting typo 'Delta-csqA-TntfoX') and Table 2 reporting transformation frequencies of 2.1 x 10^-4 (+/- 1.9 x 10^-4) for induced A1552-TntfoX and 7.1 x 10^-4 (+/- 4.7 x 10^-4) for Delta-cpdA vs <d.l. for uninduced and Delta-cyaA controls."
+      ]
+    },
+    "xml:#s2e": {
+      "section_title": "Quorum-sensing only regulates a subset of competence genes",
+      "facts": [
+        "Fig. 4A confirms <d.l. transformation in Delta-cqsA, Delta-cqsA Delta-luxS, and Delta-hapR competence controls."
+      ]
+    },
+    "xml:#s3a": {
+      "section_title": "Bacterial strains and plasmids",
+      "facts": [
+        "Refers to Table 1 for bacterial strains and plasmids and describes E. coli cloning (DH5alpha, PIR1/PIR2) and mating donor (S17-1lambda-pir) strains."
+      ]
+    },
+    "xml:#s3b": {
+      "section_title": "Media and growth conditions",
+      "facts": [
+        "V. cholerae cultures were always grown at 30 °C in LB medium with or without 0.02% arabinose."
+      ]
+    },
+    "xml:#s3h": {
+      "section_title": "Chitin-independent induction of competence",
+      "facts": [
+        "OD600 ~1.0 cultures (0.5 mL) were incubated horizontally for 5 h with 2 ug/mL A1552-LacZ-Kan gDNA, serially diluted, and 5 uL spotted in duplicate on plain LB agar and in triplicate on LB + 75 ug/mL kanamycin plates to calculate transformants/total CFU (>=3 experiments)."
+      ]
+    }
+  }
+}

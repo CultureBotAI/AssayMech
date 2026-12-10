@@ -1,0 +1,37 @@
+{
+  "source_id": "allard-massicotte-2016-pmc5137498",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5137498/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s1.2": {
+      "section_title": "A. thaliana root exudates attract B. subtilis.",
+      "facts": [
+        "Root exudates attracted WT B. subtilis NCIB 3610 in 3 biological replicates (Fig. 3, LB agar CFU counts), reduced to ~15% in mcpB mcpC and abolished in mcpB mcpC tlpC; separately, mcpB mcpC tlpC chemotaxed toward 1% yeast extract whereas a cheA mutant did not (Fig. S4)."
+      ]
+    },
+    "xml:#s3.1": {
+      "section_title": "Strains, media, and culture conditions.",
+      "facts": [
+        "B. subtilis NCIB 3610 WT and isogenic chemoreceptor/cheA deletion mutants were maintained in LB and tested against exudates prepared in MSN medium."
+      ]
+    },
+    "xml:#s3.4": {
+      "section_title": "Root exudate preparation.",
+      "facts": [
+        "0.22-um-filtered A. thaliana Col-0 seedling root exudates in MSN medium served as soluble attractants."
+      ]
+    },
+    "xml:#s3.5": {
+      "section_title": "Capillary assay.",
+      "facts": [
+        "Cells grown 3 h at 37 °C in 3 mL LB were washed twice in chemotaxis buffer, adjusted to OD600 = 0.002 (200 uL/well), exposed to 1-uL attractant capillaries for 45 min, rinsed, expelled, diluted, and enumerated by CFU counting (naming 1 mM alanine and water controls)."
+      ]
+    },
+    "xml:#sm1": {
+      "section_title": "SUPPLEMENTAL MATERIAL",
+      "facts": [
+        "Supplemental captions document water, MSN medium, and chemotaxis buffer controls in Fig. S3 (LB agar plating; replicate count omitted) and 1% yeast extract and cheA mutant controls across n = 4 replicates in Fig. S4."
+      ]
+    }
+  }
+}

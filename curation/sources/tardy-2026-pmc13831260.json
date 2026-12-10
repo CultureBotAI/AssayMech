@@ -1,0 +1,37 @@
+{
+  "source_id": "tardy-2026-pmc13831260",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13831260/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec0004": {
+      "section_title": "Data Description",
+      "facts": [
+        "Summarizes the river-warming mesocosm dataset and Fig. 2d mean +/- SE potential denitrification rates across n = 9 observations (3 weekly sampling times x 3 replicate aquaria per treatment; noting mismatched Zenodo accession numbers)."
+      ]
+    },
+    "xml:#sec0006": {
+      "section_title": "Sites and sample collection",
+      "facts": [
+        "Field collection sampled 40 L of surface river sediment (0-3 cm depth) sieved through a 2 mm mesh prior to mesocosm assembly."
+      ]
+    },
+    "xml:#sec0007": {
+      "section_title": "Experimental setup",
+      "facts": [
+        "Documents the 3-week mesocosm design (3 replicate aquaria per site and water-bath temperature, pebble biofilm inoculation, and glass-slide substrates for periphyton colonization)."
+      ]
+    },
+    "xml:#sec0008": {
+      "section_title": "Experimental monitoring",
+      "facts": [
+        "Describes collection and homogenization of upper 0-3 cm PVC-column sediment samples and razor-blade scraping of periphyton biofilms from glass slides (10 cm^2 mL^-1) prior to denitrification assays."
+      ]
+    },
+    "xml:#sec0010": {
+      "section_title": "Potential microbial activities measurement",
+      "facts": [
+        "Ten grams wet sediment or 10 mL periphyton suspension in 150-mL stoppered flasks with 10 mL KNO3 (2.16 g/L), 10 mL glucose (7.5 g/L)/glutamic acid (7.34 g/L), 3x He purge, and 15 mL C2H2 was shaken in the dark at 25 °C and headspace N2O measured at 3 h and 6 h by MTI GC (ng g^-1 wet sediment h^-1; periphyton typo 'ng cm2 h-1')."
+      ]
+    }
+  }
+}

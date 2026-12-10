@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/phage-adsorption-rate-kinetics-assay.yaml",
+    "slug": "phage-adsorption-rate-kinetics-assay"
+  },
+  "session": {
+    "id": "2026-12-10T134101Z-assay-microbio-curation-78fc07",
+    "timestamp": "2026-12-10T13:41:01Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "details": "Author Wave 2 operational microbiology characterization assay AssayMech:phage-adsorption-rate-kinetics-assay (Chloramphenicol-arrested bacteriophage adsorption rate constant (k) and endpoint kinetics assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC13780331/ and pinned METPO metadata."
+    }
+  ]
+}

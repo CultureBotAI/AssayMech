@@ -1,0 +1,158 @@
+{
+  "id": "AssayMech:o129-vibriostatic-disk-susceptibility-assay",
+  "name": "Vibriostatic agent O/129 (10 ug and 150 ug) susceptibility assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Assess bacterial susceptibility to the vibriostatic agent O/129 at 10 ug and 150 ug loadings (repeated twice per BfR NRL routine diagnostics) with explicit Vibrio cholerae ATCC 14035 susceptible and Aeromonas hydrophila ATCC 7966 resistant reference controls.",
+  "limitations": [
+    "The primary XML (PMC5592226) does not specify delivery format ('disk'/'disc' never appears in XML; slug retains 'disk' by convention) or chemical IUPAC name; agar base medium, O/129 carrier/supplier, inoculum density, incubation temperature/duration, and mm breakpoint are delegated to BfR National Reference Laboratory routine diagnostics and Farmer et al. (2003).",
+    "Results in Table 2 collapse 10 ug and 150 ug outcomes into a single binary row across 20 Vibrio navarrensis isolates (100% susceptible) without reporting zone diameters in mm.",
+    "Source-internal syntactic quirk in s2: V. cholerae ATCC 14035 (susceptibility to O/129) is placed inside a sentence describing 'functionality of liquid growth media supplemented with 1% NaCl', leaving the 1% NaCl status and solid-vs-liquid format of the O/129 test ambiguous.",
+    "This record defines an operational vibriostatic susceptibility test and assigns no O/129 susceptibility status to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5592226/",
+      "title": "Diversity of Vibrio navarrensis Revealed by Genomic Comparison: Veterinary Isolates Are Related to Strains Associated with Human Illness and Sewage Isolates While Seawater Strains Are More Distant",
+      "claim": "Twenty Vibrio navarrensis strains were tested (biochemical testing repeated twice) for sensitivity to vibriostatic agent O/129 at 10 ug and 150 ug following BfR NRL routine diagnostics (Farmer et al., 2003), using V. cholerae ATCC 14035 (susceptible) and A. hydrophila ATCC 7966 (resistant) as controls (delivery format—disk/tablet/agar—not stated verbatim).",
+      "locator": "xml:#s2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5592226/",
+      "title": "Diversity of Vibrio navarrensis Revealed by Genomic Comparison: Veterinary Isolates Are Related to Strains Associated with Human Illness and Sewage Isolates While Seawater Strains Are More Distant",
+      "claim": "Table 2 reports 20/20 (100%) V. navarrensis strains positive (susceptible) to O/129 (10 ug/150 ug) and 0 (0%) resistant.",
+      "locator": "xml:#s3",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000064",
+      "term_name": "tolerates",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO tolerates captures bacterial resistance (uninhibited growth) to vibriostatic agent O/129 (exemplified by the Aeromonas hydrophila ATCC 7966 resistant control).",
+          "locator": "/graphs/0/nodes/1513",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000065",
+      "term_name": "does not tolerate",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO does not tolerate captures bacterial growth inhibition (susceptibility/sensitivity) by vibriostatic agent O/129 at 10 ug and 150 ug loadings.",
+          "locator": "/graphs/0/nodes/1514",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Propagate strains in LB medium at 37 °C and test susceptibility to vibriostatic agent O/129 at 10 ug and 150 ug loadings (biochemical testing repeated twice) according to BfR NRL routine diagnostic procedures (Farmer et al., 2003), including susceptible Vibrio cholerae ATCC 14035 and resistant Aeromonas hydrophila ATCC 7966 control strains.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5592226/",
+        "title": "Diversity of Vibrio navarrensis Revealed by Genomic Comparison: Veterinary Isolates Are Related to Strains Associated with Human Illness and Sewage Isolates While Seawater Strains Are More Distant",
+        "claim": "Twenty Vibrio navarrensis strains were tested (biochemical testing repeated twice) for sensitivity to vibriostatic agent O/129 at 10 ug and 150 ug following BfR NRL routine diagnostics (Farmer et al., 2003), using V. cholerae ATCC 14035 (susceptible) and A. hydrophila ATCC 7966 (resistant) as controls (delivery format—disk/tablet/agar—not stated verbatim).",
+        "locator": "xml:#s2",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Susceptibility or resistance of Gram-negative rods to the vibriostatic agent O/129 at 10 ug and 150 ug.",
+    "readout": "Qualitative binary susceptibility (+ susceptible vs - resistant; 20/20 Vibrio navarrensis isolates scored susceptible to O/129 10 ug/150 ug in Table 2).",
+    "interpretation": "Susceptibility to O/129 at 10 ug and 150 ug operationally distinguishes O/129-susceptible Vibrio isolates from O/129-resistant comparators (such as Aeromonas hydrophila ATCC 7966) when verified against concurrent susceptible and resistant reference controls.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5592226/",
+        "title": "Diversity of Vibrio navarrensis Revealed by Genomic Comparison: Veterinary Isolates Are Related to Strains Associated with Human Illness and Sewage Isolates While Seawater Strains Are More Distant",
+        "claim": "Twenty Vibrio navarrensis strains were tested (biochemical testing repeated twice) for sensitivity to vibriostatic agent O/129 at 10 ug and 150 ug following BfR NRL routine diagnostics (Farmer et al., 2003), using V. cholerae ATCC 14035 (susceptible) and A. hydrophila ATCC 7966 (resistant) as controls (delivery format—disk/tablet/agar—not stated verbatim).",
+        "locator": "xml:#s2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5592226/",
+        "title": "Diversity of Vibrio navarrensis Revealed by Genomic Comparison: Veterinary Isolates Are Related to Strains Associated with Human Illness and Sewage Isolates While Seawater Strains Are More Distant",
+        "claim": "Table 2 reports 20/20 (100%) V. navarrensis strains positive (susceptible) to O/129 (10 ug/150 ug) and 0 (0%) resistant.",
+        "locator": "xml:#s3",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Vibrio cholerae ATCC 14035 included as the O/129-susceptible positive quality-control strain.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5592226/",
+          "title": "Diversity of Vibrio navarrensis Revealed by Genomic Comparison: Veterinary Isolates Are Related to Strains Associated with Human Illness and Sewage Isolates While Seawater Strains Are More Distant",
+          "claim": "Twenty Vibrio navarrensis strains were tested (biochemical testing repeated twice) for sensitivity to vibriostatic agent O/129 at 10 ug and 150 ug following BfR NRL routine diagnostics (Farmer et al., 2003), using V. cholerae ATCC 14035 (susceptible) and A. hydrophila ATCC 7966 (resistant) as controls (delivery format—disk/tablet/agar—not stated verbatim).",
+          "locator": "xml:#s2",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "Aeromonas hydrophila ATCC 7966 included as the O/129-resistant negative quality-control strain.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5592226/",
+          "title": "Diversity of Vibrio navarrensis Revealed by Genomic Comparison: Veterinary Isolates Are Related to Strains Associated with Human Illness and Sewage Isolates While Seawater Strains Are More Distant",
+          "claim": "Twenty Vibrio navarrensis strains were tested (biochemical testing repeated twice) for sensitivity to vibriostatic agent O/129 at 10 ug and 150 ug following BfR NRL routine diagnostics (Farmer et al., 2003), using V. cholerae ATCC 14035 (susceptible) and A. hydrophila ATCC 7966 (resistant) as controls (delivery format—disk/tablet/agar—not stated verbatim).",
+          "locator": "xml:#s2",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "Observed QC outcomes for V. cholerae ATCC 14035 and A. hydrophila ATCC 7966 are never reported in Results/Table 2, and no sterility blank was documented."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "O/129 delivery format (disk vs tablet vs agar), base medium formulation, explicit 1% NaCl status, inoculum turbidity, incubation temperature/duration, and quantitative zone-diameter cutoff (mm) are omitted from XML (delegated to BfR NRL / Farmer et al. 2003)."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:40:37Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/o129-vibriostatic-disk-susceptibility-assay/2026-12-10T134037Z-assay-microbio-curation-19c0a4.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:14:48Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/o129-vibriostatic-disk-susceptibility-assay/2026-12-10T141448Z-assay-microbio-curation-cf9407.yaml"
+    }
+  ]
+}

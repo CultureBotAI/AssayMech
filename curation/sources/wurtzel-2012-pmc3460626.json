@@ -1,0 +1,25 @@
+{
+  "source_id": "wurtzel-2012-pmc3460626",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3460626/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s2c": {
+      "section_title": "Effect of growth temperature on the expression of genes encoding phenazine biosynthesis enzymes",
+      "facts": [
+        "WT PA14 produced elevated pyocyanin at 37 °C relative to 28 °C in exponential-to-stationary and stationary phases, with isogenic Delta-phzM included as the genetic negative control in Fig. 3A (numeric values plotted graphically only)."
+      ]
+    },
+    "xml:#s3a": {
+      "section_title": "Strains, mutant construction and culture conditions",
+      "facts": [
+        "E. coli and P. aeruginosa strains were cultivated in Luria broth (LB; Lennox formulation) unless otherwise noted."
+      ]
+    },
+    "xml:#s3q": {
+      "section_title": "Pyocyanin assay",
+      "facts": [
+        "One milliliter culture supernatant was extracted with 0.6 mL chloroform, the organic layer back-extracted into 1 mL 0.2 N HCl, centrifuged, 0.8 mL aqueous phase removed, and A520 multiplied by 30 ('the dilution factor') and 17.072 (unit unstated)."
+      ]
+    }
+  }
+}

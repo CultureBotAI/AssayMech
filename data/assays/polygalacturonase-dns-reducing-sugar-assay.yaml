@@ -1,0 +1,136 @@
+{
+  "id": "AssayMech:polygalacturonase-dns-reducing-sugar-assay",
+  "name": "Polygalacturonic acid DNS reducing-sugar pectinase spectrophotometric assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify extracellular microbial polygalacturonase (pectinase) activity in cell-free liquid culture supernatants by reacting 200 uL crude extract with 800 uL of 0.5% (w/v) polygalacturonic acid in 50 mM glycine-NaOH buffer (pH 10.5) at 55 C for 10 min and quantifying liberated reducing sugars (D-(+)-galacturonic acid equivalents, U/mL) via the dinitrosalicylic acid (DNS) spectrophotometric assay against a heat-inactivated enzyme control (95 C, 30 min).",
+  "method": {
+    "summary": "Dilute colonies in 0.9% (w/v) NaCl to OD600 ~0.6, inoculate 100 mL agar-free pH 10.5 citrus-pectin screening broth in 500 mL Erlenmeyer flasks, incubate at 37 C and 200 rpm for 48 h, centrifuge at 5,000 x g and 4 C for 30 min to collect cell-free supernatant, incubate 200 uL crude enzyme supernatant with 800 uL of 0.5% (w/v) polygalacturonic acid in 50 mM glycine-NaOH buffer (pH 10.5) at 55 C for 10 min, and quantify released reducing sugars by DNS spectrophotometry against a matched heat-inactivated crude enzyme control (95 C, 30 min).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+        "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+        "locator": "xml:#mbo370058-sec-0050",
+        "claim": "Secondary screening cultivates OD600 ~0.6 inocula in 100 mL agar-free pH 10.5 pectin broth (37 C, 200 rpm, 48 h), harvests supernatant (5,000 x g, 4 C, 30 min), reacts 200 uL supernatant with 800 uL 0.5% (w/v) polygalacturonic acid in 50 mM glycine-NaOH (pH 10.5) at 55 C for 10 min, and quantifies D-(+)-galacturonic acid reducing sugars by DNS spectrophotometry against a 95 C 30 min heat-inactivated crude enzyme control.",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Enzymatic hydrolysis of polygalacturonic acid liberating D-(+)-galacturonic acid reducing sugars in cell-free culture supernatant.",
+    "readout": "Volumetric pectinase activity (U/mL), where 1 U is defined as the enzyme amount releasing 1 umol of reducing sugars as D-(+)-galacturonic acid per minute under the defined reaction conditions.",
+    "interpretation": "Net DNS reducing-sugar release above the matched 95 C heat-inactivated enzyme control quantifies volumetric polygalacturonase activity in U/mL under the specified pH (10.5), temperature (55 C), and reaction time (10 min).",
+    "unit": "U/mL",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+        "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+        "locator": "xml:#mbo370058-sec-0050",
+        "claim": "Secondary screening cultivates OD600 ~0.6 inocula in 100 mL agar-free pH 10.5 pectin broth (37 C, 200 rpm, 48 h), harvests supernatant (5,000 x g, 4 C, 30 min), reacts 200 uL supernatant with 800 uL 0.5% (w/v) polygalacturonic acid in 50 mM glycine-NaOH (pH 10.5) at 55 C for 10 min, and quantifies D-(+)-galacturonic acid reducing sugars by DNS spectrophotometry against a 95 C 30 min heat-inactivated crude enzyme control.",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+        "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+        "locator": "xml:#mbo370058-sec-0270",
+        "claim": "Secondary liquid DNS results report alkaline pectinase activities of 0.03 to 0.15 U/mL and note isolate LBW 448 displayed 3-4x higher liquid activity despite similar plate PI (1.4), reflecting product-appearance measurement versus plate substrate disappearance.",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Heat-inactivated crude enzyme supernatant control (heated at 95 C for 30 min) assayed identically in the polygalacturonic acid DNS reaction.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+          "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+          "locator": "xml:#mbo370058-sec-0050",
+          "claim": "Secondary screening cultivates OD600 ~0.6 inocula in 100 mL agar-free pH 10.5 pectin broth (37 C, 200 rpm, 48 h), harvests supernatant (5,000 x g, 4 C, 30 min), reacts 200 uL supernatant with 800 uL 0.5% (w/v) polygalacturonic acid in 50 mM glycine-NaOH (pH 10.5) at 55 C for 10 min, and quantifies D-(+)-galacturonic acid reducing sugars by DNS spectrophotometry against a 95 C 30 min heat-inactivated crude enzyme control.",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Liquid DNS reducing-sugar activity (product appearance) can diverge from solid-agar iodine plate halo indices (substrate disappearance): in Oluoch et al. (2025) Section 3.1.2, isolate LBW 448 yielded 3-4x higher liquid activity (0.15 U/mL) despite showing a similar plate PI (1.4; see AssayMech:pectinase-iodine-plate-assay).",
+    "DNS is a general reducing-sugar chromogen that responds to any reducing ends present in crude culture extracts, making the matched heat-inactivated enzyme control (95 C, 30 min) mandatory to subtract background reducing compounds.",
+    "The cited assay conditions (pH 10.5 glycine-NaOH buffer, 55 C, 10 min) target alkaline thermotolerant pectinases and require buffer/temperature adaptation for neutrophilic or mesophilic enzymes; note Section 2.1.2 cross-references 'section 2.2.1' where the agar-free basal pectin medium is actually defined in Section 2.1.1.",
+    "This record defines an operational liquid polygalacturonase DNS assay and assigns no enzymatic activity value to any organism."
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000013",
+      "term_name": "hydrolyzes",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "locator": "/graphs/0/nodes/1468",
+          "source_license": "CC-BY-4.0",
+          "claim": "METPO object property hydrolyzes tested via enzymatic cleavage of polygalacturonic acid to D-(+)-galacturonic acid reducing sugars."
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000302",
+      "term_name": "shows activity of",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "locator": "/graphs/0/nodes/1561",
+          "source_license": "CC-BY-4.0",
+          "claim": "METPO object property shows activity of tested via quantitative polygalacturonase/pectinase enzymatic units (U/mL) in crude supernatant."
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+      "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+      "locator": "xml:#mbo370058-sec-0050",
+      "claim": "Secondary screening cultivates OD600 ~0.6 inocula in 100 mL agar-free pH 10.5 pectin broth (37 C, 200 rpm, 48 h), harvests supernatant (5,000 x g, 4 C, 30 min), reacts 200 uL supernatant with 800 uL 0.5% (w/v) polygalacturonic acid in 50 mM glycine-NaOH (pH 10.5) at 55 C for 10 min, and quantifies D-(+)-galacturonic acid reducing sugars by DNS spectrophotometry against a 95 C 30 min heat-inactivated crude enzyme control.",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+      "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+      "locator": "xml:#mbo370058-sec-0270",
+      "claim": "Secondary liquid DNS results report alkaline pectinase activities of 0.03 to 0.15 U/mL and note isolate LBW 448 displayed 3-4x higher liquid activity despite similar plate PI (1.4), reflecting product-appearance measurement versus plate substrate disappearance.",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact DNS reagent composition, boiling development duration, spectrophotometric detection wavelength, and D-(+)-galacturonic acid calibration curve range are deferred to Wang et al. (1997) and Oluoch et al. (2018)."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T07:22:09Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Create split microbiology operational assay per independent adversarial review",
+      "history_file": "history/records/polygalacturonase-dns-reducing-sugar-assay/2026-12-10T072209Z-assay-microbio-curation-3ba7f2.yaml"
+    }
+  ]
+}

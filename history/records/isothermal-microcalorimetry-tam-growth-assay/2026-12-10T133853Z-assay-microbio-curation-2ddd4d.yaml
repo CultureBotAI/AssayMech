@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/isothermal-microcalorimetry-tam-growth-assay.yaml",
+    "slug": "isothermal-microcalorimetry-tam-growth-assay"
+  },
+  "session": {
+    "id": "2026-12-10T133853Z-assay-microbio-curation-2ddd4d",
+    "timestamp": "2026-12-10T13:38:53Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "details": "Author Wave 2 operational microbiology characterization assay AssayMech:isothermal-microcalorimetry-tam-growth-assay (TAM III 48-channel isothermal batch microcalorimetry microbial growth and susceptibility assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC6958376/ and pinned METPO metadata."
+    }
+  ]
+}

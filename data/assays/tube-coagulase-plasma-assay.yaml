@@ -1,0 +1,128 @@
+{
+  "id": "AssayMech:tube-coagulase-plasma-assay",
+  "name": "Tube coagulase rabbit-plasma clotting assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Detect free extracellular bacterial coagulase activity by inoculating pure catalase-positive staphylococcal isolates into rabbit plasma tubes and observing visible fibrin clot formation.",
+  "limitations": [
+    "Coagulase positivity alone is not 100% specific for Staphylococcus aureus because other coagulase-positive staphylococci (and citrate-utilizing organisms in citrated plasma) can clot plasma; in the cited study, 63/150 nasal isolates were coagulase-positive while 53/150 matched the full phenotypic presumptive S. aureus profile (including DNase), and 3 selected multidrug-resistant isolates (VITKV25, VITKV32, VITKV39) were subsequently confirmed by 16S rRNA sequencing.",
+    "Fibrinolysin (staphylokinase) activity during prolonged incubation can dissolve an initially formed clot if tubes are not inspected at early timepoints (classically 4 h before overnight reading).",
+    "The cited primary paper specifies commercial HiMedia rabbit plasma without stating exact plasma dilution, incubation duration/temperature, or concurrent coagulase-positive and coagulase-negative control strains.",
+    "This record defines an operational coagulase clotting assay and assigns no coagulase status to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417121/",
+      "title": "Targeted inhibition of mecA and agrA genes in clinical MRSA isolates by natural bioactive compounds",
+      "claim": "Subcultured staphylococcal colonies are assessed for coagulase production using the tube coagulase test with rabbit plasma (HiMedia).",
+      "locator": "xml:#s2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417121/",
+      "title": "Targeted inhibition of mecA and agrA genes in clinical MRSA isolates by natural bioactive compounds",
+      "claim": "Visible clot formation defines a positive tube coagulase test; 63/150 nasal swab isolates tested coagulase-positive compared with 53/150 matching the complete S. aureus profile.",
+      "locator": "xml:#s3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417121/",
+      "title": "Targeted inhibition of mecA and agrA genes in clinical MRSA isolates by natural bioactive compounds",
+      "claim": "Discussion notes tube coagulase as a standard test differentiating S. aureus from coagulase-negative Staphylococcus species within a multi-assay workflow.",
+      "locator": "xml:#s4",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1007089",
+      "term_name": "coagulase activity",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO coagulase activity is the phenotype class assessed operationally by rabbit-plasma clotting, distinct from coagulase positive and coagulase negative outcome classes.",
+          "locator": "/graphs/0/nodes/1449",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Inoculate isolated subcultured colonies into rabbit plasma (HiMedia) for the tube coagulase test following standard microbiological procedure, incubate, and inspect tubes visually for visible plasma clot formation.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417121/",
+        "title": "Targeted inhibition of mecA and agrA genes in clinical MRSA isolates by natural bioactive compounds",
+        "claim": "Subcultured staphylococcal colonies are assessed for coagulase production using the tube coagulase test with rabbit plasma (HiMedia).",
+        "locator": "xml:#s2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417121/",
+        "title": "Targeted inhibition of mecA and agrA genes in clinical MRSA isolates by natural bioactive compounds",
+        "claim": "Visible clot formation defines a positive tube coagulase test; 63/150 nasal swab isolates tested coagulase-positive compared with 53/150 matching the complete S. aureus profile.",
+        "locator": "xml:#s3",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Extracellular coagulase-mediated conversion of soluble rabbit-plasma fibrinogen to an insoluble fibrin clot.",
+    "readout": "Qualitative visual observation of visible clot formation in rabbit plasma tubes.",
+    "interpretation": "Visible fibrin clotting indicates coagulase activity differentiating coagulase-positive from coagulase-negative staphylococci; interpret alongside Gram stain, catalase, DNase, and molecular confirmation where species identity is required.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417121/",
+        "title": "Targeted inhibition of mecA and agrA genes in clinical MRSA isolates by natural bioactive compounds",
+        "claim": "Visible clot formation defines a positive tube coagulase test; 63/150 nasal swab isolates tested coagulase-positive compared with 53/150 matching the complete S. aureus profile.",
+        "locator": "xml:#s3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417121/",
+        "title": "Targeted inhibition of mecA and agrA genes in clinical MRSA isolates by natural bioactive compounds",
+        "claim": "Discussion notes tube coagulase as a standard test differentiating S. aureus from coagulase-negative Staphylococcus species within a multi-assay workflow.",
+        "locator": "xml:#s4",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "The cited study did not report parallel coagulase-positive (e.g., S. aureus ATCC 25923) and coagulase-negative (e.g., S. epidermidis) reference control strains or uninoculated plasma blanks."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact plasma volume, plasma dilution factor, anticoagulant (EDTA vs citrate), incubation temperature, and reading times (e.g., 4 h and 24 h) are not stated in Section 2.2."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:42:16Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/tube-coagulase-plasma-assay/2026-12-10T064216Z-assay-microbio-curation-029731.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:20:42Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/tube-coagulase-plasma-assay/2026-12-10T072042Z-assay-microbio-curation-978ef9.yaml"
+    }
+  ]
+}

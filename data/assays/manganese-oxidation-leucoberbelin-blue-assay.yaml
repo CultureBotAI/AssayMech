@@ -1,0 +1,236 @@
+{
+  "id": "AssayMech:manganese-oxidation-leucoberbelin-blue-assay",
+  "name": "Leucoberbelin blue (LBB) colorimetric Mn(II) oxidation assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Detect and quantify microbial whole-cell and purified-enzyme Mn(II) oxidation to high-valent Mn(III/IV) oxides via leucoberbelin blue (LBB) colorimetric dye oxidation measured at 620 nm against a KMnO4 standard curve, applied to aerobic photoautotrophic Georhizobium sp. MAB10 cultures in MnCO3-supplemented basal medium and in vitro reactions of purified recombinant multicopper oxidase GE001273 (0.55 uM) with 5 mM MnCl2 and 0.25 mM CuCl2 in 10 mM HEPES (pH 7.5).",
+  "limitations": [
+    "Leucoberbelin blue (LBB) reacts colorimetrically with oxidized Mn(III/IV) species and is calibrated against KMnO4 (Mn(VII)) equivalents, so LBB alone quantifies total Mn-oxidizing equivalents without resolving Mn(III) versus Mn(IV) valence states or crystalline mineral phase (which required orthogonal SEM-EDS, XRD, XPS, and FTIR in s3-2).",
+    "LBB dye concentration, acid solvent composition, sample-to-LBB mixing ratio, color-development incubation time, in vitro reaction volume, exact overnight incubation duration (hours), and KMnO4 standard-curve concentrations are omitted from s2-3 and s2-5 and delegated to cited protocols (refs 36, 38, 39).",
+    "Source-internal unit and typographical discrepancies: (1) s3-5 reports specific enzyme activity verbatim as '5.84 ± 1.22 µmoL of Mn oxides per μmoL of GE001273 overnight' (capitalized 'µmoL' and an unquantified 'overnight' time denominator) while Fig. 5 XML alt-text prints 'Mn-oxide concentration in micromoles' (conflating molar amount with concentration), and s3-4 Fig. 4C plots whole-cell 'Mn oxide equivalents' in light versus dark (n = 3) without stating numeric units, exact MnCO3 concentration (20-50 mM in s2-1 vs 30 mM in s2-3), or sampling timepoint; (2) s3-2 prints 'Mn(VI)' verbatim instead of 'Mn(IV)' when reporting XPS validation of beta-MnO2.",
+    "No uninoculated abiotic MnCO3 light/dark control, killed-cell control, or heat-inactivated/catalytic-mutant GE001273 control is reported alongside the LBB measurements.",
+    "This record defines an operational colorimetric Mn(II)-oxidation assay and assigns no manganese-oxidation outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11708043/",
+      "title": "Genomic insights into the alphaproteobacterium Georhizobium sp. MAB10 revealed a pathway of Mn(II) oxidation-coupled anoxygenic photoautotrophy: a novel understanding of the biotic process in deep-sea ferromanganese nodule formation",
+      "claim": "Strain MAB10 was enriched and cultured aerobically in basal medium (after Yu and Leadbetter) containing 1 mM ammonia and 20-50 mM MnCO3 at 28 °C under light (50 mL in 150-mL flasks, 100 rpm, 60-65 umol m^-2 s^-1).",
+      "locator": "xml:#s2-1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11708043/",
+      "title": "Genomic insights into the alphaproteobacterium Georhizobium sp. MAB10 revealed a pathway of Mn(II) oxidation-coupled anoxygenic photoautotrophy: a novel understanding of the biotic process in deep-sea ferromanganese nodule formation",
+      "claim": "MAB10 cultivated aerobically in basal medium with 30 mM MnCO3 at 28 °C for 2 months was examined for Mn oxides using a colorimetric leucoberbelin blue (LBB) assay (Zhang et al., ref 36) alongside SEM-EDS, XRD, and FTIR.",
+      "locator": "xml:#s2-3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11708043/",
+      "title": "Genomic insights into the alphaproteobacterium Georhizobium sp. MAB10 revealed a pathway of Mn(II) oxidation-coupled anoxygenic photoautotrophy: a novel understanding of the biotic process in deep-sea ferromanganese nodule formation",
+      "claim": "Recombinant GE001273 expressed in E. coli BL21(DE3) (0.5 mM IPTG + 0.25 mM CuCl2, 16 °C, 20 h; cells harvested, washed, sonicated, HisTrap FF-purified in 10 mM HEPES pH 7.5 to 1.38 mg mL^-1) was assayed at 0.55 uM with 5 mM MnCl2, 0.25 mM CuCl2, and 10 mM HEPES (pH 7.5) overnight at room temperature; LBB solution was added and Mn oxides were quantified at 620 nm (Hitachi U-2900 UV/VIS) against a KMnO4 standard curve.",
+      "locator": "xml:#s2-5",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11708043/",
+      "title": "Genomic insights into the alphaproteobacterium Georhizobium sp. MAB10 revealed a pathway of Mn(II) oxidation-coupled anoxygenic photoautotrophy: a novel understanding of the biotic process in deep-sea ferromanganese nodule formation",
+      "claim": "Photoautotrophic MAB10 formed 1-5 um dark Mn-oxide particles confirmed as pyrolusite (beta-MnO2) by XRD and FTIR (400-800 cm^-1 Mn-O peak), with XPS showing oxidized Mn increasing from 15.8% to 24.28% and Mn(II) decreasing from 23.5% to 16.10% (printed verbatim with typo 'Mn(VI)').",
+      "locator": "xml:#s3-2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11708043/",
+      "title": "Genomic insights into the alphaproteobacterium Georhizobium sp. MAB10 revealed a pathway of Mn(II) oxidation-coupled anoxygenic photoautotrophy: a novel understanding of the biotic process in deep-sea ferromanganese nodule formation",
+      "claim": "Whole-cell Mn-oxide equivalents (Fig. 4C, n = 3) were significantly higher under light conditions than under dark conditions in MAB10 cultures.",
+      "locator": "xml:#s3-4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11708043/",
+      "title": "Genomic insights into the alphaproteobacterium Georhizobium sp. MAB10 revealed a pathway of Mn(II) oxidation-coupled anoxygenic photoautotrophy: a novel understanding of the biotic process in deep-sea ferromanganese nodule formation",
+      "claim": "Purified recombinant 100.7 kDa GE001273 catalyzed Mn-oxide formation at 5.84 +/- 1.22 umol Mn oxides per umol GE001273 overnight (printed verbatim 'µmoL', n = 4, Fig. 5B; Fig. 5 XML alt-text prints 'Mn-oxide concentration in micromoles') compared with enzyme-free 10 mM HEPES (pH 7.5) + MnCl2 + CuCl2 + LBB control.",
+      "locator": "xml:#s3-5",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000016",
+      "term_name": "oxidizes",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO oxidizes captures microbial whole-cell and enzymatic Mn(II) oxidation to high-valent Mn(III/IV) oxides detected colorimetrically at 620 nm using leucoberbelin blue (LBB).",
+          "locator": "/graphs/0/nodes/1471",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000302",
+      "term_name": "shows activity of",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO shows activity of captures in vitro Mn(II)-oxidizing catalytic activity quantified for purified recombinant outer-membrane multicopper oxidase GE001273 via the LBB colorimetric assay.",
+          "locator": "/graphs/0/nodes/1561",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "For whole-cell Mn(II) oxidation, cultivate Georhizobium sp. MAB10 aerobically at 28 °C in basal medium (1 mM ammonia, 20-50 mM MnCO3 in s2-1; 30 mM MnCO3 for 2 months in s2-3; 50 mL in 150-mL flasks at 100 rpm and 60-65 umol m^-2 s^-1 light in s2-1, or dark comparator in s3-4) and confirm/quantify Mn oxides by colorimetric leucoberbelin blue (LBB) assay (Zhang et al., ref 36) (s2-3, s3-4). For purified-enzyme Mn(II)-oxidizing activity, express recombinant GE001273 in E. coli BL21(DE3) (0.5 mM IPTG + 0.25 mM CuCl2 at 16 °C for 20 h), harvest, wash, sonicate, and HisTrap FF-purify in 10 mM HEPES (pH 7.5; 300 mM imidazole elution to 1.38 mg mL^-1), then incubate 0.55 uM purified GE001273 with 5 mM MnCl2, 0.25 mM CuCl2, and 10 mM HEPES (pH 7.5) overnight at room temperature alongside enzyme-free reagent controls, add LBB solution to visualize Mn(II) oxidation, and quantify Mn oxides at 620 nm (Hitachi U-2900 UV/VIS spectrometer) against a KMnO4 standard curve (s2-5, s3-5).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11708043/",
+        "title": "Genomic insights into the alphaproteobacterium Georhizobium sp. MAB10 revealed a pathway of Mn(II) oxidation-coupled anoxygenic photoautotrophy: a novel understanding of the biotic process in deep-sea ferromanganese nodule formation",
+        "claim": "Recombinant GE001273 expressed in E. coli BL21(DE3) (0.5 mM IPTG + 0.25 mM CuCl2, 16 °C, 20 h; cells harvested, washed, sonicated, HisTrap FF-purified in 10 mM HEPES pH 7.5 to 1.38 mg mL^-1) was assayed at 0.55 uM with 5 mM MnCl2, 0.25 mM CuCl2, and 10 mM HEPES (pH 7.5) overnight at room temperature; LBB solution was added and Mn oxides were quantified at 620 nm (Hitachi U-2900 UV/VIS) against a KMnO4 standard curve.",
+        "locator": "xml:#s2-5",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11708043/",
+        "title": "Genomic insights into the alphaproteobacterium Georhizobium sp. MAB10 revealed a pathway of Mn(II) oxidation-coupled anoxygenic photoautotrophy: a novel understanding of the biotic process in deep-sea ferromanganese nodule formation",
+        "claim": "MAB10 cultivated aerobically in basal medium with 30 mM MnCO3 at 28 °C for 2 months was examined for Mn oxides using a colorimetric leucoberbelin blue (LBB) assay (Zhang et al., ref 36) alongside SEM-EDS, XRD, and FTIR.",
+        "locator": "xml:#s2-3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11708043/",
+        "title": "Genomic insights into the alphaproteobacterium Georhizobium sp. MAB10 revealed a pathway of Mn(II) oxidation-coupled anoxygenic photoautotrophy: a novel understanding of the biotic process in deep-sea ferromanganese nodule formation",
+        "claim": "Strain MAB10 was enriched and cultured aerobically in basal medium (after Yu and Leadbetter) containing 1 mM ammonia and 20-50 mM MnCO3 at 28 °C under light (50 mL in 150-mL flasks, 100 rpm, 60-65 umol m^-2 s^-1).",
+        "locator": "xml:#s2-1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11708043/",
+        "title": "Genomic insights into the alphaproteobacterium Georhizobium sp. MAB10 revealed a pathway of Mn(II) oxidation-coupled anoxygenic photoautotrophy: a novel understanding of the biotic process in deep-sea ferromanganese nodule formation",
+        "claim": "Whole-cell Mn-oxide equivalents (Fig. 4C, n = 3) were significantly higher under light conditions than under dark conditions in MAB10 cultures.",
+        "locator": "xml:#s3-4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11708043/",
+        "title": "Genomic insights into the alphaproteobacterium Georhizobium sp. MAB10 revealed a pathway of Mn(II) oxidation-coupled anoxygenic photoautotrophy: a novel understanding of the biotic process in deep-sea ferromanganese nodule formation",
+        "claim": "Purified recombinant 100.7 kDa GE001273 catalyzed Mn-oxide formation at 5.84 +/- 1.22 umol Mn oxides per umol GE001273 overnight (printed verbatim 'µmoL', n = 4, Fig. 5B; Fig. 5 XML alt-text prints 'Mn-oxide concentration in micromoles') compared with enzyme-free 10 mM HEPES (pH 7.5) + MnCl2 + CuCl2 + LBB control.",
+        "locator": "xml:#s3-5",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Biogenic whole-cell and recombinant-enzyme oxidation of Mn(II) to high-valent manganese oxides (Mn(III/IV)) reactive with leucoberbelin blue (LBB).",
+    "readout": "Qualitative blue colorimetric development upon LBB addition and quantitative 620 nm spectrophotometric absorbance calibrated against KMnO4 standards, reported in vitro as 5.84 +/- 1.22 umol Mn oxides per umol GE001273 overnight (printed verbatim as 'µmoL', n = 4; Fig. 5 XML alt-text prints 'Mn-oxide concentration in micromoles') and in whole cells as light-versus-dark Mn-oxide equivalents (Fig. 4C, n = 3; no numeric unit printed in prose).",
+    "interpretation": "Elevated 620 nm LBB absorbance relative to enzyme-free HEPES/MnCl2/CuCl2 controls (or dark whole-cell comparators) indicates formation of oxidized Mn(III/IV) species from Mn(II); mineral phase identification (e.g., pyrolusite beta-MnO2) and valence assignment require orthogonal XRD, FTIR, or XPS confirmation.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11708043/",
+        "title": "Genomic insights into the alphaproteobacterium Georhizobium sp. MAB10 revealed a pathway of Mn(II) oxidation-coupled anoxygenic photoautotrophy: a novel understanding of the biotic process in deep-sea ferromanganese nodule formation",
+        "claim": "Recombinant GE001273 expressed in E. coli BL21(DE3) (0.5 mM IPTG + 0.25 mM CuCl2, 16 °C, 20 h; cells harvested, washed, sonicated, HisTrap FF-purified in 10 mM HEPES pH 7.5 to 1.38 mg mL^-1) was assayed at 0.55 uM with 5 mM MnCl2, 0.25 mM CuCl2, and 10 mM HEPES (pH 7.5) overnight at room temperature; LBB solution was added and Mn oxides were quantified at 620 nm (Hitachi U-2900 UV/VIS) against a KMnO4 standard curve.",
+        "locator": "xml:#s2-5",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11708043/",
+        "title": "Genomic insights into the alphaproteobacterium Georhizobium sp. MAB10 revealed a pathway of Mn(II) oxidation-coupled anoxygenic photoautotrophy: a novel understanding of the biotic process in deep-sea ferromanganese nodule formation",
+        "claim": "MAB10 cultivated aerobically in basal medium with 30 mM MnCO3 at 28 °C for 2 months was examined for Mn oxides using a colorimetric leucoberbelin blue (LBB) assay (Zhang et al., ref 36) alongside SEM-EDS, XRD, and FTIR.",
+        "locator": "xml:#s2-3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11708043/",
+        "title": "Genomic insights into the alphaproteobacterium Georhizobium sp. MAB10 revealed a pathway of Mn(II) oxidation-coupled anoxygenic photoautotrophy: a novel understanding of the biotic process in deep-sea ferromanganese nodule formation",
+        "claim": "Whole-cell Mn-oxide equivalents (Fig. 4C, n = 3) were significantly higher under light conditions than under dark conditions in MAB10 cultures.",
+        "locator": "xml:#s3-4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11708043/",
+        "title": "Genomic insights into the alphaproteobacterium Georhizobium sp. MAB10 revealed a pathway of Mn(II) oxidation-coupled anoxygenic photoautotrophy: a novel understanding of the biotic process in deep-sea ferromanganese nodule formation",
+        "claim": "Purified recombinant 100.7 kDa GE001273 catalyzed Mn-oxide formation at 5.84 +/- 1.22 umol Mn oxides per umol GE001273 overnight (printed verbatim 'µmoL', n = 4, Fig. 5B; Fig. 5 XML alt-text prints 'Mn-oxide concentration in micromoles') compared with enzyme-free 10 mM HEPES (pH 7.5) + MnCl2 + CuCl2 + LBB control.",
+        "locator": "xml:#s3-5",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Enzyme-free reagent control (10 mM HEPES buffer pH 7.5 plus 5 mM MnCl2 and 0.25 mM CuCl2 reacted with LBB; condition 1 in Fig. 5B, n = 4) assayed in parallel with purified recombinant GE001273, calibrated using known KMnO4 concentrations.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11708043/",
+          "title": "Genomic insights into the alphaproteobacterium Georhizobium sp. MAB10 revealed a pathway of Mn(II) oxidation-coupled anoxygenic photoautotrophy: a novel understanding of the biotic process in deep-sea ferromanganese nodule formation",
+          "claim": "Recombinant GE001273 expressed in E. coli BL21(DE3) (0.5 mM IPTG + 0.25 mM CuCl2, 16 °C, 20 h; cells harvested, washed, sonicated, HisTrap FF-purified in 10 mM HEPES pH 7.5 to 1.38 mg mL^-1) was assayed at 0.55 uM with 5 mM MnCl2, 0.25 mM CuCl2, and 10 mM HEPES (pH 7.5) overnight at room temperature; LBB solution was added and Mn oxides were quantified at 620 nm (Hitachi U-2900 UV/VIS) against a KMnO4 standard curve.",
+          "locator": "xml:#s2-5",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11708043/",
+          "title": "Genomic insights into the alphaproteobacterium Georhizobium sp. MAB10 revealed a pathway of Mn(II) oxidation-coupled anoxygenic photoautotrophy: a novel understanding of the biotic process in deep-sea ferromanganese nodule formation",
+          "claim": "Purified recombinant 100.7 kDa GE001273 catalyzed Mn-oxide formation at 5.84 +/- 1.22 umol Mn oxides per umol GE001273 overnight (printed verbatim 'µmoL', n = 4, Fig. 5B; Fig. 5 XML alt-text prints 'Mn-oxide concentration in micromoles') compared with enzyme-free 10 mM HEPES (pH 7.5) + MnCl2 + CuCl2 + LBB control.",
+          "locator": "xml:#s3-5",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "Dark-incubated Georhizobium sp. MAB10 whole-cell cultures assayed in parallel with illuminated cultures (n = 3, Fig. 4C) to evaluate light-enhanced Mn-oxide production.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11708043/",
+          "title": "Genomic insights into the alphaproteobacterium Georhizobium sp. MAB10 revealed a pathway of Mn(II) oxidation-coupled anoxygenic photoautotrophy: a novel understanding of the biotic process in deep-sea ferromanganese nodule formation",
+          "claim": "Whole-cell Mn-oxide equivalents (Fig. 4C, n = 3) were significantly higher under light conditions than under dark conditions in MAB10 cultures.",
+          "locator": "xml:#s3-4",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No uninoculated abiotic basal-medium + MnCO3 light/dark control, killed-cell MAB10 control, heat-inactivated or active-site-mutant GE001273 control, or CuCl2-omission control is reported for the whole-cell or in vitro LBB assays."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "LBB dye concentration, acid solvent formulation, sample-to-LBB volume ratio, post-addition incubation time, in vitro reaction volume, exact overnight incubation duration in hours, KMnO4 calibration range, and exact MnCO3 concentration and sampling timepoint for the whole-cell light/dark LBB comparison (Fig. 4C) are omitted from s2-3, s2-5, and s3-4."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T16:01:14Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/manganese-oxidation-leucoberbelin-blue-assay/2026-12-10T160114Z-assay-microbio-curation-7c8d5c.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:40:08Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "history_file": "history/records/manganese-oxidation-leucoberbelin-blue-assay/2026-12-10T164008Z-assay-microbio-curation-db4f7e.yaml"
+    }
+  ]
+}

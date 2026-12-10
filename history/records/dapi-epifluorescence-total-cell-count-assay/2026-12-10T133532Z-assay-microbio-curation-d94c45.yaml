@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/dapi-epifluorescence-total-cell-count-assay.yaml",
+    "slug": "dapi-epifluorescence-total-cell-count-assay"
+  },
+  "session": {
+    "id": "2026-12-10T133532Z-assay-microbio-curation-d94c45",
+    "timestamp": "2026-12-10T13:35:32Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "details": "Author Wave 2 operational microbiology characterization assay AssayMech:dapi-epifluorescence-total-cell-count-assay (Formaldehyde-fixed 0.2 um polycarbonate filter DAPI epifluorescence microbial count assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC13590890/ and pinned METPO metadata."
+    }
+  ]
+}

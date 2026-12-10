@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/atp-bioluminescence-viability-assay.yaml",
+    "slug": "atp-bioluminescence-viability-assay"
+  },
+  "session": {
+    "id": "2026-12-10T063549Z-assay-microbio-curation-71f440",
+    "timestamp": "2026-12-10T06:35:49Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "details": "Author operational microbiology characterization assay AssayMech:atp-bioluminescence-viability-assay (Luciferin-luciferase ATP bioluminescence (RLU) microbial detection assay) grounded in verified primary method source https://pmc.ncbi.nlm.nih.gov/articles/PMC5493863/ and pinned METPO metadata."
+    }
+  ]
+}

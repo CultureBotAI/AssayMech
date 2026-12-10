@@ -1,0 +1,350 @@
+{
+  "id": "AssayMech:bioelectrochemical-chronoamperometry-eet-assay",
+  "name": "Three-electrode bioelectrochemical chronoamperometry and turnover cyclic voltammetry extracellular electron transfer (EET) assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify bidirectional (outward anodic and inward cathodic) anaerobic microbial extracellular electron transfer (EET) in temperature-controlled (30 °C) two-chamber, three-electrode carbon-felt bioelectrochemical systems (BESs) poised at +0.303 V (anodic, 20 mM d,l-lactate) or -0.697 V (cathodic, 40 mM sodium fumarate) versus saturated Ag/AgCl by chronoamperometry (mA, μA·cm^-2, charge), low-scan-rate turnover cyclic voltammetry (2.0 mV·s^-1), and paired HPLC substrate/product analysis with and without supplemental riboflavin.",
+  "limitations": [
+    "All BES chambers lacked amino acid supplementation required for active Shewanella oneidensis MR-1 growth (resting-cell bioelectrocatalysis, with culture OD600 declining in outward ET by 22 h, leaving it unresolved whether the 22 h flavin rise reflected live secretion or cell lysis; sec4), and 12 h N2 bubbling left ~1% residual dissolved O2 (microoxic rather than strictly anoxic; sec2.2, sec2.4).",
+    "Section sec3.2 explicitly cautions that peak turnover CV current differences between outward (4.67 mA) and inward (-3.00 mA) ET should be interpreted qualitatively rather than quantitatively for ET kinetics in bioelectrochemical systems, and carbon-felt electrode impurities produce an abiotic CV peak near 0.1 V (CV0).",
+    "Source-internal contradictions and discrepancies: (1) M5 minimal medium HEPES buffer is listed as 10 mM in sec2.1 versus 100 mM in sec2.2 (and both sections print 'NH4SO4' instead of '(NH4)2SO4'); (2) the final sampling time point is reported as 44 h in sec2.6, 44.7 h in sec3.1 Fig. 3 caption, and 48 h in sec3.1 prose; (3) sec2.3 states 2 mL was removed per sampling (restoring 168 mL to 170 mL) whereas sec2.6 states ~1 mL was collected for HPLC (omitting the OD600 aliquot volume); and (4) sec3.1 prose mis-cites Fig. 2B as Fig. 2C (rendered 'Figure C' in stripped JATS text via nested empty xref) for outward ET lactate/acetate concentrations and cites Fig. 2AB (rendered 'Figure AB') for the first riboflavin injection.",
+    "This record defines an operational bioelectrochemical chronoamperometry and cyclic voltammetry assay and assigns no extracellular electron transfer outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13786953/",
+      "title": "Outward and Inward Electron Transfer Occur through Distinct Interfacial Electron Transfer Mechanisms for Anaerobic Shewanella oneidensis",
+      "claim": "WT S. oneidensis MR-1 (Δbfe excluded due to diminished FccA) was grown in LB (~18 h, 30 °C, 250 rpm), washed in M5 minimal medium (10 mM HEPES, printed 'NH4SO4', riboflavin-free), subcultured in M5 + 20 mM d,l-lactate + 0.01% w/v casamino acids (18-19 h to OD600 ~0.55), washed twice in carbon-free M5, resuspended anaerobically at OD600 = 3.78, and 9 mL injected into 170 mL BES (target OD600 = 0.2); abiotic controls received sterile medium.",
+      "locator": "xml:#sec2.1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13786953/",
+      "title": "Outward and Inward Electron Transfer Occur through Distinct Interfacial Electron Transfer Mechanisms for Anaerobic Shewanella oneidensis",
+      "claim": "Two-chamber jacketed (30 °C) glass BESs separated by CMI-7000S cation-exchange membrane used a 50 x 25 mm carbon-felt working electrode on Ti wire, graphite-rod counter electrode in PBS, and saturated Ag/AgCl reference electrode; working chambers contained 150.8 mL M5 base (100 mM HEPES, pH 7.2, printed 'NH4SO4') + riboflavin-free vitamins/minerals + 40 mM sodium fumarate (cathodic) or 20 mM d,l-lactate (anodic), N2-bubbled >=12 h (leaving ~1% residual O2).",
+      "locator": "xml:#sec2.2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13786953/",
+      "title": "Outward and Inward Electron Transfer Occur through Distinct Interfacial Electron Transfer Mechanisms for Anaerobic Shewanella oneidensis",
+      "claim": "Anaerobic 170 uM riboflavin stocks were N2-bubbled >=12 h (and pre-reduced at -0.697 V vs saturated Ag/AgCl for cathodic BESs); 2 mL additions replaced 2 mL removed for OD600/HPLC (restoring 168 to 170 mL, +2 uM RF), with a final +3 uM RF addition.",
+      "locator": "xml:#sec2.3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13786953/",
+      "title": "Outward and Inward Electron Transfer Occur through Distinct Interfacial Electron Transfer Mechanisms for Anaerobic Shewanella oneidensis",
+      "claim": "Riboflavin injection syringes were N2-flushed 3-4x; adequacy against O2 intrusion was supported by absent injection currents in abiotic controls (Fig. S1), no injection-induced acetate in biotic no-potential controls (Fig. S2), and clear (unoxidized) reduced riboflavin.",
+      "locator": "xml:#sec2.4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13786953/",
+      "title": "Outward and Inward Electron Transfer Occur through Distinct Interfacial Electron Transfer Mechanisms for Anaerobic Shewanella oneidensis",
+      "claim": "A 16-channel BioLogic VMP potentiostat ran chronoamperometry at -0.697 V (cathodic) and +0.303 V (anodic) vs saturated Ag/AgCl and CV at 2.0 mV·s^-1 from +0.303 to -0.697 V; biotic no-potential controls switched the channel off ~5 min post-inoculation.",
+      "locator": "xml:#sec2.5",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13786953/",
+      "title": "Outward and Inward Electron Transfer Occur through Distinct Interfacial Electron Transfer Mechanisms for Anaerobic Shewanella oneidensis",
+      "claim": "Approximately 1 mL culture samples collected at 0, 22, and 44 h were centrifuged (>16,000 RCF, 10 min) for HPLC (7-point 0.5-40 mM combined standards of d,l-lactate, sodium fumarate, acetate, succinate; method cited to Gruenberg and TerAvest 2023) and total flavin fluorescence (200 uL in black flat-bottomed 96-well plates, BioTek Synergy H1, background-subtracted).",
+      "locator": "xml:#sec2.6",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13786953/",
+      "title": "Outward and Inward Electron Transfer Occur through Distinct Interfacial Electron Transfer Mechanisms for Anaerobic Shewanella oneidensis",
+      "claim": "Without RF, outward ET peaked at 6.72 +/- 0.145 mA (6.26 h) with lactate-to-acetate conversion while inward ET remained unchanged until RF injection at ~22.5 h, peaking at -4.76 +/- 0.315 mA (26.22 h) with fumarate-to-succinate conversion (absent in abiotic Fig. S1 and no-potential Fig. S2 controls); peak current density (μA·cm^-2) and 20-h charge increased significantly post-RF for inward ET (p = 0.031, 0.027); prose cites 48 h vs Fig. 3 caption 44.7 h (525 nm flavin fluorescence) and mis-cites Fig. 2B as Fig. 2C (rendered 'Figure C' in stripped JATS text) and Fig. 2AB (rendered 'Figure AB') for the first riboflavin injection.",
+      "locator": "xml:#sec3.1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13786953/",
+      "title": "Outward and Inward Electron Transfer Occur through Distinct Interfacial Electron Transfer Mechanisms for Anaerobic Shewanella oneidensis",
+      "claim": "Combined chronoamperometry and turnover CV (2.0 mV·s^-1, 3 biological replicates, RF at ~2 h) showed featureless abiotic CV0 aside from a 0.1 V carbon-felt impurity peak, 1 pre-RF / 2 post-RF ET sites for outward ET (midpoint potentials -0.435 and 0.142 V vs Ag/AgCl; peak 4.67 mA), and 0 pre-RF / 1 post-RF site for inward ET (-0.455 V vs Ag/AgCl; peak -3.00 mA), explicitly cautioning qualitative-only kinetic interpretation.",
+      "locator": "xml:#sec3.2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13786953/",
+      "title": "Outward and Inward Electron Transfer Occur through Distinct Interfacial Electron Transfer Mechanisms for Anaerobic Shewanella oneidensis",
+      "claim": "Interprets outward ET as proceeding via OMC-bound (0.142 V) or freely diffusing flavin (-0.435 V) while inward ET relies on diffusive flavin (-0.455 V), and notes all BES groups lacked amino acids for active growth (OD600 dropped in outward ET by 22 h, leaving 22 h flavin rise ambiguous between secretion and cell lysis).",
+      "locator": "xml:#sec4",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1000805",
+      "term_name": "Electron transfer",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO Electron transfer directly captures outward (cell-to-anode) and inward (cathode-to-cell) extracellular electron transfer quantified by chronoamperometry, turnover cyclic voltammetry, and paired redox-substrate conversion.",
+          "locator": "/graphs/0/nodes/1225",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000009",
+      "term_name": "uses as electron donor",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO uses as electron donor captures bioelectrocatalytic utilization of d,l-lactate (oxidized to acetate in outward anodic ET) and a negatively poised cathode (-0.697 V vs Ag/AgCl in inward cathodic ET) as electron donors.",
+          "locator": "/graphs/0/nodes/1464",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000008",
+      "term_name": "uses as electron acceptor",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO uses as electron acceptor captures bioelectrocatalytic utilization of a positively poised anode (+0.303 V vs Ag/AgCl in outward anodic ET) and sodium fumarate (reduced to succinate in inward cathodic ET) as electron acceptors.",
+          "locator": "/graphs/0/nodes/1463",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Pre-grow S. oneidensis MR-1 in LB (30 °C, 250 rpm, ~18 h), wash in M5 minimal medium (riboflavin-free), subculture 200 uL (OD600 = 1.0) into 100 mL M5 + 20 mM d,l-lactate + 0.01% w/v casamino acids (30 °C, 250 rpm, 18-19 h to OD600 ~0.55), wash twice in carbon-free M5, resuspend anaerobically to OD600 = 3.78, and inject 9 mL into 161 mL working medium (total 170 mL, target OD600 = 0.2) (sec2.1, sec2.2). Assemble jacketed (30 °C) two-chamber glass BESs separated by a cation-exchange membrane (CMI-7000S) with a 50 x 25 mm carbon-felt working electrode on titanium wire, graphite-rod counter electrode in PBS, and saturated Ag/AgCl reference electrode behind a magnesia frit; fill working chamber with autoclaved M5 base (pH 7.2) plus filter-sterilized riboflavin-free vitamins, minerals, and either 20 mM d,l-lactate (anodic outward ET) or 40 mM sodium fumarate (cathodic inward ET), and bubble N2 >=12 h before applying potential (sec2.2). Using a 16-channel BioLogic VMP potentiostat, run chronoamperometry at +0.303 V (anodic) or -0.697 V (cathodic) vs saturated Ag/AgCl and turnover CV at 2.0 mV·s^-1 (+0.303 to -0.697 V) pre-inoculation (CV0), post-inoculation (CV1), and after anaerobic injection of 2 uM (and final 3 uM) riboflavin (cathodically pre-reduced at -0.697 V for cathodic BESs) (sec2.3, sec2.4, sec2.5, sec3.2). Sample ~1-2 mL at 0, 22, and 44/44.7 h for OD600, total flavin fluorescence (200 uL, black flat-bottomed 96-well plate, BioTek Synergy H1, 525 nm), and HPLC quantification of lactate, acetate, fumarate, and succinate against 0.5-40 mM standards (sec2.6, sec3.1).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13786953/",
+        "title": "Outward and Inward Electron Transfer Occur through Distinct Interfacial Electron Transfer Mechanisms for Anaerobic Shewanella oneidensis",
+        "claim": "WT S. oneidensis MR-1 (Δbfe excluded due to diminished FccA) was grown in LB (~18 h, 30 °C, 250 rpm), washed in M5 minimal medium (10 mM HEPES, printed 'NH4SO4', riboflavin-free), subcultured in M5 + 20 mM d,l-lactate + 0.01% w/v casamino acids (18-19 h to OD600 ~0.55), washed twice in carbon-free M5, resuspended anaerobically at OD600 = 3.78, and 9 mL injected into 170 mL BES (target OD600 = 0.2); abiotic controls received sterile medium.",
+        "locator": "xml:#sec2.1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13786953/",
+        "title": "Outward and Inward Electron Transfer Occur through Distinct Interfacial Electron Transfer Mechanisms for Anaerobic Shewanella oneidensis",
+        "claim": "Two-chamber jacketed (30 °C) glass BESs separated by CMI-7000S cation-exchange membrane used a 50 x 25 mm carbon-felt working electrode on Ti wire, graphite-rod counter electrode in PBS, and saturated Ag/AgCl reference electrode; working chambers contained 150.8 mL M5 base (100 mM HEPES, pH 7.2, printed 'NH4SO4') + riboflavin-free vitamins/minerals + 40 mM sodium fumarate (cathodic) or 20 mM d,l-lactate (anodic), N2-bubbled >=12 h (leaving ~1% residual O2).",
+        "locator": "xml:#sec2.2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13786953/",
+        "title": "Outward and Inward Electron Transfer Occur through Distinct Interfacial Electron Transfer Mechanisms for Anaerobic Shewanella oneidensis",
+        "claim": "Anaerobic 170 uM riboflavin stocks were N2-bubbled >=12 h (and pre-reduced at -0.697 V vs saturated Ag/AgCl for cathodic BESs); 2 mL additions replaced 2 mL removed for OD600/HPLC (restoring 168 to 170 mL, +2 uM RF), with a final +3 uM RF addition.",
+        "locator": "xml:#sec2.3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13786953/",
+        "title": "Outward and Inward Electron Transfer Occur through Distinct Interfacial Electron Transfer Mechanisms for Anaerobic Shewanella oneidensis",
+        "claim": "Riboflavin injection syringes were N2-flushed 3-4x; adequacy against O2 intrusion was supported by absent injection currents in abiotic controls (Fig. S1), no injection-induced acetate in biotic no-potential controls (Fig. S2), and clear (unoxidized) reduced riboflavin.",
+        "locator": "xml:#sec2.4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13786953/",
+        "title": "Outward and Inward Electron Transfer Occur through Distinct Interfacial Electron Transfer Mechanisms for Anaerobic Shewanella oneidensis",
+        "claim": "A 16-channel BioLogic VMP potentiostat ran chronoamperometry at -0.697 V (cathodic) and +0.303 V (anodic) vs saturated Ag/AgCl and CV at 2.0 mV·s^-1 from +0.303 to -0.697 V; biotic no-potential controls switched the channel off ~5 min post-inoculation.",
+        "locator": "xml:#sec2.5",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13786953/",
+        "title": "Outward and Inward Electron Transfer Occur through Distinct Interfacial Electron Transfer Mechanisms for Anaerobic Shewanella oneidensis",
+        "claim": "Approximately 1 mL culture samples collected at 0, 22, and 44 h were centrifuged (>16,000 RCF, 10 min) for HPLC (7-point 0.5-40 mM combined standards of d,l-lactate, sodium fumarate, acetate, succinate; method cited to Gruenberg and TerAvest 2023) and total flavin fluorescence (200 uL in black flat-bottomed 96-well plates, BioTek Synergy H1, background-subtracted).",
+        "locator": "xml:#sec2.6",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13786953/",
+        "title": "Outward and Inward Electron Transfer Occur through Distinct Interfacial Electron Transfer Mechanisms for Anaerobic Shewanella oneidensis",
+        "claim": "Without RF, outward ET peaked at 6.72 +/- 0.145 mA (6.26 h) with lactate-to-acetate conversion while inward ET remained unchanged until RF injection at ~22.5 h, peaking at -4.76 +/- 0.315 mA (26.22 h) with fumarate-to-succinate conversion (absent in abiotic Fig. S1 and no-potential Fig. S2 controls); peak current density (μA·cm^-2) and 20-h charge increased significantly post-RF for inward ET (p = 0.031, 0.027); prose cites 48 h vs Fig. 3 caption 44.7 h (525 nm flavin fluorescence) and mis-cites Fig. 2B as Fig. 2C (rendered 'Figure C' in stripped JATS text) and Fig. 2AB (rendered 'Figure AB') for the first riboflavin injection.",
+        "locator": "xml:#sec3.1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13786953/",
+        "title": "Outward and Inward Electron Transfer Occur through Distinct Interfacial Electron Transfer Mechanisms for Anaerobic Shewanella oneidensis",
+        "claim": "Combined chronoamperometry and turnover CV (2.0 mV·s^-1, 3 biological replicates, RF at ~2 h) showed featureless abiotic CV0 aside from a 0.1 V carbon-felt impurity peak, 1 pre-RF / 2 post-RF ET sites for outward ET (midpoint potentials -0.435 and 0.142 V vs Ag/AgCl; peak 4.67 mA), and 0 pre-RF / 1 post-RF site for inward ET (-0.455 V vs Ag/AgCl; peak -3.00 mA), explicitly cautioning qualitative-only kinetic interpretation.",
+        "locator": "xml:#sec3.2",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Bidirectional anaerobic microbial extracellular electron transfer (outward anodic current coupled to lactate oxidation; inward cathodic current coupled to fumarate reduction) and interfacial redox mechanisms with and without exogenous riboflavin.",
+    "readout": "Chronoamperometric electric current (mA; peak outward 6.72 +/- 0.145 mA at 6.26 h pre-RF vs peak inward -4.76 +/- 0.315 mA at 26.22 h post-RF), normalized peak current density (μA·cm^-2) and 20-h cumulative charge passed (sec3.1), turnover CV catalytic-wave midpoint potentials (V vs Ag/AgCl: outward -0.435 V and 0.142 V; inward -0.455 V) and peak currents (4.67 mA vs -3.00 mA; sec3.2), paired with HPLC lactate/acetate/fumarate/succinate concentrations and 525 nm flavin fluorescence (sec2.6, sec3.1).",
+    "unit": "mA",
+    "interpretation": "Potential- and cell-dependent anodic (+0.303 V) or cathodic (-0.697 V) chronoamperometric current coupled stoichiometrically to lactate-to-acetate oxidation or fumarate-to-succinate reduction—and absent in abiotic and biotic no-potential controls—demonstrates active outward or inward EET; sigmoidal turnover CV waves distinguish outer-membrane-cytochrome-bound (0.142 V vs Ag/AgCl) from freely diffusing flavin-mediated (-0.435 to -0.455 V vs Ag/AgCl) interfacial electron transfer (sec3.1, sec3.2, sec4).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13786953/",
+        "title": "Outward and Inward Electron Transfer Occur through Distinct Interfacial Electron Transfer Mechanisms for Anaerobic Shewanella oneidensis",
+        "claim": "A 16-channel BioLogic VMP potentiostat ran chronoamperometry at -0.697 V (cathodic) and +0.303 V (anodic) vs saturated Ag/AgCl and CV at 2.0 mV·s^-1 from +0.303 to -0.697 V; biotic no-potential controls switched the channel off ~5 min post-inoculation.",
+        "locator": "xml:#sec2.5",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13786953/",
+        "title": "Outward and Inward Electron Transfer Occur through Distinct Interfacial Electron Transfer Mechanisms for Anaerobic Shewanella oneidensis",
+        "claim": "Approximately 1 mL culture samples collected at 0, 22, and 44 h were centrifuged (>16,000 RCF, 10 min) for HPLC (7-point 0.5-40 mM combined standards of d,l-lactate, sodium fumarate, acetate, succinate; method cited to Gruenberg and TerAvest 2023) and total flavin fluorescence (200 uL in black flat-bottomed 96-well plates, BioTek Synergy H1, background-subtracted).",
+        "locator": "xml:#sec2.6",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13786953/",
+        "title": "Outward and Inward Electron Transfer Occur through Distinct Interfacial Electron Transfer Mechanisms for Anaerobic Shewanella oneidensis",
+        "claim": "Without RF, outward ET peaked at 6.72 +/- 0.145 mA (6.26 h) with lactate-to-acetate conversion while inward ET remained unchanged until RF injection at ~22.5 h, peaking at -4.76 +/- 0.315 mA (26.22 h) with fumarate-to-succinate conversion (absent in abiotic Fig. S1 and no-potential Fig. S2 controls); peak current density (μA·cm^-2) and 20-h charge increased significantly post-RF for inward ET (p = 0.031, 0.027); prose cites 48 h vs Fig. 3 caption 44.7 h (525 nm flavin fluorescence) and mis-cites Fig. 2B as Fig. 2C (rendered 'Figure C' in stripped JATS text) and Fig. 2AB (rendered 'Figure AB') for the first riboflavin injection.",
+        "locator": "xml:#sec3.1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13786953/",
+        "title": "Outward and Inward Electron Transfer Occur through Distinct Interfacial Electron Transfer Mechanisms for Anaerobic Shewanella oneidensis",
+        "claim": "Combined chronoamperometry and turnover CV (2.0 mV·s^-1, 3 biological replicates, RF at ~2 h) showed featureless abiotic CV0 aside from a 0.1 V carbon-felt impurity peak, 1 pre-RF / 2 post-RF ET sites for outward ET (midpoint potentials -0.435 and 0.142 V vs Ag/AgCl; peak 4.67 mA), and 0 pre-RF / 1 post-RF site for inward ET (-0.455 V vs Ag/AgCl; peak -3.00 mA), explicitly cautioning qualitative-only kinetic interpretation.",
+        "locator": "xml:#sec3.2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13786953/",
+        "title": "Outward and Inward Electron Transfer Occur through Distinct Interfacial Electron Transfer Mechanisms for Anaerobic Shewanella oneidensis",
+        "claim": "Interprets outward ET as proceeding via OMC-bound (0.142 V) or freely diffusing flavin (-0.435 V) while inward ET relies on diffusive flavin (-0.455 V), and notes all BES groups lacked amino acids for active growth (OD600 dropped in outward ET by 22 h, leaving 22 h flavin rise ambiguous between secretion and cell lysis).",
+        "locator": "xml:#sec4",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Abiotic (cell-free) BES controls assembled identically with sterile medium injected instead of S. oneidensis inoculum, exhibiting no injection-specific current responses and unchanged lactate, acetate, fumarate, and succinate concentrations (Fig. S1).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13786953/",
+          "title": "Outward and Inward Electron Transfer Occur through Distinct Interfacial Electron Transfer Mechanisms for Anaerobic Shewanella oneidensis",
+          "claim": "WT S. oneidensis MR-1 (Δbfe excluded due to diminished FccA) was grown in LB (~18 h, 30 °C, 250 rpm), washed in M5 minimal medium (10 mM HEPES, printed 'NH4SO4', riboflavin-free), subcultured in M5 + 20 mM d,l-lactate + 0.01% w/v casamino acids (18-19 h to OD600 ~0.55), washed twice in carbon-free M5, resuspended anaerobically at OD600 = 3.78, and 9 mL injected into 170 mL BES (target OD600 = 0.2); abiotic controls received sterile medium.",
+          "locator": "xml:#sec2.1",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13786953/",
+          "title": "Outward and Inward Electron Transfer Occur through Distinct Interfacial Electron Transfer Mechanisms for Anaerobic Shewanella oneidensis",
+          "claim": "Riboflavin injection syringes were N2-flushed 3-4x; adequacy against O2 intrusion was supported by absent injection currents in abiotic controls (Fig. S1), no injection-induced acetate in biotic no-potential controls (Fig. S2), and clear (unoxidized) reduced riboflavin.",
+          "locator": "xml:#sec2.4",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13786953/",
+          "title": "Outward and Inward Electron Transfer Occur through Distinct Interfacial Electron Transfer Mechanisms for Anaerobic Shewanella oneidensis",
+          "claim": "Without RF, outward ET peaked at 6.72 +/- 0.145 mA (6.26 h) with lactate-to-acetate conversion while inward ET remained unchanged until RF injection at ~22.5 h, peaking at -4.76 +/- 0.315 mA (26.22 h) with fumarate-to-succinate conversion (absent in abiotic Fig. S1 and no-potential Fig. S2 controls); peak current density (μA·cm^-2) and 20-h charge increased significantly post-RF for inward ET (p = 0.031, 0.027); prose cites 48 h vs Fig. 3 caption 44.7 h (525 nm flavin fluorescence) and mis-cites Fig. 2B as Fig. 2C (rendered 'Figure C' in stripped JATS text) and Fig. 2AB (rendered 'Figure AB') for the first riboflavin injection.",
+          "locator": "xml:#sec3.1",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "Biotic no-potential controls inoculated identically with S. oneidensis with the potentiostat channel turned off ~5 min post-inoculation, confirming no electrode-independent metabolite conversion or riboflavin-injection-induced acetate production (Fig. S2).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13786953/",
+          "title": "Outward and Inward Electron Transfer Occur through Distinct Interfacial Electron Transfer Mechanisms for Anaerobic Shewanella oneidensis",
+          "claim": "Riboflavin injection syringes were N2-flushed 3-4x; adequacy against O2 intrusion was supported by absent injection currents in abiotic controls (Fig. S1), no injection-induced acetate in biotic no-potential controls (Fig. S2), and clear (unoxidized) reduced riboflavin.",
+          "locator": "xml:#sec2.4",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13786953/",
+          "title": "Outward and Inward Electron Transfer Occur through Distinct Interfacial Electron Transfer Mechanisms for Anaerobic Shewanella oneidensis",
+          "claim": "A 16-channel BioLogic VMP potentiostat ran chronoamperometry at -0.697 V (cathodic) and +0.303 V (anodic) vs saturated Ag/AgCl and CV at 2.0 mV·s^-1 from +0.303 to -0.697 V; biotic no-potential controls switched the channel off ~5 min post-inoculation.",
+          "locator": "xml:#sec2.5",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13786953/",
+          "title": "Outward and Inward Electron Transfer Occur through Distinct Interfacial Electron Transfer Mechanisms for Anaerobic Shewanella oneidensis",
+          "claim": "Without RF, outward ET peaked at 6.72 +/- 0.145 mA (6.26 h) with lactate-to-acetate conversion while inward ET remained unchanged until RF injection at ~22.5 h, peaking at -4.76 +/- 0.315 mA (26.22 h) with fumarate-to-succinate conversion (absent in abiotic Fig. S1 and no-potential Fig. S2 controls); peak current density (μA·cm^-2) and 20-h charge increased significantly post-RF for inward ET (p = 0.031, 0.027); prose cites 48 h vs Fig. 3 caption 44.7 h (525 nm flavin fluorescence) and mis-cites Fig. 2B as Fig. 2C (rendered 'Figure C' in stripped JATS text) and Fig. 2AB (rendered 'Figure AB') for the first riboflavin injection.",
+          "locator": "xml:#sec3.1",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "Pre-inoculation abiotic cyclic voltammograms (CV0, identifying an abiotic 0.1 V carbon-felt impurity peak) and cathodically pre-reduced (-0.697 V) riboflavin stocks preventing abiotic riboflavin-reduction current artifacts, plus 7-point combined HPLC calibration standards (0.5-40 mM).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13786953/",
+          "title": "Outward and Inward Electron Transfer Occur through Distinct Interfacial Electron Transfer Mechanisms for Anaerobic Shewanella oneidensis",
+          "claim": "Anaerobic 170 uM riboflavin stocks were N2-bubbled >=12 h (and pre-reduced at -0.697 V vs saturated Ag/AgCl for cathodic BESs); 2 mL additions replaced 2 mL removed for OD600/HPLC (restoring 168 to 170 mL, +2 uM RF), with a final +3 uM RF addition.",
+          "locator": "xml:#sec2.3",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13786953/",
+          "title": "Outward and Inward Electron Transfer Occur through Distinct Interfacial Electron Transfer Mechanisms for Anaerobic Shewanella oneidensis",
+          "claim": "Approximately 1 mL culture samples collected at 0, 22, and 44 h were centrifuged (>16,000 RCF, 10 min) for HPLC (7-point 0.5-40 mM combined standards of d,l-lactate, sodium fumarate, acetate, succinate; method cited to Gruenberg and TerAvest 2023) and total flavin fluorescence (200 uL in black flat-bottomed 96-well plates, BioTek Synergy H1, background-subtracted).",
+          "locator": "xml:#sec2.6",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13786953/",
+          "title": "Outward and Inward Electron Transfer Occur through Distinct Interfacial Electron Transfer Mechanisms for Anaerobic Shewanella oneidensis",
+          "claim": "Combined chronoamperometry and turnover CV (2.0 mV·s^-1, 3 biological replicates, RF at ~2 h) showed featureless abiotic CV0 aside from a 0.1 V carbon-felt impurity peak, 1 pre-RF / 2 post-RF ET sites for outward ET (midpoint potentials -0.435 and 0.142 V vs Ag/AgCl; peak 4.67 mA), and 0 pre-RF / 1 post-RF site for inward ET (-0.455 V vs Ag/AgCl; peak -3.00 mA), explicitly cautioning qualitative-only kinetic interpretation.",
+          "locator": "xml:#sec3.2",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No flavin-secretion-deficient (Δbfe, excluded in sec2.1 due to diminished FccA fumarate reductase activity) or outer-membrane-cytochrome-deficient (Δmtr) genetic negative-control strains and no heat-killed-cell electrode-capacitance control were assayed."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Biological replicate count n for the 44 h chronoamperometry series (sec3.2 states three biological replicates for the CV/CA series), carbon-felt thickness and geometric vs electroactive surface-area basis for μA·cm^-2 normalization, cumulative charge unit in Fig. 4B, flavin fluorescence excitation wavelength (only 525 nm emission is stated), inline HPLC column/mobile-phase/detector specifications (delegated to Gruenberg and TerAvest 2023), and resolution of the 10 vs 100 mM HEPES (sec2.1 vs sec2.2) and 44 vs 44.7 vs 48 h sampling-time discrepancies are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T15:57:53Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/bioelectrochemical-chronoamperometry-eet-assay/2026-12-10T155753Z-assay-microbio-curation-4481b5.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:37:46Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "history_file": "history/records/bioelectrochemical-chronoamperometry-eet-assay/2026-12-10T163746Z-assay-microbio-curation-7dc8d3.yaml"
+    }
+  ]
+}

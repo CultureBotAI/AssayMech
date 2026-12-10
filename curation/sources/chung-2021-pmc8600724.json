@@ -1,0 +1,25 @@
+{
+  "source_id": "chung-2021-pmc8600724",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8600724/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#Sec10": {
+      "section_title": "RNA-sequencing of T. simmonsii isolate GH-Sj1",
+      "facts": [
+        "Trichoderma simmonsii GH-Sj1 produced a pink phenol-red color shift (indicating pH > 8.2 via NH3 release) on Asn (+) plates (Fig. 4 caption states 28 °C for 3 days, conflicting with Sec20 25 °C), though partial reddish/pink coloration also appeared on Asn (-) control plates (Fig. 4A)."
+      ]
+    },
+    "xml:#Sec13": {
+      "section_title": "Discussion",
+      "facts": [
+        "Discussion notes that positive phenol-red plate results require additional analyses (such as enzyme purification) to confirm L-asparaginase production."
+      ]
+    },
+    "xml:#Sec20": {
+      "section_title": "Examination of asparaginase activity",
+      "facts": [
+        "Five-microliter spore suspensions from 7-day 25 °C PDA cultures were center-spotted onto pH 6.0 Czapek-Dox plates with 0.1% yeast extract, 1% (w/v) L-asparagine monohydrate, and 0.005% (w/v) phenol red alongside an L-asparagine-free negative control plate and incubated at 25 °C for 3 days."
+      ]
+    }
+  }
+}

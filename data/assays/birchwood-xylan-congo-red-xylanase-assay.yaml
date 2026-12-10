@@ -1,0 +1,144 @@
+{
+  "id": "AssayMech:birchwood-xylan-congo-red-xylanase-assay",
+  "name": "Birchwood xylan Congo-red agar xylanase clearance plate assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Screen and semi-quantify microbial extracellular xylanase activity by spot-streaking isolates onto 1% (w/v) birchwood xylan basal agar, incubating 3-7 days at 30 °C, staining with Congo red, destaining after 10 min with 1 M NaCl, and measuring clear hydrolysis zone diameters in mm.",
+  "limitations": [
+    "The primary study screened only two Saharan soil Streptomyces isolates (Babs14 and Osf17) without any xylanase-positive/negative control strains, substrate-free controls, or replicate variance statistics.",
+    "Source-internal recipe anomaly: Sec19 lists basal medium components in 'g/L' including '2 g agar' (0.2% w/v, likely a 10x transcription error for g/100 mL = 20 g/L needed for a solid streak plate).",
+    "Congo red solution concentration, exact staining volume, colony diameter subtraction convention, incubation duration selected within the 3-7 day window, and replicate count are omitted from Sec19.",
+    "This record defines an operational semi-quantitative xylanase plate assay and assigns no xylanolytic capability to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8317367/",
+      "title": "Whole-genome sequencing of two Streptomyces strains isolated from the sand dunes of Sahara",
+      "claim": "Strains were spot-streaked onto basal agar supplemented with 1% (w/v) substrate, incubated 3-7 days at 30 °C, stained with Congo red, and washed after 10 min with 1 M NaCl to reveal clear hydrolysis zones (basal recipe lists '2 g agar' per L, a likely 10x typo).",
+      "locator": "xml:#Sec19",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8317367/",
+      "title": "Whole-genome sequencing of two Streptomyces strains isolated from the sand dunes of Sahara",
+      "claim": "Table 3 reports clear-zone diameters on birchwood xylan agar of 10 mm for Streptomyces sp. Babs14 and 12 mm for Streptomyces sp. Osf17.",
+      "locator": "xml:#Sec4",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000013",
+      "term_name": "hydrolyzes",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO hydrolyzes captures extracellular enzymatic cleavage of beta-1,4-linked birchwood xylan in solid agar.",
+          "locator": "/graphs/0/nodes/1468",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000007",
+      "term_name": "degrades",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO degrades reflects microbial degradation of birchwood xylan polysaccharide detected via Congo-red clear zones.",
+          "locator": "/graphs/0/nodes/1462",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000302",
+      "term_name": "shows activity of",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO shows activity of captures extracellular xylanase activity quantified by clear-zone diameter (mm).",
+          "locator": "/graphs/0/nodes/1561",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Spot-streak isolates onto basal agar (listed per L in Sec19 as 0.05 g MgSO4·7H2O, 0.05 g NaCl, 0.01 g CaCl2, 0.2 g yeast extract, 0.5 g peptone, 2 g agar [probable 10x typo for solid plates]) amended with 1% (w/v) birchwood xylan, incubate 3-7 days at 30 °C, stain with Congo red solution, wash after 10 min with 1 M NaCl, and measure clear zone diameter (mm).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8317367/",
+        "title": "Whole-genome sequencing of two Streptomyces strains isolated from the sand dunes of Sahara",
+        "claim": "Strains were spot-streaked onto basal agar supplemented with 1% (w/v) substrate, incubated 3-7 days at 30 °C, stained with Congo red, and washed after 10 min with 1 M NaCl to reveal clear hydrolysis zones (basal recipe lists '2 g agar' per L, a likely 10x typo).",
+        "locator": "xml:#Sec19",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Extracellular bacterial hydrolysis of 1% (w/v) birchwood xylan resulting in loss of Congo-red polysaccharide binding around colonies.",
+    "readout": "Diameter of the clear hydrolysis zone around colonies in mm after Congo-red staining and 1 M NaCl washing (Table 3: Streptomyces sp. Babs14 = 10 mm; Osf17 = 12 mm).",
+    "unit": "mm",
+    "interpretation": "Clear zones persisting after 1 M NaCl washing of Congo-red-stained birchwood xylan plates indicate extracellular xylanolytic activity; plate halos are semi-quantitative and depend on colony size and agar diffusion.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8317367/",
+        "title": "Whole-genome sequencing of two Streptomyces strains isolated from the sand dunes of Sahara",
+        "claim": "Strains were spot-streaked onto basal agar supplemented with 1% (w/v) substrate, incubated 3-7 days at 30 °C, stained with Congo red, and washed after 10 min with 1 M NaCl to reveal clear hydrolysis zones (basal recipe lists '2 g agar' per L, a likely 10x typo).",
+        "locator": "xml:#Sec19",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8317367/",
+        "title": "Whole-genome sequencing of two Streptomyces strains isolated from the sand dunes of Sahara",
+        "claim": "Table 3 reports clear-zone diameters on birchwood xylan agar of 10 mm for Streptomyces sp. Babs14 and 12 mm for Streptomyces sp. Osf17.",
+        "locator": "xml:#Sec4",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No xylanase-positive reference strain, xylanase-negative control strain, xylan-free plate control, or uninoculated plate blank was reported for enzyme screening (antibiotic/water controls in Sec18 applied only to antimicrobial assays)."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Congo red concentration (% w/v), staining volume, exact incubation day read (within 3-7 days), replicate count, and verification of the anomalous '2 g/L agar' basal recipe are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:34:24Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/birchwood-xylan-congo-red-xylanase-assay/2026-12-10T133424Z-assay-microbio-curation-8bf071.yaml"
+    }
+  ]
+}

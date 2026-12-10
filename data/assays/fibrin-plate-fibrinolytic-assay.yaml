@@ -1,0 +1,235 @@
+{
+  "id": "AssayMech:fibrin-plate-fibrinolytic-assay",
+  "name": "Thrombin-clotted bovine fibrin-agarose plate fibrinolytic clearing assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Qualitatively assess in vitro microbial fibrinolytic enzyme activity (e.g., recombinant Bacillus subtilis natto nattokinase expressed in Pichia pastoris GS115) by injecting 10 uL sample into the bottom of a thrombin-clotted 0.5% (w/v) agarose / 1% (w/v) bovine fibrinogen fibrin plate, incubating at 37 °C for 18 h, and visually inspecting for clear lysis halos against commercial lumbrokinase and physiologic saline controls.",
+  "limitations": [
+    "Scope boundary: the fibrin plate assay (Sec21, Sec6, Fig. 8) yields ONLY a qualitative visual clearing-halo readout; all quantitative U/mL enzyme titers reported elsewhere in the paper derive exclusively from the separate casein OD280 tyrosine-release serine-proteinase assay (Sec18) and must NOT be attributed to the fibrin plate assay.",
+    "Unheated thrombin-clotted bovine fibrinogen plates (Sec21) without a parallel heat-inactivated (plasminogen-free) fibrin plate comparator cannot operationally separate direct fibrinolysis from plasminogen activation if residual plasminogen is present in the bovine fibrinogen preparation.",
+    "Source-internal discrepancies: (1) Sec21 states that 'The diameters of the clearing zones were used as indicators of the fibrinolytic activity of the enzyme', yet Sec6 and Fig. 8 report zero measured clearing-zone diameters or unit values (showing only a qualitative plate photograph with a 1 cm scale bar); (2) Sec11 prints the expression vector as 'pHMB905BDM' whereas Sec13 uses 'pHBM905BDM'; (3) Sec21 and Sec6 omit Petri dish diameter, buffer composition/pH for agarose/thrombin/fibrinogen, bovine thrombin supplier/activity, protein concentration or dosage in the 10 uL NK-Bs and lumbrokinase injections, whether Ni-NTA-purified NK-Bs (in 50 mM Tris-HCl pH 7.5 from Sec17) or crude supernatant was tested, and replicate plate count.",
+    "This record defines an operational qualitative fibrinolytic plate assay and assigns no organism-level fibrinolytic or thrombolytic outcome."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8353737/",
+      "title": "Heterologous expression of nattokinase from B. subtilis natto using Pichia pastoris GS115 and assessment of its thrombolytic activity",
+      "claim": "P. pastoris GS115 (Invitrogen), lab vector pHMB905BDM, and lumbrokinase and fibrinogen (Sigma, USA) were used.",
+      "locator": "xml:#Sec11",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8353737/",
+      "title": "Heterologous expression of nattokinase from B. subtilis natto using Pichia pastoris GS115 and assessment of its thrombolytic activity",
+      "claim": "The codon-optimized B. subtilis natto aprN gene was cloned into expression vector pHBM905BDM (with N-terminal MF-4I leader and C-terminal 6x His-tag) in E. coli XL10-Gold using Biobrick assembly.",
+      "locator": "xml:#Sec13",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8353737/",
+      "title": "Heterologous expression of nattokinase from B. subtilis natto using Pichia pastoris GS115 and assessment of its thrombolytic activity",
+      "claim": "Recombinant P. pastoris strains were grown in 50 mL BMGY at 28 °C for 2 days, harvested at 4,000 x g for 5 min, induced in 30 mL BMMY with 1% (v/v) methanol every 24 h for 5 days, and clarified at 10,000 x g for 5 min at 4 °C to collect supernatant.",
+      "locator": "xml:#Sec15",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8353737/",
+      "title": "Heterologous expression of nattokinase from B. subtilis natto using Pichia pastoris GS115 and assessment of its thrombolytic activity",
+      "claim": "Supernatant collected after 120 h methanol induction (~20 mL) was purified on 1 mL Ni-NTA affinity beads (40 mM imidazole wash, 200 mM imidazole elution in 50 mM Tris-HCl, 200 mM NaCl, 50 mM NaH2PO4, pH 8.0), dialyzed with a 10-kDa cut-off membrane at 4 °C, and resuspended in storage buffer (50 mM Tris-HCl, pH 7.5).",
+      "locator": "xml:#Sec17",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8353737/",
+      "title": "Heterologous expression of nattokinase from B. subtilis natto using Pichia pastoris GS115 and assessment of its thrombolytic activity",
+      "claim": "Quantitative serine proteinase activity units were determined by a separate casein OD280 assay mixing 1 mL diluted enzyme with 1 mL 2% (w/v) casein in 20 mM phosphate buffer (pH 9.0) at 65 °C for 10 min, stopping with 2 mL 10% (w/v) TCA, centrifuging at 14,000 x g for 10 min, and defining 1 U as 1 ug tyrosine released per min at 65 °C and pH 9.0.",
+      "locator": "xml:#Sec18",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8353737/",
+      "title": "Heterologous expression of nattokinase from B. subtilis natto using Pichia pastoris GS115 and assessment of its thrombolytic activity",
+      "claim": "For in vitro fibrinolytic testing, 7.3 mL 0.5% (w/v) agarose and 200 uL bovine thrombin (1 mg/mL) were gently mixed in a Petri dish followed by 2.5 mL 1% (w/v) bovine fibrinogen to induce solid fibrin formation; 10 uL enzyme sample was injected into the bottom of the fibrin agar and incubated at 37 °C for 18 h, stating clearing-zone diameters as indicators of fibrinolytic activity.",
+      "locator": "xml:#Sec21",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8353737/",
+      "title": "Heterologous expression of nattokinase from B. subtilis natto using Pichia pastoris GS115 and assessment of its thrombolytic activity",
+      "claim": "On fibrin plates (Fig. 8, scale bar 1 cm), clear halos were explicitly reported qualitatively around 10 uL NK-Bs (spot 3) and 10 uL commercial lumbrokinase positive control (spot 2), alongside a 10 uL physiologic saline negative control (spot 1, for which prose reports no halo); no numeric halo diameters or quantitative units were reported.",
+      "locator": "xml:#Sec6",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000013",
+      "term_name": "hydrolyzes",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO hydrolyzes captures enzymatic proteolytic cleavage of insoluble cross-linked fibrin into visible clearing halos on thrombin-clotted bovine fibrin-agarose plates.",
+          "locator": "/graphs/0/nodes/1468",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000302",
+      "term_name": "shows activity of",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO shows activity of captures fibrinolytic serine-protease enzyme activity (recombinant nattokinase vs lumbrokinase positive control) detected qualitatively as clearing zones after 18 h at 37 °C.",
+          "locator": "/graphs/0/nodes/1561",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Express recombinant B. subtilis natto nattokinase (NK-Bs) in Pichia pastoris GS115 via methanol-induced shake-flask fermentation in BMMY medium (1% v/v methanol every 24 h for 5 days; Sec15) and purify secreted protein by Ni-NTA affinity chromatography followed by 10-kDa cut-off dialysis at 4 °C into 50 mM Tris-HCl (pH 7.5) storage buffer (Sec17). Prepare fibrin plates by gently mixing 7.3 mL of 0.5% (w/v) agarose with 200 uL bovine thrombin (1 mg/mL) in a Petri dish, then adding 2.5 mL of 1% (w/v) bovine fibrinogen (Sigma; Sec11) to form a solid fibrin gel (Sec21). Inject 10 uL of enzyme sample, 10 uL commercial lumbrokinase positive control (Sigma; Sec11, Sec6), and 10 uL physiologic saline negative control (Sec6) into the bottom of the fibrin agar, incubate at 37 °C for 18 h, and inspect for clear fibrinolytic halos (Sec21, Sec6).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8353737/",
+        "title": "Heterologous expression of nattokinase from B. subtilis natto using Pichia pastoris GS115 and assessment of its thrombolytic activity",
+        "claim": "P. pastoris GS115 (Invitrogen), lab vector pHMB905BDM, and lumbrokinase and fibrinogen (Sigma, USA) were used.",
+        "locator": "xml:#Sec11",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8353737/",
+        "title": "Heterologous expression of nattokinase from B. subtilis natto using Pichia pastoris GS115 and assessment of its thrombolytic activity",
+        "claim": "Recombinant P. pastoris strains were grown in 50 mL BMGY at 28 °C for 2 days, harvested at 4,000 x g for 5 min, induced in 30 mL BMMY with 1% (v/v) methanol every 24 h for 5 days, and clarified at 10,000 x g for 5 min at 4 °C to collect supernatant.",
+        "locator": "xml:#Sec15",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8353737/",
+        "title": "Heterologous expression of nattokinase from B. subtilis natto using Pichia pastoris GS115 and assessment of its thrombolytic activity",
+        "claim": "Supernatant collected after 120 h methanol induction (~20 mL) was purified on 1 mL Ni-NTA affinity beads (40 mM imidazole wash, 200 mM imidazole elution in 50 mM Tris-HCl, 200 mM NaCl, 50 mM NaH2PO4, pH 8.0), dialyzed with a 10-kDa cut-off membrane at 4 °C, and resuspended in storage buffer (50 mM Tris-HCl, pH 7.5).",
+        "locator": "xml:#Sec17",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8353737/",
+        "title": "Heterologous expression of nattokinase from B. subtilis natto using Pichia pastoris GS115 and assessment of its thrombolytic activity",
+        "claim": "For in vitro fibrinolytic testing, 7.3 mL 0.5% (w/v) agarose and 200 uL bovine thrombin (1 mg/mL) were gently mixed in a Petri dish followed by 2.5 mL 1% (w/v) bovine fibrinogen to induce solid fibrin formation; 10 uL enzyme sample was injected into the bottom of the fibrin agar and incubated at 37 °C for 18 h, stating clearing-zone diameters as indicators of fibrinolytic activity.",
+        "locator": "xml:#Sec21",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8353737/",
+        "title": "Heterologous expression of nattokinase from B. subtilis natto using Pichia pastoris GS115 and assessment of its thrombolytic activity",
+        "claim": "On fibrin plates (Fig. 8, scale bar 1 cm), clear halos were explicitly reported qualitatively around 10 uL NK-Bs (spot 3) and 10 uL commercial lumbrokinase positive control (spot 2), alongside a 10 uL physiologic saline negative control (spot 1, for which prose reports no halo); no numeric halo diameters or quantitative units were reported.",
+        "locator": "xml:#Sec6",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "In vitro proteolytic clearing of solid thrombin-clotted bovine fibrin embedded in 0.5% (w/v) agarose.",
+    "readout": "Qualitative visual presence or absence of a clear lysis halo around each 10 uL injection site after 18 h at 37 °C (Sec6 Fig. 8 shows clear halos around 10 uL NK-Bs and 10 uL commercial lumbrokinase alongside a 10 uL physiologic saline negative control (spot 1, for which prose reports no halo) with a 1 cm scale bar; although Sec21 mentions clearing-zone diameters as indicators, no numeric diameters or quantitative units are reported for the fibrin plate assay, and U/mL titers elsewhere belong strictly to the separate Sec18 casein OD280 assay).",
+    "interpretation": "Formation of a clear lysis halo around a 10 uL sample injection comparable to the commercial lumbrokinase positive control and absent from the physiologic saline negative control qualitatively indicates in vitro fibrinolytic activity; quantitative potency requires calibrated clearing-zone measurements and a separate plasminogen-free heated fibrin plate to isolate direct fibrinolysis.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8353737/",
+        "title": "Heterologous expression of nattokinase from B. subtilis natto using Pichia pastoris GS115 and assessment of its thrombolytic activity",
+        "claim": "For in vitro fibrinolytic testing, 7.3 mL 0.5% (w/v) agarose and 200 uL bovine thrombin (1 mg/mL) were gently mixed in a Petri dish followed by 2.5 mL 1% (w/v) bovine fibrinogen to induce solid fibrin formation; 10 uL enzyme sample was injected into the bottom of the fibrin agar and incubated at 37 °C for 18 h, stating clearing-zone diameters as indicators of fibrinolytic activity.",
+        "locator": "xml:#Sec21",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8353737/",
+        "title": "Heterologous expression of nattokinase from B. subtilis natto using Pichia pastoris GS115 and assessment of its thrombolytic activity",
+        "claim": "On fibrin plates (Fig. 8, scale bar 1 cm), clear halos were explicitly reported qualitatively around 10 uL NK-Bs (spot 3) and 10 uL commercial lumbrokinase positive control (spot 2), alongside a 10 uL physiologic saline negative control (spot 1, for which prose reports no halo); no numeric halo diameters or quantitative units were reported.",
+        "locator": "xml:#Sec6",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8353737/",
+        "title": "Heterologous expression of nattokinase from B. subtilis natto using Pichia pastoris GS115 and assessment of its thrombolytic activity",
+        "claim": "Quantitative serine proteinase activity units were determined by a separate casein OD280 assay mixing 1 mL diluted enzyme with 1 mL 2% (w/v) casein in 20 mM phosphate buffer (pH 9.0) at 65 °C for 10 min, stopping with 2 mL 10% (w/v) TCA, centrifuging at 14,000 x g for 10 min, and defining 1 U as 1 ug tyrosine released per min at 65 °C and pH 9.0.",
+        "locator": "xml:#Sec18",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Negative control consisting of 10 uL physiologic saline injected onto the same fibrin-agarose plate (spot 1 in Fig. 8), for which Sec6 prose reports no clearing halo (visually depicted in Fig. 8).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8353737/",
+          "title": "Heterologous expression of nattokinase from B. subtilis natto using Pichia pastoris GS115 and assessment of its thrombolytic activity",
+          "claim": "On fibrin plates (Fig. 8, scale bar 1 cm), clear halos were explicitly reported qualitatively around 10 uL NK-Bs (spot 3) and 10 uL commercial lumbrokinase positive control (spot 2), alongside a 10 uL physiologic saline negative control (spot 1, for which prose reports no halo); no numeric halo diameters or quantitative units were reported.",
+          "locator": "xml:#Sec6",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "Positive control consisting of 10 uL commercial lumbrokinase (Sigma) injected onto the same fibrin-agarose plate (spot 2 in Fig. 8), producing a clear fibrinolytic halo.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8353737/",
+          "title": "Heterologous expression of nattokinase from B. subtilis natto using Pichia pastoris GS115 and assessment of its thrombolytic activity",
+          "claim": "On fibrin plates (Fig. 8, scale bar 1 cm), clear halos were explicitly reported qualitatively around 10 uL NK-Bs (spot 3) and 10 uL commercial lumbrokinase positive control (spot 2), alongside a 10 uL physiologic saline negative control (spot 1, for which prose reports no halo); no numeric halo diameters or quantitative units were reported.",
+          "locator": "xml:#Sec6",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8353737/",
+          "title": "Heterologous expression of nattokinase from B. subtilis natto using Pichia pastoris GS115 and assessment of its thrombolytic activity",
+          "claim": "P. pastoris GS115 (Invitrogen), lab vector pHMB905BDM, and lumbrokinase and fibrinogen (Sigma, USA) were used.",
+          "locator": "xml:#Sec11",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No enzyme storage-buffer blank (50 mM Tris-HCl, pH 7.5 matching Sec17), no heat-inactivated or PMSF-inhibited NK-Bs negative enzyme control on the fibrin plate, no empty-vector P. pastoris GS115 control supernatant, and no heat-treated (plasminogen-free) fibrin plate comparator were reported in Sec21 or Sec6."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Petri dish diameter, fibrin-agarose preparation buffer and pH, bovine thrombin vendor and specific activity, protein mass/concentration in the 10 uL NK-Bs and commercial lumbrokinase injections, whether purified NK-Bs or crude supernatant was applied, plate replicate count, and numeric clearing-zone diameters are omitted from Sec21 and Sec6."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T16:00:13Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/fibrin-plate-fibrinolytic-assay/2026-12-10T160013Z-assay-microbio-curation-37382b.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:39:26Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "history_file": "history/records/fibrin-plate-fibrinolytic-assay/2026-12-10T163926Z-assay-microbio-curation-e8c864.yaml"
+    }
+  ]
+}

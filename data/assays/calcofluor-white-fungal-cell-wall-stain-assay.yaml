@@ -1,0 +1,168 @@
+{
+  "id": "AssayMech:calcofluor-white-fungal-cell-wall-stain-assay",
+  "name": "Calcofluor White fluorescence microscopy fungal cell wall integrity stain assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Assess fungal yeast cell wall structural integrity by staining 100 uL aliquots of 24-h cultured Candida tropicalis CE017 and Saccharomyces cerevisiae 1038 suspensions with 10 uL Calcofluor White for 5 min at 30 °C in the dark and examining blue cell-wall fluorescence by epifluorescence microscopy (365 nm excitation, 397 nm emission).",
+  "limitations": [
+    "The primary paper does not specify the Calcofluor White stock or final working concentration (reporting only 10 uL added to 100 uL suspension), objective magnification, yeast inoculum density used specifically for microscopy, or any quantitative fluorescence intensity or percent-damaged cell counts (Sec11, Sec20).",
+    "Neither Sec11 nor Sec20 specifies which fungal cell wall polysaccharide (e.g., chitin versus beta-glucan) accounts for Calcofluor White binding loss, and Sec20 notes that diminished staining only suggests loss of cell wall integrity and possibly decreased viability without directly measuring viability in the same stain.",
+    "Source-internal contradictions: (1) Sec3 maintains both yeasts on Sabouraud agar supplemented with 2% glucose (20 g/L), whereas Sec5 defines Sabouraud agar and broth as 10 g/L peptone and 2 g/L glucose (10-fold discrepancy); (2) Sec20 prose and Fig. 4C-D caption describe only untreated control versus synergistic combination (gamma31-45PvD1++ + AmB) for Calcofluor White, whereas Sec22 claims intact cell wall fluorescence was observed in both control and individual-compound treatments in Fig. 4C-D.",
+    "This record defines an operational mycological fluorescence staining assay and assigns no cell-wall-integrity or antifungal-susceptibility outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13687208/",
+      "title": "In Vitro Activity and Synergism of Amphotericin B and the Synthetic Bioinspired Peptide γ31-45PvD1++ Against Fungal Study Models Candida tropicalis and Saccharomyces cerevisiae",
+      "claim": "Candida tropicalis CE017 and Saccharomyces cerevisiae 1038 (laboratory identification codes without public collection accessions) were maintained on Sabouraud agar supplemented with 2% glucose.",
+      "locator": "xml:#Sec3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13687208/",
+      "title": "In Vitro Activity and Synergism of Amphotericin B and the Synthetic Bioinspired Peptide γ31-45PvD1++ Against Fungal Study Models Candida tropicalis and Saccharomyces cerevisiae",
+      "claim": "Yeast inocula for antifungal assays were prepared on Sabouraud agar (10 g/L peptone, 2 g/L glucose, 20 g/L agar; 30 °C, 24 h) and suspended in Sabouraud broth (10 g/L peptone, 2 g/L glucose) quantified in a Neubauer chamber.",
+      "locator": "xml:#Sec5",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13687208/",
+      "title": "In Vitro Activity and Synergism of Amphotericin B and the Synthetic Bioinspired Peptide γ31-45PvD1++ Against Fungal Study Models Candida tropicalis and Saccharomyces cerevisiae",
+      "claim": "After 24 h under synergistic conditions, 100 uL yeast suspension aliquots were mixed with 10 uL Calcofluor White (Sigma-Aldrich), incubated 5 min at 30 °C in the dark, and imaged on a Zeiss Axioplan. A2 microscope with AxioCAM MRc5 camera and AxioVision v4.0 software (excitation 365 nm, emission 397 nm); the experiment was replicated three times.",
+      "locator": "xml:#Sec11",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13687208/",
+      "title": "In Vitro Activity and Synergism of Amphotericin B and the Synthetic Bioinspired Peptide γ31-45PvD1++ Against Fungal Study Models Candida tropicalis and Saccharomyces cerevisiae",
+      "claim": "Checkerboard assays selected synergistic combinations of 0.048 uM AmB + 0.39 uM gamma31-45PvD1++ for C. tropicalis and 0.097 uM AmB + 0.78 uM gamma31-45PvD1++ for S. cerevisiae for downstream mechanism-of-action assays.",
+      "locator": "xml:#Sec17",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13687208/",
+      "title": "In Vitro Activity and Synergism of Amphotericin B and the Synthetic Bioinspired Peptide γ31-45PvD1++ Against Fungal Study Models Candida tropicalis and Saccharomyces cerevisiae",
+      "claim": "At 24 h, untreated C. tropicalis and S. cerevisiae control cells stained strongly with Calcofluor White showing blue fluorescence indicative of intact cell walls (Fig. 4C-D, scale bar 20 um), whereas cells treated with the synergistic combinations lacked intense labeling, suggesting loss of cell wall integrity especially in S. cerevisiae.",
+      "locator": "xml:#Sec20",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13687208/",
+      "title": "In Vitro Activity and Synergism of Amphotericin B and the Synthetic Bioinspired Peptide γ31-45PvD1++ Against Fungal Study Models Candida tropicalis and Saccharomyces cerevisiae",
+      "claim": "Discussion states that Calcofluor dye has an affinity for fungal cell wall components and showed intact blue fluorescence in control and individual treatments versus fragmented markings after synergistic treatments.",
+      "locator": "xml:#Sec22",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Maintain Candida tropicalis CE017 and Saccharomyces cerevisiae 1038 on Sabouraud agar (Sec3) and expose yeast suspensions for 24 h to test treatments (synergistic combinations of 0.39 uM gamma31-45PvD1++ + 0.048 uM AmB for C. tropicalis, or 0.78 uM gamma31-45PvD1++ + 0.097 uM AmB for S. cerevisiae; Sec17, Sec20) alongside untreated controls. Extract 100 uL aliquots of the 24-h suspensions, mix with 10 uL Calcofluor White (Sigma-Aldrich), incubate for 5 min at 30 °C in the dark, and examine cells using an Axioplan. A2 microscope (Zeiss) coupled to an AxioCAM MRc5 camera and AxioVision version 4.0 software with a fluorescence filter set (excitation 365 nm, emission 397 nm), replicated three times (Sec11).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13687208/",
+        "title": "In Vitro Activity and Synergism of Amphotericin B and the Synthetic Bioinspired Peptide γ31-45PvD1++ Against Fungal Study Models Candida tropicalis and Saccharomyces cerevisiae",
+        "claim": "After 24 h under synergistic conditions, 100 uL yeast suspension aliquots were mixed with 10 uL Calcofluor White (Sigma-Aldrich), incubated 5 min at 30 °C in the dark, and imaged on a Zeiss Axioplan. A2 microscope with AxioCAM MRc5 camera and AxioVision v4.0 software (excitation 365 nm, emission 397 nm); the experiment was replicated three times.",
+        "locator": "xml:#Sec11",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13687208/",
+        "title": "In Vitro Activity and Synergism of Amphotericin B and the Synthetic Bioinspired Peptide γ31-45PvD1++ Against Fungal Study Models Candida tropicalis and Saccharomyces cerevisiae",
+        "claim": "Candida tropicalis CE017 and Saccharomyces cerevisiae 1038 (laboratory identification codes without public collection accessions) were maintained on Sabouraud agar supplemented with 2% glucose.",
+        "locator": "xml:#Sec3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13687208/",
+        "title": "In Vitro Activity and Synergism of Amphotericin B and the Synthetic Bioinspired Peptide γ31-45PvD1++ Against Fungal Study Models Candida tropicalis and Saccharomyces cerevisiae",
+        "claim": "Checkerboard assays selected synergistic combinations of 0.048 uM AmB + 0.39 uM gamma31-45PvD1++ for C. tropicalis and 0.097 uM AmB + 0.78 uM gamma31-45PvD1++ for S. cerevisiae for downstream mechanism-of-action assays.",
+        "locator": "xml:#Sec17",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13687208/",
+        "title": "In Vitro Activity and Synergism of Amphotericin B and the Synthetic Bioinspired Peptide γ31-45PvD1++ Against Fungal Study Models Candida tropicalis and Saccharomyces cerevisiae",
+        "claim": "At 24 h, untreated C. tropicalis and S. cerevisiae control cells stained strongly with Calcofluor White showing blue fluorescence indicative of intact cell walls (Fig. 4C-D, scale bar 20 um), whereas cells treated with the synergistic combinations lacked intense labeling, suggesting loss of cell wall integrity especially in S. cerevisiae.",
+        "locator": "xml:#Sec20",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Fungal yeast cell wall integrity probed by Calcofluor White fluorochrome binding after 24 h incubation.",
+    "readout": "Qualitative blue epifluorescence microscopy staining pattern of yeast cell walls (excitation 365 nm, emission 397 nm; Fig. 4C-D scale bar 20 um): strong continuous blue cell-wall fluorescence versus diminished, absent, or fragmented labeling.",
+    "interpretation": "Strong continuous blue fluorescence matching untreated control cells indicates intact fungal cell walls, whereas diminished, absent, or fragmented Calcofluor White staining indicates loss of cell wall integrity under the tested treatment; ultrastructural confirmation (e.g., SEM/TEM) is required to characterize physical wall rupture or lysis.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13687208/",
+        "title": "In Vitro Activity and Synergism of Amphotericin B and the Synthetic Bioinspired Peptide γ31-45PvD1++ Against Fungal Study Models Candida tropicalis and Saccharomyces cerevisiae",
+        "claim": "After 24 h under synergistic conditions, 100 uL yeast suspension aliquots were mixed with 10 uL Calcofluor White (Sigma-Aldrich), incubated 5 min at 30 °C in the dark, and imaged on a Zeiss Axioplan. A2 microscope with AxioCAM MRc5 camera and AxioVision v4.0 software (excitation 365 nm, emission 397 nm); the experiment was replicated three times.",
+        "locator": "xml:#Sec11",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13687208/",
+        "title": "In Vitro Activity and Synergism of Amphotericin B and the Synthetic Bioinspired Peptide γ31-45PvD1++ Against Fungal Study Models Candida tropicalis and Saccharomyces cerevisiae",
+        "claim": "At 24 h, untreated C. tropicalis and S. cerevisiae control cells stained strongly with Calcofluor White showing blue fluorescence indicative of intact cell walls (Fig. 4C-D, scale bar 20 um), whereas cells treated with the synergistic combinations lacked intense labeling, suggesting loss of cell wall integrity especially in S. cerevisiae.",
+        "locator": "xml:#Sec20",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13687208/",
+        "title": "In Vitro Activity and Synergism of Amphotericin B and the Synthetic Bioinspired Peptide γ31-45PvD1++ Against Fungal Study Models Candida tropicalis and Saccharomyces cerevisiae",
+        "claim": "Discussion states that Calcofluor dye has an affinity for fungal cell wall components and showed intact blue fluorescence in control and individual treatments versus fragmented markings after synergistic treatments.",
+        "locator": "xml:#Sec22",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Untreated C. tropicalis CE017 and S. cerevisiae 1038 control cells incubated for 24 h without antifungal agents and stained with Calcofluor White in parallel, exhibiting strong blue fluorescence indicative of intact cell walls.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13687208/",
+          "title": "In Vitro Activity and Synergism of Amphotericin B and the Synthetic Bioinspired Peptide γ31-45PvD1++ Against Fungal Study Models Candida tropicalis and Saccharomyces cerevisiae",
+          "claim": "At 24 h, untreated C. tropicalis and S. cerevisiae control cells stained strongly with Calcofluor White showing blue fluorescence indicative of intact cell walls (Fig. 4C-D, scale bar 20 um), whereas cells treated with the synergistic combinations lacked intense labeling, suggesting loss of cell wall integrity especially in S. cerevisiae.",
+          "locator": "xml:#Sec20",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No unstained yeast autofluorescence control, dye-only blank, or positive cell-wall-disrupting control agent (e.g., enzymatic wall digestion or echinocandin) was reported for the Calcofluor White assay in Sec11 or Sec20."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Calcofluor White stock and final working concentration (beyond 10 uL added to 100 uL cell suspension), presence or absence of KOH/Evans blue counterstain, microscope objective magnification, exact yeast cell density for staining, number of fields or cells inspected per replicate, and exposure/gain settings are omitted in Sec11; Sec3 (2% glucose) and Sec5 (2 g/L glucose) conflict on Sabouraud glucose concentration."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO contains no active phenotype class or object property for fungal cell wall structural integrity or Calcofluor White cell-wall staining."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T15:58:10Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/calcofluor-white-fungal-cell-wall-stain-assay/2026-12-10T155810Z-assay-microbio-curation-99d6eb.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:38:00Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "history_file": "history/records/calcofluor-white-fungal-cell-wall-stain-assay/2026-12-10T163800Z-assay-microbio-curation-bab906.yaml"
+    }
+  ]
+}

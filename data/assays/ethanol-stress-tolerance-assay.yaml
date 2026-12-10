@@ -1,0 +1,143 @@
+{
+  "id": "AssayMech:ethanol-stress-tolerance-assay",
+  "name": "Ethanol stress growth, fermentation gas, and CFU survival percentage assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Assess microbial (yeast) tolerance to 10%, 15%, and 20% (v/v) absolute ethanol in YPD broth (pH 4.5, 30 C, 72 h) across three complementary endpoints: fermentation gas evolution, biomass dry weight, and viable CFU survival percentage relative to an unstressed ethanol-free YPD control.",
+  "limitations": [
+    "Ethanol is volatile; screw-cap closures are required to prevent evaporative ethanol loss over 72 h at 30 C.",
+    "Growth (dry mass), fermentation gas volume (mL), and viable survival percentage measure distinct physiological endpoints that can diverge under sub-lethal ethanol stress; the cited threshold bins (>50% highly tolerant, 25%-50% moderately tolerant, <25% slightly tolerant) apply strictly to 72 h CFU survival percentage (note Section sec0030 prose states 5 isolates were highly tolerant at 10% ethanol whereas Table 1 lists 7 isolates >50%, preserved without reconciliation).",
+    "Spreading a fixed 20 uL aliquot exclusively from the 10^-3 PBS dilution limits dynamic range when survival drops drastically at 15%-20% (v/v) ethanol.",
+    "This record defines an operational ethanol-stress assay and assigns no ethanol-tolerance tier to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10590766/",
+      "title": "Isolation, screening and identification of ethanol producing yeasts from Ethiopian fermented beverages",
+      "claim": "40 mL YPD broth (pH 4.5) with 10%, 15%, or 20% (v/v) absolute ethanol is inoculated with 1 mL of 10^8 CFU/mL culture, incubated 72 h at 30 C, and scored for gas, dry mass, and % CFU survival vs pure YPD control (>50% high, 25%-50% moderate, <25% slight tolerance).",
+      "locator": "xml:#sec0012",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10590766/",
+      "title": "Isolation, screening and identification of ethanol producing yeasts from Ethiopian fermented beverages",
+      "claim": "Results report survival percentage distributions across 10%-20% (v/v) ethanol and confirm progressive viability loss with rising ethanol concentration.",
+      "locator": "xml:#sec0030",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000064",
+      "term_name": "tolerates",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO tolerates is an object property quantified across 10%-20% (v/v) ethanol by biomass dry mass, fermentation gas, and CFU survival percentage.",
+          "locator": "/graphs/0/nodes/1513",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000065",
+      "term_name": "does not tolerate",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO does not tolerate is an object property quantified by loss of viable CFU survival and growth suppression at inhibitory ethanol concentrations.",
+          "locator": "/graphs/0/nodes/1514",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Dispense 40 mL YPD broth (pH 4.5) containing 10%, 15%, or 20% (v/v) absolute ethanol (plus ethanol-free pure YPD control) into screw-cap tubes/bottles, inoculate 1 mL standardized culture (10^8 CFU/mL), incubate at 30 C for 72 h, record gas evolution and dry mass, and serially dilute culture (10^-1 to 10^-3 in PBS) spreading 20 uL of 10^-3 onto YPDA (72 h, 30 C) to compute % survival = (stressed CFU / unstressed control CFU) x 100.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10590766/",
+        "title": "Isolation, screening and identification of ethanol producing yeasts from Ethiopian fermented beverages",
+        "claim": "40 mL YPD broth (pH 4.5) with 10%, 15%, or 20% (v/v) absolute ethanol is inoculated with 1 mL of 10^8 CFU/mL culture, incubated 72 h at 30 C, and scored for gas, dry mass, and % CFU survival vs pure YPD control (>50% high, 25%-50% moderate, <25% slight tolerance).",
+        "locator": "xml:#sec0012",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Microbial viable survival percentage, dry-mass growth, and fermentation gas response under 10%-20% (v/v) ethanol stress.",
+    "readout": "Viable cell survival percentage (% relative to unstressed ethanol-free YPD control), plus dry biomass (mg) and fermentation gas volume (mL, reported quantitatively in Table 1 though the volumetric capture apparatus is omitted in Section 2.3.7) after 72 h at 30 C.",
+    "unit": "%",
+    "interpretation": "In the cited framework, ethanol survival percentage is categorized as highly tolerant (>50% survival), moderately tolerant (25%-50%), or slightly tolerant (<25%) at each tested ethanol concentration relative to the pure YPD control.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10590766/",
+        "title": "Isolation, screening and identification of ethanol producing yeasts from Ethiopian fermented beverages",
+        "claim": "40 mL YPD broth (pH 4.5) with 10%, 15%, or 20% (v/v) absolute ethanol is inoculated with 1 mL of 10^8 CFU/mL culture, incubated 72 h at 30 C, and scored for gas, dry mass, and % CFU survival vs pure YPD control (>50% high, 25%-50% moderate, <25% slight tolerance).",
+        "locator": "xml:#sec0012",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10590766/",
+        "title": "Isolation, screening and identification of ethanol producing yeasts from Ethiopian fermented beverages",
+        "claim": "Results report survival percentage distributions across 10%-20% (v/v) ethanol and confirm progressive viability loss with rising ethanol concentration.",
+        "locator": "xml:#sec0030",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Unstressed ethanol-free pure YPD broth control inoculated and incubated identically at 30 C for 72 h to establish the 100% viable-count denominator.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10590766/",
+          "title": "Isolation, screening and identification of ethanol producing yeasts from Ethiopian fermented beverages",
+          "claim": "40 mL YPD broth (pH 4.5) with 10%, 15%, or 20% (v/v) absolute ethanol is inoculated with 1 mL of 10^8 CFU/mL culture, incubated 72 h at 30 C, and scored for gas, dry mass, and % CFU survival vs pure YPD control (>50% high, 25%-50% moderate, <25% slight tolerance).",
+          "locator": "xml:#sec0012",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact ethanol addition timing (post-autoclaving after cooling to avoid volatilization), dry-mass harvesting/drying conditions, and gas-volume quantification method are not detailed in Section 2.3.7."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:37:55Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/ethanol-stress-tolerance-assay/2026-12-10T063755Z-assay-microbio-curation-446d1a.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:18:27Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/ethanol-stress-tolerance-assay/2026-12-10T071827Z-assay-microbio-curation-941a93.yaml"
+    }
+  ]
+}

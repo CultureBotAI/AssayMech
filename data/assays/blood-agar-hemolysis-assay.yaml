@@ -1,0 +1,138 @@
+{
+  "id": "AssayMech:blood-agar-hemolysis-assay",
+  "name": "Blood agar hemolysis (alpha, beta, gamma) plate assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Classify bacterial erythrocyte-lytic phenotypes by culturing actively growing isolates on Blood Agar Base supplemented with 5% sterile sheep or bovine blood at defined temperatures (e.g., 15 C and 37 C for up to 7 days) alongside alpha-, beta-, and gamma-hemolytic reference control strains.",
+  "limitations": [
+    "Hemolysis expression depends strongly on incubation temperature (the cited study showed Pseudomonas isolates were predominantly beta-hemolytic at 15 C whereas Bacillus isolates expressed hemolysis mainly at 37 C) and growth medium; nutrient-rich blood agar failed to support growth of several environmental oligotrophic genera.",
+    "Human blood is discouraged and excluded because of biohazard risk and variable anti-bacterial factors; while sheep vs bovine blood showed comparable phenotypes in the cited study, blood species can matter for specific hemolysins.",
+    "Solid blood agar detects a broader suite of secreted lytic agents (including proteinaceous pore-forming toxins such as streptolysins O and S) than organic-solvent extracts tested in turbidimetric erythrocyte suspensions.",
+    "This record defines an operational hemolysis assay and assigns no hemolytic phenotype to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7147505/",
+      "title": "Prevalence of Antimicrobial Resistance and Hemolytic Phenotypes in Culturable Arctic Bacteria",
+      "claim": "Actively growing isolates are cultured on Blood Agar Base with 5% sterile sheep or bovine blood (no human blood) at 15 C and 37 C for up to 7 days with E. faecalis (gamma), S. pneumoniae (alpha), and S. pyogenes (beta) control strains.",
+      "locator": "xml:#S2.SS4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7147505/",
+      "title": "Prevalence of Antimicrobial Resistance and Hemolytic Phenotypes in Culturable Arctic Bacteria",
+      "claim": "Defines beta-hemolysis (clear complete lysis zone), alpha-hemolysis (greenish methemoglobin zone), and gamma-hemolysis (no clearing or discoloration), showing temperature dependence.",
+      "locator": "xml:#S3.SS2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7147505/",
+      "title": "Prevalence of Antimicrobial Resistance and Hemolytic Phenotypes in Culturable Arctic Bacteria",
+      "claim": "Discussion documents temperature-dependent hemolysis differences (15 C vs 37 C) and notes some environmental genera fail to grow on nutrient-rich blood agar.",
+      "locator": "xml:#S4.SS2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7147505/",
+      "title": "Prevalence of Antimicrobial Resistance and Hemolytic Phenotypes in Culturable Arctic Bacteria",
+      "claim": "Discussion contrasts whole-colony blood agar plates (detecting proteinaceous cytotoxins and secondary metabolites) with ethanol-extract turbidimetric suspension assays.",
+      "locator": "xml:#S4.SS4",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1005025",
+      "term_name": "hemolysis",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO hemolysis is the phenotype class assessed operationally on 5% sheep or bovine blood agar, distinct from hemolytic and non-hemolytic outcome classes.",
+          "locator": "/graphs/0/nodes/1410",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Streak actively growing revived bacterial isolates onto Blood Agar Base supplemented with 5% sterile sheep or bovine blood (excluding human blood), incubate at controlled temperatures (15 C and 37 C for up to 7 days in the cited study) in parallel with alpha-, beta-, and gamma-hemolytic reference control strains, and visually classify zones surrounding colonies.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7147505/",
+        "title": "Prevalence of Antimicrobial Resistance and Hemolytic Phenotypes in Culturable Arctic Bacteria",
+        "claim": "Actively growing isolates are cultured on Blood Agar Base with 5% sterile sheep or bovine blood (no human blood) at 15 C and 37 C for up to 7 days with E. faecalis (gamma), S. pneumoniae (alpha), and S. pyogenes (beta) control strains.",
+        "locator": "xml:#S2.SS4",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Extracellular lysis or hemoglobin modification of intact erythrocytes embedded in 5% blood agar.",
+    "readout": "Qualitative visual zone morphology around bacterial colonies: clear transparent zone (beta-hemolysis, complete erythrocyte lysis), greenish discoloration (alpha-hemolysis, methemoglobin formation), or unchanged opaque agar (gamma-hemolysis, no hemolysis).",
+    "interpretation": "Classify colonies as alpha-, beta-, or gamma-hemolytic relative to concurrent reference control strains, explicitly reporting blood source species, incubation temperature, and duration; lack of colony growth invalidates hemolysis scoring.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7147505/",
+        "title": "Prevalence of Antimicrobial Resistance and Hemolytic Phenotypes in Culturable Arctic Bacteria",
+        "claim": "Defines beta-hemolysis (clear complete lysis zone), alpha-hemolysis (greenish methemoglobin zone), and gamma-hemolysis (no clearing or discoloration), showing temperature dependence.",
+        "locator": "xml:#S3.SS2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7147505/",
+        "title": "Prevalence of Antimicrobial Resistance and Hemolytic Phenotypes in Culturable Arctic Bacteria",
+        "claim": "Discussion documents temperature-dependent hemolysis differences (15 C vs 37 C) and notes some environmental genera fail to grow on nutrient-rich blood agar.",
+        "locator": "xml:#S4.SS2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7147505/",
+        "title": "Prevalence of Antimicrobial Resistance and Hemolytic Phenotypes in Culturable Arctic Bacteria",
+        "claim": "Discussion contrasts whole-colony blood agar plates (detecting proteinaceous cytotoxins and secondary metabolites) with ethanol-extract turbidimetric suspension assays.",
+        "locator": "xml:#S4.SS4",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Three concurrent reference control strains on blood agar: Enterococcus faecalis EXB V-53 (gamma-hemolysis, non-hemolytic), Streptococcus pneumoniae EXB V-62 (alpha-hemolysis), and Streptococcus pyogenes EXB V-59 (beta-hemolysis).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7147505/",
+          "title": "Prevalence of Antimicrobial Resistance and Hemolytic Phenotypes in Culturable Arctic Bacteria",
+          "claim": "Actively growing isolates are cultured on Blood Agar Base with 5% sterile sheep or bovine blood (no human blood) at 15 C and 37 C for up to 7 days with E. faecalis (gamma), S. pneumoniae (alpha), and S. pyogenes (beta) control strains.",
+          "locator": "xml:#S2.SS4",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Incubation atmosphere (aerobic vs CO2-enriched/anaerobic, which affects oxygen-labile hemolysins such as streptolysin O) and exact observation timepoints within the 7-day window are not detailed in S2.SS4."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:36:25Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/blood-agar-hemolysis-assay/2026-12-10T063625Z-assay-microbio-curation-c1efa7.yaml"
+    }
+  ]
+}

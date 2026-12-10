@@ -1,0 +1,149 @@
+{
+  "id": "AssayMech:api-miniaturized-biochemical-panel-assay",
+  "name": "API miniaturized chromogenic and enzymatic strip profiling assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Profile multiple microbial carbohydrate-utilization, enzymatic, and classic biochemical reactions simultaneously by suspending agar-grown colonies in 3 mL sterile saline to McFarland 5-6 turbidity, dispensing 3-4 drops per microcupule across commercial API 50 CHB, API ZYM, and API 20E strips per manufacturer instructions, and recording composite phenotypic profiles.",
+  "limitations": [
+    "Commercial API strip incubation protocols, reagent additions (e.g., ZYM A/B, Kovacs, VP, TDA), and taxonomic interpretation databases are proprietary to the strip manufacturer and must be followed strictly per strip type.",
+    "Non-standard or fastidious taxa can require modified inoculum density (McFarland 5-6 in the cited Paenibacillus larvae study vs standard McFarland 0.5-2 for Enterobacterales) and may not be accurately represented in commercial identification databases.",
+    "Visual color-chart scoring introduces inter-observer subjectivity for weak or intermediate enzymatic reactions.",
+    "This record defines an operational miniaturized strip-profiling assay and assigns no organism-level biochemical profile."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5415181/",
+      "title": "Multilocus sequence typing, biochemical and antibiotic resistance characterizations reveal diversity of North American strains of the honey bee pathogen Paenibacillus larvae",
+      "claim": "Colonies are suspended in 3 mL sterile saline to McFarland 5-6 turbidity, dispensed at 3-4 drops per well into API 50 CHB, API ZYM, and API 20E strips per manufacturer instructions, and clustered by Pearson UPGMA.",
+      "locator": "xml:#sec008",
+      "source_license": "CC0-1.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5415181/",
+      "title": "Multilocus sequence typing, biochemical and antibiotic resistance characterizations reveal diversity of North American strains of the honey bee pathogen Paenibacillus larvae",
+      "claim": "Results profile 49 carbohydrates (API 50 CH), hydrolytic enzymes (API ZYM), and gelatin/pyruvate biochemical reactions (API 20E) alongside four reference strains.",
+      "locator": "xml:#sec014",
+      "source_license": "CC0-1.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000302",
+      "term_name": "shows activity of",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO shows activity of is an object property profiled in parallel across ~19 enzymatic substrates in API ZYM and decarboxylase/hydrolysis wells in API 20E.",
+          "locator": "/graphs/0/nodes/1561",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000011",
+      "term_name": "ferments",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO ferments is an object property profiled across 49 carbohydrates in API 50 CH/CHB and sugar wells in API 20E.",
+          "locator": "/graphs/0/nodes/1466",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Suspend fresh agar-grown bacterial colonies in 3 mL sterile saline to McFarland 5-6 turbidity (modified for the target organism in the cited study), dispense 3-4 drops of suspension into each microcupule of API 50 CHB (49 carbohydrates), API ZYM (hydrolytic enzymes), and API 20E strips, incubate and add developer reagents per bioMerieux manufacturer instructions, and score individual well reactions to generate composite biochemical profiles.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5415181/",
+        "title": "Multilocus sequence typing, biochemical and antibiotic resistance characterizations reveal diversity of North American strains of the honey bee pathogen Paenibacillus larvae",
+        "claim": "Colonies are suspended in 3 mL sterile saline to McFarland 5-6 turbidity, dispensed at 3-4 drops per well into API 50 CHB, API ZYM, and API 20E strips per manufacturer instructions, and clustered by Pearson UPGMA.",
+        "locator": "xml:#sec008",
+        "source_license": "CC0-1.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5415181/",
+        "title": "Multilocus sequence typing, biochemical and antibiotic resistance characterizations reveal diversity of North American strains of the honey bee pathogen Paenibacillus larvae",
+        "claim": "Results profile 49 carbohydrates (API 50 CH), hydrolytic enzymes (API ZYM), and gelatin/pyruvate biochemical reactions (API 20E) alongside four reference strains.",
+        "locator": "xml:#sec014",
+        "source_license": "CC0-1.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Multi-locus phenotypic profile of carbohydrate utilization/acidification, extracellular/intracellular hydrolytic enzymes, and classic biochemical reactions.",
+    "readout": "Qualitative binary or semi-quantitative colorimetric score per microcupule across standardized 20- to 49-well commercial API strips, usable for UPGMA phenotypic clustering.",
+    "interpretation": "Interpret individual reaction wells strictly against manufacturer color charts and reference strains; confirm species assignments of uncommon or atypical taxa by molecular sequencing or ERIC/MLST genotyping.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5415181/",
+        "title": "Multilocus sequence typing, biochemical and antibiotic resistance characterizations reveal diversity of North American strains of the honey bee pathogen Paenibacillus larvae",
+        "claim": "Colonies are suspended in 3 mL sterile saline to McFarland 5-6 turbidity, dispensed at 3-4 drops per well into API 50 CHB, API ZYM, and API 20E strips per manufacturer instructions, and clustered by Pearson UPGMA.",
+        "locator": "xml:#sec008",
+        "source_license": "CC0-1.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5415181/",
+        "title": "Multilocus sequence typing, biochemical and antibiotic resistance characterizations reveal diversity of North American strains of the honey bee pathogen Paenibacillus larvae",
+        "claim": "Results profile 49 carbohydrates (API 50 CH), hydrolytic enzymes (API ZYM), and gelatin/pyruvate biochemical reactions (API 20E) alongside four reference strains.",
+        "locator": "xml:#sec014",
+        "source_license": "CC0-1.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Four characterized reference genotype strains (ATCC 49843, LMG 16247, 233/00, and LMG 16252) profiled alongside field isolates for UPGMA clustering comparison.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5415181/",
+          "title": "Multilocus sequence typing, biochemical and antibiotic resistance characterizations reveal diversity of North American strains of the honey bee pathogen Paenibacillus larvae",
+          "claim": "Results profile 49 carbohydrates (API 50 CH), hydrolytic enzymes (API ZYM), and gelatin/pyruvate biochemical reactions (API 20E) alongside four reference strains.",
+          "locator": "xml:#sec014",
+          "source_license": "CC0-1.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact incubation temperature, incubation durations per strip (API ZYM 4 h vs API 20E/50 CHB 24-48 h), mineral-oil overlays, and post-incubation reagent additions are deferred to the bioMerieux package inserts."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:35:43Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/api-miniaturized-biochemical-panel-assay/2026-12-10T063543Z-assay-microbio-curation-122b92.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:17:09Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/api-miniaturized-biochemical-panel-assay/2026-12-10T071709Z-assay-microbio-curation-2980c7.yaml"
+    }
+  ]
+}

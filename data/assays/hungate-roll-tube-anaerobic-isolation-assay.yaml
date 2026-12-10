@@ -1,0 +1,139 @@
+{
+  "id": "AssayMech:hungate-roll-tube-anaerobic-isolation-assay",
+  "name": "Hungate roll-tube strict-anaerobic colony isolation assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Isolate strictly anaerobic hydrogenotrophic methanogenic archaea as discrete surface colonies inside sealed Hungate agar roll tubes by serially transferring 0.5 mL methane-positive anoxic broth through 8 tubes of 5 mL melted agar medium (50 °C water bath), solidifying under cold rotation, and incubating upright at 37 °C under H2/CO2 (80:20, 2 bar) with uninoculated control tubes.",
+  "limitations": [
+    "Demonstrated on clinical human subgingival dental plaque specimens using vancomycin-amended (100 mg/L) SAB anoxic medium with a 4-month incubation period targeting fastidious oral methanogens (Methanobrevibacter spp.).",
+    "Because no oxic or microaerobic comparator was performed, strict-anaerobic roll-tube isolation confirms anaerobic growth capability but does not experimentally establish oxygen preference.",
+    "Exact agar concentration (% w/v) in melted roll-tube medium, resazurin stock concentration (1 mL/L added), volumes added of 10% NaHCO3 and 2% Na2S stock solutions, primary liquid enrichment duration, and quantitative CFU/mL colony counts per roll tube are omitted.",
+    "Source-internal minor defects: sec002 contains a copy-editing transposition moving 'production was detected' into the preceding paragraph, and the 4-month roll-tube incubation duration is omitted from Methods (sec002) and reported only in Results (sec003).",
+    "This record defines an operational strict-anaerobic roll-tube isolation assay and assigns no anaerobic growth outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4382158/",
+      "title": "The Repertoire of Archaea Cultivated from Severe Periodontitis",
+      "claim": "Methane-positive Hungate enrichments (SAB anoxic medium, H2/CO2 80:20 at 2 bar, 37 °C) were serially transferred (0.5 mL through 8 tubes of 5 mL melted agar at 50 °C), spun cold into roll tubes, and processed alongside four non-inoculated control tubes.",
+      "locator": "xml:#sec002",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4382158/",
+      "title": "The Repertoire of Archaea Cultivated from Severe Periodontitis",
+      "claim": "After 4-month upright incubation under H2/CO2 (2 bar) at 37 °C, colonies developed in 21 specimens (19 M. oralis, 1 M. smithii, 1 Methanobrevibacter sp.) while no methane or colonies occurred in uninoculated control tubes.",
+      "locator": "xml:#sec003",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000049",
+      "term_name": "uses for anaerobic growth",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO uses for anaerobic growth captures strict anaerobic growth on H2/CO2 and reduced SAB agar substrates in sealed Hungate roll tubes.",
+          "locator": "/graphs/0/nodes/1504",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Enrich specimens anaerobically in 5 mL reduced SAB medium (flushed under nitrogen flux, with L-cysteine·HCl, Na2S, resazurin, and 100 mg/L vancomycin, pH 7.5) with agitation under 80% H2 / 20% CO2 (2 bar, 37 °C) until headspace CH4 is detected by GC (Clarus 500); transfer 0.5 mL serially through 8 Hungate tubes containing 5 mL melted anoxic agar medium in a 50 °C water bath, rotate under cold to coat inner tube walls, incubate upright under H2/CO2 (80:20, 2 bar) at 37 °C for 4 months alongside four uninoculated control tubes, and verify colonies by 16S rRNA sequencing.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4382158/",
+        "title": "The Repertoire of Archaea Cultivated from Severe Periodontitis",
+        "claim": "Methane-positive Hungate enrichments (SAB anoxic medium, H2/CO2 80:20 at 2 bar, 37 °C) were serially transferred (0.5 mL through 8 tubes of 5 mL melted agar at 50 °C), spun cold into roll tubes, and processed alongside four non-inoculated control tubes.",
+        "locator": "xml:#sec002",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4382158/",
+        "title": "The Repertoire of Archaea Cultivated from Severe Periodontitis",
+        "claim": "After 4-month upright incubation under H2/CO2 (2 bar) at 37 °C, colonies developed in 21 specimens (19 M. oralis, 1 M. smithii, 1 Methanobrevibacter sp.) while no methane or colonies occurred in uninoculated control tubes.",
+        "locator": "xml:#sec003",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Discrete colony formation by strictly anaerobic methanogenic archaea on reduced agar lining sealed Hungate roll tubes under H2/CO2.",
+    "readout": "Qualitative visible colony formation on roll-tube agar walls confirmed by 16S rRNA PCR-sequencing (21 clinical specimens yielded colonies after 4 months: 19 M. oralis, 1 M. smithii, 1 Methanobrevibacter sp. N13; 0 colonies in 4 uninoculated control tubes).",
+    "interpretation": "Visible colony growth on anoxic roll-tube agar walls paired with zero growth/methane in uninoculated control tubes demonstrates strict-anaerobic culturability and enables pure-colony picking.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4382158/",
+        "title": "The Repertoire of Archaea Cultivated from Severe Periodontitis",
+        "claim": "Methane-positive Hungate enrichments (SAB anoxic medium, H2/CO2 80:20 at 2 bar, 37 °C) were serially transferred (0.5 mL through 8 tubes of 5 mL melted agar at 50 °C), spun cold into roll tubes, and processed alongside four non-inoculated control tubes.",
+        "locator": "xml:#sec002",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4382158/",
+        "title": "The Repertoire of Archaea Cultivated from Severe Periodontitis",
+        "claim": "After 4-month upright incubation under H2/CO2 (2 bar) at 37 °C, colonies developed in 21 specimens (19 M. oralis, 1 M. smithii, 1 Methanobrevibacter sp.) while no methane or colonies occurred in uninoculated control tubes.",
+        "locator": "xml:#sec003",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Four uninoculated Hungate tubes processed identically through primary anoxic liquid enrichment and roll-tube isolation, confirming absence of abiotic methane and zero contaminant colonies.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4382158/",
+          "title": "The Repertoire of Archaea Cultivated from Severe Periodontitis",
+          "claim": "Methane-positive Hungate enrichments (SAB anoxic medium, H2/CO2 80:20 at 2 bar, 37 °C) were serially transferred (0.5 mL through 8 tubes of 5 mL melted agar at 50 °C), spun cold into roll tubes, and processed alongside four non-inoculated control tubes.",
+          "locator": "xml:#sec002",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4382158/",
+          "title": "The Repertoire of Archaea Cultivated from Severe Periodontitis",
+          "claim": "After 4-month upright incubation under H2/CO2 (2 bar) at 37 °C, colonies developed in 21 specimens (19 M. oralis, 1 M. smithii, 1 Methanobrevibacter sp.) while no methane or colonies occurred in uninoculated control tubes.",
+          "locator": "xml:#sec003",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Agar percentage (% w/v) in roll-tube medium, volumes of 10% NaHCO3 and 2% Na2S stock solutions added, primary liquid enrichment duration before roll-tube transfer, and quantitative CFU counts per roll tube are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:37:54Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/hungate-roll-tube-anaerobic-isolation-assay/2026-12-10T133754Z-assay-microbio-curation-1fc19e.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:12:43Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/hungate-roll-tube-anaerobic-isolation-assay/2026-12-10T141243Z-assay-microbio-curation-d552a1.yaml"
+    }
+  ]
+}

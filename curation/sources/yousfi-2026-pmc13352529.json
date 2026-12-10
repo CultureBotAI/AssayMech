@@ -1,0 +1,31 @@
+{
+  "source_id": "yousfi-2026-pmc13352529",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13352529/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec18": {
+      "section_title": "Validation of the DMS catabolic pathway in ADP1",
+      "facts": [
+        "Bioscreen-C OD600 growth curves (3 biological replicates, Fig. 3A-C) demonstrated impaired sole-sulfur-source utilization in ΔmsuD (on DMS, DMSO, DMSO2) and ΔssuD (all tested sulfur sources), while QTRAP 5500 LC-MS/MS metabolomics (5 independent cultures) detected DMSO, DMSO2, MSI, and MSA specifically in DMS-grown cells and not in sulfate-grown controls."
+      ]
+    },
+    "xml:#sec23": {
+      "section_title": "Assessing the physiological role of DMS and DMSO monooxygenases via mutant growth phenotypes",
+      "facts": [
+        "Washed sulfate-grown overnight precultures inoculated into MP medium with 10 mM DMS or 2 mM DMSO were monitored at OD600 on Bioscreen-C (3 biological replicates, Fig. 5); sulfate-normalized relative growth rates showed additive defects across Δdms2, Δdms1-dms2, and Δdms1-dms2-dms3 (prose erroneously cites Fig. 4D instead of Fig. 5D for Δdms1-dms2 DMSO P = 5.1 x 10^-3)."
+      ]
+    },
+    "xml:#sec27": {
+      "section_title": "Taxonomy and environmental distribution of DMS-oxidizing organisms",
+      "facts": [
+        "Sole-sulfur-source growth on DMS was additionally validated experimentally in Pseudomonas putida KT2440 and Rhodococcus opacus DSM 43205 (Fig. S6)."
+      ]
+    },
+    "xml:#sec6": {
+      "section_title": "Strains and medium",
+      "facts": [
+        "Strains (A. baylyi ADP1 DSM 24193 and derivatives) were grown aerobically in MP minimal medium (10.3 mM Na2HPO4, 4.76 mM KH2PO4, 20 mM NH4Cl, 7.5 uM FeCl3, 2 mM MgCl2, 25 mM succinate) with 2 mM MgSO4, 2 mM test sulfur source, or 10 mM initial DMS to compensate for volatility."
+      ]
+    }
+  }
+}

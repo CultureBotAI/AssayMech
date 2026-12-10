@@ -1,0 +1,93 @@
+{
+  "id": "AssayMech:sudan-black-b-phb-granule-stain",
+  "name": "Sudan Black B intracellular PHB granule staining assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Screen bacteria for intracellular lipophilic poly-beta-hydroxybutyrate (PHB) inclusion granules by staining heat-fixed smears with ethanolic Sudan Black B, clearing with xylene, counterstaining with 5% aqueous safranin, and observing blue-black cytoplasmic granules under 100x oil-immersion microscopy.",
+  "limitations": [
+    "Sudan Black B is a lipophilic dye that stains neutral lipid and polyhydroxyalkanoate inclusions generally; it does not chemically identify PHB without downstream extraction and spectroscopic/chromatographic confirmation.",
+    "The primary article contains an internal reagent-concentration discrepancy in Section 2.3.2 (stating both '30%' solution and '0.3 mg of the solid dye with 100 mL of 70% ethanol'); this record preserves that wording conflict without silently reconciling it.",
+    "The cited section does not report paired positive and negative control strains for staining validation.",
+    "This record defines an operational screening stain and assigns no PHB-accumulation result to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8200220/",
+      "title": "Isolation of Two Bacterial Species from Argan Soil in Morocco Associated with Polyhydroxybutyrate (PHB) Accumulation: Current Potential and Future Prospects for the Bio-Based Polymer Production",
+      "claim": "Heat-fixed smears are stained with ethanolic Sudan Black B for 15 min, washed with xylene, counterstained with 5% aqueous safranin for 1 min, and examined at 100x oil immersion for blue-black cytoplasmic granules presumptive of PHB accumulation.",
+      "locator": "xml:#sec2dot3dot2-polymers-13-01870",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000210",
+      "term_name": "accumulates",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO accumulates is an object property; Sudan Black B staining screens intracellular lipophilic/PHB granule accumulation in fixed cells but is not identical to that predicate.",
+          "locator": "/graphs/0/nodes/1530",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Prepare heat-fixed bacterial smears on glass slides, stain with ethanolic Sudan Black B solution for 15 min, wash with xylene, counterstain with 5% aqueous safranin for 1 min, and inspect under compound light microscopy with 100x oil immersion.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8200220/",
+        "title": "Isolation of Two Bacterial Species from Argan Soil in Morocco Associated with Polyhydroxybutyrate (PHB) Accumulation: Current Potential and Future Prospects for the Bio-Based Polymer Production",
+        "claim": "Heat-fixed smears are stained with ethanolic Sudan Black B for 15 min, washed with xylene, counterstained with 5% aqueous safranin for 1 min, and examined at 100x oil immersion for blue-black cytoplasmic granules presumptive of PHB accumulation.",
+        "locator": "xml:#sec2dot3dot2-polymers-13-01870",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Intracellular lipophilic cytoplasmic inclusion granules presumptive for poly-beta-hydroxybutyrate (PHB).",
+    "readout": "Qualitative brightfield microscopic detection of dark blue-black intracellular cytoplasmic granules within red safranin-counterstained cells at 100x oil immersion.",
+    "interpretation": "Cells exhibiting blue-black cytoplasmic granules are classified as presumptive lipophilic-granule/PHB accumulators requiring chemical confirmation of polymer identity.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8200220/",
+        "title": "Isolation of Two Bacterial Species from Argan Soil in Morocco Associated with Polyhydroxybutyrate (PHB) Accumulation: Current Potential and Future Prospects for the Bio-Based Polymer Production",
+        "claim": "Heat-fixed smears are stained with ethanolic Sudan Black B for 15 min, washed with xylene, counterstained with 5% aqueous safranin for 1 min, and examined at 100x oil immersion for blue-black cytoplasmic granules presumptive of PHB accumulation.",
+        "locator": "xml:#sec2dot3dot2-polymers-13-01870",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "The cited study did not report positive or negative reference control strains for Sudan Black B granule staining."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact dye mass-to-volume concentration requires verification because the cited text simultaneously states '30%' and '0.3 mg in 100 mL of 70% ethanol', and xylene wash duration is not stated."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:41:53Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/sudan-black-b-phb-granule-stain/2026-12-10T064153Z-assay-microbio-curation-bc84ee.yaml"
+    }
+  ]
+}

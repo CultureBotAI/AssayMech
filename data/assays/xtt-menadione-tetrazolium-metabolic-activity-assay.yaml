@@ -1,0 +1,147 @@
+{
+  "id": "AssayMech:xtt-menadione-tetrazolium-metabolic-activity-assay",
+  "name": "XTT-menadione 96-well tetrazolium formazan cellular metabolic-activity assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Measure indirect cellular reducing/metabolic activity in washed yeast cell suspensions (Cryptococcus neoformans H99, 5 x 10^7 cells/mL, 5 biological replicates) in 96-well microplates by adding XTT (1 mg/mL stock) and menadione (1 mM in acetone) for 4 h at 30 or 37 °C, centrifuging (750 x g, 1 min), and reading supernatant formazan absorbance at 490 nm.",
+  "limitations": [
+    "As explicitly stated in s3-4 and s4, XTT-menadione reduction measures total cellular reducing activity as an indirect proxy for cellular metabolic activity and does not directly measure mitochondrial respiratory capacity, oxidative phosphorylation, or metabolic flux.",
+    "Source-internal medium-versus-control mismatch verbatim in the XML: s2-3-11 states washed H99 cells were 'diluted in minimal media in a 96-well plate' for 20 h prior to XTT addition, whereas s3-4 Fig. 6 labels the negative and background controls as 'H99+PBS' and 'XTT+PBS' with no minimal-medium reagent blank and no minimal-medium composition disclosed anywhere in the article.",
+    "Per-well cell suspension volume, added volumes and final working concentrations of XTT and menadione, final acetone percentage, transferred supernatant volume, and numeric A490 summary values and dispersion metrics (error-bar definition unstated in s3-4 Fig. 6) are omitted.",
+    "This record defines an operational tetrazolium metabolic-activity assay and assigns no metabolic-activity or thermotolerance outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13645139/",
+      "title": "Molecular remodelling of Cryptococcus neoformans during adaptation to host temperature",
+      "claim": "C. neoformans H99 (serotype A, wild-type) was grown in YPD agar or liquid YPD at 150 rpm at 30 or 37 °C.",
+      "locator": "xml:#s2-1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13645139/",
+      "title": "Molecular remodelling of Cryptococcus neoformans during adaptation to host temperature",
+      "claim": "After 24 h growth at 30 or 37 °C, 5 x 10^7 cells/mL inocula were washed 3x with PBS, diluted in minimal media in 96-well plates (5 biological replicates/condition), incubated 20 h at 30 or 37 °C, supplemented with 1 mg/mL XTT and 1 mM menadione in acetone for 4 h at the same temperatures, centrifuged (750 x g, 1 min), and supernatant read at 490 nm (Synergy H1, Biotek; two-tailed unpaired t-test).",
+      "locator": "xml:#s2-3-11",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13645139/",
+      "title": "Molecular remodelling of Cryptococcus neoformans during adaptation to host temperature",
+      "claim": "Fig. 6 compares A490 of negative control (H99+PBS), background control (XTT+PBS), and test (H99+XTT) at 30 and 37 °C, showing negligible control absorbance and significantly higher XTT reduction at 37 °C than 30 °C (P = 0.01), while explicitly scoping XTT as an indirect metabolic-activity readout rather than direct mitochondrial respiration.",
+      "locator": "xml:#s3-4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13645139/",
+      "title": "Molecular remodelling of Cryptococcus neoformans during adaptation to host temperature",
+      "claim": "Discussion reiterates that XTT reduction reflects multiple cellular reducing processes and does not directly establish increased mitochondrial respiratory capacity, oxidative phosphorylation, or metabolic flux.",
+      "locator": "xml:#s4",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Pre-grow C. neoformans H99 in YPD (150 rpm, s2-1) for 24 h at 30 or 37 °C; wash 5 x 10^7 cells/mL inocula 3x with PBS, dilute in minimal media in 96-well plates (five biological replicates per condition), and incubate 20 h at 30 or 37 °C (s2-3-11). Add XTT (1 mg/mL, Sigma-Aldrich) and menadione (1 mM in acetone, Sigma-Aldrich) to each well, incubate 4 h at the same temperatures (30 or 37 °C), centrifuge plates at 750 x g for 1 min, transfer supernatant to fresh wells, and measure absorbance at 490 nm on a BioTek Synergy H1 microplate reader alongside cell-only (H99+PBS) and reagent-only (XTT+PBS) controls (s2-3-11, s3-4).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13645139/",
+        "title": "Molecular remodelling of Cryptococcus neoformans during adaptation to host temperature",
+        "claim": "After 24 h growth at 30 or 37 °C, 5 x 10^7 cells/mL inocula were washed 3x with PBS, diluted in minimal media in 96-well plates (5 biological replicates/condition), incubated 20 h at 30 or 37 °C, supplemented with 1 mg/mL XTT and 1 mM menadione in acetone for 4 h at the same temperatures, centrifuged (750 x g, 1 min), and supernatant read at 490 nm (Synergy H1, Biotek; two-tailed unpaired t-test).",
+        "locator": "xml:#s2-3-11",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13645139/",
+        "title": "Molecular remodelling of Cryptococcus neoformans during adaptation to host temperature",
+        "claim": "C. neoformans H99 (serotype A, wild-type) was grown in YPD agar or liquid YPD at 150 rpm at 30 or 37 °C.",
+        "locator": "xml:#s2-1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13645139/",
+        "title": "Molecular remodelling of Cryptococcus neoformans during adaptation to host temperature",
+        "claim": "Fig. 6 compares A490 of negative control (H99+PBS), background control (XTT+PBS), and test (H99+XTT) at 30 and 37 °C, showing negligible control absorbance and significantly higher XTT reduction at 37 °C than 30 °C (P = 0.01), while explicitly scoping XTT as an indirect metabolic-activity readout rather than direct mitochondrial respiration.",
+        "locator": "xml:#s3-4",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Cellular tetrazolium (XTT) reduction to water-soluble formazan coupled by menadione as an indirect indicator of cellular reducing/metabolic activity.",
+    "readout": "Cell-free supernatant optical absorbance at 490 nm (A490; Synergy H1 microplate reader, 5 biological replicates per temperature condition, compared by two-tailed unpaired Student's t-test).",
+    "interpretation": "Elevated A490 relative to negligible cell-only (H99+PBS) and reagent-only (XTT+PBS) controls indicates active cellular tetrazolium reduction (significantly higher at 37 °C than 30 °C at matched starting cell density, P = 0.01 in s3-4); results reflect composite cellular reducing processes rather than direct mitochondrial respiration.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13645139/",
+        "title": "Molecular remodelling of Cryptococcus neoformans during adaptation to host temperature",
+        "claim": "After 24 h growth at 30 or 37 °C, 5 x 10^7 cells/mL inocula were washed 3x with PBS, diluted in minimal media in 96-well plates (5 biological replicates/condition), incubated 20 h at 30 or 37 °C, supplemented with 1 mg/mL XTT and 1 mM menadione in acetone for 4 h at the same temperatures, centrifuged (750 x g, 1 min), and supernatant read at 490 nm (Synergy H1, Biotek; two-tailed unpaired t-test).",
+        "locator": "xml:#s2-3-11",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13645139/",
+        "title": "Molecular remodelling of Cryptococcus neoformans during adaptation to host temperature",
+        "claim": "Fig. 6 compares A490 of negative control (H99+PBS), background control (XTT+PBS), and test (H99+XTT) at 30 and 37 °C, showing negligible control absorbance and significantly higher XTT reduction at 37 °C than 30 °C (P = 0.01), while explicitly scoping XTT as an indirect metabolic-activity readout rather than direct mitochondrial respiration.",
+        "locator": "xml:#s3-4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13645139/",
+        "title": "Molecular remodelling of Cryptococcus neoformans during adaptation to host temperature",
+        "claim": "Discussion reiterates that XTT reduction reflects multiple cellular reducing processes and does not directly establish increased mitochondrial respiratory capacity, oxidative phosphorylation, or metabolic flux.",
+        "locator": "xml:#s4",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Cell-only negative control (H99+PBS, without XTT) and reagent background control (XTT+PBS, without cells) incubated at both 30 and 37 °C, exhibiting negligible A490 background.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13645139/",
+          "title": "Molecular remodelling of Cryptococcus neoformans during adaptation to host temperature",
+          "claim": "Fig. 6 compares A490 of negative control (H99+PBS), background control (XTT+PBS), and test (H99+XTT) at 30 and 37 °C, showing negligible control absorbance and significantly higher XTT reduction at 37 °C than 30 °C (P = 0.01), while explicitly scoping XTT as an indirect metabolic-activity readout rather than direct mitochondrial respiration.",
+          "locator": "xml:#s3-4",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No minimal-medium-only + XTT blank (despite s2-3-11 specifying dilution in minimal media), no heat-killed/non-viable cell + XTT negative control, and no acetone-vehicle control for menadione were reported."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Composition of 'minimal media', per-well suspension volume, added volumes and final working concentrations of XTT and menadione, transferred supernatant volume, light-protection status during the 4 h XTT incubation, post-20 h cell density check, and numeric A490 summary values and dispersion metrics (error-bar definition unstated in s3-4 Fig. 6) are omitted from s2-3-11 and s3-4."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO contains no active phenotype class or object property for indirect XTT-menadione tetrazolium reducing activity, and s3-4/s4 explicitly caution against equating XTT reduction with aerobic respiration (METPO:1000801)."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T16:04:00Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/xtt-menadione-tetrazolium-metabolic-activity-assay/2026-12-10T160400Z-assay-microbio-curation-83dbfa.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:41:41Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "history_file": "history/records/xtt-menadione-tetrazolium-metabolic-activity-assay/2026-12-10T164141Z-assay-microbio-curation-742367.yaml"
+    }
+  ]
+}

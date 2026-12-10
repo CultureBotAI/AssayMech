@@ -1,0 +1,19 @@
+{
+  "source_id": "dai2020",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7385192/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#S2.SS4": {
+      "section_title": "Determination of Enzymatic Activities",
+      "facts": [
+        "Colonies are inoculated on 2% starch agar, incubated at 30 C for 16 h, and flooded with Lugol's iodine (1% KI, 0.1% I2) for 5 min; clear zones on a purple background indicate amylase hydrolysis, distinct from separate 540 nm supernatant reducing-sugar quantification."
+      ]
+    },
+    "xml:#S2.SS1": {
+      "section_title": "Tobacco Samples, Culture Conditions, and Plasmids",
+      "facts": [
+        "Culture conditions specify the basal solid plate formulation (labeled 'R2A agar medium' by the authors: 10 g/L tryptone, 5 g/L beef extract, 5 g/L NaCl, pH 7.0) supplemented with 2% starch for amylase identification."
+      ]
+    }
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "id": "AssayMech:pectinase-iodine-plate-assay",
+  "name": "Citrus-pectin agar Lugol's iodine halo pectinase plate assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Screen bacteria for extracellular pectinase activity on 10 g/L citrus-pectin agar (pH 10.5 for alkaliphiles) by spot-inoculating duplicate plates, incubating 72 h at 37 C, flooding one set with Lugol's iodine solution for 5 min, and calculating the halo-to-colony pectinase index (PI = Dh/Dc).",
+  "limitations": [
+    "Primary Lugol's iodine plate screening tracks substrate disappearance semi-quantitatively and can diverge from quantitative liquid DNS reducing-sugar activity (e.g., Oluoch et al., 2025 noted isolate LBW 448 had similar plate PI = 1.4 yet 3-4x higher liquid DNS activity at 0.15 U/mL; see AssayMech:polygalacturonase-dns-reducing-sugar-assay).",
+    "Iodine staining kills plated cells, necessitating duplicate unstained plates for downstream isolate recovery.",
+    "The cited protocol was formulated specifically for alkaliphilic isolates at pH 10.5 (with separately autoclaved 10 g/L Na2CO3) and requires pH/buffer adjustment for neutrophilic microbes.",
+    "This record defines an operational pectin-agar iodine plate assay and assigns no enzymatic outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+      "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+      "locator": "xml:#mbo370058-sec-0040",
+      "claim": "Primary screening uses pH 10.5 citrus-pectin agar (10 g/L pectin, 20 g/L agar), 4 uL glycerol stock in duplicate, 72 h at 37 C, 5 min Lugol's iodine flooding, and PI = Dh/Dc.",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+      "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+      "locator": "xml:#mbo370058-sec-0260",
+      "claim": "Primary screening results confirm clear iodine hydrolysis halos around alkaliphilic colonies with PI values of 1.4-1.6.",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000013",
+      "term_name": "hydrolyzes",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO hydrolyzes is an object property assessed operationally for cleavage of citrus pectin on solid agar.",
+          "locator": "/graphs/0/nodes/1468",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000302",
+      "term_name": "shows activity of",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO shows activity of is an object property quantified operationally for extracellular pectinase/polygalacturonase activity.",
+          "locator": "/graphs/0/nodes/1561",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Spot-inoculate 4 uL glycerol stock in duplicate onto citrus-pectin agar (10 g/L citrus pectin, 3 g/L peptone, 3 g/L yeast extract, 3 g/L CaCl2, 0.04 g/L MnSO4.4H2O, 0.2 g/L MgCl2.6H2O, 1 g/L K2HPO4, 1.5 g/L NaCl, 10 g/L separately autoclaved Na2CO3 to pH 10.5, 20 g/L agar), incubate 72 h at 37 C, flood one plate set with Lugol's iodine (1.0 g I2, 5.0 g KI in 330 mL water) for 5 min, decant, and measure halo (Dh) and colony (Dc) diameters (mm).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+        "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+        "locator": "xml:#mbo370058-sec-0040",
+        "claim": "Primary screening uses pH 10.5 citrus-pectin agar (10 g/L pectin, 20 g/L agar), 4 uL glycerol stock in duplicate, 72 h at 37 C, 5 min Lugol's iodine flooding, and PI = Dh/Dc.",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Extracellular enzymatic hydrolysis of citrus pectin in solid agar surrounding microbial colonies.",
+    "readout": "Dimensionless plate pectinase index PI = Dh / Dc (hydrolysis halo diameter mm / colony diameter mm) after 5 min Lugol's iodine flooding.",
+    "unit": "ratio (mm/mm)",
+    "interpretation": "Clear halos surrounding colonies on iodine-flooded pectin plates (PI > 1) indicate presumptive extracellular pectinase activity (substrate disappearance); quantify liquid enzymatic U/mL separately via DNS reducing-sugar spectrophotometry (AssayMech:polygalacturonase-dns-reducing-sugar-assay).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+        "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+        "locator": "xml:#mbo370058-sec-0040",
+        "claim": "Primary screening uses pH 10.5 citrus-pectin agar (10 g/L pectin, 20 g/L agar), 4 uL glycerol stock in duplicate, 72 h at 37 C, 5 min Lugol's iodine flooding, and PI = Dh/Dc.",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+        "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+        "locator": "xml:#mbo370058-sec-0260",
+        "claim": "Primary screening results confirm clear iodine hydrolysis halos around alkaliphilic colonies with PI values of 1.4-1.6.",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "Section 2.1.1 (Primary Screening) does not report uninoculated pectin-agar blank plates or known pectinase-positive and pectinase-negative reference control strains."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact glycerol stock cell density prior to 4 uL spotting, plate agar pour volume/depth, and minimum PI positivity cutoff are not specified in Section 2.1.1."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:40:43Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/pectinase-iodine-plate-assay/2026-12-10T064043Z-assay-microbio-curation-af8dd2.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:19:51Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/pectinase-iodine-plate-assay/2026-12-10T071951Z-assay-microbio-curation-4371f6.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:34:14Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Resolve residual minor wording notes from independent re-review",
+      "history_file": "history/records/pectinase-iodine-plate-assay/2026-12-10T073414Z-assay-microbio-curation-cfae29.yaml"
+    }
+  ]
+}

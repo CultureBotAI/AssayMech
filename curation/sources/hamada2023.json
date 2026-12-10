@@ -1,0 +1,31 @@
+{
+  "source_id": "hamada2023",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10403818/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#Sec1312": {
+      "section_title": "Ammonia production assay",
+      "facts": [
+        "24 h culture is inoculated into 10 mL peptone water, incubated at 28 C for 7 days, and treated with 0.5 mL Nessler's reagent (100 g HgI2, 70 g KI, 160 g NaOH per L); golden-yellow color indicates ammonia production."
+      ]
+    },
+    "xml:#Sec1314": {
+      "section_title": "Hydrogen cyanide (HCN) production assay",
+      "facts": [
+        "Overnight culture is streaked on nutrient agar with 4.4 g/L glycine, inverted over Whatman No. 1 filter paper soaked in 0.5% picric acid in 2% Na2CO3 in the lid, sealed with Parafilm, and incubated at 28 C for 96 h; orange-to-red color indicates HCN production."
+      ]
+    },
+    "xml:#Sec5": {
+      "section_title": "Production of ammonia, nitrite, and nitrate",
+      "facts": [
+        "Results document golden-yellow coloration with Nessler's reagent in peptone water as the positive ammonia-production readout."
+      ]
+    },
+    "xml:#Sec6": {
+      "section_title": "Production of IAA, HCN and siderophores",
+      "facts": [
+        "Results confirm visual scoring of alkaline picrate filter paper for HCN production."
+      ]
+    }
+  }
+}

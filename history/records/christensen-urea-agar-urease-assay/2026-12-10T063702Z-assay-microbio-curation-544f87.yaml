@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/christensen-urea-agar-urease-assay.yaml",
+    "slug": "christensen-urea-agar-urease-assay"
+  },
+  "session": {
+    "id": "2026-12-10T063702Z-assay-microbio-curation-544f87",
+    "timestamp": "2026-12-10T06:37:02Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "details": "Author operational microbiology characterization assay AssayMech:christensen-urea-agar-urease-assay (Christensen urea agar phenol-red urease hydrolysis assay) grounded in verified primary method source https://pmc.ncbi.nlm.nih.gov/articles/PMC8980526/ and pinned METPO metadata."
+    }
+  ]
+}

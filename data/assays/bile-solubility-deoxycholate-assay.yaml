@@ -1,0 +1,137 @@
+{
+  "id": "AssayMech:bile-solubility-deoxycholate-assay",
+  "name": "Spectrophotometric sodium deoxycholate bile-solubility lysis assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify autolysin-mediated bacterial cell lysis in bile salts by preparing a McFarland 4.0 saline cell suspension split into paired 1 mL tubes, adding 200 uL of 10% sodium deoxycholate to the test tube and 200 uL saline to the control tube, incubating stationary for 10 min at 36 C, and calculating the spectrophotometric optical-density difference (delta-OD).",
+  "limitations": [
+    "Non-pneumococcal mitis-group streptococci that carry the autolysin gene (lytA) can yield high bile-solubility delta-OD values (3/20 Streptococcus mitis strains gave OD > 1.0 in the cited study), while Streptococcus pseudopneumoniae yields intermediate overlapping values (0.3-2.0).",
+    "Bile solubility therefore cannot serve as a standalone definitive species identifier and should be combined with optochin susceptibility, MALDI-TOF MS, or molecular markers per WHO recommendations.",
+    "Although instrumental Densimat delta-OD removes subjective visual-clearing bias, the assay requires dense standardized overnight blood-agar suspensions (McFarland 4.0) and sets negative delta-OD differences to 0.0.",
+    "This record defines an operational bile-lysis assay and assigns no species identity to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5540920/",
+      "title": "Assessment of a novel bile solubility test and MALDI-TOF for the differentiation of Streptococcus pneumoniae from other mitis group streptococci",
+      "claim": "Traditional visual bile solubility suffers from subjective interpretation; instrumental spectrophotometric measurement standardizes readout.",
+      "locator": "xml:#Sec1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5540920/",
+      "title": "Assessment of a novel bile solubility test and MALDI-TOF for the differentiation of Streptococcus pneumoniae from other mitis group streptococci",
+      "claim": "Validation panel includes reference strains S. pneumoniae ATCC 49619 and S. pseudopneumoniae CCUG 49455 alongside MLSA/16S/PCR-characterized mitis-group isolates.",
+      "locator": "xml:#Sec2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5540920/",
+      "title": "Assessment of a novel bile solubility test and MALDI-TOF for the differentiation of Streptococcus pneumoniae from other mitis group streptococci",
+      "claim": "McFarland 4.0 saline suspensions (2 mL) are split into paired 1 mL tubes receiving 200 uL 10% sodium deoxycholate vs 200 uL saline control, incubated 10 min stationary at 36 C, and read spectrophotometrically for delta-OD.",
+      "locator": "xml:#Sec4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5540920/",
+      "title": "Assessment of a novel bile solubility test and MALDI-TOF for the differentiation of Streptococcus pneumoniae from other mitis group streptococci",
+      "claim": "Results report median delta-OD 3.0 (2.3-3.4) for S. pneumoniae, 1.8 (0.3-2.0) for S. pseudopneumoniae, and 0.1 for S. mitis except three lytA-positive S. mitis isolates exceeding 1.0.",
+      "locator": "xml:#Sec7",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5540920/",
+      "title": "Assessment of a novel bile solubility test and MALDI-TOF for the differentiation of Streptococcus pneumoniae from other mitis group streptococci",
+      "claim": "Discussion notes that single-test identification risks false positives/negatives and recommends multi-method pneumococcal identification.",
+      "locator": "xml:#Sec9",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Suspend colonies from overnight blood agar plates (36 C) in 2 mL saline adjusted spectrophotometrically (Densimat) to McFarland 4.0, split equally into two 1 mL tubes, add 200 uL of 10% sodium deoxycholate to the test tube and 200 uL saline to the paired control tube, incubate stationary for 10 min at 36 C, measure both tubes spectrophotometrically, and compute delta-OD (control minus test, truncating negative differences to 0.0).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5540920/",
+        "title": "Assessment of a novel bile solubility test and MALDI-TOF for the differentiation of Streptococcus pneumoniae from other mitis group streptococci",
+        "claim": "McFarland 4.0 saline suspensions (2 mL) are split into paired 1 mL tubes receiving 200 uL 10% sodium deoxycholate vs 200 uL saline control, incubated 10 min stationary at 36 C, and read spectrophotometrically for delta-OD.",
+        "locator": "xml:#Sec4",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Sodium-deoxycholate-triggered autolytic cell clearing of dense saline bacterial suspensions.",
+    "readout": "Spectrophotometric turbidity difference (delta-OD, McFarland/Densimat OD units) between the paired saline control tube and the 10% sodium-deoxycholate-treated test tube after 10 min at 36 C.",
+    "unit": "OD units",
+    "interpretation": "High delta-OD (e.g., median 3.0, range 2.3-3.4 for S. pneumoniae in the cited validation) indicates extensive bile-salt lysis, whereas values near 0.0-0.3 indicate bile insolubility; intermediate or elevated lysis can occur in S. pseudopneumoniae and lytA-positive S. mitis.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5540920/",
+        "title": "Assessment of a novel bile solubility test and MALDI-TOF for the differentiation of Streptococcus pneumoniae from other mitis group streptococci",
+        "claim": "McFarland 4.0 saline suspensions (2 mL) are split into paired 1 mL tubes receiving 200 uL 10% sodium deoxycholate vs 200 uL saline control, incubated 10 min stationary at 36 C, and read spectrophotometrically for delta-OD.",
+        "locator": "xml:#Sec4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5540920/",
+        "title": "Assessment of a novel bile solubility test and MALDI-TOF for the differentiation of Streptococcus pneumoniae from other mitis group streptococci",
+        "claim": "Results report median delta-OD 3.0 (2.3-3.4) for S. pneumoniae, 1.8 (0.3-2.0) for S. pseudopneumoniae, and 0.1 for S. mitis except three lytA-positive S. mitis isolates exceeding 1.0.",
+        "locator": "xml:#Sec7",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5540920/",
+        "title": "Assessment of a novel bile solubility test and MALDI-TOF for the differentiation of Streptococcus pneumoniae from other mitis group streptococci",
+        "claim": "Discussion notes that single-test identification risks false positives/negatives and recommends multi-method pneumococcal identification.",
+        "locator": "xml:#Sec9",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Paired per-isolate saline blank control tube (1 mL matched McFarland 4.0 suspension + 200 uL saline instead of 10% sodium deoxycholate) plus reference strains S. pneumoniae ATCC 49619 and S. pseudopneumoniae CCUG 49455.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5540920/",
+          "title": "Assessment of a novel bile solubility test and MALDI-TOF for the differentiation of Streptococcus pneumoniae from other mitis group streptococci",
+          "claim": "Validation panel includes reference strains S. pneumoniae ATCC 49619 and S. pseudopneumoniae CCUG 49455 alongside MLSA/16S/PCR-characterized mitis-group isolates.",
+          "locator": "xml:#Sec2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5540920/",
+          "title": "Assessment of a novel bile solubility test and MALDI-TOF for the differentiation of Streptococcus pneumoniae from other mitis group streptococci",
+          "claim": "McFarland 4.0 saline suspensions (2 mL) are split into paired 1 mL tubes receiving 200 uL 10% sodium deoxycholate vs 200 uL saline control, incubated 10 min stationary at 36 C, and read spectrophotometrically for delta-OD.",
+          "locator": "xml:#Sec4",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO commit 800c9d27913158efdf466edf2cd710dbf1ce893f has no bile-solubility or deoxycholate autolysis phenotype class."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact Densimat optical measurement wavelength and single fixed diagnostic delta-OD cutoff separating S. pneumoniae from lytA-positive mitis streptococci are not standardized into one universal threshold."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:36:14Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/bile-solubility-deoxycholate-assay/2026-12-10T063614Z-assay-microbio-curation-37faa9.yaml"
+    }
+  ]
+}

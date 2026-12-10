@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/phb-crotonic-acid-uv-235nm-assay.yaml",
+    "slug": "phb-crotonic-acid-uv-235nm-assay"
+  },
+  "session": {
+    "id": "2026-12-10T134123Z-assay-microbio-curation-4e6fef",
+    "timestamp": "2026-12-10T13:41:23Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "details": "Author Wave 2 operational microbiology characterization assay AssayMech:phb-crotonic-acid-uv-235nm-assay (Sodium-hypochlorite extraction crotonic acid 235 nm UV polyhydroxybutyrate (PHB) assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC4327755/ and pinned METPO metadata."
+    }
+  ]
+}

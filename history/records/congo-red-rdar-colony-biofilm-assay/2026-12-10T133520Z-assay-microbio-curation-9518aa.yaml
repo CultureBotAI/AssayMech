@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/congo-red-rdar-colony-biofilm-assay.yaml",
+    "slug": "congo-red-rdar-colony-biofilm-assay"
+  },
+  "session": {
+    "id": "2026-12-10T133520Z-assay-microbio-curation-9518aa",
+    "timestamp": "2026-12-10T13:35:20Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "details": "Author Wave 2 operational microbiology characterization assay AssayMech:congo-red-rdar-colony-biofilm-assay (Salt-free Congo red and Coomassie blue rdar colony biofilm morphotype assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC6952394/ and pinned METPO metadata."
+    }
+  ]
+}

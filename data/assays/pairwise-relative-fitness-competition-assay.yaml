@@ -1,0 +1,215 @@
+{
+  "id": "AssayMech:pairwise-relative-fitness-competition-assay",
+  "name": "Pairwise serial-transfer solid-agar competitive relative fitness (Malthusian-parameter) assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify pairwise relative competitive fitness (w, ratio of Malthusian growth parameters) between two differentially marked microbial strains during serial daily solid-agar co-culture (50 uL mixed inoculum at OD600 ~0.01 spotted on 1.5% LB agar at 37 °C for up to 5 days, ~8-10 doublings/day) by daily resuspension in 1X Spizizen's salts and differential blue/white CFU/mL enumeration on LB + 120 ug/mL X-gal agar.",
+  "limitations": [
+    "Constitutive amyE::[(Ppen-lacZ), spc] marker neutrality was verified in an isogenic marker-only control competition (w = 1.02 +/- 0.02, sec037), but no reciprocal marker-swap competitions (moving Ppen-lacZ into the T1- mutant strains and the empty spc marker into T1+ strains) were conducted for the Tn916 insertion pairs.",
+    "Source-internal methodological and typographical discrepancies: (1) sec037 states that fitness was calculated with an approximate cumulative dilution factor of 'd ~1,000' (two days of growth) for sdpA, sunT, adaB-ndhF delta-oriT, yvgT-bdbC, and the lacZ control (and d = 1 after one day for fadR and adaB-ndhF), whereas sec016 reports that total cell numbers increased across a wide 300- to 1,000-fold range per 24-h cycle (8-10 doublings/day, vs '~10 doublings' in sec036) without stating whether d was measured per replicate or fixed at 1,000; (2) sec022 misprints the ammonium sulfate formula in 1X Spizizen's salts verbatim as '2 g/l (NH4)SO4' instead of '(NH4)2SO4'.",
+    "Competitive fitness was measured on solid LB agar spots (complex spatially structured colony growth in Bacillus subtilis) at two different initial ratios (~1:1 or ~1:10) and evaluated over only 1 or 2 days while ratios were still changing, so w values depend on medium, solid-surface context, and sampling interval (sec016, sec037).",
+    "This record defines an operational pairwise competitive relative-fitness assay and assigns no fitness outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11658703/",
+      "title": "Transcription termination and antitermination are critical for the fitness and function of the integrative and conjugative element Tn916",
+      "claim": "Tn916 insertions downstream of host promoters (sdpA, sunT, fadR, adaB-ndhF) and reverse-oriented control yvgT-bdbC were evaluated in pairwise competitions (Fig. 6B-J; initial ratio ~1:1 for lacZ control, sdpA, sunT, adaB-ndhF delta-oriT, yvgT-bdbC and ~1:10 T1+:T1- for fadR and adaB-ndhF; at least three independent experiments; one-way ANOVA with Dunnett's test against lacZ control).",
+      "locator": "xml:#sec015",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11658703/",
+      "title": "Transcription termination and antitermination are critical for the fitness and function of the integrative and conjugative element Tn916",
+      "claim": "During up to 5 daily LB-agar competition cycles (300- to 1,000-fold total cell increase, 8-10 doublings/day, ~50 doublings total), T1- proportions fell from ~50% to ~10% in ~30 doublings for sdpA (mean w = 0.87) and sunT (0.90) and from ~90% to ~1% in ~20 doublings for fadR (0.55) and adaB-ndhF (0.55), whereas adaB-ndhF T1- delta-oriT (w = 1.04) and reverse-oriented yvgT-bdbC (w = 0.99) showed no significant change.",
+      "locator": "xml:#sec016",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11658703/",
+      "title": "Transcription termination and antitermination are critical for the fitness and function of the integrative and conjugative element Tn916",
+      "claim": "Bacillus subtilis was grown shaking at 37 °C in LB medium or on 1.5% LB agar plates, with X-gal used at 120 ug/mL and 1X Spizizen's salts composed of 2 g/L (NH4)SO4 (verbatim formula typo for (NH4)2SO4), 14 g/L K2HPO4, 6 g/L KH2PO4, 1 g/L Na3-citrate·2H2O, and 0.2 g/L MgSO4·7H2O.",
+      "locator": "xml:#sec022",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11658703/",
+      "title": "Transcription termination and antitermination are critical for the fitness and function of the integrative and conjugative element Tn916",
+      "claim": "Early-exponential LB cultures of T1+ (marked with constitutive amyE::[(Ppen-lacZ), spc]) and T1- (marked with empty amyE::spc) were adjusted to OD600 ~0.01, mixed, and 50 uL spotted on LB agar for 24 h at 37 °C; every 24 h for 5 days (~10 doublings/cycle), spots were resuspended in 1X Spizizen's salts, diluted to OD600 ~0.01, and 50 uL re-spotted on fresh LB agar, with blue (lacZ+) and white (lacZ-) CFU ratios counted on LB + X-gal agar at generation 0 and every 24 h.",
+      "locator": "xml:#sec036",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11658703/",
+      "title": "Transcription termination and antitermination are critical for the fitness and function of the integrative and conjugative element Tn916",
+      "claim": "Relative fitness was calculated from Malthusian parameters as w_T1mut = ln(N_T1mut(f) * d / N_T1mut(i)) / ln(N_WT(f) * d / N_WT(i)) using d ~1,000 (two days) for sdpA, sunT, adaB-ndhF delta-oriT, yvgT-bdbC, and the lacZ control, and d = 1 (one day) for fadR and adaB-ndhF; marker-neutrality control ESW616 vs ESW617 gave w = 1.02 +/- 0.02 (mean +/- SEM, three independent experiments).",
+      "locator": "xml:#sec037",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Grow competing differentially marked Bacillus subtilis strains (constitutive amyE::[(Ppen-lacZ), spc] blue-colony marker in T1+ vs empty amyE::spc white-colony marker in T1-) separately in LB medium (shaking, 37 °C; sec022) to early exponential phase, adjust OD600 to ~0.01, mix at the designated starting ratio (~1:1 or ~1:10 T1+:T1-; sec015, sec016), and spot 50 uL onto 1.5% LB agar for 24 h at 37 °C (sec036). Every 24 h for up to 5 days (~8-10 doublings/cycle, ~50 doublings total), resuspend each agar spot in 1X Spizizen's salts (sec022), dilute to OD600 ~0.01, and spot 50 uL onto fresh LB agar for another 24 h at 37 °C (sec036). At generation 0 (initial input) and every 24 h, serially dilute and plate onto LB agar containing 120 ug/mL X-gal (sec022) to enumerate blue (lacZ+) and white (lacZ-) CFU/mL (sec036), and compute relative fitness w_T1mut = ln(N_T1mut(f) * d / N_T1mut(i)) / ln(N_WT(f) * d / N_WT(i)) from Malthusian parameters during the changing-ratio phase (d = 1 for 1 day or d ~1,000 for 2 days; >=3 independent experiments; sec037, sec015).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11658703/",
+        "title": "Transcription termination and antitermination are critical for the fitness and function of the integrative and conjugative element Tn916",
+        "claim": "Early-exponential LB cultures of T1+ (marked with constitutive amyE::[(Ppen-lacZ), spc]) and T1- (marked with empty amyE::spc) were adjusted to OD600 ~0.01, mixed, and 50 uL spotted on LB agar for 24 h at 37 °C; every 24 h for 5 days (~10 doublings/cycle), spots were resuspended in 1X Spizizen's salts, diluted to OD600 ~0.01, and 50 uL re-spotted on fresh LB agar, with blue (lacZ+) and white (lacZ-) CFU ratios counted on LB + X-gal agar at generation 0 and every 24 h.",
+        "locator": "xml:#sec036",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11658703/",
+        "title": "Transcription termination and antitermination are critical for the fitness and function of the integrative and conjugative element Tn916",
+        "claim": "Relative fitness was calculated from Malthusian parameters as w_T1mut = ln(N_T1mut(f) * d / N_T1mut(i)) / ln(N_WT(f) * d / N_WT(i)) using d ~1,000 (two days) for sdpA, sunT, adaB-ndhF delta-oriT, yvgT-bdbC, and the lacZ control, and d = 1 (one day) for fadR and adaB-ndhF; marker-neutrality control ESW616 vs ESW617 gave w = 1.02 +/- 0.02 (mean +/- SEM, three independent experiments).",
+        "locator": "xml:#sec037",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11658703/",
+        "title": "Transcription termination and antitermination are critical for the fitness and function of the integrative and conjugative element Tn916",
+        "claim": "Bacillus subtilis was grown shaking at 37 °C in LB medium or on 1.5% LB agar plates, with X-gal used at 120 ug/mL and 1X Spizizen's salts composed of 2 g/L (NH4)SO4 (verbatim formula typo for (NH4)2SO4), 14 g/L K2HPO4, 6 g/L KH2PO4, 1 g/L Na3-citrate·2H2O, and 0.2 g/L MgSO4·7H2O.",
+        "locator": "xml:#sec022",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11658703/",
+        "title": "Transcription termination and antitermination are critical for the fitness and function of the integrative and conjugative element Tn916",
+        "claim": "Tn916 insertions downstream of host promoters (sdpA, sunT, fadR, adaB-ndhF) and reverse-oriented control yvgT-bdbC were evaluated in pairwise competitions (Fig. 6B-J; initial ratio ~1:1 for lacZ control, sdpA, sunT, adaB-ndhF delta-oriT, yvgT-bdbC and ~1:10 T1+:T1- for fadR and adaB-ndhF; at least three independent experiments; one-way ANOVA with Dunnett's test against lacZ control).",
+        "locator": "xml:#sec015",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11658703/",
+        "title": "Transcription termination and antitermination are critical for the fitness and function of the integrative and conjugative element Tn916",
+        "claim": "During up to 5 daily LB-agar competition cycles (300- to 1,000-fold total cell increase, 8-10 doublings/day, ~50 doublings total), T1- proportions fell from ~50% to ~10% in ~30 doublings for sdpA (mean w = 0.87) and sunT (0.90) and from ~90% to ~1% in ~20 doublings for fadR (0.55) and adaB-ndhF (0.55), whereas adaB-ndhF T1- delta-oriT (w = 1.04) and reverse-oriented yvgT-bdbC (w = 0.99) showed no significant change.",
+        "locator": "xml:#sec016",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Pairwise relative competitive fitness (ratio of Malthusian parameters, w) of a test microbial strain competed head-to-head against an isogenic differentially marked comparator strain during serial solid-agar co-culture.",
+    "readout": "Daily blue (lacZ+) and white (lacZ-) CFU/mL colony counts on LB + 120 ug/mL X-gal agar across up to 5 days, transformed into dimensionless relative fitness w = ln(N_T1mut(f) * d / N_T1mut(i)) / ln(N_WT(f) * d / N_WT(i)) (mean +/- SEM across at least three independent experiments; e.g., 1.02 +/- 0.02 for lacZ control, 0.99 for reverse-oriented yvgT-bdbC, 1.04 for adaB-ndhF T1- delta-oriT, and 0.55-0.90 for promoter-proximal T1- mutants).",
+    "interpretation": "A dimensionless relative fitness w ~ 1 (matching the neutral lacZ marker control, w = 1.02 +/- 0.02) indicates competitive neutrality between the co-cultured strains, whereas w < 1 indicates a competitive fitness defect of the test strain relative to its comparator under the tested solid-agar growth regime (assessed by one-way ANOVA with Dunnett's test against the lacZ control).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11658703/",
+        "title": "Transcription termination and antitermination are critical for the fitness and function of the integrative and conjugative element Tn916",
+        "claim": "Relative fitness was calculated from Malthusian parameters as w_T1mut = ln(N_T1mut(f) * d / N_T1mut(i)) / ln(N_WT(f) * d / N_WT(i)) using d ~1,000 (two days) for sdpA, sunT, adaB-ndhF delta-oriT, yvgT-bdbC, and the lacZ control, and d = 1 (one day) for fadR and adaB-ndhF; marker-neutrality control ESW616 vs ESW617 gave w = 1.02 +/- 0.02 (mean +/- SEM, three independent experiments).",
+        "locator": "xml:#sec037",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11658703/",
+        "title": "Transcription termination and antitermination are critical for the fitness and function of the integrative and conjugative element Tn916",
+        "claim": "Tn916 insertions downstream of host promoters (sdpA, sunT, fadR, adaB-ndhF) and reverse-oriented control yvgT-bdbC were evaluated in pairwise competitions (Fig. 6B-J; initial ratio ~1:1 for lacZ control, sdpA, sunT, adaB-ndhF delta-oriT, yvgT-bdbC and ~1:10 T1+:T1- for fadR and adaB-ndhF; at least three independent experiments; one-way ANOVA with Dunnett's test against lacZ control).",
+        "locator": "xml:#sec015",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11658703/",
+        "title": "Transcription termination and antitermination are critical for the fitness and function of the integrative and conjugative element Tn916",
+        "claim": "During up to 5 daily LB-agar competition cycles (300- to 1,000-fold total cell increase, 8-10 doublings/day, ~50 doublings total), T1- proportions fell from ~50% to ~10% in ~30 doublings for sdpA (mean w = 0.87) and sunT (0.90) and from ~90% to ~1% in ~20 doublings for fadR (0.55) and adaB-ndhF (0.55), whereas adaB-ndhF T1- delta-oriT (w = 1.04) and reverse-oriented yvgT-bdbC (w = 0.99) showed no significant change.",
+        "locator": "xml:#sec016",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Marker-neutrality control competition between amyE::[(EMPTY) spc] (ESW616) and amyE::[(Ppen-lacZ) spc] (ESW617) mixed ~1:1 over two days (d ~1,000), yielding w = 1.02 +/- 0.02 (mean +/- SEM, three independent experiments) and serving as the Dunnett ANOVA reference comparator.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11658703/",
+          "title": "Transcription termination and antitermination are critical for the fitness and function of the integrative and conjugative element Tn916",
+          "claim": "Early-exponential LB cultures of T1+ (marked with constitutive amyE::[(Ppen-lacZ), spc]) and T1- (marked with empty amyE::spc) were adjusted to OD600 ~0.01, mixed, and 50 uL spotted on LB agar for 24 h at 37 °C; every 24 h for 5 days (~10 doublings/cycle), spots were resuspended in 1X Spizizen's salts, diluted to OD600 ~0.01, and 50 uL re-spotted on fresh LB agar, with blue (lacZ+) and white (lacZ-) CFU ratios counted on LB + X-gal agar at generation 0 and every 24 h.",
+          "locator": "xml:#sec036",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11658703/",
+          "title": "Transcription termination and antitermination are critical for the fitness and function of the integrative and conjugative element Tn916",
+          "claim": "Relative fitness was calculated from Malthusian parameters as w_T1mut = ln(N_T1mut(f) * d / N_T1mut(i)) / ln(N_WT(f) * d / N_WT(i)) using d ~1,000 (two days) for sdpA, sunT, adaB-ndhF delta-oriT, yvgT-bdbC, and the lacZ control, and d = 1 (one day) for fadR and adaB-ndhF; marker-neutrality control ESW616 vs ESW617 gave w = 1.02 +/- 0.02 (mean +/- SEM, three independent experiments).",
+          "locator": "xml:#sec037",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11658703/",
+          "title": "Transcription termination and antitermination are critical for the fitness and function of the integrative and conjugative element Tn916",
+          "claim": "Tn916 insertions downstream of host promoters (sdpA, sunT, fadR, adaB-ndhF) and reverse-oriented control yvgT-bdbC were evaluated in pairwise competitions (Fig. 6B-J; initial ratio ~1:1 for lacZ control, sdpA, sunT, adaB-ndhF delta-oriT, yvgT-bdbC and ~1:10 T1+:T1- for fadR and adaB-ndhF; at least three independent experiments; one-way ANOVA with Dunnett's test against lacZ control).",
+          "locator": "xml:#sec015",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11658703/",
+          "title": "Transcription termination and antitermination are critical for the fitness and function of the integrative and conjugative element Tn916",
+          "claim": "During up to 5 daily LB-agar competition cycles (300- to 1,000-fold total cell increase, 8-10 doublings/day, ~50 doublings total), T1- proportions fell from ~50% to ~10% in ~30 doublings for sdpA (mean w = 0.87) and sunT (0.90) and from ~90% to ~1% in ~20 doublings for fadR (0.55) and adaB-ndhF (0.55), whereas adaB-ndhF T1- delta-oriT (w = 1.04) and reverse-oriented yvgT-bdbC (w = 0.99) showed no significant change.",
+          "locator": "xml:#sec016",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "Biological specificity controls run in parallel: reverse-oriented Tn916 insertion yvgT-bdbC (T1+ ESW713 vs T1- ESW714, not co-directional with host transcription; mean w = 0.99) and replication-suppressed adaB-ndhF delta-oriT (T1+ ESW722 vs T1- delta-oriT ESW728; mean w = 1.04).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11658703/",
+          "title": "Transcription termination and antitermination are critical for the fitness and function of the integrative and conjugative element Tn916",
+          "claim": "Tn916 insertions downstream of host promoters (sdpA, sunT, fadR, adaB-ndhF) and reverse-oriented control yvgT-bdbC were evaluated in pairwise competitions (Fig. 6B-J; initial ratio ~1:1 for lacZ control, sdpA, sunT, adaB-ndhF delta-oriT, yvgT-bdbC and ~1:10 T1+:T1- for fadR and adaB-ndhF; at least three independent experiments; one-way ANOVA with Dunnett's test against lacZ control).",
+          "locator": "xml:#sec015",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11658703/",
+          "title": "Transcription termination and antitermination are critical for the fitness and function of the integrative and conjugative element Tn916",
+          "claim": "During up to 5 daily LB-agar competition cycles (300- to 1,000-fold total cell increase, 8-10 doublings/day, ~50 doublings total), T1- proportions fell from ~50% to ~10% in ~30 doublings for sdpA (mean w = 0.87) and sunT (0.90) and from ~90% to ~1% in ~20 doublings for fadR (0.55) and adaB-ndhF (0.55), whereas adaB-ndhF T1- delta-oriT (w = 1.04) and reverse-oriented yvgT-bdbC (w = 0.99) showed no significant change.",
+          "locator": "xml:#sec016",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11658703/",
+          "title": "Transcription termination and antitermination are critical for the fitness and function of the integrative and conjugative element Tn916",
+          "claim": "Early-exponential LB cultures of T1+ (marked with constitutive amyE::[(Ppen-lacZ), spc]) and T1- (marked with empty amyE::spc) were adjusted to OD600 ~0.01, mixed, and 50 uL spotted on LB agar for 24 h at 37 °C; every 24 h for 5 days (~10 doublings/cycle), spots were resuspended in 1X Spizizen's salts, diluted to OD600 ~0.01, and 50 uL re-spotted on fresh LB agar, with blue (lacZ+) and white (lacZ-) CFU ratios counted on LB + X-gal agar at generation 0 and every 24 h.",
+          "locator": "xml:#sec036",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11658703/",
+          "title": "Transcription termination and antitermination are critical for the fitness and function of the integrative and conjugative element Tn916",
+          "claim": "Relative fitness was calculated from Malthusian parameters as w_T1mut = ln(N_T1mut(f) * d / N_T1mut(i)) / ln(N_WT(f) * d / N_WT(i)) using d ~1,000 (two days) for sdpA, sunT, adaB-ndhF delta-oriT, yvgT-bdbC, and the lacZ control, and d = 1 (one day) for fadR and adaB-ndhF; marker-neutrality control ESW616 vs ESW617 gave w = 1.02 +/- 0.02 (mean +/- SEM, three independent experiments).",
+          "locator": "xml:#sec037",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No reciprocal marker-swap competitions (swapping Ppen-lacZ into T1- strains and empty spc into T1+ strains) or uninoculated LB/Spizizen's-salts sterility controls were reported."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact resuspension volume of 1X Spizizen's salts per harvested agar spot, serial-dilution diluent, plating volume on LB + X-gal agar, X-gal plate incubation duration and temperature, countable colony threshold, per-replicate measured dilution factor d (versus fixed approximation d ~1,000 in sec037 despite 300- to 1,000-fold daily growth in sec016), and exact replicate count per locus (stated only as 'at least three' in sec015) are omitted."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO contains no active phenotype class or object property for pairwise competitive relative fitness (Malthusian-parameter ratio w) between co-cultured microbial strains."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T16:02:01Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/pairwise-relative-fitness-competition-assay/2026-12-10T160201Z-assay-microbio-curation-8a1344.yaml"
+    }
+  ]
+}

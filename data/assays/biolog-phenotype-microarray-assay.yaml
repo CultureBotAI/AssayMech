@@ -1,0 +1,213 @@
+{
+  "id": "AssayMech:biolog-phenotype-microarray-assay",
+  "name": "Biolog Phenotype MicroArray tetrazolium-redox respiration profiling assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify high-throughput microbial metabolic respiration across 96-well Biolog GEN III / Phenotype MicroArray plates by monitoring NADH-driven reduction of a tetrazolium redox dye to purple formazan every 15 min over 91 h in an OmniLog incubator-reader and extracting kinetic curve parameters (lag phase lambda, respiration rate mu, maximum height A, and area under the curve AUC) via smoothing splines.",
+  "limitations": [
+    "Tetrazolium dye reduction measures cellular NADH redox/respiration flux rather than directly quantifying cell division or biomass increase; metabolic respiration can occur without replication.",
+    "Native OmniLog point-estimate software omits confidence intervals and relies on few curve points; in Table 1 (Section s3b), parametric model fits failed on 1.4%-6.4% of curves and yielded biologically negative lag estimates (lambda < 0) in 23.7%-36.6% of experimental groups, whereas model-free spline fits improved coverage and reduced negative lambda to 14.4%-28.8% of experimental groups (though still occurring in 60.4%-83.2% of individual non-reactive spline curves with A < 100).",
+    "Culture pre-growth age on solid medium (tested from 16.75 h to 40.33 h) and agar base medium influence biological and technical reproducibility across the 96 substrates.",
+    "This record defines an operational Phenotype MicroArray profiling assay and assigns no substrate-respiration profile to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3334903/",
+      "title": "Visualization and Curve-Parameter Estimation Strategies for Efficient Exploration of Phenotype Microarray Kinetics",
+      "claim": "Phenotype MicroArray measures NADH-driven electron flow reducing tetrazolium dye to purple color recorded every 15 min across up to ~2,000 physiological challenges.",
+      "locator": "xml:#s1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3334903/",
+      "title": "Visualization and Curve-Parameter Estimation Strategies for Efficient Exploration of Phenotype Microarray Kinetics",
+      "claim": "Reference E. coli and P. aeruginosa strains are suspended in pooled GEN III inoculation medium A and run across 96-well GEN III MicroPlates for 91 h in 10 technical x 2 biological replicates plus culture-age trials.",
+      "locator": "xml:#s2a",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3334903/",
+      "title": "Visualization and Curve-Parameter Estimation Strategies for Efficient Exploration of Phenotype Microarray Kinetics",
+      "claim": "Contrasts native OmniLog summary formulas (which lack confidence intervals) against model-fitting and smoothing-spline estimation.",
+      "locator": "xml:#s2c",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3334903/",
+      "title": "Visualization and Curve-Parameter Estimation Strategies for Efficient Exploration of Phenotype Microarray Kinetics",
+      "claim": "Benchmarking across 10,944 curves shows 1.4%-6.4% un-fittable parametric models vs 0% spline failures and notes 0 < A < 100 indicates approximately negative reactions.",
+      "locator": "xml:#s3b",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3334903/",
+      "title": "Visualization and Curve-Parameter Estimation Strategies for Efficient Exploration of Phenotype Microarray Kinetics",
+      "claim": "Discussion confirms smoothing splines outperform rigid sigmoidal models and that A and AUC are more robust than lambda and mu on non-sigmoidal curves.",
+      "locator": "xml:#s4b",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3334903/",
+      "title": "Visualization and Curve-Parameter Estimation Strategies for Efficient Exploration of Phenotype Microarray Kinetics",
+      "locator": "xml:#s2d",
+      "claim": "Experimental design compares technical, biological, and experimental replications using 95% confidence intervals.",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3334903/",
+      "title": "Visualization and Curve-Parameter Estimation Strategies for Efficient Exploration of Phenotype Microarray Kinetics",
+      "locator": "xml:#s3c",
+      "claim": "Evaluation of GEN III negative control well A01 shows reproducible, strain-specific growth-like curves whose height can exceed typical non-reactive wells, cautioning against blind A01 background subtraction.",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000019",
+      "term_name": "uses for respiration",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO uses for respiration is an object property directly measured kinetically via NADH-coupled tetrazolium dye reduction across Biolog PM wells.",
+          "locator": "/graphs/0/nodes/1474",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000006",
+      "term_name": "uses as carbon source",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO uses as carbon source is an object property profiled across single-carbon-source wells in Biolog GEN III / PM plates.",
+          "locator": "/graphs/0/nodes/1461",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Cultivate bacterial strains on solid agar (e.g., LB or M1 agar for ~24 h), pool and standardize cell suspension in GEN III inoculation medium A, inoculate replicate 96-well Biolog GEN III MicroPlates, incubate in the OmniLog Phenotype MicroArray reader recording purple tetrazolium dye reduction every 15 min for 91 h, and extract lag phase (lambda), slope (mu), maximum respiration height (A), and AUC using smoothing-spline fits (R grofit package).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3334903/",
+        "title": "Visualization and Curve-Parameter Estimation Strategies for Efficient Exploration of Phenotype Microarray Kinetics",
+        "claim": "Phenotype MicroArray measures NADH-driven electron flow reducing tetrazolium dye to purple color recorded every 15 min across up to ~2,000 physiological challenges.",
+        "locator": "xml:#s1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3334903/",
+        "title": "Visualization and Curve-Parameter Estimation Strategies for Efficient Exploration of Phenotype Microarray Kinetics",
+        "claim": "Reference E. coli and P. aeruginosa strains are suspended in pooled GEN III inoculation medium A and run across 96-well GEN III MicroPlates for 91 h in 10 technical x 2 biological replicates plus culture-age trials.",
+        "locator": "xml:#s2a",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3334903/",
+        "title": "Visualization and Curve-Parameter Estimation Strategies for Efficient Exploration of Phenotype Microarray Kinetics",
+        "claim": "Contrasts native OmniLog summary formulas (which lack confidence intervals) against model-fitting and smoothing-spline estimation.",
+        "locator": "xml:#s2c",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Time-resolved cellular respiratory electron flow (NADH-coupled reduction of tetrazolium violet dye) across single substrates and physiological challenges.",
+    "readout": "Longitudinal OmniLog color-intensity curves sampled every 15 min for 91 h summarized by maximum respiration (A, 0-400 OmniLog units), area under the curve (AUC), respiration slope (mu), and lag phase (lambda).",
+    "unit": "OmniLog units",
+    "interpretation": "A and AUC are most robust to non-sigmoidal curve shapes (0 < A < 100 approximates negative reactions); interpret kinetic shifts across technical and biological replicates rather than single endpoint reads, remembering respiration does not equate to cell division.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3334903/",
+        "title": "Visualization and Curve-Parameter Estimation Strategies for Efficient Exploration of Phenotype Microarray Kinetics",
+        "claim": "Phenotype MicroArray measures NADH-driven electron flow reducing tetrazolium dye to purple color recorded every 15 min across up to ~2,000 physiological challenges.",
+        "locator": "xml:#s1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3334903/",
+        "title": "Visualization and Curve-Parameter Estimation Strategies for Efficient Exploration of Phenotype Microarray Kinetics",
+        "claim": "Benchmarking across 10,944 curves shows 1.4%-6.4% un-fittable parametric models vs 0% spline failures and notes 0 < A < 100 indicates approximately negative reactions.",
+        "locator": "xml:#s3b",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3334903/",
+        "title": "Visualization and Curve-Parameter Estimation Strategies for Efficient Exploration of Phenotype Microarray Kinetics",
+        "claim": "Discussion confirms smoothing splines outperform rigid sigmoidal models and that A and AUC are more robust than lambda and mu on non-sigmoidal curves.",
+        "locator": "xml:#s4b",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "High-replication experimental design across four reference strains (Escherichia coli DSM 30083T, E. coli DSM 18039 = K12, Pseudomonas aeruginosa DSM 1707, and P. aeruginosa 429SC; 10 technical replicate plates x 2 biological repeats, plus a 9-timepoint pre-culture age series) and analysis of GEN III negative control well A01 (noting A01 can exhibit strain-specific growth-like curves and should not be blindly subtracted as a plate-wide error term).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3334903/",
+          "title": "Visualization and Curve-Parameter Estimation Strategies for Efficient Exploration of Phenotype Microarray Kinetics",
+          "claim": "Reference E. coli and P. aeruginosa strains are suspended in pooled GEN III inoculation medium A and run across 96-well GEN III MicroPlates for 91 h in 10 technical x 2 biological replicates plus culture-age trials.",
+          "locator": "xml:#s2a",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3334903/",
+          "title": "Visualization and Curve-Parameter Estimation Strategies for Efficient Exploration of Phenotype Microarray Kinetics",
+          "locator": "xml:#s2d",
+          "claim": "Experimental design compares technical, biological, and experimental replications using 95% confidence intervals.",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3334903/",
+          "title": "Visualization and Curve-Parameter Estimation Strategies for Efficient Exploration of Phenotype Microarray Kinetics",
+          "locator": "xml:#s3c",
+          "claim": "Evaluation of GEN III negative control well A01 shows reproducible, strain-specific growth-like curves whose height can exceed typical non-reactive wells, cautioning against blind A01 background subtraction.",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Target transmittance (%) used to standardize inoculation medium A cell density, incubation temperature inside OmniLog, and proprietary GEN III dye/medium formulations are deferred to the Biolog user guide."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:36:19Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/biolog-phenotype-microarray-assay/2026-12-10T063619Z-assay-microbio-curation-f5587b.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:17:31Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/biolog-phenotype-microarray-assay/2026-12-10T071731Z-assay-microbio-curation-497b03.yaml"
+    }
+  ]
+}

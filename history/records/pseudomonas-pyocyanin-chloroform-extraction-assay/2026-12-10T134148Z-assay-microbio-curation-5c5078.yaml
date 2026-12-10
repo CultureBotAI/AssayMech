@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/pseudomonas-pyocyanin-chloroform-extraction-assay.yaml",
+    "slug": "pseudomonas-pyocyanin-chloroform-extraction-assay"
+  },
+  "session": {
+    "id": "2026-12-10T134148Z-assay-microbio-curation-5c5078",
+    "timestamp": "2026-12-10T13:41:48Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "details": "Author Wave 2 operational microbiology characterization assay AssayMech:pseudomonas-pyocyanin-chloroform-extraction-assay (Chloroform and 0.2 N HCl pyocyanin 520 nm spectrophotometric extraction assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC3460626/ and pinned METPO metadata."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "source_id": "yan-2022-pmc9047365",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9047365/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#Sec11": {
+      "section_title": "Strains and culture conditions",
+      "facts": [
+        "Parental A. nidulans ABPUN and recombinant transformants were cultured in glucose minimal medium (GMM, pH 6.5, 37 °C) supplemented with 0.5 g/L uracil, 0.6 g/L uridine, 0.4 g/L biotin B, and 0.4 g/L pyridoxine (plus 0.5 g/L arginine for parental ABPUN)."
+      ]
+    },
+    "xml:#Sec12": {
+      "section_title": "Plasmid construction",
+      "facts": [
+        "Seamless cloning plasmids were transformed into A. nidulans ABPUN to generate recombinant strains, with full strain and plasmid tables deferred to Additional file 1: Table S1."
+      ]
+    },
+    "xml:#Sec15": {
+      "section_title": "Enzymatic activity assay",
+      "facts": [
+        "Ground mycelia were extracted in 50 mM sodium phosphate buffer (pH 7.0), 10 mM beta-mercaptoethanol, 10 mM Na2EDTA, and 0.1% (v/v) Triton X-100; protein was measured by Bradford; GUS activity was measured using 2 mM 4-methylumbelliferyl-b-glucuronide (4-MUG) at 37 °C via microplate fluorescence of 4-MU (365 nm excitation, 455 nm emission), with 'One unit (mU)' defined verbatim as 'the amount of enzyme required to produce 1 pM 4-MU in 1 minute under 2 mM 4-MUG at 37 ℃'."
+      ]
+    },
+    "xml:#Sec3": {
+      "section_title": "Design and construction of the NCR regulated NSAES",
+      "facts": [
+        "Using GUS as an artificial promoter-reporter in A. nidulans transferred from 10 mM proline to 10 mM NH4+ or 10 mM NO3-, GUS expression under 10 mM NH4+ was low while 10 mM NO3- induced PniaD approximately 17-fold compared with a 6-fold induction ratio and higher NH4+ background for PniiA (Fig. 2c)."
+      ]
+    },
+    "xml:#Sec4": {
+      "section_title": "Characterization of the GOI expression profile in NSAES",
+      "facts": [
+        "In A.n-PniaD-gusA grown across varying NO3-/NH4+ concentration ratios, GUS activity (Fig. 3c) remained very low with NH4+ alone, rose during growth with NO3- alone, and exhibited delayed auto-inducible onset proportional to initial NH4+ concentration in mixed NO3-/NH4+ media."
+      ]
+    }
+  }
+}

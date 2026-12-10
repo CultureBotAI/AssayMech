@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/syntrophic-propionate-methanogenesis-coculture-assay.yaml",
+    "slug": "syntrophic-propionate-methanogenesis-coculture-assay"
+  },
+  "session": {
+    "id": "2026-12-10T165508Z-assay-microbio-curation-2f3685",
+    "timestamp": "2026-12-10T16:55:08Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Resolve Wave 3 re-review residual sub-field locator and wording notes",
+      "details": "Add omitted measurement.evidence locator or remove duplicated phrase identified in Wave 3 re-review of syntrophic-propionate-methanogenesis-coculture-assay."
+    }
+  ]
+}

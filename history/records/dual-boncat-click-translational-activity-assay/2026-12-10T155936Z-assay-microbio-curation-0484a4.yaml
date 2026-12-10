@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/dual-boncat-click-translational-activity-assay.yaml",
+    "slug": "dual-boncat-click-translational-activity-assay"
+  },
+  "session": {
+    "id": "2026-12-10T155936Z-assay-microbio-curation-0484a4",
+    "timestamp": "2026-12-10T15:59:36Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "details": "Author Wave 3 operational microbiology characterization assay AssayMech:dual-boncat-click-translational-activity-assay (Bio-orthogonal non-canonical amino acid tagging (dual-BONCAT) click-chemistry translational activity assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/ and pinned METPO metadata."
+    }
+  ]
+}

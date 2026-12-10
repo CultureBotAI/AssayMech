@@ -1,0 +1,114 @@
+{
+  "id": "AssayMech:koh-string-gram-type-assay",
+  "name": "3% potassium hydroxide (KOH) string Gram-type assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Assess bacterial Gram-type cell-envelope group without microscopy by mixing dense colony biomass with 3% (w/v) aqueous KOH on a glass slide for 60 s and testing for viscous mucoidal string formation upon lifting an applicator.",
+  "limitations": [
+    "The assay is a qualitative, rapid complement to Gram staining and can yield equivocal results if insufficient colony mass is used or if mixing is shorter than 60 s.",
+    "Note a minor internal unit discrepancy in Oluoch et al. (2025) preserved verbatim: Methods Section 2.2.2.2 specifies 3% (w/v) KOH whereas Results Section 3.2.2 writes 3% (v/v) KOH (Figure 4 caption also notes 24 h nutrient-agar cultures grown at 37 C).",
+    "The cited study applied the test to alkaliphilic isolates as a complement to Gram staining and did not specify concurrent known Gram-positive and Gram-negative reference control strains.",
+    "This record defines an operational test protocol and asserts no Gram-type result for any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+      "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+      "claim": "Colony biomass is stirred continuously for 60 s with a drop of 3% (w/v) KOH on a glass slide; formation of a thick stringy suspension upon lifting the toothpick indicates Gram-negative bacteria and its absence indicates Gram-positive bacteria.",
+      "locator": "xml:#mbo370058-sec-0110",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+      "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+      "locator": "xml:#mbo370058-sec-0300",
+      "claim": "Results report KOH-string testing on 24 h nutrient-agar cultures grown at 37 C (Figure 4 caption) as a complement to Gram staining, writing '3% (v/v) KOH' in prose versus '3% (w/v) KOH' in Methods.",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1000697",
+      "term_name": "gram stain",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO gram stain represents the Gram-type phenotype assessed operationally by alkaline lysis viscosity in the 3% KOH string test, distinct from positive or negative outcome classes.",
+          "locator": "/graphs/0/nodes/1207",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Mix a generous amount of fresh colony biomass with one drop of 3% (w/v) KOH on a glass microscope slide using a toothpick applicator, stir continuously for 60 s, and gently lift the applicator to inspect for a viscous, stringy suspension.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+        "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+        "claim": "Colony biomass is stirred continuously for 60 s with a drop of 3% (w/v) KOH on a glass slide; formation of a thick stringy suspension upon lifting the toothpick indicates Gram-negative bacteria and its absence indicates Gram-positive bacteria.",
+        "locator": "xml:#mbo370058-sec-0110",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Alkaline cell-wall lysis producing a viscous mucoidal string in 3% (w/v) KOH.",
+    "readout": "Presence or absence of a thick, stringy mucoid thread when lifting the applicator after 60 s of stirring.",
+    "interpretation": "Formation of a thick, stringy mucoid suspension upon lifting the applicator after 60 s indicates a Gram-negative cell-wall group, whereas absence of stringing indicates a Gram-positive cell-wall group; use alongside microscopic Gram staining.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+        "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+        "claim": "Colony biomass is stirred continuously for 60 s with a drop of 3% (w/v) KOH on a glass slide; formation of a thick stringy suspension upon lifting the toothpick indicates Gram-negative bacteria and its absence indicates Gram-positive bacteria.",
+        "locator": "xml:#mbo370058-sec-0110",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "The cited primary study did not report parallel known Gram-positive and Gram-negative reference control strains for the KOH string test."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact reagent drop volume, string-length threshold, and reconciliation of 3% (w/v) in Methods vs 3% (v/v) in Results are not specified in the cited source (24 h nutrient-agar cultures at 37 C are noted in Figure 4 caption)."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:39:05Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/koh-string-gram-type-assay/2026-12-10T063905Z-assay-microbio-curation-fdff0d.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:18:59Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/koh-string-gram-type-assay/2026-12-10T071859Z-assay-microbio-curation-e38f82.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:33:48Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Resolve residual minor wording notes from independent re-review",
+      "history_file": "history/records/koh-string-gram-type-assay/2026-12-10T073348Z-assay-microbio-curation-4d5349.yaml"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "id": "AssayMech:soft-agar-swarming-motility-assay",
+  "name": "Soft-agar radial swarming motility plate assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify bacterial surface swarming migration kinetics by spot-inoculating a standardized suspension onto freshly poured 0.4% soft agar dried for 5 min, measuring radial halo diameters every 2 h over 24 h, and fitting linear regression slopes to the exponential expansion phase.",
+  "limitations": [
+    "Swarming migration rate is highly sensitive to agar type, agar concentration (0.4% vs 0.5%-0.6%), plate drying duration/surface moisture (5 min vs 15-30 min significantly alters slopes), and basal broth formulation (Motility Test Medium failed to support swarming expansion).",
+    "Lag-phase measurements (2-8 h in the cited validation) deviate from linearity and must be excluded using a lack-of-fit F-test before comparing exponential-phase slopes.",
+    "The cited protocol was validated with Vibrio parahaemolyticus on LB Lennox with 2% NaCl at 30 C; salinity, broth, and temperature must be adjusted for non-halophilic taxa.",
+    "This record defines an operational swarming assay and assigns no motility outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10904179/",
+      "title": "Optimized swarming motility assay to identify anti-virulence products against Vibrio parahaemolyticus, a pathogen of farmed shrimp",
+      "claim": "LB Lennox with 2% NaCl and 0.4% Bacto agar is autoclaved, cooled to 40 C, poured and dried uncovered for 5 min, center-inoculated with 3 uL suspension (6 replicates), held 1 h, incubated inverted at 30 C for 24 h, and measured every 2 h.",
+      "locator": "xml:#sec0009",
+      "source_license": "CC-BY-NC-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10904179/",
+      "title": "Optimized swarming motility assay to identify anti-virulence products against Vibrio parahaemolyticus, a pathogen of farmed shrimp",
+      "claim": "Assay includes 6-replicate positive (untreated culture) and double-negative (uninoculated medium) controls and compares exponential-phase linear regression slopes after F-test lack-of-fit verification.",
+      "locator": "xml:#sec0010",
+      "source_license": "CC-BY-NC-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10904179/",
+      "title": "Optimized swarming motility assay to identify anti-virulence products against Vibrio parahaemolyticus, a pathogen of farmed shrimp",
+      "claim": "Validation tested 0.4%, 0.5%, and 0.6% agar across LB Lennox, BHI, and Motility Test Medium using OD600 = 1.0 +/- 0.01 inoculum, showing Motility Test Medium failed to expand and 2-8 h lag points must be excluded.",
+      "locator": "xml:#sec0012",
+      "source_license": "CC-BY-NC-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10904179/",
+      "title": "Optimized swarming motility assay to identify anti-virulence products against Vibrio parahaemolyticus, a pathogen of farmed shrimp",
+      "claim": "Validation of drying time (5, 15, 30 min) and inoculum volume (3, 4, 5 uL) demonstrated significantly higher swarming slopes at 5 min drying and selected 3 uL to minimize liquid dispersion.",
+      "locator": "xml:#sec0013",
+      "source_license": "CC-BY-NC-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1000701",
+      "term_name": "motility",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO motility is the phenotype class whose surface-swarming expansion kinetics are quantified by this soft-agar plate assay, distinct from motile/non-motile outcome classes.",
+          "locator": "/graphs/0/nodes/1211",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Autoclave LB Lennox broth with 2% NaCl and 0.4% Bacto agar (121 C, 15 min, 15 psi), cool to 40 C, pour into Petri dishes (six replicates per condition), dry uncovered for 5 min in a vertical laminar flow cabinet, spot-inoculate 3 uL of standardized suspension (OD600 = 1.0 +/- 0.01) at plate center, allow 1 h attachment before inversion, incubate at 30 C for 24 h, and measure halo diameters every 2 h with a ruler or vernier caliper.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10904179/",
+        "title": "Optimized swarming motility assay to identify anti-virulence products against Vibrio parahaemolyticus, a pathogen of farmed shrimp",
+        "claim": "LB Lennox with 2% NaCl and 0.4% Bacto agar is autoclaved, cooled to 40 C, poured and dried uncovered for 5 min, center-inoculated with 3 uL suspension (6 replicates), held 1 h, incubated inverted at 30 C for 24 h, and measured every 2 h.",
+        "locator": "xml:#sec0009",
+        "source_license": "CC-BY-NC-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10904179/",
+        "title": "Optimized swarming motility assay to identify anti-virulence products against Vibrio parahaemolyticus, a pathogen of farmed shrimp",
+        "claim": "Validation tested 0.4%, 0.5%, and 0.6% agar across LB Lennox, BHI, and Motility Test Medium using OD600 = 1.0 +/- 0.01 inoculum, showing Motility Test Medium failed to expand and 2-8 h lag points must be excluded.",
+        "locator": "xml:#sec0012",
+        "source_license": "CC-BY-NC-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10904179/",
+        "title": "Optimized swarming motility assay to identify anti-virulence products against Vibrio parahaemolyticus, a pathogen of farmed shrimp",
+        "claim": "Validation of drying time (5, 15, 30 min) and inoculum volume (3, 4, 5 uL) demonstrated significantly higher swarming slopes at 5 min drying and selected 3 uL to minimize liquid dispersion.",
+        "locator": "xml:#sec0013",
+        "source_license": "CC-BY-NC-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Time-resolved radial surface swarming expansion of bacterial colonies across soft agar.",
+    "readout": "Swarming halo diameter measured every 2 h over 24 h (mm) and linear regression slope of exponential-phase migration (mm/h) validated by lack-of-fit F-test.",
+    "unit": "mm",
+    "interpretation": "Compare exponential-phase regression slopes across six replicates against untreated positive controls via ANOVA or Kruskal-Wallis after excluding lag-phase points (2-8 h) and verifying linearity.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10904179/",
+        "title": "Optimized swarming motility assay to identify anti-virulence products against Vibrio parahaemolyticus, a pathogen of farmed shrimp",
+        "claim": "LB Lennox with 2% NaCl and 0.4% Bacto agar is autoclaved, cooled to 40 C, poured and dried uncovered for 5 min, center-inoculated with 3 uL suspension (6 replicates), held 1 h, incubated inverted at 30 C for 24 h, and measured every 2 h.",
+        "locator": "xml:#sec0009",
+        "source_license": "CC-BY-NC-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10904179/",
+        "title": "Optimized swarming motility assay to identify anti-virulence products against Vibrio parahaemolyticus, a pathogen of farmed shrimp",
+        "claim": "Assay includes 6-replicate positive (untreated culture) and double-negative (uninoculated medium) controls and compares exponential-phase linear regression slopes after F-test lack-of-fit verification.",
+        "locator": "xml:#sec0010",
+        "source_license": "CC-BY-NC-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10904179/",
+        "title": "Optimized swarming motility assay to identify anti-virulence products against Vibrio parahaemolyticus, a pathogen of farmed shrimp",
+        "claim": "Validation tested 0.4%, 0.5%, and 0.6% agar across LB Lennox, BHI, and Motility Test Medium using OD600 = 1.0 +/- 0.01 inoculum, showing Motility Test Medium failed to expand and 2-8 h lag points must be excluded.",
+        "locator": "xml:#sec0012",
+        "source_license": "CC-BY-NC-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Positive swarming control (inoculated bacterial culture without anti-virulence test agent; six replicates) and double-negative sterility control (uninoculated culture medium without test agent; six replicates).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10904179/",
+          "title": "Optimized swarming motility assay to identify anti-virulence products against Vibrio parahaemolyticus, a pathogen of farmed shrimp",
+          "claim": "Assay includes 6-replicate positive (untreated culture) and double-negative (uninoculated medium) controls and compares exponential-phase linear regression slopes after F-test lack-of-fit verification.",
+          "locator": "xml:#sec0010",
+          "source_license": "CC-BY-NC-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact Petri dish diameter, poured agar volume per dish, and incubator relative humidity are not specified in the cited sections."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:41:43Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/soft-agar-swarming-motility-assay/2026-12-10T064143Z-assay-microbio-curation-6c25e5.yaml"
+    }
+  ]
+}

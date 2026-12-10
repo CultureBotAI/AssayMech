@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/mcim-ecim-carbapenemase-inactivation-assay.yaml",
+    "slug": "mcim-ecim-carbapenemase-inactivation-assay"
+  },
+  "session": {
+    "id": "2026-12-10T133946Z-assay-microbio-curation-6e2e97",
+    "timestamp": "2026-12-10T13:39:46Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "details": "Author Wave 2 operational microbiology characterization assay AssayMech:mcim-ecim-carbapenemase-inactivation-assay (Modified and EDTA-modified carbapenem inactivation method (mCIM/eCIM) assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC13824110/ and pinned METPO metadata."
+    }
+  ]
+}

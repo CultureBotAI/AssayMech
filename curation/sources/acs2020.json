@@ -1,0 +1,19 @@
+{
+  "source_id": "acs2020",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7644846/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#S2": {
+      "section_title": "Methods for Detection of Infectious Bacteriophages",
+      "facts": [
+        "Double-agar overlay uses a 1%-1.5% bottom agar layer and a 0.4%-0.6% soft top agar layer mixed with host bacteria (or 0.2% agarose / CaCl2-MgCl2 when needed), incubating to count single discrete plaques as PFU/mL while distinguishing single plaques from non-specific clearing."
+      ]
+    },
+    "xml:#S6": {
+      "section_title": "Concluding Remarks (Future Prospects)",
+      "facts": [
+        "Concluding remarks confirm DLA as the functional reference method for enumerating infectious virulent phages because molecular methods cannot distinguish infective from defective particles."
+      ]
+    }
+  }
+}

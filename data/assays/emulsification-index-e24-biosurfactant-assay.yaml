@@ -1,0 +1,171 @@
+{
+  "id": "AssayMech:emulsification-index-e24-biosurfactant-assay",
+  "name": "24-hour hydrocarbon emulsification index (E24) biosurfactant assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify the emulsion-stabilizing activity of microbial cell-free culture supernatants by vigorously vortexing 2 mL supernatant with 2 mL hydrocarbon (petrol, kerosene, or diesel blend) for 2 min, standing undisturbed for 24 h at room temperature, and calculating E24 (%) = (height of emulsified layer / total liquid column height) x 100.",
+  "limitations": [
+    "E24 measures 24 h emulsion stability rather than interfacial surface-tension reduction, so high E24 alone does not prove surface-tension-lowering biosurfactant production without complementary Du Nouy ring surface tension / CMC tensiometry.",
+    "Measured E24 depends strongly on hydrocarbon phase viscosity/composition (petrol vs kerosene vs diesel), vortexing speed and geometry, tube diameter, and temperature during the 24 h standing period.",
+    "Note two internal discrepancies in Jui et al. (2024) preserved without reconciliation: Section s3-7 describes '2 ml of crude oil (a blend of petrol, kerosene and diesel)' whereas Section s4-1 Table 2 tests petrol, kerosene, and diesel individually; furthermore, Section s4-1 prose reports highest E24 for isolate B24 (66.3%) on kerosene whereas Table 2 lists 66.9 +/- 0.3% under Petrol and 22.2 +/- 0.5% under Kerosene (columns swapped, with B24 printed as 66.29%, 66.3%, and 66.9% across sections).",
+    "This record defines an operational E24 emulsification assay and assigns no emulsification score to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+      "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+      "claim": "Cell-free culture supernatant is prepared by centrifuging 3-day MSM (5% glucose, 2% crude oil) cultures at 9,000 rpm for 10 min.",
+      "locator": "xml:#s3-4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+      "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+      "claim": "2 mL cell-free supernatant and 2 mL hydrocarbon oil are vortexed for 2 min and left standing 24 h at room temperature; E24 (%) = (height of emulsion layer / total height) x 100.",
+      "locator": "xml:#s3-7",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+      "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+      "claim": "Discussion notes pairing E24 with surface tension tensiometry and critical micelle concentration (CMC) to characterize biosurfactant surface activity.",
+      "locator": "xml:#s4-6",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+      "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+      "locator": "xml:#s3-8",
+      "claim": "Surface tension is measured on a tensiometer operating on the Du Nouy ring principle, calibrated with distilled water (70 mN/m) with fresh MSM media as negative control.",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+      "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+      "locator": "xml:#s4-1",
+      "claim": "Table 2 reports E24 emulsification indices across individual petrol, kerosene, and diesel phases alongside Water (0%) and uninoculated Media (0%) negative controls (with an internal prose-vs-Table-2 petrol/kerosene swap discrepancy).",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000202",
+      "term_name": "produces",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO produces is an object property quantified operationally for extracellular bioemulsifier/biosurfactant production stabilizing hydrocarbon-water emulsions over 24 h.",
+          "locator": "/graphs/0/nodes/1522",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Combine 2 mL cell-free culture supernatant (from 3-day MSM + 5% glucose + 2% crude oil cultures centrifuged at 9,000 rpm for 10 min) with 2 mL hydrocarbon (petrol, kerosene, diesel, or blend) in a glass tube, vortex vigorously for 2 min, leave undisturbed for 24 h at room temperature, measure the vertical heights of the stable emulsified layer and total liquid column, and calculate E24 (%) = (emulsion layer height / total liquid height) x 100.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+        "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+        "claim": "Cell-free culture supernatant is prepared by centrifuging 3-day MSM (5% glucose, 2% crude oil) cultures at 9,000 rpm for 10 min.",
+        "locator": "xml:#s3-4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+        "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+        "claim": "2 mL cell-free supernatant and 2 mL hydrocarbon oil are vortexed for 2 min and left standing 24 h at room temperature; E24 (%) = (height of emulsion layer / total height) x 100.",
+        "locator": "xml:#s3-7",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Capacity of extracellular microbial emulsifiers/biosurfactants to stabilize a hydrocarbon-in-water emulsion for 24 h.",
+    "readout": "24-hour emulsification index E24 (%) calculated as (height of emulsion layer / total liquid column height) x 100.",
+    "unit": "%",
+    "interpretation": "Higher E24 (%) indicates greater 24 h emulsion stability for the specific tested hydrocarbon; pair with surface-tension/CMC measurement (e.g., Du Nouy ring) to distinguish true surface-tension-lowering biosurfactants from polymeric bioemulsifiers.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+        "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+        "claim": "2 mL cell-free supernatant and 2 mL hydrocarbon oil are vortexed for 2 min and left standing 24 h at room temperature; E24 (%) = (height of emulsion layer / total height) x 100.",
+        "locator": "xml:#s3-7",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+        "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+        "claim": "Discussion notes pairing E24 with surface tension tensiometry and critical micelle concentration (CMC) to characterize biosurfactant surface activity.",
+        "locator": "xml:#s4-6",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+        "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+        "locator": "xml:#s3-8",
+        "claim": "Surface tension is measured on a tensiometer operating on the Du Nouy ring principle, calibrated with distilled water (70 mN/m) with fresh MSM media as negative control.",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+        "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+        "locator": "xml:#s4-1",
+        "claim": "Table 2 reports E24 emulsification indices across individual petrol, kerosene, and diesel phases alongside Water (0%) and uninoculated Media (0%) negative controls (with an internal prose-vs-Table-2 petrol/kerosene swap discrepancy).",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "Table 2 reports Water (0%) and uninoculated Media (0%) negative controls, but no synthetic positive-emulsifier control (e.g., SDS or Tween) is reported for the E24 assay."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact glass tube inner diameter, vortex mixer speed (rpm), and exact room temperature range during the 24 h standing period are not specified in Section s3-7."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:37:43Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/emulsification-index-e24-biosurfactant-assay/2026-12-10T063743Z-assay-microbio-curation-607aad.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:18:16Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/emulsification-index-e24-biosurfactant-assay/2026-12-10T071816Z-assay-microbio-curation-23ae8c.yaml"
+    }
+  ],
+  "controls": [
+    {
+      "description": "Distilled water (0% E24 across petrol, kerosene, and diesel) and uninoculated culture medium (Media, 0% E24 across all three oils) negative controls reported in Table 2 (Section s4-1).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/",
+          "title": "Exploration and characterization of a newly isolated bacterium, Enterobacter quasihormaechei strain BDIFST24001, capable of producing rhamnolipid biosurfactant for oil remediation",
+          "locator": "xml:#s4-1",
+          "claim": "Table 2 reports E24 emulsification indices across individual petrol, kerosene, and diesel phases alongside Water (0%) and uninoculated Media (0%) negative controls (with an internal prose-vs-Table-2 petrol/kerosene swap discrepancy).",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ]
+}

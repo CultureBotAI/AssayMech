@@ -1,0 +1,192 @@
+{
+  "id": "AssayMech:antimicrobial-time-kill-kinetic-assay",
+  "name": "Antimicrobial time-kill kinetic bactericidal CFU assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Characterize time- and concentration-dependent bactericidal vs bacteriostatic pharmacodynamics by exposing pre-incubated log-phase bacterial cultures in 96-well plates to 11 twofold antimicrobial dilutions (0.016x-16x MIC) plus an untreated PBS control, quantifying viable CFU/mL across timepoints via modified Miles-Misra drop plating (LOD 100 CFU/mL), and fitting net growth/kill rates (psi) and four-parameter pharmacodynamic curves.",
+  "limitations": [
+    "Antimicrobials with identical single-point MIC values can exhibit vastly different bactericidal kill kinetics (maximal kill rate psi_min and Hill slope kappa), which MIC assays alone cannot resolve.",
+    "Drop-plate viable counting has a lower limit of detection of 100 CFU/mL (1 colony in a 10 uL spot of undiluted sample; a 10^-1 dilution yields a 1,000 CFU/mL LOD); censored counts below LOD require maximum-likelihood estimation rather than naive omission or zero substitution.",
+    "Pre-incubation (4 h to stable early/mid-log phase) is essential so starting physiology is uniform before drug addition; in the cited protocol, fastidious Neisseria gonorrhoeae required GW liquid medium and 5% CO2.",
+    "This record defines an operational time-kill pharmacodynamic assay and assigns no killing rate to any drug-organism pair."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5027106/",
+      "title": "Time-kill curve analysis and pharmacodynamic modelling for in vitro evaluation of antimicrobials against Neisseria gonorrhoeae",
+      "claim": "Drugs with identical MICs can differ sharply in bactericidal kinetics, modeled via four pharmacodynamic parameters (psi_max, psi_min, Hill coefficient kappa, zMIC).",
+      "locator": "xml:#Sec1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5027106/",
+      "title": "Time-kill curve analysis and pharmacodynamic modelling for in vitro evaluation of antimicrobials against Neisseria gonorrhoeae",
+      "claim": "Modified Miles-Misra viable counting performs six 1:10 PBS dilutions (20 uL + 180 uL) and spots 10 uL droplets onto pre-dried agar, counting dilutions with 3-30 colonies to compute CFU/mL.",
+      "locator": "xml:#Sec4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5027106/",
+      "title": "Time-kill curve analysis and pharmacodynamic modelling for in vitro evaluation of antimicrobials against Neisseria gonorrhoeae",
+      "claim": "Pre-incubated (4 h log-phase) 90 uL cultures in 96-well plates receive 10 uL of 11 twofold drug dilutions (0.016x-16x MIC) or PBS control across 8 replicate timepoint rows.",
+      "locator": "xml:#Sec6",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5027106/",
+      "title": "Time-kill curve analysis and pharmacodynamic modelling for in vitro evaluation of antimicrobials against Neisseria gonorrhoeae",
+      "claim": "Net exponential growth/kill rates psi are estimated by log-linear regression over 0-6 h using maximum-likelihood estimation for censored observations below the 100 CFU/mL limit of detection.",
+      "locator": "xml:#Sec7",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5027106/",
+      "title": "Time-kill curve analysis and pharmacodynamic modelling for in vitro evaluation of antimicrobials against Neisseria gonorrhoeae",
+      "locator": "xml:#Sec8",
+      "claim": "Four-parameter Regoes pharmacodynamic model (psi_max, psi_min, zMIC, Hill coefficient kappa) is fitted in R package drc.",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000064",
+      "term_name": "tolerates",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO tolerates is an object property characterized kinetically by positive or non-declining net CFU growth rate (psi >= 0) across antimicrobial concentrations.",
+          "locator": "/graphs/0/nodes/1513",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000065",
+      "term_name": "does not tolerate",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO does not tolerate is an object property characterized kinetically by negative net bactericidal killing rate (psi < 0) across timepoints.",
+          "locator": "/graphs/0/nodes/1514",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Prepare a 0.5 McFarland suspension in PBS, dilute 30 uL into 15 mL pre-warmed broth (GW medium in the cited Neisseria gonorrhoeae protocol), dispense 90 uL/well into eight identical rows (one row per timepoint) of round-bottom 96-well plates, pre-incubate 4 h (35 C, 150 rpm, 5% CO2) to reach log phase, add 10 uL of 11 twofold antimicrobial concentrations (0.016x-16x MIC) or sterile PBS control, sample rows over 0-6 h by six 1:10 PBS dilutions (20 uL + 180 uL), spot 10 uL droplets onto pre-dried agar (counting 3-30 colonies/spot, LOD 100 CFU/mL), and estimate net growth/kill rate psi (h^-1) by MLE regression.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5027106/",
+        "title": "Time-kill curve analysis and pharmacodynamic modelling for in vitro evaluation of antimicrobials against Neisseria gonorrhoeae",
+        "claim": "Modified Miles-Misra viable counting performs six 1:10 PBS dilutions (20 uL + 180 uL) and spots 10 uL droplets onto pre-dried agar, counting dilutions with 3-30 colonies to compute CFU/mL.",
+        "locator": "xml:#Sec4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5027106/",
+        "title": "Time-kill curve analysis and pharmacodynamic modelling for in vitro evaluation of antimicrobials against Neisseria gonorrhoeae",
+        "claim": "Pre-incubated (4 h log-phase) 90 uL cultures in 96-well plates receive 10 uL of 11 twofold drug dilutions (0.016x-16x MIC) or PBS control across 8 replicate timepoint rows.",
+        "locator": "xml:#Sec6",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5027106/",
+        "title": "Time-kill curve analysis and pharmacodynamic modelling for in vitro evaluation of antimicrobials against Neisseria gonorrhoeae",
+        "claim": "Net exponential growth/kill rates psi are estimated by log-linear regression over 0-6 h using maximum-likelihood estimation for censored observations below the 100 CFU/mL limit of detection.",
+        "locator": "xml:#Sec7",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Time-resolved viable bacterial population density (CFU/mL) and net exponential growth or bactericidal kill rate (psi) across sub-MIC to supra-MIC antimicrobial exposures.",
+    "readout": "Viable cell density (CFU/mL, LOD 100 CFU/mL) over time (0-6 h) converted to exponential net growth/death rate psi (h^-1), doubling/halving time T_1/2 = ln(2)/psi, and four-parameter pharmacodynamic model parameters (psi_max, psi_min, kappa, zMIC).",
+    "unit": "CFU/mL (and h^-1)",
+    "interpretation": "Positive psi indicates net replication whereas negative psi indicates net bactericidal killing; apply maximum-likelihood censoring below 100 CFU/mL and compare against the matched untreated PBS control row.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5027106/",
+        "title": "Time-kill curve analysis and pharmacodynamic modelling for in vitro evaluation of antimicrobials against Neisseria gonorrhoeae",
+        "claim": "Drugs with identical MICs can differ sharply in bactericidal kinetics, modeled via four pharmacodynamic parameters (psi_max, psi_min, Hill coefficient kappa, zMIC).",
+        "locator": "xml:#Sec1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5027106/",
+        "title": "Time-kill curve analysis and pharmacodynamic modelling for in vitro evaluation of antimicrobials against Neisseria gonorrhoeae",
+        "claim": "Modified Miles-Misra viable counting performs six 1:10 PBS dilutions (20 uL + 180 uL) and spots 10 uL droplets onto pre-dried agar, counting dilutions with 3-30 colonies to compute CFU/mL.",
+        "locator": "xml:#Sec4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5027106/",
+        "title": "Time-kill curve analysis and pharmacodynamic modelling for in vitro evaluation of antimicrobials against Neisseria gonorrhoeae",
+        "claim": "Net exponential growth/kill rates psi are estimated by log-linear regression over 0-6 h using maximum-likelihood estimation for censored observations below the 100 CFU/mL limit of detection.",
+        "locator": "xml:#Sec7",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5027106/",
+        "title": "Time-kill curve analysis and pharmacodynamic modelling for in vitro evaluation of antimicrobials against Neisseria gonorrhoeae",
+        "locator": "xml:#Sec8",
+        "claim": "Four-parameter Regoes pharmacodynamic model (psi_max, psi_min, zMIC, Hill coefficient kappa) is fitted in R package drc.",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Untreated bacterial growth control well receiving 10 uL sterile PBS (no antimicrobial) included on every timepoint row to determine maximal uninhibited growth rate psi_max.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5027106/",
+          "title": "Time-kill curve analysis and pharmacodynamic modelling for in vitro evaluation of antimicrobials against Neisseria gonorrhoeae",
+          "claim": "Pre-incubated (4 h log-phase) 90 uL cultures in 96-well plates receive 10 uL of 11 twofold drug dilutions (0.016x-16x MIC) or PBS control across 8 replicate timepoint rows.",
+          "locator": "xml:#Sec6",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact sampling clock times across all eight rows (first 6 h used for linear rate estimation) and medium-specific adjustments for non-fastidious taxa outside N. gonorrhoeae GW/GCRAP media are protocol-specific."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:35:37Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/antimicrobial-time-kill-kinetic-assay/2026-12-10T063537Z-assay-microbio-curation-b4dfaa.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:17:04Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/antimicrobial-time-kill-kinetic-assay/2026-12-10T071704Z-assay-microbio-curation-7fd10e.yaml"
+    }
+  ]
+}

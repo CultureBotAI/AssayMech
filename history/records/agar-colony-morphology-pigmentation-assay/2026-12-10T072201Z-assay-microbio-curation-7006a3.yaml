@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/agar-colony-morphology-pigmentation-assay.yaml",
+    "slug": "agar-colony-morphology-pigmentation-assay"
+  },
+  "session": {
+    "id": "2026-12-10T072201Z-assay-microbio-curation-7006a3",
+    "timestamp": "2026-12-10T07:22:01Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Create split microbiology operational assay per independent adversarial review",
+      "details": "Created distinct operational assay record split out from a dual-modality or two-stage record following independent adversarial boundary review of commit a74cd45."
+    }
+  ]
+}

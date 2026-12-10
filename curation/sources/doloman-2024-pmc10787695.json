@@ -1,0 +1,31 @@
+{
+  "source_id": "doloman-2024-pmc10787695",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10787695/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#FPar1": {
+      "section_title": "Cultivation of microorganisms",
+      "facts": [
+        "S. fumaroxidans MPOB (DSM 10017T) and M. formicicum (DSM 1535) or M. hungatei (DSM 864T) were grown in anoxic bicarbonate-buffered mineral medium (Stams et al. 1993; 1.5 bar 80/20 N2/CO2 or H2/CO2, autoclaved 120 °C 20 min, ~1 mM Na2S·xH2O, vitamins, 37 °C dark): pure S. fumaroxidans on 20 mM propionate + 15 mM sulfate, syntrophic co-cultures statically in triplicates on 20 mM propionate alone (10% v/v each partner)."
+      ]
+    },
+    "xml:#FPar2": {
+      "section_title": "Aggregate formation experiment",
+      "facts": [
+        "Fed-batch aggregate experiments in 250 mL serum bottles (100 mL medium, 10% v/v each partner in triplicate) exchanged 50% top liquid with 40 mM propionate medium when residual propionate reached 3-4 mM, defining sequential Cycles from Cycle 0/1 through late-aggregation cycles."
+      ]
+    },
+    "xml:#FPar7": {
+      "section_title": "Analytical methods",
+      "facts": [
+        "Headspace H2 and CH4 (0.2 mL) were analyzed on CompactGC4.0 GC-TCD (Carboxen 1010 + Molsieve 5A, Ar 1 mL/min, 100/140/110 °C; H2 LOD 0.01% v/v = 0.006 mM) and formate, acetate, propionate on Shimadzu HPLC (Shodex SH-1011, 0.01 N H2SO4, 1 mL/min, 45 °C, UV/RID; LOQ 0.2-0.5 mM)."
+      ]
+    },
+    "xml:#Sec4": {
+      "section_title": "Physiological and morphological analysis of early- and late-aggregation state co-cultures",
+      "facts": [
+        "Both Sf-Mf and Sf-Mh co-cultures oxidized propionate to acetate and CH4 without lag while H2 (<0.006 mM) and formate (<0.5 mM) remained undetectable; propionate oxidation rates increased from 0.55 +/- 0.03 to 0.70 +/- 0.09 mMpropionate.day^-1 (Sf-Mf, Cycle 1 vs 45) and from 0.79 [no ± dispersion reported] to 1.03 +/- 0.12 mMpropionate.day^-1 (Sf-Mh, Cycle 1 vs 51), while pure S. fumaroxidans and M. hungatei did not aggregate."
+      ]
+    }
+  }
+}

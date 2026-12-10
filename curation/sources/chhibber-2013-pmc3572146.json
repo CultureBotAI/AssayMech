@@ -1,0 +1,25 @@
+{
+  "source_id": "chhibber-2013-pmc3572146",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3572146/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s2b1": {
+      "section_title": "Phage isolation, purification and host range determination",
+      "facts": [
+        "Phage titers (PFU/mL) were determined by the standard double-layer agar overlay technique (Adams)."
+      ]
+    },
+    "xml:#s2b2": {
+      "section_title": "Phage adsorption rate, one-step growth curve, phage DNA isolation",
+      "facts": [
+        "Phage MR-10 was adsorbed to S. aureus ATCC 43300 at MOI 0.1 (24 min, RT), centrifuged (10,000 rpm, 10 min, 4 °C), resuspended in 1 mL BHI + 5 mM CaCl2, incubated at RT, and sampled in duplicate every 5 min for 1 h for immediate dilution and double-layer PFU/mL titration."
+      ]
+    },
+    "xml:#s3": {
+      "section_title": "Results",
+      "facts": [
+        "Phage MR-10 exhibited a 15-minute latent period and a burst size of 57 phages per cell (with 99% adsorption in 24 min, K = 0.972 x 10^-8 mL/min)."
+      ]
+    }
+  }
+}

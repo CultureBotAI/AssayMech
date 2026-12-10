@@ -1,0 +1,168 @@
+{
+  "id": "AssayMech:sodium-phytate-cobalt-chloride-phytase-assay",
+  "name": "Modified Chalmers sodium-phytate cobalt-chloride counterstain phytase plate assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Screen lactic acid bacteria for phytase activity on CaCO3-free modified Chalmers agar supplemented with 1% sodium phytate (30 °C, 48 h), followed by 2% (w/v) aqueous cobalt chloride counterstaining and molybdate/vanadate flooding to eliminate organic-acid dissolution false positives and measure persistent clearing zones in mm.",
+  "limitations": [
+    "Solid-plate clearing even after CoCl2 counterstaining does not prove secreted extracellular phytase activity: only 3 of the 9 plate-positive sourdough LAB isolates confirmed extracellular phytase activity in subsequent liquid broth assays (fsn31229-sec-0020).",
+    "No phytase-positive reference strain, negative control strain, or uninoculated acid-control plate was specified (2% w/v CoCl2 flooding served as an in-assay chemical counterstain against acid false positives).",
+    "Complete modified Chalmers base formulation, inoculum OD/CFU density in the 5 uL spot, molybdate/vanadate reagent composition, flooding soak durations, and per-isolate halo diameters are omitted; fsn31229-sec-0019 vs sec-0020 is slightly ambiguous on whether 9 or 11 isolates showed initial halos prior to excluding acid-false-positives B6 and B10.",
+    "This record defines an operational counterstained phytase plate assay and assigns no phytase activity to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6848837/",
+      "title": "Isolation and identification of lactic acid bacteria with phytase activity from sourdough",
+      "claim": "Sodium phytate (Sigma-Aldrich) and Merck media/reagents were used for LAB phytase screening.",
+      "locator": "xml:#fsn31229-sec-0003",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6848837/",
+      "title": "Isolation and identification of lactic acid bacteria with phytase activity from sourdough",
+      "claim": "Five-microliter aliquots of 48-h 30 °C pre-cultures (modified Chalmers broth without neutral red + 1% sodium phytate) were spotted on CaCO3-free modified Chalmers agar + 1% sodium phytate, incubated 48 h at 30 °C, and flooded sequentially with 2% (w/v) aqueous CoCl2 and molybdate/vanadate solution.",
+      "locator": "xml:#fsn31229-sec-0011",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6848837/",
+      "title": "Isolation and identification of lactic acid bacteria with phytase activity from sourdough",
+      "claim": "Across 11 sourdough LAB isolates tested, 9 retained clearing zones of 14-20 mm after CoCl2 counterstaining whereas isolates B6 and B10 lost clearing zones, identifying them as acid-dissolution false positives.",
+      "locator": "xml:#fsn31229-sec-0019",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6848837/",
+      "title": "Isolation and identification of lactic acid bacteria with phytase activity from sourdough",
+      "claim": "Only 3 of the 9 solid-plate-positive isolates (B3, B7, B11) confirmed extracellular phytase activity in liquid broth (16.3-53.2 U/mL), demonstrating plate-screen false positives or intracellular-only activity.",
+      "locator": "xml:#fsn31229-sec-0020",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6848837/",
+      "title": "Isolation and identification of lactic acid bacteria with phytase activity from sourdough",
+      "claim": "Liquid-broth extracellular phytase confirmation assayed 0.2 um cell-free culture filtrates.",
+      "locator": "xml:#fsn31229-sec-0012",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000013",
+      "term_name": "hydrolyzes",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO hydrolyzes captures microbial dephosphorylation/hydrolysis of sodium phytate (myo-inositol hexakisphosphate) on solid agar plates.",
+          "locator": "/graphs/0/nodes/1468",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000302",
+      "term_name": "shows activity of",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO shows activity of captures presumptive phytase enzymatic activity distinguished from acid dissolution by CoCl2 counterstaining.",
+          "locator": "/graphs/0/nodes/1561",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Pre-culture isolates in neutral-red-free modified Chalmers broth with 1% sodium phytate (30 °C, 48 h), spot 5 uL onto CaCO3-free modified Chalmers agar containing 1% sodium phytate, incubate at 30 °C for 48 h, flood plates with 2% (w/v) aqueous CoCl2 to eliminate acid-dissolution false positives, then flood with molybdate/vanadate solution (shifting pink to yellow for contrast) and measure persistent clearing zones in mm around small red colonies with light halos.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6848837/",
+        "title": "Isolation and identification of lactic acid bacteria with phytase activity from sourdough",
+        "claim": "Five-microliter aliquots of 48-h 30 °C pre-cultures (modified Chalmers broth without neutral red + 1% sodium phytate) were spotted on CaCO3-free modified Chalmers agar + 1% sodium phytate, incubated 48 h at 30 °C, and flooded sequentially with 2% (w/v) aqueous CoCl2 and molybdate/vanadate solution.",
+        "locator": "xml:#fsn31229-sec-0011",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6848837/",
+        "title": "Isolation and identification of lactic acid bacteria with phytase activity from sourdough",
+        "claim": "Sodium phytate (Sigma-Aldrich) and Merck media/reagents were used for LAB phytase screening.",
+        "locator": "xml:#fsn31229-sec-0003",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Microbial hydrolysis of precipitated sodium phytate resistant to 2% (w/v) aqueous cobalt chloride re-precipitation.",
+    "readout": "Persistence of clear hydrolysis zones after 2% (w/v) CoCl2 and molybdate/vanadate flooding plus clearing-zone diameter in mm (9 of 11 sourdough LAB isolates retained 14-20 mm halos; B6 and B10 lost halos after CoCl2).",
+    "unit": "mm",
+    "interpretation": "Clearing zones that disappear after 2% (w/v) CoCl2 flooding indicate acid-dissolution false positives, whereas persistent zones (14-20 mm in the cited cohort) indicate presumptive phytase activity requiring quantitative liquid enzyme assays to confirm extracellular catalysis.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6848837/",
+        "title": "Isolation and identification of lactic acid bacteria with phytase activity from sourdough",
+        "claim": "Five-microliter aliquots of 48-h 30 °C pre-cultures (modified Chalmers broth without neutral red + 1% sodium phytate) were spotted on CaCO3-free modified Chalmers agar + 1% sodium phytate, incubated 48 h at 30 °C, and flooded sequentially with 2% (w/v) aqueous CoCl2 and molybdate/vanadate solution.",
+        "locator": "xml:#fsn31229-sec-0011",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6848837/",
+        "title": "Isolation and identification of lactic acid bacteria with phytase activity from sourdough",
+        "claim": "Across 11 sourdough LAB isolates tested, 9 retained clearing zones of 14-20 mm after CoCl2 counterstaining whereas isolates B6 and B10 lost clearing zones, identifying them as acid-dissolution false positives.",
+        "locator": "xml:#fsn31229-sec-0019",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6848837/",
+        "title": "Isolation and identification of lactic acid bacteria with phytase activity from sourdough",
+        "claim": "Only 3 of the 9 solid-plate-positive isolates (B3, B7, B11) confirmed extracellular phytase activity in liquid broth (16.3-53.2 U/mL), demonstrating plate-screen false positives or intracellular-only activity.",
+        "locator": "xml:#fsn31229-sec-0020",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No phytase-positive control strain, phytase-negative control strain, or uninoculated sterile plate control was specified for the solid-medium assay."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Complete modified Chalmers base salt/nutrient recipe, incubation atmosphere (aerobic vs anaerobic), inoculum cell density in the 5 uL spot, exact molybdate/vanadate concentration, flooding soak times, and per-isolate halo diameters are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:42:30Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/sodium-phytate-cobalt-chloride-phytase-assay/2026-12-10T134230Z-assay-microbio-curation-4ccc4e.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:16:14Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/sodium-phytate-cobalt-chloride-phytase-assay/2026-12-10T141614Z-assay-microbio-curation-811834.yaml"
+    }
+  ]
+}

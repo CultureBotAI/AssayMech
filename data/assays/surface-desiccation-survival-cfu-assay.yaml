@@ -1,0 +1,120 @@
+{
+  "id": "AssayMech:surface-desiccation-survival-cfu-assay",
+  "name": "Controlled 31% RH glass-coverslip long-term bacterial desiccation survival CFU assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify long-term bacterial desiccation survival on inert dry surfaces by depositing 20 uL (~2 x 10^7 CFU, OD600 = 1) of water-suspended washed cells onto sterile 13 mm glass coverslips inside an airtight chamber equilibrated to 31% relative humidity (saturated CaCl2) at 22 °C, recovering cells by vortexing/centrifugation, and plating on LB agar (detection limit 10 CFU/coverslip).",
+  "limitations": [
+    "Assays acute and long-term survival under dry desiccation stress on sterile glass (distinct from low-water-activity xerophilic growth); tested solely across 4 Acinetobacter baumannii isolates at a single RH (31%) and temperature (22 °C).",
+    "No non-desiccated high-RH control coverslip or uninoculated sterile coverslip control was reported; pre-culture TSBD incubation temperature, exact sampling time-point schedule, and LB recovery plate incubation temperature/duration are omitted from s2l.",
+    "Source-internal discrepancies: (1) desiccation temperature (22 °C) is omitted from Methods (s2l) and appears only in Fig. 7B caption (s3h); (2) s2l states 'Three glass coverslips were analyzed for each sample' whereas Fig. 7B caption states 'three independent experiments'.",
+    "This record defines an operational surface-desiccation survival assay and assigns no desiccation-tolerance duration to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3148234/",
+      "title": "Deciphering the Multifactorial Nature of Acinetobacter baumannii Pathogenicity",
+      "claim": "Four Acinetobacter baumannii strains (AYE, ACICU, ATCC 17978, SDF) were grown in TSBD for phenotypic characterization.",
+      "locator": "xml:#s2b",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3148234/",
+      "title": "Deciphering the Multifactorial Nature of Acinetobacter baumannii Pathogenicity",
+      "claim": "Washed cells (20 uL, ~2 x 10^7 CFU, OD600 = 1 in distilled water) were dried on sterile 13 mm glass coverslips at 31% RH (saturated CaCl2) in an airtight box, recovered via 15 s vortexing in 2 mL water, 2,000 x g 10-min centrifugation, 200 uL saline resuspension, LB spread plating, and 48-h 37 °C LB broth confirmation for <10 CFU samples.",
+      "locator": "xml:#s2l",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3148234/",
+      "title": "Deciphering the Multifactorial Nature of Acinetobacter baumannii Pathogenicity",
+      "claim": "Fig. 7B specifies 22 °C desiccation temperature, 10 CFU/coverslip detection limit, and survival durations ranging from <10 days (SDF) to 40-70 days (ATCC 17978, ACICU) and >100 days (AYE).",
+      "locator": "xml:#s3h",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Grow cells 14 h in Chelex-treated TSBD, wash twice in PBS, resuspend in distilled water to OD600 = 1, spot 20 uL (~2 x 10^7 CFU) onto sterile 13 mm glass coverslips in uncovered Petri dishes inside an airtight plastic box (17 x 11 x 5.5 cm) equilibrated to 31% relative humidity via a 5 mL beaker of saturated CaCl2 at 22 °C (over >100 days); at sampling timepoints, vortex coverslips 15 s in 2 mL sterile distilled water, pellet (2,000 x g, 10 min), resuspend in 200 uL saline, spread-plate 100 uL dilutions on LB agar (LOD = 10 CFU/coverslip), and enrich <10 CFU coverslips in 2 mL LB (48 h, 37 °C, 250 rpm) to confirm absence of viable adherent cells.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3148234/",
+        "title": "Deciphering the Multifactorial Nature of Acinetobacter baumannii Pathogenicity",
+        "claim": "Washed cells (20 uL, ~2 x 10^7 CFU, OD600 = 1 in distilled water) were dried on sterile 13 mm glass coverslips at 31% RH (saturated CaCl2) in an airtight box, recovered via 15 s vortexing in 2 mL water, 2,000 x g 10-min centrifugation, 200 uL saline resuspension, LB spread plating, and 48-h 37 °C LB broth confirmation for <10 CFU samples.",
+        "locator": "xml:#s2l",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3148234/",
+        "title": "Deciphering the Multifactorial Nature of Acinetobacter baumannii Pathogenicity",
+        "claim": "Four Acinetobacter baumannii strains (AYE, ACICU, ATCC 17978, SDF) were grown in TSBD for phenotypic characterization.",
+        "locator": "xml:#s2b",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3148234/",
+        "title": "Deciphering the Multifactorial Nature of Acinetobacter baumannii Pathogenicity",
+        "claim": "Fig. 7B specifies 22 °C desiccation temperature, 10 CFU/coverslip detection limit, and survival durations ranging from <10 days (SDF) to 40-70 days (ATCC 17978, ACICU) and >100 days (AYE).",
+        "locator": "xml:#s3h",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Culturable viable bacterial persistence on dry inert glass surfaces at constant 31% relative humidity over time.",
+    "readout": "Viable count in CFU per coverslip (lower detection limit 10 CFU per coverslip, plus 48-h LB broth sterility confirmation) and survival duration in days (Fig. 7B: A. baumannii SDF <10 days, ATCC 17978 and ACICU 40-70 days, AYE >100 days).",
+    "unit": "CFU per coverslip",
+    "interpretation": "Time-course decline in recoverable CFU per coverslip at controlled RH quantifies surface desiccation survival; broth enrichment confirms complete loss of culturability below the 10 CFU/coverslip plating limit (though VBNC states are not excluded).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3148234/",
+        "title": "Deciphering the Multifactorial Nature of Acinetobacter baumannii Pathogenicity",
+        "claim": "Washed cells (20 uL, ~2 x 10^7 CFU, OD600 = 1 in distilled water) were dried on sterile 13 mm glass coverslips at 31% RH (saturated CaCl2) in an airtight box, recovered via 15 s vortexing in 2 mL water, 2,000 x g 10-min centrifugation, 200 uL saline resuspension, LB spread plating, and 48-h 37 °C LB broth confirmation for <10 CFU samples.",
+        "locator": "xml:#s2l",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3148234/",
+        "title": "Deciphering the Multifactorial Nature of Acinetobacter baumannii Pathogenicity",
+        "claim": "Fig. 7B specifies 22 °C desiccation temperature, 10 CFU/coverslip detection limit, and survival durations ranging from <10 days (SDF) to 40-70 days (ATCC 17978, ACICU) and >100 days (AYE).",
+        "locator": "xml:#s3h",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO commit 800c9d27913158efdf466edf2cd710dbf1ce893f has no surface desiccation survival phenotype class (xerophilic phenotype applies to growth at low aw, not dry-surface survival)."
+    },
+    {
+      "scope": "controls",
+      "reason": "No non-desiccated (high-RH) positive survival control or uninoculated sterile glass coverslip negative control was documented."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "TSBD pre-culture temperature, exact desiccation sampling time-point schedule, LB agar recovery incubation temperature/time, and reconciliation of technical coverslips vs independent experiments are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:43:17Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/surface-desiccation-survival-cfu-assay/2026-12-10T134317Z-assay-microbio-curation-5da9a6.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:16:49Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/surface-desiccation-survival-cfu-assay/2026-12-10T141649Z-assay-microbio-curation-005dd3.yaml"
+    }
+  ]
+}

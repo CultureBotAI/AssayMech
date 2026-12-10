@@ -1,0 +1,167 @@
+{
+  "id": "AssayMech:pseudomonas-pyocyanin-chloroform-extraction-assay",
+  "name": "Chloroform and 0.2 N HCl pyocyanin 520 nm spectrophotometric extraction assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify extracellular microbial pyocyanin pigment by extracting 1 mL of Lennox LB culture supernatant with 0.6 mL chloroform, back-extracting the organic phase into 1 mL of 0.2 N HCl, centrifuging, and measuring the acidified pink aqueous phase absorbance at 520 nm alongside a Delta-phzM genetic negative control.",
+  "limitations": [
+    "Tested solely in Pseudomonas aeruginosa PA14 grown in Lennox LB broth rather than King's A pigment-enhancing agar; a companion King's B pyoverdine A400/A600 assay in the same article reported no numeric data ('data not shown') and is excluded from this record's scope.",
+    "Source-internal formula gap: s3q computes pyocyanin as A520 x 30 ('the dilution factor') x 17.072 without stating a physical concentration unit (conventionally ug/mL for the 17.072 Essar extinction factor) and without describing a dilution step that accounts for a factor of 30.",
+    "Centrifugation speed/duration for supernatant harvesting and phase separation, spectrophotometer model, and replicate count are omitted from s3q.",
+    "This record defines an operational solvent-extraction pigment assay and assigns no pyocyanin production phenotype to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3460626/",
+      "title": "The Single-Nucleotide Resolution Transcriptome of Pseudomonas aeruginosa Grown in Body Temperature",
+      "claim": "E. coli and P. aeruginosa strains were cultivated in Luria broth (LB; Lennox formulation) unless otherwise noted.",
+      "locator": "xml:#s3a",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3460626/",
+      "title": "The Single-Nucleotide Resolution Transcriptome of Pseudomonas aeruginosa Grown in Body Temperature",
+      "claim": "One milliliter culture supernatant was extracted with 0.6 mL chloroform, the organic layer back-extracted into 1 mL 0.2 N HCl, centrifuged, 0.8 mL aqueous phase removed, and A520 multiplied by 30 ('the dilution factor') and 17.072 (unit unstated).",
+      "locator": "xml:#s3q",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3460626/",
+      "title": "The Single-Nucleotide Resolution Transcriptome of Pseudomonas aeruginosa Grown in Body Temperature",
+      "claim": "WT PA14 produced elevated pyocyanin at 37 °C relative to 28 °C in exponential-to-stationary and stationary phases, with isogenic Delta-phzM included as the genetic negative control in Fig. 3A (numeric values plotted graphically only).",
+      "locator": "xml:#s2c",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1003021",
+      "term_name": "pigmentation",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO pigmentation captures microbial blue-green phenazine (pyocyanin) pigment production extracted and quantified at 520 nm.",
+          "locator": "/graphs/0/nodes/1383",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000202",
+      "term_name": "produces",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO produces captures extracellular synthesis of pyocyanin quantified via chloroform / 0.2 N HCl back-extraction.",
+          "locator": "/graphs/0/nodes/1522",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Grow bacterial cultures in Lennox LB broth (at 28 °C or 37 °C to exponential-stationary transition or stationary phase), extract 1 mL culture supernatant with 0.6 mL chloroform, transfer the organic phase into 1 mL of 0.2 N HCl, centrifuge, remove 0.8 mL of the acidified aqueous layer, and measure absorbance at 520 nm (multiplied by reported dilution factor 30 and 17.072) alongside a pyocyanin-deficient Delta-phzM negative control.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3460626/",
+        "title": "The Single-Nucleotide Resolution Transcriptome of Pseudomonas aeruginosa Grown in Body Temperature",
+        "claim": "One milliliter culture supernatant was extracted with 0.6 mL chloroform, the organic layer back-extracted into 1 mL 0.2 N HCl, centrifuged, 0.8 mL aqueous phase removed, and A520 multiplied by 30 ('the dilution factor') and 17.072 (unit unstated).",
+        "locator": "xml:#s3q",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3460626/",
+        "title": "The Single-Nucleotide Resolution Transcriptome of Pseudomonas aeruginosa Grown in Body Temperature",
+        "claim": "E. coli and P. aeruginosa strains were cultivated in Luria broth (LB; Lennox formulation) unless otherwise noted.",
+        "locator": "xml:#s3a",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3460626/",
+        "title": "The Single-Nucleotide Resolution Transcriptome of Pseudomonas aeruginosa Grown in Body Temperature",
+        "claim": "WT PA14 produced elevated pyocyanin at 37 °C relative to 28 °C in exponential-to-stationary and stationary phases, with isogenic Delta-phzM included as the genetic negative control in Fig. 3A (numeric values plotted graphically only).",
+        "locator": "xml:#s2c",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Chloroform-extractable, acid-partitioning phenazine pigment pyocyanin converted to its pink protonated form in 0.2 N HCl absorbing at 520 nm.",
+    "readout": "520 nm absorbance scaled by 30 x 17.072 (exact concentration unit omitted in source XML; Fig. 3A compares WT PA14 at 37 °C vs 28 °C alongside the Delta-phzM negative control; numeric values reside only in figure graphic).",
+    "interpretation": "Acidic 520 nm absorbance exceeding the pyocyanin-deficient negative control quantifies extracellular pyocyanin; reporting absolute ug/mL requires verified extraction volume ratio, path length, and standard calibration.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3460626/",
+        "title": "The Single-Nucleotide Resolution Transcriptome of Pseudomonas aeruginosa Grown in Body Temperature",
+        "claim": "One milliliter culture supernatant was extracted with 0.6 mL chloroform, the organic layer back-extracted into 1 mL 0.2 N HCl, centrifuged, 0.8 mL aqueous phase removed, and A520 multiplied by 30 ('the dilution factor') and 17.072 (unit unstated).",
+        "locator": "xml:#s3q",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3460626/",
+        "title": "The Single-Nucleotide Resolution Transcriptome of Pseudomonas aeruginosa Grown in Body Temperature",
+        "claim": "WT PA14 produced elevated pyocyanin at 37 °C relative to 28 °C in exponential-to-stationary and stationary phases, with isogenic Delta-phzM included as the genetic negative control in Fig. 3A (numeric values plotted graphically only).",
+        "locator": "xml:#s2c",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Isogenic pyocyanin-biosynthesis knockout strain P. aeruginosa PA14 Delta-phzM grown and extracted identically as a genetic negative control (Fig. 3A).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3460626/",
+          "title": "The Single-Nucleotide Resolution Transcriptome of Pseudomonas aeruginosa Grown in Body Temperature",
+          "claim": "WT PA14 produced elevated pyocyanin at 37 °C relative to 28 °C in exponential-to-stationary and stationary phases, with isogenic Delta-phzM included as the genetic negative control in Fig. 3A (numeric values plotted graphically only).",
+          "locator": "xml:#s2c",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No uninoculated LB solvent-extraction blank or synthetic pyocyanin calibration standard was reported."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Concentration unit for A520 x 30 x 17.072, source of the '30' dilution factor, centrifugation speeds/times, spectrophotometer model, and replicate count are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:41:48Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/pseudomonas-pyocyanin-chloroform-extraction-assay/2026-12-10T134148Z-assay-microbio-curation-5c5078.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:15:47Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/pseudomonas-pyocyanin-chloroform-extraction-assay/2026-12-10T141547Z-assay-microbio-curation-cb55e0.yaml"
+    }
+  ]
+}

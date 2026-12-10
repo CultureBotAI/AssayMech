@@ -1,0 +1,196 @@
+{
+  "id": "AssayMech:resazurin-microplate-viability-assay",
+  "name": "Resazurin (AlamarBlue) fluorometric metabolic viability microplate assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Measure microbial metabolic activity and antimicrobial growth inhibition in black 96-well plates by incubating microbial suspensions with 10% (v/v) AlamarBlue (resazurin) redox indicator, recording relative fluorescence units (RFU) of reduced resorufin, and validating RFU linearity against parallel viable CFU plate counts.",
+  "limitations": [
+    "Resazurin reduction measures cellular metabolic redox activity rather than directly counting cell division; RFU-to-CFU correlation must be validated empirically for each microorganism and medium (cited R^2 = 0.9966 for S. aureus, 0.9823 for C. albicans, and 0.9151 for E. coli over 6 h).",
+    "Optical or background fluorescence interference from plant extracts and growth media requires normalizing sample RFU against cell-free medium-plus-extract blank wells in every run.",
+    "Note a minor internal replicate-count discrepancy in Tyc et al. (2016) preserved without reconciliation: Methods Section sec007 specifies 10 replicates for extract treatments and positive growth controls, whereas Figures 2-4 captions state mean of 12 replicates.",
+    "This record defines an operational metabolic viability screening assay and assigns no organism-level susceptibility outcome."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5199036/",
+      "title": "Validation of the AlamarBlue® Assay as a Fast Screening Method to Determine the Antimicrobial Activity of Botanical Extracts",
+      "claim": "Black 96-well plates contain 200 uL/well medium, 10% (v/v) AlamarBlue, extracts (0.5-2 mg/mL), and microbes at OD600 = 0.002, read at Ex 530 nm / Em 590 nm every 15 min for 12 h at 37 C with untreated growth, antibiotic, and cell-free medium+extract background controls.",
+      "locator": "xml:#sec007",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5199036/",
+      "title": "Validation of the AlamarBlue® Assay as a Fast Screening Method to Determine the Antimicrobial Activity of Botanical Extracts",
+      "claim": "Correlation between RFU and viable CFU is established by sampling 100 uL at 2, 4, and 6 h for triplicate overnight plate counts.",
+      "locator": "xml:#sec008",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5199036/",
+      "title": "Validation of the AlamarBlue® Assay as a Fast Screening Method to Determine the Antimicrobial Activity of Botanical Extracts",
+      "claim": "Validation yields species-specific RFU-to-CFU linear correlations (R^2 = 0.9966 S. aureus, 0.9823 C. albicans, 0.9151 E. coli).",
+      "locator": "xml:#sec010",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5199036/",
+      "title": "Validation of the AlamarBlue® Assay as a Fast Screening Method to Determine the Antimicrobial Activity of Botanical Extracts",
+      "claim": "Discussion emphasizes that MABA suitability and RFU-CFU correlation must be established separately for each microbial model and application.",
+      "locator": "xml:#sec016",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000017",
+      "term_name": "reduces",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO reduces is an object property utilized operationally as microbial metabolic reduction of resazurin (AlamarBlue) to fluorescent resorufin.",
+          "locator": "/graphs/0/nodes/1472",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000064",
+      "term_name": "tolerates",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO tolerates is an object property screened operationally by comparing metabolic RFU in the presence vs absence of antimicrobial extracts or reference drugs.",
+          "locator": "/graphs/0/nodes/1513",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000065",
+      "term_name": "does not tolerate",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "locator": "/graphs/0/nodes/1514",
+          "source_license": "CC-BY-4.0",
+          "claim": "METPO object property does not tolerate tested via suppression of background-normalized resazurin RFU under antimicrobial exposure."
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Dispense 200 uL per well in black 96-well microplates containing liquid medium (LB or YEPD), test antimicrobial extracts (0.5, 1, or 2 mg/mL filter-sterilized) or reference antibiotics, 10% (v/v) AlamarBlue (resazurin), and microbial suspension at final OD600 = 0.002 (~4.0-6.4 x 10^5 CFU/mL bacteria or 1.6 x 10^4 cells/mL yeast); measure fluorescence (Ex 530 nm / Em 590 nm) every 15 min for 12 h at 37 C with 300 s pre-read shaking, normalizing against cell-free medium-plus-extract background blanks, and validate RFU against triplicate CFU plate counts at 2, 4, and 6 h.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5199036/",
+        "title": "Validation of the AlamarBlue® Assay as a Fast Screening Method to Determine the Antimicrobial Activity of Botanical Extracts",
+        "claim": "Black 96-well plates contain 200 uL/well medium, 10% (v/v) AlamarBlue, extracts (0.5-2 mg/mL), and microbes at OD600 = 0.002, read at Ex 530 nm / Em 590 nm every 15 min for 12 h at 37 C with untreated growth, antibiotic, and cell-free medium+extract background controls.",
+        "locator": "xml:#sec007",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5199036/",
+        "title": "Validation of the AlamarBlue® Assay as a Fast Screening Method to Determine the Antimicrobial Activity of Botanical Extracts",
+        "claim": "Correlation between RFU and viable CFU is established by sampling 100 uL at 2, 4, and 6 h for triplicate overnight plate counts.",
+        "locator": "xml:#sec008",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Metabolic redox reduction of resazurin (AlamarBlue) to fluorescent resorufin as a high-throughput proxy for microbial viability and growth inhibition.",
+    "readout": "Background-normalized relative fluorescence units (RFU, Ex 530 nm / Em 590 nm) recorded every 15 min for 12 h at 37 C in black 96-well plates, calibrated by linear regression (R^2) against parallel viable plate counts (CFU/mL) at 2, 4, and 6 h.",
+    "unit": "RFU",
+    "interpretation": "Suppression of background-normalized RFU relative to untreated microbial growth controls indicates metabolic/growth inhibition comparable to reference antibiotic controls; validate RFU-to-CFU correlation individually for every new species or test matrix.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5199036/",
+        "title": "Validation of the AlamarBlue® Assay as a Fast Screening Method to Determine the Antimicrobial Activity of Botanical Extracts",
+        "claim": "Black 96-well plates contain 200 uL/well medium, 10% (v/v) AlamarBlue, extracts (0.5-2 mg/mL), and microbes at OD600 = 0.002, read at Ex 530 nm / Em 590 nm every 15 min for 12 h at 37 C with untreated growth, antibiotic, and cell-free medium+extract background controls.",
+        "locator": "xml:#sec007",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5199036/",
+        "title": "Validation of the AlamarBlue® Assay as a Fast Screening Method to Determine the Antimicrobial Activity of Botanical Extracts",
+        "claim": "Correlation between RFU and viable CFU is established by sampling 100 uL at 2, 4, and 6 h for triplicate overnight plate counts.",
+        "locator": "xml:#sec008",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5199036/",
+        "title": "Validation of the AlamarBlue® Assay as a Fast Screening Method to Determine the Antimicrobial Activity of Botanical Extracts",
+        "claim": "Validation yields species-specific RFU-to-CFU linear correlations (R^2 = 0.9966 S. aureus, 0.9823 C. albicans, 0.9151 E. coli).",
+        "locator": "xml:#sec010",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5199036/",
+        "title": "Validation of the AlamarBlue® Assay as a Fast Screening Method to Determine the Antimicrobial Activity of Botanical Extracts",
+        "claim": "Discussion emphasizes that MABA suitability and RFU-CFU correlation must be established separately for each microbial model and application.",
+        "locator": "xml:#sec016",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Untreated microorganism growth controls (10 replicates), positive antimicrobial reference controls (kanamycin 50 ug/mL, tetracycline 15 ug/mL, ampicillin 50 ug/mL, or Delvocid in triplicate), and cell-free culture-medium-plus-extract background fluorescence blanks (duplicate).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5199036/",
+          "title": "Validation of the AlamarBlue® Assay as a Fast Screening Method to Determine the Antimicrobial Activity of Botanical Extracts",
+          "claim": "Black 96-well plates contain 200 uL/well medium, 10% (v/v) AlamarBlue, extracts (0.5-2 mg/mL), and microbes at OD600 = 0.002, read at Ex 530 nm / Em 590 nm every 15 min for 12 h at 37 C with untreated growth, antibiotic, and cell-free medium+extract background controls.",
+          "locator": "xml:#sec007",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact resazurin molar concentration in the proprietary AlamarBlue solution (Life Technologies DAL1025) and abiotic dye-reduction checks for reducing phytochemicals without cells are not quantified separately."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:41:00Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/resazurin-microplate-viability-assay/2026-12-10T064100Z-assay-microbio-curation-dc41a2.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:19:57Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/resazurin-microplate-viability-assay/2026-12-10T071957Z-assay-microbio-curation-c966ba.yaml"
+    }
+  ]
+}

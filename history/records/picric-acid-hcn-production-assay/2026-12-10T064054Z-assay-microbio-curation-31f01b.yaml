@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/picric-acid-hcn-production-assay.yaml",
+    "slug": "picric-acid-hcn-production-assay"
+  },
+  "session": {
+    "id": "2026-12-10T064054Z-assay-microbio-curation-31f01b",
+    "timestamp": "2026-12-10T06:40:54Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "details": "Author operational microbiology characterization assay AssayMech:picric-acid-hcn-production-assay (Glycine-supplemented agar alkaline picric-acid filter-paper HCN production assay) grounded in verified primary method source https://pmc.ncbi.nlm.nih.gov/articles/PMC10403818/ and pinned METPO metadata."
+    }
+  ]
+}

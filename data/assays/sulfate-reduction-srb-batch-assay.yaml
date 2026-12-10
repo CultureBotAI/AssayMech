@@ -1,0 +1,275 @@
+{
+  "id": "AssayMech:sulfate-reduction-srb-batch-assay",
+  "name": "Anaerobic batch turbidimetric-sulfate and methylene-blue-sulfide sulfate-reduction (SRB) assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify anaerobic dissimilatory sulfate reduction in argon-purged 250 mL batch flasks (150 mL cysteine-reduced anaerobic basal medium, ~1500 mg/L SO4^2- as Na2SO4, organic donor) shaken at 30 °C and 150 rpm in triplicate by monitoring sulfate consumption (turbidimetric method) and dissolved sulfide production (methylene blue method) alongside sulfate-free controls.",
+  "limitations": [
+    "Assayed a mixed anaerobic fermenter + sulfate-reducing consortium (23.9% SRB: Desulforhabdus, Desulfomicrobium, Desulfovibrio) on solid brewery spent grain rather than a pure SRB isolate on a defined dissolved electron donor.",
+    "The assay quantifies sulfate depletion and dissolved sulfide generation normalized to initial TVS rather than SRB growth kinetics or biomass proliferation.",
+    "No abiotic/uninoculated sterile reactor control was reported; basal medium recipe, cysteine-HCl concentration, turbidimetric sulfate and methylene-blue sulfide reagent/wavelength details, and TVS protocols are externalized to cited references.",
+    "Source-internal discrepancies: (1) Sec4 writes '1500 mg SO42-, added as NaSO4' (omitting /L and misspelling Na2SO4); (2) Sec11 prints '282.20 +/- 11.14 mg.L' (missing -1) and claims a 30% max rate increase from 33.97 to 50.63 (+49.0% relative to Gen 1); (3) Sec13 prose contradicts Table 2b on whether BSG-5 g consumed more total sulfate (346.1 mg), gives conflicting BSG-5 g final pH (6.8 vs ~5.7), and mis-cites Fig. 6 for VFAs (Fig. 5).",
+    "This record defines an operational batch sulfate-reduction assay and assigns no sulfate-reduction rate to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830476/",
+      "title": "Fundamental aspects of lignocellulosic material as slow-release electron donor for biological sulfate reduction",
+      "claim": "Triplicate 250 mL flasks (150 mL basal anaerobic medium, cysteine-HCl, ~1500 mg/L SO4^2- [printed '1500 mg SO42-, added as NaSO4'], 2.0 g BSG) were argon-purged 5 min and shaken at 30 °C, 150 rpm across 7 enrichment generations.",
+      "locator": "xml:#Sec4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830476/",
+      "title": "Fundamental aspects of lignocellulosic material as slow-release electron donor for biological sulfate reduction",
+      "claim": "Electron-donor identification paired sulfate-amended flasks against sulfate-free control reactors.",
+      "locator": "xml:#Sec6",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830476/",
+      "title": "Fundamental aspects of lignocellulosic material as slow-release electron donor for biological sulfate reduction",
+      "claim": "Sulfide toxicity assays compared 250, 500, and 700 mg/L dissolved sulfide (Na2S, pH ~7.0) against unamended controls.",
+      "locator": "xml:#Sec8",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830476/",
+      "title": "Fundamental aspects of lignocellulosic material as slow-release electron donor for biological sulfate reduction",
+      "claim": "Dissolved sulfide was quantified via the methylene blue method and sulfate via the turbidimetric method (alongside HPLC VFAs and GC-TCD headspace gas).",
+      "locator": "xml:#Sec9",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830476/",
+      "title": "Fundamental aspects of lignocellulosic material as slow-release electron donor for biological sulfate reduction",
+      "claim": "Max sulfate consumption rate reached 33.97 +/- 2.59 (Gen 1) and 50.63 +/- 2.24 (Gen 7) mg SO4^2-·g TVS^-1·day^-1, with dissolved sulfide reaching 400.32 +/- 11.10 mg·L^-1.",
+      "locator": "xml:#Sec11",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830476/",
+      "title": "Fundamental aspects of lignocellulosic material as slow-release electron donor for biological sulfate reduction",
+      "claim": "Sulfate-free controls confirmed donor release and sulfate-dependent oxidation patterns.",
+      "locator": "xml:#Sec12",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830476/",
+      "title": "Fundamental aspects of lignocellulosic material as slow-release electron donor for biological sulfate reduction",
+      "claim": "Table 2 reports cumulative SO4^2- consumed (182.3-346.1 mg) and S^2- generated (55.6-114.4 mg) across 1, 2, and 5 g BSG loadings (noting prose vs Table 2b and final pH discrepancies).",
+      "locator": "xml:#Sec13",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830476/",
+      "title": "Fundamental aspects of lignocellulosic material as slow-release electron donor for biological sulfate reduction",
+      "claim": "Initial dissolved sulfide at 500 and 700 mg/L induced 6- and 9-day lag phases relative to unamended controls.",
+      "locator": "xml:#Sec14",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1000802",
+      "term_name": "Anaerobic respiration",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO Anaerobic respiration encompasses dissimilatory sulfate respiration quantified via coupled sulfate depletion and dissolved sulfide production.",
+          "locator": "/graphs/0/nodes/1222",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000017",
+      "term_name": "reduces",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO reduces captures anaerobic microbial reduction of sulfate (SO4^2-) to hydrogen sulfide (H2S/HS-).",
+          "locator": "/graphs/0/nodes/1472",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000008",
+      "term_name": "uses as electron acceptor",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO uses as electron acceptor reflects sulfate serving as terminal electron acceptor in anaerobic batch flasks.",
+          "locator": "/graphs/0/nodes/1463",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000202",
+      "term_name": "produces",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO produces captures microbial dissolved sulfide generation quantified by the methylene blue assay.",
+          "locator": "/graphs/0/nodes/1522",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Assemble triplicate 250 mL borosilicate flasks containing 150 mL sterile basal anaerobic medium reduced with cysteine hydrochloride, ~1500 mg/L SO4^2- (Na2SO4), and organic electron donor (plus sulfate-free control flasks), purge with argon for 5 min, incubate at 30 °C and 150 rpm, and monitor twice a week to quantify sulfate depletion (turbidimetric method) and dissolved sulfide accumulation (methylene blue method) normalized to volatile solids (TVS).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830476/",
+        "title": "Fundamental aspects of lignocellulosic material as slow-release electron donor for biological sulfate reduction",
+        "claim": "Triplicate 250 mL flasks (150 mL basal anaerobic medium, cysteine-HCl, ~1500 mg/L SO4^2- [printed '1500 mg SO42-, added as NaSO4'], 2.0 g BSG) were argon-purged 5 min and shaken at 30 °C, 150 rpm across 7 enrichment generations.",
+        "locator": "xml:#Sec4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830476/",
+        "title": "Fundamental aspects of lignocellulosic material as slow-release electron donor for biological sulfate reduction",
+        "claim": "Electron-donor identification paired sulfate-amended flasks against sulfate-free control reactors.",
+        "locator": "xml:#Sec6",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830476/",
+        "title": "Fundamental aspects of lignocellulosic material as slow-release electron donor for biological sulfate reduction",
+        "claim": "Dissolved sulfide was quantified via the methylene blue method and sulfate via the turbidimetric method (alongside HPLC VFAs and GC-TCD headspace gas).",
+        "locator": "xml:#Sec9",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Anaerobic dissimilatory reduction of dissolved sulfate (SO4^2-) to dissolved sulfide (S^2-/HS-/H2S).",
+    "readout": "Sulfate consumption rate in mg SO4^2-·g TVS^-1·day^-1 (Gen 1 max 33.97 +/- 2.59; Gen 7 max 50.63 +/- 2.24), dissolved sulfide in mg·L^-1 (up to 400.32 +/- 11.10 mg·L^-1), and cumulative SO4^2- consumed / S^2- generated in mg (Table 2: up to 346.1 +/- 41.1 mg SO4^2- and 114.4 +/- 33.4 mg S^2-).",
+    "unit": "mg SO4^2-·g TVS^-1·day^-1",
+    "interpretation": "Coupled sulfate removal and stoichiometric dissolved sulfide production above sulfate-free control reactors demonstrate active dissimilatory sulfate reduction; abiotic blanks are required to separate chemical precipitation or volatilization losses.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830476/",
+        "title": "Fundamental aspects of lignocellulosic material as slow-release electron donor for biological sulfate reduction",
+        "claim": "Dissolved sulfide was quantified via the methylene blue method and sulfate via the turbidimetric method (alongside HPLC VFAs and GC-TCD headspace gas).",
+        "locator": "xml:#Sec9",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830476/",
+        "title": "Fundamental aspects of lignocellulosic material as slow-release electron donor for biological sulfate reduction",
+        "claim": "Max sulfate consumption rate reached 33.97 +/- 2.59 (Gen 1) and 50.63 +/- 2.24 (Gen 7) mg SO4^2-·g TVS^-1·day^-1, with dissolved sulfide reaching 400.32 +/- 11.10 mg·L^-1.",
+        "locator": "xml:#Sec11",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830476/",
+        "title": "Fundamental aspects of lignocellulosic material as slow-release electron donor for biological sulfate reduction",
+        "claim": "Sulfate-free controls confirmed donor release and sulfate-dependent oxidation patterns.",
+        "locator": "xml:#Sec12",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830476/",
+        "title": "Fundamental aspects of lignocellulosic material as slow-release electron donor for biological sulfate reduction",
+        "claim": "Table 2 reports cumulative SO4^2- consumed (182.3-346.1 mg) and S^2- generated (55.6-114.4 mg) across 1, 2, and 5 g BSG loadings (noting prose vs Table 2b and final pH discrepancies).",
+        "locator": "xml:#Sec13",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Sulfate-free negative control batch reactors (no added Na2SO4) in electron-donor assays (Sec6, Fig. 3b) and unamended 0 mg/L initial-sulfide control reactors in sulfide toxicity tests (Sec8, Sec14).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830476/",
+          "title": "Fundamental aspects of lignocellulosic material as slow-release electron donor for biological sulfate reduction",
+          "claim": "Electron-donor identification paired sulfate-amended flasks against sulfate-free control reactors.",
+          "locator": "xml:#Sec6",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830476/",
+          "title": "Fundamental aspects of lignocellulosic material as slow-release electron donor for biological sulfate reduction",
+          "claim": "Sulfide toxicity assays compared 250, 500, and 700 mg/L dissolved sulfide (Na2S, pH ~7.0) against unamended controls.",
+          "locator": "xml:#Sec8",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830476/",
+          "title": "Fundamental aspects of lignocellulosic material as slow-release electron donor for biological sulfate reduction",
+          "claim": "Sulfate-free controls confirmed donor release and sulfate-dependent oxidation patterns.",
+          "locator": "xml:#Sec12",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830476/",
+          "title": "Fundamental aspects of lignocellulosic material as slow-release electron donor for biological sulfate reduction",
+          "claim": "Initial dissolved sulfide at 500 and 700 mg/L induced 6- and 9-day lag phases relative to unamended controls.",
+          "locator": "xml:#Sec14",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No uninoculated abiotic sterile reactor control was reported to verify zero abiotic sulfate precipitation or sulfide stripping."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Full basal anaerobic medium recipe, cysteine-HCl concentration, turbidimetric sulfate and methylene-blue sulfide reagent formulations and wavelengths, and TVS measurement details are delegated to cited references."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:43:05Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/sulfate-reduction-srb-batch-assay/2026-12-10T134305Z-assay-microbio-curation-42cbe6.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:16:40Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/sulfate-reduction-srb-batch-assay/2026-12-10T141640Z-assay-microbio-curation-f7c877.yaml"
+    }
+  ]
+}

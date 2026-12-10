@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/endospore-germination-od600-kinetics-assay.yaml",
+    "slug": "endospore-germination-od600-kinetics-assay"
+  },
+  "session": {
+    "id": "2026-12-10T133608Z-assay-microbio-curation-8d00f1",
+    "timestamp": "2026-12-10T13:36:08Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "details": "Author Wave 2 operational microbiology characterization assay AssayMech:endospore-germination-od600-kinetics-assay (96-well microplate heat-activated endospore L-alanine germination OD600 reduction kinetics assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC13556211/ and pinned METPO metadata."
+    }
+  ]
+}

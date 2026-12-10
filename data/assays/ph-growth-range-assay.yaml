@@ -1,0 +1,126 @@
+{
+  "id": "AssayMech:ph-growth-range-assay",
+  "name": "pH-gradient microbial growth range assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Determine the pH range and optimum supporting microbial growth by cultivating isolates in liquid medium adjusted across pH 4.0 to 12.0 at 1.0-pH-unit intervals (verified by pH meter), incubating at 30 C for 72 h, and quantifying growth by optical density at 600 nm (OD600).",
+  "limitations": [
+    "Unless adequately buffered with pH-appropriate buffer systems and re-checked after autoclaving and incubation, microbial metabolism (organic acid or ammonia production) or atmospheric CO2 absorption at pH 10-12 can shift medium pH during the 72 h incubation.",
+    "Resolution of minimum, optimum, and maximum pH is limited to the 1.0-pH-unit spacing tested, and a single fixed temperature (30 C) may interact with extreme-pH stress.",
+    "The cited study did not specify the buffer compounds used across pH 4.0-12.0, post-autoclave pH re-measurement, or uninoculated blank controls.",
+    "This record defines an operational pH-range growth assay and assigns no acidophile/neutrophile/alkaliphile phenotype to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12654729/",
+      "title": "Neobacillus terrisolis sp. nov. and Neobacillus solisequens sp. nov. Isolated from Soil",
+      "claim": "Growth pH range is assessed at 1.0-pH-unit intervals from pH 4.0 to 12.0 (measured with a Mettler Toledo pH meter), incubated at 30 C for 72 h, and quantified by OD600.",
+      "locator": "xml:#sec2dot2-microorganisms-13-02437",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12654729/",
+      "title": "Neobacillus terrisolis sp. nov. and Neobacillus solisequens sp. nov. Isolated from Soil",
+      "claim": "Results report strain-specific growth pH ranges (e.g., pH 6.0-12.0 or 7.0-12.0) and optimal growth pH (e.g., pH 10.0) in R2A medium.",
+      "locator": "xml:#sec3dot1-microorganisms-13-02437",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1003000",
+      "term_name": "pH growth preference",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO pH growth preference is the qualitative pH growth-preference phenotype assessed across pH 4.0-12.0.",
+          "locator": "/graphs/0/nodes/1373",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:1000531",
+      "term_name": "pH phenotype with numerical limits",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO pH phenotype with numerical limits captures the quantitative minimum, optimum, and maximum growth pH values.",
+          "locator": "/graphs/0/nodes/1105",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Adjust liquid growth medium (R2A in the cited study) across pH 4.0 to 12.0 in 1.0-pH-unit increments verified using a calibrated Mettler Toledo pH meter, inoculate test strain, incubate at 30 C for 72 h, and quantify microbial growth spectrophotometrically by OD600.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12654729/",
+        "title": "Neobacillus terrisolis sp. nov. and Neobacillus solisequens sp. nov. Isolated from Soil",
+        "claim": "Growth pH range is assessed at 1.0-pH-unit intervals from pH 4.0 to 12.0 (measured with a Mettler Toledo pH meter), incubated at 30 C for 72 h, and quantified by OD600.",
+        "locator": "xml:#sec2dot2-microorganisms-13-02437",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Microbial proliferation across a discrete initial medium pH gradient from pH 4.0 to 12.0.",
+    "readout": "Spectrophotometric optical density at 600 nm (OD600) at 72 h across tested pH levels, summarized as growth-permissive pH range and optimal pH.",
+    "unit": "pH units (and OD600)",
+    "interpretation": "Report the exact tested pH range, increment size (1.0 pH unit), observed growth range, and pH producing maximum OD600 at 72 h; verify buffer stability especially at extreme acidic or alkaline values.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12654729/",
+        "title": "Neobacillus terrisolis sp. nov. and Neobacillus solisequens sp. nov. Isolated from Soil",
+        "claim": "Growth pH range is assessed at 1.0-pH-unit intervals from pH 4.0 to 12.0 (measured with a Mettler Toledo pH meter), incubated at 30 C for 72 h, and quantified by OD600.",
+        "locator": "xml:#sec2dot2-microorganisms-13-02437",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12654729/",
+        "title": "Neobacillus terrisolis sp. nov. and Neobacillus solisequens sp. nov. Isolated from Soil",
+        "claim": "Results report strain-specific growth pH ranges (e.g., pH 6.0-12.0 or 7.0-12.0) and optimal growth pH (e.g., pH 10.0) in R2A medium.",
+        "locator": "xml:#sec3dot1-microorganisms-13-02437",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "Section 2.2 does not report uninoculated pH-matched media blanks to detect abiotic precipitation at alkaline pH (e.g., pH 10-12) or replicate counts."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Specific buffer systems across pH 4.0-12.0, whether pH was adjusted before or after sterilization, and post-incubation pH drift checks are not specified in Section 2.2."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:40:49Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/ph-growth-range-assay/2026-12-10T064049Z-assay-microbio-curation-82c2c8.yaml"
+    }
+  ]
+}

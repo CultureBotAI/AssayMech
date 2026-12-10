@@ -1,0 +1,160 @@
+{
+  "id": "AssayMech:moeller-ornithine-decarboxylase-assay",
+  "name": "Moeller mineral-oil-overlaid ornithine decarboxylase microplate assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Detect microbial L-ornithine decarboxylase activity anaerobically by inoculating 1% (v/v) culture into Moeller decarboxylase broth (pH 6.0 +/- 0.2) supplemented with 2% L-ornithine monohydrochloride in 96-well plates, overlaying with sterile mineral oil, incubating anaerobically at 37 C for 96 h, and scoring bromocresol purple/cresol red reversal from yellow (glucose fermentation) to purple (putrescine alkalinization).",
+  "limitations": [
+    "Genomic presence of an ornithine decarboxylase gene homolog [EC:4.1.1.17] does not establish functional in vitro decarboxylation; the cited study showed Lacticaseibacillus paracasei PS23 carried an ornithine decarboxylase gene homolog yet remained phenotypically negative in Moeller broth.",
+    "Organisms that fail to ferment the basal glucose in Moeller broth can leave the medium purple without true decarboxylation unless paired amino-acid-free Moeller base control wells are run alongside test wells (the cited study used an uninoculated 1% MRS blank and a positive strain control).",
+    "Mineral oil sealing and anaerobic incubation are mandatory because oxidative surface metabolism can alkalinize the indicator independently of amino-acid decarboxylation.",
+    "This record defines an operational decarboxylase assay and assigns no biogenic-amine production phenotype to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9821173/",
+      "title": "Safety Evaluation and Anti-Inflammatory Efficacy of Lacticaseibacillus paracasei PS23",
+      "claim": "Overnight cultures (1% v/v) are inoculated into Moeller decarboxylase broth (pH 6.0 +/- 0.2) with 2% L-ornithine HCl in 96-well plates, overlaid with sterile mineral oil, incubated anaerobically at 37 C for 96 h with 1% MRS blank and L. saerimneri ATCC 33222 positive control, scoring purple (positive) vs yellow (glucose fermentation only).",
+      "locator": "xml:#sec3dot3-ijms-24-00724",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9821173/",
+      "title": "Safety Evaluation and Anti-Inflammatory Efficacy of Lacticaseibacillus paracasei PS23",
+      "claim": "Results confirm purple vs bright yellow discrimination at 96 h and demonstrate that carrying an ornithine decarboxylase gene homolog does not guarantee phenotypic ornithine decarboxylase activity.",
+      "locator": "xml:#sec2dot2-ijms-24-00724",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9821173/",
+      "title": "Safety Evaluation and Anti-Inflammatory Efficacy of Lacticaseibacillus paracasei PS23",
+      "locator": "xml:#sec2dot1-ijms-24-00724",
+      "claim": "Whole-genome safety BLAST scan identifies one gene homologous to a known ornithine decarboxylase [EC:4.1.1.17] in L. paracasei PS23.",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000302",
+      "term_name": "shows activity of",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO shows activity of is an object property assessed operationally for L-ornithine decarboxylase activity in Moeller broth.",
+          "locator": "/graphs/0/nodes/1561",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000004",
+      "term_name": "builds base from",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO builds base from is an object property reflected operationally by putrescine amine alkalinization reversing bromocresol purple/cresol red to purple.",
+          "locator": "/graphs/0/nodes/1459",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Sub-culture strains overnight in MRS broth, inoculate 1% (v/v) into 96-well plates containing Moeller decarboxylase broth supplemented with 2% L-ornithine monohydrochloride (final uninoculated pH 6.0 +/- 0.2), overlay each well with sterile mineral oil, incubate anaerobically at 37 C for 96 h alongside uninoculated 1% MRS blank and Lactobacillus saerimneri ATCC 33222 positive controls, and score purple vs bright yellow color.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9821173/",
+        "title": "Safety Evaluation and Anti-Inflammatory Efficacy of Lacticaseibacillus paracasei PS23",
+        "claim": "Overnight cultures (1% v/v) are inoculated into Moeller decarboxylase broth (pH 6.0 +/- 0.2) with 2% L-ornithine HCl in 96-well plates, overlaid with sterile mineral oil, incubated anaerobically at 37 C for 96 h with 1% MRS blank and L. saerimneri ATCC 33222 positive control, scoring purple (positive) vs yellow (glucose fermentation only).",
+        "locator": "xml:#sec3dot3-ijms-24-00724",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Anaerobic decarboxylation of L-ornithine to alkaline putrescine overcoming initial glucose-fermentation acidification.",
+    "readout": "Qualitative indicator color of bromocresol purple and cresol red after 96 h anaerobic incubation at 37 C: purple (alkaline decarboxylase-positive) vs bright yellow (acidic glucose fermentation without decarboxylation).",
+    "interpretation": "Purple medium after anaerobic incubation indicates ornithine decarboxylase-mediated amine formation relative to the uninoculated blank and positive control; bright yellow indicates glucose fermentation without detectable ornithine decarboxylation.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9821173/",
+        "title": "Safety Evaluation and Anti-Inflammatory Efficacy of Lacticaseibacillus paracasei PS23",
+        "claim": "Results confirm purple vs bright yellow discrimination at 96 h and demonstrate that carrying an ornithine decarboxylase gene homolog does not guarantee phenotypic ornithine decarboxylase activity.",
+        "locator": "xml:#sec2dot2-ijms-24-00724",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9821173/",
+        "title": "Safety Evaluation and Anti-Inflammatory Efficacy of Lacticaseibacillus paracasei PS23",
+        "claim": "Overnight cultures (1% v/v) are inoculated into Moeller decarboxylase broth (pH 6.0 +/- 0.2) with 2% L-ornithine HCl in 96-well plates, overlaid with sterile mineral oil, incubated anaerobically at 37 C for 96 h with 1% MRS blank and L. saerimneri ATCC 33222 positive control, scoring purple (positive) vs yellow (glucose fermentation only).",
+        "locator": "xml:#sec3dot3-ijms-24-00724",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Uninoculated blank control (Moeller decarboxylase broth supplemented with 1% fresh MRS broth) and known ornithine-decarboxylase-positive control strain Lactobacillus saerimneri 30a (ATCC 33222).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9821173/",
+          "title": "Safety Evaluation and Anti-Inflammatory Efficacy of Lacticaseibacillus paracasei PS23",
+          "claim": "Overnight cultures (1% v/v) are inoculated into Moeller decarboxylase broth (pH 6.0 +/- 0.2) with 2% L-ornithine HCl in 96-well plates, overlaid with sterile mineral oil, incubated anaerobically at 37 C for 96 h with 1% MRS blank and L. saerimneri ATCC 33222 positive control, scoring purple (positive) vs yellow (glucose fermentation only).",
+          "locator": "xml:#sec3dot3-ijms-24-00724",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No inoculated amino-acid-free Moeller base control tube/well was reported to rule out non-fermenting alkaline drift in non-glucose-fermenting taxa."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact broth volume and mineral-oil overlay volume per well in the 96-well plate are not reported in Section 3.3."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:39:45Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/moeller-ornithine-decarboxylase-assay/2026-12-10T063945Z-assay-microbio-curation-1ed594.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:19:20Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/moeller-ornithine-decarboxylase-assay/2026-12-10T071920Z-assay-microbio-curation-0fb42b.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:33:54Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Resolve residual minor wording notes from independent re-review",
+      "history_file": "history/records/moeller-ornithine-decarboxylase-assay/2026-12-10T073354Z-assay-microbio-curation-0e9c11.yaml"
+    }
+  ]
+}

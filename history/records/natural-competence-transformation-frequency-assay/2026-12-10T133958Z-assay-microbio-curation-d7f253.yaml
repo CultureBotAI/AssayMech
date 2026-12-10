@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/natural-competence-transformation-frequency-assay.yaml",
+    "slug": "natural-competence-transformation-frequency-assay"
+  },
+  "session": {
+    "id": "2026-12-10T133958Z-assay-microbio-curation-d7f253",
+    "timestamp": "2026-12-10T13:39:58Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "details": "Author Wave 2 operational microbiology characterization assay AssayMech:natural-competence-transformation-frequency-assay (Inducible-competence genomic-DNA natural transformation frequency CFU assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC3380833/ and pinned METPO metadata."
+    }
+  ]
+}

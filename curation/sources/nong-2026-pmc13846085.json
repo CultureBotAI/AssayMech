@@ -1,0 +1,31 @@
+{
+  "source_id": "nong-2026-pmc13846085",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13846085/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#Sec14": {
+      "section_title": "Genome-wide mapping of σ-factors binding and i-modulon resolved transcriptional programs in P. putida KT2440",
+      "facts": [
+        "Deletion of rpoN reduced specific growth rates to 0.352 h^-1 on L-glutamine and 0.115 h^-1 on L-serine while leaving ammonium growth largely unchanged."
+      ]
+    },
+    "xml:#Sec15": {
+      "section_title": "Condition-dependent RpoN binding under alternative nitrogen sources",
+      "facts": [
+        "Fig. 2A plots comparative specific growth rates across NH4Cl, L-glutamine, and L-serine for WT and Delta-rpoN."
+      ]
+    },
+    "xml:#Sec3": {
+      "section_title": "Bacterial strains and plasmids",
+      "facts": [
+        "Describes construction of P. putida KT2440 wild-type and chromosomal Delta-rpoN (and Delta-rpoS) knockout strains for growth-rate measurement."
+      ]
+    },
+    "xml:#Sec4": {
+      "section_title": "Growth media and cell culture conditions",
+      "facts": [
+        "Overnight 30 °C (200 rpm) cultures were subcultured to OD600 = 0.02 in triplicate Erlenmeyer flasks (1/5 volume) of M9 (1 g/L NH4Cl) or W2 minimal medium (+0.2% w/v glucose + 0.2% w/v L-serine or L-glutamine), measuring hourly OD600 (5 h for Delta-rpoN/L-serine) and fitting growth rates in GrowthRates 2.0."
+      ]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "source_id": "sackett-2026-pmc13488337",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13488337/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s2-1": {
+      "section_title": "Bacterial strains and culture conditions",
+      "facts": [
+        "Artificial low-sulfate SWB medium amended with 22.5 mM polysulfide was shaken overnight (200 rpm) to yield primarily thiosulfate and precipitated S0, adjusted to pH 7.2 with 1 mM phosphate buffer, and incubated at 30 °C."
+      ]
+    },
+    "xml:#s2-2": {
+      "section_title": "Transcriptomics experimental design",
+      "facts": [
+        "Pelleted overnight cultures (8,000 x g, 5 min) were resuspended in triplicate SWB + oxidized polysulfide flasks at OD600 = 0.2 and monitored hourly for pH (harvested around pH ~5.0 at ~4 h)."
+      ]
+    },
+    "xml:#s2-7": {
+      "section_title": "Ion chromatography for anion (sulfate) analysis",
+      "facts": [
+        "One-milliliter samples from WT, Delta-soxCD, and abiotic controls (t = 0, 4 h; plus 24 h for Delta-soxCD) were 0.2 um PES-filtered, diluted 1:5 in Milli-Q water, and analyzed for sulfate on a Dionex Aquion ion chromatograph."
+      ]
+    },
+    "xml:#s3-1": {
+      "section_title": "Gene expression profiles differ based on electron source",
+      "facts": [
+        "Refers to 'acetate' heterotrophic pre-growth, contradicting s2-2's 'LBS + Ions broth' overnight pre-culture specification."
+      ]
+    },
+    "xml:#s3-3": {
+      "section_title": "Development of a genetic system in Thioclava electrotropha",
+      "facts": [
+        "Wild-type sulfate increased from 2.0 +/- 0.0 mM to 10.6 +/- 0.5 mM in 4 h (pH 7.2 to ~4), whereas Delta-soxCD exhibited unchanged sulfate and pH even after 24 h ('data not shown')."
+      ]
+    }
+  }
+}

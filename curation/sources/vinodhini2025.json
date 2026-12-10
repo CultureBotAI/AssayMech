@@ -1,0 +1,29 @@
+{
+  "source_id": "vinodhini2025",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417121/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s2": {
+      "section_title": "2 Materials and methods",
+      "facts": [
+        "Swab samples are streaked onto Mannitol Salt Agar (HiMedia) and incubated at 37 C for 24-48 h; yellow colonies indicate mannitol fermentation under high-salt conditions.",
+        "Subcultured staphylococcal colonies are assessed for coagulase production using the tube coagulase test with rabbit plasma (HiMedia).",
+        "Isolates are tested on DNase medium (10 g casein digest, 10 g yeast extract, 2 g DNA, 5 g NaCl, 15 g agar, pH 7.5) and flooded with 1 N HCl to visualize zones of DNA clearance."
+      ]
+    },
+    "xml:#s3": {
+      "section_title": "3 Results",
+      "facts": [
+        "Results report 71 mannitol-fermenting MSA isolates, 63 coagulase-positive isolates, and 53/150 phenotypically presumptive Staphylococcus aureus isolates matching the full Gram/mannitol/catalase/coagulase/oxidase/DNase phenotypic profile, with 3 selected multidrug-resistant isolates (VITKV25, VITKV32, VITKV39) confirmed by 16S rRNA gene sequencing."
+      ]
+    },
+    "xml:#s4": {
+      "section_title": "4 Discussion",
+      "facts": [
+        "Discussion notes MSA selects for high-salt tolerance and differentiates mannitol fermentation as an initial presumptive screen prior to coagulase and DNase confirmation.",
+        "Discussion notes tube coagulase as a standard test differentiating S. aureus from coagulase-negative Staphylococcus species within a multi-assay workflow.",
+        "Discussion identifies the DNase agar test as a confirmatory enzyme-hydrolysis screen alongside coagulase and catalase."
+      ]
+    }
+  }
+}

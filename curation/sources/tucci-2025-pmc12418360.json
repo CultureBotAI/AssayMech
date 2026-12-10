@@ -1,0 +1,43 @@
+{
+  "source_id": "tucci-2025-pmc12418360",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12418360/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#gch270035-sec-0030": {
+      "section_title": "Characterization of the Hydrogenotrophic Methanogenic Culture Used in Biomethanation Tests",
+      "facts": [
+        "Bioreactor steady-state methanogenesis reached 0.72 +/- 0.02 me-eq/d with 85 +/- 1% H2-to-CH4 yield."
+      ]
+    },
+    "xml:#gch270035-sec-0040": {
+      "section_title": "Impact of Magnetite Nanoparticles Supplementation on the Kinetics of Biomethanation Reaction",
+      "facts": [
+        "Microcosm cycle 1 control CH4 production was 0.09 +/- 0.02 me-eq/d, with magnetite-supplemented microcosms reaching 7- to 13-fold stimulation by cycles 5-6."
+      ]
+    },
+    "xml:#gch270035-sec-0050": {
+      "section_title": "Analysis of the Microbial Composition of the Methanogenic Communities Supplemented with Magnetite Nanoparticles",
+      "facts": [
+        "During each feeding cycle, H2-to-CH4 conversion yield in magnetite-supplemented microcosms remained high, ranging between 78% and 107%."
+      ]
+    },
+    "xml:#gch270035-sec-0130": {
+      "section_title": "Enrichment of the Hydrogenotrophic Methanogenic Culture in an Anaerobic Bioreactor",
+      "facts": [
+        "Specifies the anaerobic bicarbonate-buffered mineral medium, trace-metal and vitamin recipes, and fill-and-draw bioreactor enrichment seed."
+      ]
+    },
+    "xml:#gch270035-sec-0140": {
+      "section_title": "Setup of the Microcosm Study",
+      "facts": [
+        "Batch microcosms (120 mL serum bottles, 40 mL liquid, N2 headspace + 20 mL H2 per cycle, 22 +/- 1 °C, 150 rpm) compared triplicate unamended controls against duplicate magnetite treatments."
+      ]
+    },
+    "xml:#gch270035-sec-0150": {
+      "section_title": "Analyses",
+      "facts": [
+        "Fifty-microliter headspace aliquots were injected via gastight syringe into an Agilent 8860 GC-TCD with external standards and converted to me-eq/d (2 e-eq/mol H2, 8 e-eq/mol CH4)."
+      ]
+    }
+  }
+}

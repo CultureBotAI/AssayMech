@@ -1,0 +1,67 @@
+{
+  "source_id": "bellio2021",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8563647/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec0001": {
+      "section_title": "Introduction",
+      "facts": [
+        "2D broth microdilution checkerboard evaluates two antimicrobials or adjuvants alone and in pairwise combinations per modified CLSI/EUCAST guidelines."
+      ]
+    },
+    "xml:#sec0012": {
+      "section_title": "Preparation and dispensing of drug A",
+      "facts": [
+        "Drug A is dispensed in 2x CAMHB at 4x (A1-A11) and 8x (A12) top concentration to preserve concentration during orthogonal dilution."
+      ]
+    },
+    "xml:#sec0013": {
+      "section_title": "First serial dilution of drug A",
+      "facts": [
+        "Drug A is twofold serially diluted down rows A-G using a multichannel pipette (100 uL)."
+      ]
+    },
+    "xml:#sec0016": {
+      "section_title": "Plate Inoculation",
+      "facts": [
+        "100 uL of 10^6 CFU/mL suspension yields 5 x 10^5 CFU/mL final inoculum; an uninoculated mirror plate provides no-growth control and OD_background for precipitates."
+      ]
+    },
+    "xml:#sec0019": {
+      "section_title": "Data analysis",
+      "facts": [
+        "Layout provides 77 combinations, single-drug controls (column 1, row H), and growth control (H1); computes % growth and defines MIC as >80% growth reduction."
+      ]
+    },
+    "xml:#sec0020": {
+      "section_title": "Drug interaction models",
+      "facts": [
+        "Interaction outcomes are evaluated using nonparametric Loewe additivity and Bliss independence models."
+      ]
+    },
+    "xml:#sec0014": {
+      "section_title": "Preparation and dispensing of drug B",
+      "facts": [
+        "Prepare 1.0 mL Drug B stock (4x highest tested concentration) in 2x CAMHB and dispense 100 uL into column 12 wells."
+      ]
+    },
+    "xml:#sec0015": {
+      "section_title": "Second serial dilution of drug B",
+      "facts": [
+        "Serially dilute Drug B twofold across columns 12 to 2 using a 100 uL multichannel pipette, discarding the excess 100 uL from column 2."
+      ]
+    },
+    "xml:#sec0017": {
+      "section_title": "Plate Incubation",
+      "facts": [
+        "Incubate covered 96-well checkerboard microplates statically at 35 +/- 2 C for 18 +/- 2 h (optionally using sealing film or an incubator water tray to limit evaporation)."
+      ]
+    },
+    "xml:#sec0018": {
+      "section_title": "Optical analysis by a microplate reader",
+      "facts": [
+        "Mix well contents with a multichannel pipette and measure optical density (OD) on a microplate reader at 600 nm (or around 600 nm, e.g., 595 or 605 nm)."
+      ]
+    }
+  }
+}

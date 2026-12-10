@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/hugh-leifson-of-assay.yaml",
+    "slug": "hugh-leifson-of-assay"
+  },
+  "session": {
+    "id": "2026-12-10T063831Z-assay-microbio-curation-5e0683",
+    "timestamp": "2026-12-10T06:38:31Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "details": "Author operational microbiology characterization assay AssayMech:hugh-leifson-of-assay (Hugh-Leifson paired open and mineral-oil oxidation-fermentation (O-F) tube assay) grounded in verified primary method source https://pmc.ncbi.nlm.nih.gov/articles/PMC11714408/ and pinned METPO metadata."
+    }
+  ]
+}

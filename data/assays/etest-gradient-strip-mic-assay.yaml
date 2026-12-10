@@ -1,0 +1,227 @@
+{
+  "id": "AssayMech:etest-gradient-strip-mic-assay",
+  "name": "ETEST antimicrobial gradient-diffusion strip MIC assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Determine antimicrobial minimum inhibitory concentrations (MICs, mg/L) for Enterobacterales isolates by placing bioMerieux ETEST gradient strips onto Mueller-Hinton agar inoculated with a 0.5 McFarland (1 McFarland if mucoid) saline suspension, incubating 16-20 h at 35 +/- 2 °C, and reading the inhibition-ellipse intersection with E. coli ATCC 25922 QC.",
+  "limitations": [
+    "Essential agreement and bias vary substantially by species and antibiotic; in the cited evaluation of 347 urinary Enterobacterales isolates against CLSI agar dilution, ETEST fosfomycin exhibited +31.9% global bias (88% EA for Proteus mirabilis) and ETEST mecillinam yielded 69% EA for P. mirabilis with 2 isolates unreadable due to swarming.",
+    "Exact strip concentration scales, glucose-6-phosphate loading details (delegated to EUCAST ref. 13), swabbing procedure, ambient atmosphere confirmation, ATCC 25922 numeric QC MICs, and per-isolate ETEST MIC tables reside outside the main XML.",
+    "Source-internal contradictions: (1) dkae271-s2.3 prints inverted disc-diffusion breakpoint inequalities (calling <=15 mm / <=24 mm susceptible and >15 mm / >24 mm resistant); (2) dkae271-s3.2.1 misquotes ETEST Bias values (48.2%-61.2%) as VITEK 2 EA rates (actual Table 3 values 41%-78%); (3) Table 1A shifts Citrobacter koseri counts by one column (32 vs 16 mg/L).",
+    "This record defines an operational antimicrobial gradient-strip MIC assay and assigns no susceptibility call to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11441990/",
+      "title": "Evaluation of several routine methods for fosfomycin and mecillinam susceptibility testing of Enterobacterales urine isolates",
+      "claim": "Three hundred forty-seven non-repetitive urinary Enterobacterales isolates spanning seven species were evaluated.",
+      "locator": "xml:#dkae271-s2.1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11441990/",
+      "title": "Evaluation of several routine methods for fosfomycin and mecillinam susceptibility testing of Enterobacterales urine isolates",
+      "claim": "Saline suspensions (0.5 McFarland, or 1 McFarland for mucoid strains) from 24-h blood agar subcultures were inoculated onto bioMerieux Mueller-Hinton agar with ETEST fosfomycin (G6P-supplemented) and mecillinam strips, incubated at 35 +/- 2 °C for 16-20 h, and read by two independent observers alongside E. coli ATCC 25922 QC and CLSI agar dilution.",
+      "locator": "xml:#dkae271-s2.2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11441990/",
+      "title": "Evaluation of several routine methods for fosfomycin and mecillinam susceptibility testing of Enterobacterales urine isolates",
+      "claim": "Intermediate ETEST MIC values (mg/L) were rounded up to the next two-fold concentration and scored against CLSI agar dilution using ISO 20776-2 EA, bias, CA, VME, and ME criteria (noting inverted disc-diameter inequality signs in the prose).",
+      "locator": "xml:#dkae271-s2.3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11441990/",
+      "title": "Evaluation of several routine methods for fosfomycin and mecillinam susceptibility testing of Enterobacterales urine isolates",
+      "claim": "ETEST fosfomycin achieved 88%-100% essential agreement and +31.9% overall bias (-22.4% to +61.2% across species) in Table 3.",
+      "locator": "xml:#dkae271-s3.2.1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11441990/",
+      "title": "Evaluation of several routine methods for fosfomycin and mecillinam susceptibility testing of Enterobacterales urine isolates",
+      "claim": "ETEST mecillinam achieved 69%-100% essential agreement (with two swarming P. mirabilis isolates unreadable) and -34.2% to +18.4% bias in Table 3.",
+      "locator": "xml:#dkae271-s3.2.2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11441990/",
+      "title": "Evaluation of several routine methods for fosfomycin and mecillinam susceptibility testing of Enterobacterales urine isolates",
+      "claim": "Fosfomycin ETEST categorical agreement ranged from 71% to 100% with 0%-67% VME and 0%-36% ME across species (Table 4).",
+      "locator": "xml:#dkae271-s3.3.1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11441990/",
+      "title": "Evaluation of several routine methods for fosfomycin and mecillinam susceptibility testing of Enterobacterales urine isolates",
+      "claim": "Mecillinam ETEST categorical agreement ranged from 85% to 100% with 0%-40% VME and 0%-9% ME across species (Table 4).",
+      "locator": "xml:#dkae271-s3.3.2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11441990/",
+      "title": "Evaluation of several routine methods for fosfomycin and mecillinam susceptibility testing of Enterobacterales urine isolates",
+      "claim": "Discussion notes separate bacterial suspensions were used for agar dilution versus commercial methods and confirms ATCC 25922 QC testing.",
+      "locator": "xml:#dkae271-s4",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000064",
+      "term_name": "tolerates",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO tolerates captures microbial growth non-inhibition (antimicrobial resistance) quantified via elevated gradient-strip MIC values (mg/L) above clinical breakpoints.",
+          "locator": "/graphs/0/nodes/1513",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000065",
+      "term_name": "does not tolerate",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO does not tolerate captures microbial growth inhibition (antimicrobial susceptibility/sensitivity) quantified via gradient-strip MIC values (mg/L) at or below clinical breakpoints.",
+          "locator": "/graphs/0/nodes/1514",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Subculture isolates for 24 h on blood agar, prepare a 0.5 McFarland (or 1 McFarland for mucoid strains) saline suspension, inoculate bioMerieux Mueller-Hinton agar plates, apply bioMerieux ETEST strips (fosfomycin strips supplemented with glucose-6-phosphate; mecillinam strips), incubate at 35 +/- 2 °C for 16-20 h, and have two independent observers read the inhibition ellipse intersection (ignoring haze/isolated microcolonies per EUCAST) while rounding intermediate values up to the next two-fold dilution.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11441990/",
+        "title": "Evaluation of several routine methods for fosfomycin and mecillinam susceptibility testing of Enterobacterales urine isolates",
+        "claim": "Saline suspensions (0.5 McFarland, or 1 McFarland for mucoid strains) from 24-h blood agar subcultures were inoculated onto bioMerieux Mueller-Hinton agar with ETEST fosfomycin (G6P-supplemented) and mecillinam strips, incubated at 35 +/- 2 °C for 16-20 h, and read by two independent observers alongside E. coli ATCC 25922 QC and CLSI agar dilution.",
+        "locator": "xml:#dkae271-s2.2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11441990/",
+        "title": "Evaluation of several routine methods for fosfomycin and mecillinam susceptibility testing of Enterobacterales urine isolates",
+        "claim": "Intermediate ETEST MIC values (mg/L) were rounded up to the next two-fold concentration and scored against CLSI agar dilution using ISO 20776-2 EA, bias, CA, VME, and ME criteria (noting inverted disc-diameter inequality signs in the prose).",
+        "locator": "xml:#dkae271-s2.3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11441990/",
+        "title": "Evaluation of several routine methods for fosfomycin and mecillinam susceptibility testing of Enterobacterales urine isolates",
+        "claim": "Three hundred forty-seven non-repetitive urinary Enterobacterales isolates spanning seven species were evaluated.",
+        "locator": "xml:#dkae271-s2.1",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Antimicrobial minimum inhibitory concentration (MIC) along a predefined exponential antibiotic concentration gradient on solid Mueller-Hinton agar.",
+    "readout": "Gradient-strip MIC in mg/L (evaluated against CLSI agar dilution via ISO 20776-2 essential agreement %, bias %, categorical agreement %, VME %, and ME %: fosfomycin EA 88%-100%, bias +31.9%; mecillinam EA 69%-100% across 347 isolates).",
+    "unit": "mg/L",
+    "interpretation": "The antimicrobial concentration read along the ETEST gradient strip defines the MIC in mg/L (interpreted against species- and drug-specific breakpoints such as <=8 mg/L susceptible / >8 mg/L resistant for EUCAST oral fosfomycin/mecillinam, ignoring haze or isolated microcolonies per EUCAST); swarming or mucoid growth can impair readability.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11441990/",
+        "title": "Evaluation of several routine methods for fosfomycin and mecillinam susceptibility testing of Enterobacterales urine isolates",
+        "claim": "Intermediate ETEST MIC values (mg/L) were rounded up to the next two-fold concentration and scored against CLSI agar dilution using ISO 20776-2 EA, bias, CA, VME, and ME criteria (noting inverted disc-diameter inequality signs in the prose).",
+        "locator": "xml:#dkae271-s2.3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11441990/",
+        "title": "Evaluation of several routine methods for fosfomycin and mecillinam susceptibility testing of Enterobacterales urine isolates",
+        "claim": "ETEST fosfomycin achieved 88%-100% essential agreement and +31.9% overall bias (-22.4% to +61.2% across species) in Table 3.",
+        "locator": "xml:#dkae271-s3.2.1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11441990/",
+        "title": "Evaluation of several routine methods for fosfomycin and mecillinam susceptibility testing of Enterobacterales urine isolates",
+        "claim": "ETEST mecillinam achieved 69%-100% essential agreement (with two swarming P. mirabilis isolates unreadable) and -34.2% to +18.4% bias in Table 3.",
+        "locator": "xml:#dkae271-s3.2.2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11441990/",
+        "title": "Evaluation of several routine methods for fosfomycin and mecillinam susceptibility testing of Enterobacterales urine isolates",
+        "claim": "Fosfomycin ETEST categorical agreement ranged from 71% to 100% with 0%-67% VME and 0%-36% ME across species (Table 4).",
+        "locator": "xml:#dkae271-s3.3.1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11441990/",
+        "title": "Evaluation of several routine methods for fosfomycin and mecillinam susceptibility testing of Enterobacterales urine isolates",
+        "claim": "Mecillinam ETEST categorical agreement ranged from 85% to 100% with 0%-40% VME and 0%-9% ME across species (Table 4).",
+        "locator": "xml:#dkae271-s3.3.2",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Escherichia coli ATCC 25922 included as the susceptibility testing quality-control strain alongside CLSI agar dilution as the reference comparator across all 347 isolates.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11441990/",
+          "title": "Evaluation of several routine methods for fosfomycin and mecillinam susceptibility testing of Enterobacterales urine isolates",
+          "claim": "Saline suspensions (0.5 McFarland, or 1 McFarland for mucoid strains) from 24-h blood agar subcultures were inoculated onto bioMerieux Mueller-Hinton agar with ETEST fosfomycin (G6P-supplemented) and mecillinam strips, incubated at 35 +/- 2 °C for 16-20 h, and read by two independent observers alongside E. coli ATCC 25922 QC and CLSI agar dilution.",
+          "locator": "xml:#dkae271-s2.2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11441990/",
+          "title": "Evaluation of several routine methods for fosfomycin and mecillinam susceptibility testing of Enterobacterales urine isolates",
+          "claim": "Discussion notes separate bacterial suspensions were used for agar dilution versus commercial methods and confirms ATCC 25922 QC testing.",
+          "locator": "xml:#dkae271-s4",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Strip concentration ranges, exact G6P concentration on fosfomycin strips, swab-inoculation method, incubation atmosphere, numeric ATCC 25922 QC MIC values, and raw per-isolate ETEST MIC distributions (deferred to Supplementary Tables S2/S4) are omitted from main XML."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:36:41Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/etest-gradient-strip-mic-assay/2026-12-10T133641Z-assay-microbio-curation-24184c.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:11:50Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/etest-gradient-strip-mic-assay/2026-12-10T141150Z-assay-microbio-curation-9292bd.yaml"
+    }
+  ]
+}

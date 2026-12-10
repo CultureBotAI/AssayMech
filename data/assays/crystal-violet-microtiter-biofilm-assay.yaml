@@ -1,0 +1,157 @@
+{
+  "id": "AssayMech:crystal-violet-microtiter-biofilm-assay",
+  "name": "Crystal violet 96-well microtiter biofilm biomass assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify surface-attached microbial biofilm biomass in 96-well microtiter plates by washing away planktonic cells, air-drying at 37 C and staining adherent material with 0.1% (w/v) crystal violet, resolubilizing bound dye in 30% acetic acid, and measuring absorbance at 590 nm across time-resolved or serial-dilution series.",
+  "limitations": [
+    "Because crystal violet staining is destructive, single-timepoint measurements confound differences in total biofilm capacity with shifts in biofilm buildup and dispersal timing; time-resolved replicate plates or serial inoculum dilutions are required to capture dynamics.",
+    "Crystal violet binds negatively charged extracellular polymeric matrix and both live and dead attached cells non-specifically, so A590 measures total stained biomass rather than viable cell counts.",
+    "Washing force, plate polymer surface chemistry, air-permeable sealing, and growth medium (e.g., LB vs AB minimal medium) substantially alter attached biomass.",
+    "This record defines an operational biofilm quantification assay and assigns no biofilm phenotype to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11253283/",
+      "title": "The dynamics of biofilm development and dispersal should be taken into account when quantifying biofilm via the crystal violet microtiter plate assay",
+      "claim": "Single-timepoint crystal violet assays can mislead when mutations or treatments shift biofilm development and dispersal kinetics.",
+      "locator": "xml:#sec1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11253283/",
+      "title": "The dynamics of biofilm development and dispersal should be taken into account when quantifying biofilm via the crystal violet microtiter plate assay",
+      "claim": "100 uL cultures (OD600 = 0.1) in 96-well plates are incubated at 37 C and 200 rpm for 2-12 h, washed 3x (280 uL water), dried 2 h at 37 C, stained 15 min with 250 uL 0.1% (w/v) crystal violet, washed 3x (300 uL water), dried 1 h, solubilized 10 min in 300 uL 30% acetic acid, and read at A590.",
+      "locator": "xml:#sec2.2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11253283/",
+      "title": "The dynamics of biofilm development and dispersal should be taken into account when quantifying biofilm via the crystal violet microtiter plate assay",
+      "claim": "A 3-fold serial-dilution variant inoculated into a single 96-well plate and stained after 12 h reproduces time-resolved buildup and dispersal curves.",
+      "locator": "xml:#sec2.3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11253283/",
+      "title": "The dynamics of biofilm development and dispersal should be taken into account when quantifying biofilm via the crystal violet microtiter plate assay",
+      "claim": "Both time-resolved and dilution-resolved formats display biofilm buildup and dispersal dynamics across three technical and three biological replicates.",
+      "locator": "xml:#sec3.1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11253283/",
+      "title": "The dynamics of biofilm development and dispersal should be taken into account when quantifying biofilm via the crystal violet microtiter plate assay",
+      "claim": "Concluding remarks emphasize that destructive single-timepoint staining requires dilution- or time-resolved sampling to avoid misinterpreting dispersal timing.",
+      "locator": "xml:#sec4",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1007077",
+      "term_name": "biofilm formation capability",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO biofilm formation capability is the phenotype class quantified operationally by crystal violet microtiter staining.",
+          "locator": "/graphs/0/nodes/1439",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Dilute a 20 h culture to OD600 = 0.1 (~1.2 x 10^8 CFU/mL) in growth medium (or prepare 3-fold serial inoculum dilutions for single-plate dynamic profiling), dispense 100 uL/well into 96-well tissue-culture plates sealed with air-permeable covers, incubate at 37 C with 200 rpm shaking (2-12 h), discard supernatant, wash 3x with 280 uL Milli-Q water, dry 2 h at 37 C, stain with 250 uL of 0.1% (w/v) crystal violet for 15 min, wash 3x with 300 uL Milli-Q water, dry 1 h at 37 C, solubilize in 300 uL of 30% acetic acid for 10 min, and read absorbance at 590 nm.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11253283/",
+        "title": "The dynamics of biofilm development and dispersal should be taken into account when quantifying biofilm via the crystal violet microtiter plate assay",
+        "claim": "100 uL cultures (OD600 = 0.1) in 96-well plates are incubated at 37 C and 200 rpm for 2-12 h, washed 3x (280 uL water), dried 2 h at 37 C, stained 15 min with 250 uL 0.1% (w/v) crystal violet, washed 3x (300 uL water), dried 1 h, solubilized 10 min in 300 uL 30% acetic acid, and read at A590.",
+        "locator": "xml:#sec2.2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11253283/",
+        "title": "The dynamics of biofilm development and dispersal should be taken into account when quantifying biofilm via the crystal violet microtiter plate assay",
+        "claim": "A 3-fold serial-dilution variant inoculated into a single 96-well plate and stained after 12 h reproduces time-resolved buildup and dispersal curves.",
+        "locator": "xml:#sec2.3",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Total crystal-violet-stainable surface-attached biofilm biomass (cells plus extracellular matrix) on microtiter well walls.",
+    "readout": "Optical absorbance of resolubilized crystal violet at 590 nm (A590) plotted as a function of incubation time or initial inoculum dilution across three technical and three biological replicates.",
+    "unit": "A590",
+    "interpretation": "Evaluate A590 across multiple time points or 3-fold inoculum dilutions to distinguish impaired attachment from altered buildup/dispersal kinetics; A590 does not discriminate viable cells from dead cells or matrix.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11253283/",
+        "title": "The dynamics of biofilm development and dispersal should be taken into account when quantifying biofilm via the crystal violet microtiter plate assay",
+        "claim": "Single-timepoint crystal violet assays can mislead when mutations or treatments shift biofilm development and dispersal kinetics.",
+        "locator": "xml:#sec1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11253283/",
+        "title": "The dynamics of biofilm development and dispersal should be taken into account when quantifying biofilm via the crystal violet microtiter plate assay",
+        "claim": "100 uL cultures (OD600 = 0.1) in 96-well plates are incubated at 37 C and 200 rpm for 2-12 h, washed 3x (280 uL water), dried 2 h at 37 C, stained 15 min with 250 uL 0.1% (w/v) crystal violet, washed 3x (300 uL water), dried 1 h, solubilized 10 min in 300 uL 30% acetic acid, and read at A590.",
+        "locator": "xml:#sec2.2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11253283/",
+        "title": "The dynamics of biofilm development and dispersal should be taken into account when quantifying biofilm via the crystal violet microtiter plate assay",
+        "claim": "Both time-resolved and dilution-resolved formats display biofilm buildup and dispersal dynamics across three technical and three biological replicates.",
+        "locator": "xml:#sec3.1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11253283/",
+        "title": "The dynamics of biofilm development and dispersal should be taken into account when quantifying biofilm via the crystal violet microtiter plate assay",
+        "claim": "Concluding remarks emphasize that destructive single-timepoint staining requires dilution- or time-resolved sampling to avoid misinterpreting dispersal timing.",
+        "locator": "xml:#sec4",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "The cited protocol discusses wild-type vs mutant and untreated vs compound-treated comparisons in Introduction/Conclusion, but Section 2.2 does not explicitly specify uninoculated sterile-medium blank wells for dye-background subtraction."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Upper linear absorbance limit of the plate reader and dilution procedure for strongly staining wells above reader linearity are not stated."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:37:19Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/crystal-violet-microtiter-biofilm-assay/2026-12-10T063719Z-assay-microbio-curation-96d7f5.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:18:05Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/crystal-violet-microtiter-biofilm-assay/2026-12-10T071805Z-assay-microbio-curation-6a0754.yaml"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/bile-solubility-deoxycholate-assay.yaml",
+    "slug": "bile-solubility-deoxycholate-assay"
+  },
+  "session": {
+    "id": "2026-12-10T063614Z-assay-microbio-curation-37faa9",
+    "timestamp": "2026-12-10T06:36:14Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "details": "Author operational microbiology characterization assay AssayMech:bile-solubility-deoxycholate-assay (Spectrophotometric sodium deoxycholate bile-solubility lysis assay) grounded in verified primary method source https://pmc.ncbi.nlm.nih.gov/articles/PMC5540920/ and pinned METPO metadata."
+    }
+  ]
+}

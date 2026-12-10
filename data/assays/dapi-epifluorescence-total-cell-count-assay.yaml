@@ -1,0 +1,134 @@
+{
+  "id": "AssayMech:dapi-epifluorescence-total-cell-count-assay",
+  "name": "Formaldehyde-fixed 0.2 um polycarbonate filter DAPI epifluorescence microbial count assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Enumerate total free-living and particle/host-attached microbial cells by fixing 1 mL culture subsamples with 2% formaldehyde (stored at -80 °C), filtering onto 0.2 um white polycarbonate filters, mounting with DAPI (Ex/Em 358/461 nm), and counting DNA-stained cells by epifluorescence microscopy at 1250x magnification.",
+  "limitations": [
+    "As the authors explicitly note (sec4), DAPI binds double-stranded DNA and reflects structural membrane/nucleoid integrity rather than metabolic viability or culturability (dead or dormant DNA-containing cells stain positively).",
+    "DAPI working concentration, staining time, antifade mountant, filtration vacuum/effective filter area, microscope make/model, fields/cells counted per filter, and bulk volumetric abundance units (e.g., cells/mL, plotted only on Fig. 4A axes) are omitted from the XML (deferred to Tinta et al. 2020).",
+    "No sterile-filtered medium blank filter was reported for DAPI microscopy (the blank filter in sec8 belonged only to RNA extraction); source-internal discrepancy: sec4 states sampling on Days 0, 3, 5, and 9 whereas sec18 reports baseline phycosphere bacterial counts 'on Day 1'.",
+    "This record defines an operational epifluorescence enumeration assay and assigns no abundance value to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13590890/",
+      "title": "Viral lysis accelerates microbial succession patterns resembling diatom senescence",
+      "claim": "Non-axenic marine diatom-bacteria batch cultures (Pseudo-nitzschia galaxiae Pn208) were maintained as 3 virus-infected and 3 parallel non-infected control flasks in L1 medium.",
+      "locator": "xml:#sec3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13590890/",
+      "title": "Viral lysis accelerates microbial succession patterns resembling diatom senescence",
+      "claim": "One-milliliter subsamples collected on Days 0, 3, 5, and 9 were fixed in 2% formaldehyde, stored at -80 °C, filtered onto 0.2 um white polycarbonate filters, stained with DAPI (Ex/Em 358/461 nm), and counted at 1250x magnification (noting DAPI reflects DNA/structural integrity rather than strict viability).",
+      "locator": "xml:#sec4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13590890/",
+      "title": "Viral lysis accelerates microbial succession patterns resembling diatom senescence",
+      "claim": "Bulk DAPI bacterial abundance rose tenfold by Day 5 in infected cultures while phycosphere attachment reached 29.16 +/- 18.84 bacteria per cell vs 2.75 +/- 1.15 in controls (noting Day 1 vs Day 0 baseline discrepancy).",
+      "locator": "xml:#sec18",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Fix 1 mL marine culture subsample with 2% formaldehyde (final concentration), store at -80 °C, filter onto a 0.2 um white polycarbonate filter, stain/mount with DAPI (Ex/Em = 358/461 nm; optionally paired with FISH probes), and enumerate free-living, phycosphere-attached, and detritosphere-attached microbial cells by epifluorescence microscopy at 1250x magnification across biological triplicates.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13590890/",
+        "title": "Viral lysis accelerates microbial succession patterns resembling diatom senescence",
+        "claim": "One-milliliter subsamples collected on Days 0, 3, 5, and 9 were fixed in 2% formaldehyde, stored at -80 °C, filtered onto 0.2 um white polycarbonate filters, stained with DAPI (Ex/Em 358/461 nm), and counted at 1250x magnification (noting DAPI reflects DNA/structural integrity rather than strict viability).",
+        "locator": "xml:#sec4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13590890/",
+        "title": "Viral lysis accelerates microbial succession patterns resembling diatom senescence",
+        "claim": "Non-axenic marine diatom-bacteria batch cultures (Pseudo-nitzschia galaxiae Pn208) were maintained as 3 virus-infected and 3 parallel non-infected control flasks in L1 medium.",
+        "locator": "xml:#sec3",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Total DNA-containing microbial cells (free-living and diatom-attached) retained on 0.2 um polycarbonate filters and stained by DAPI.",
+    "readout": "Total DAPI-stained microbial abundance (reported in XML prose as fold changes, e.g., 10-fold increase by Day 5; bulk volumetric unit omitted from text) and host-attached abundance in bacteria per cell (phycosphere: Day 1 baseline 1.3 +/- 0.45 control vs 4.7 +/- 6.23 infected; Day 5: 2.75 +/- 1.15 control vs 29.16 +/- 18.84 virus-infected; FISH subsets in % of DAPI-stained cells).",
+    "unit": "bacteria per cell",
+    "interpretation": "DAPI epifluorescence counts quantify total DNA-bearing microbial cells independent of culturability, enabling partitioning of free-living vs host-attached fractions and serving as the denominator for FISH taxon proportions.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13590890/",
+        "title": "Viral lysis accelerates microbial succession patterns resembling diatom senescence",
+        "claim": "One-milliliter subsamples collected on Days 0, 3, 5, and 9 were fixed in 2% formaldehyde, stored at -80 °C, filtered onto 0.2 um white polycarbonate filters, stained with DAPI (Ex/Em 358/461 nm), and counted at 1250x magnification (noting DAPI reflects DNA/structural integrity rather than strict viability).",
+        "locator": "xml:#sec4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13590890/",
+        "title": "Viral lysis accelerates microbial succession patterns resembling diatom senescence",
+        "claim": "Bulk DAPI bacterial abundance rose tenfold by Day 5 in infected cultures while phycosphere attachment reached 29.16 +/- 18.84 bacteria per cell vs 2.75 +/- 1.15 in controls (noting Day 1 vs Day 0 baseline discrepancy).",
+        "locator": "xml:#sec18",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Three non-infected diatom-bacteria batch culture flasks processed and sampled in parallel with three virus-infected biological replicates.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13590890/",
+          "title": "Viral lysis accelerates microbial succession patterns resembling diatom senescence",
+          "claim": "Non-axenic marine diatom-bacteria batch cultures (Pseudo-nitzschia galaxiae Pn208) were maintained as 3 virus-infected and 3 parallel non-infected control flasks in L1 medium.",
+          "locator": "xml:#sec3",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13590890/",
+          "title": "Viral lysis accelerates microbial succession patterns resembling diatom senescence",
+          "claim": "Bulk DAPI bacterial abundance rose tenfold by Day 5 in infected cultures while phycosphere attachment reached 29.16 +/- 18.84 bacteria per cell vs 2.75 +/- 1.15 in controls (noting Day 1 vs Day 0 baseline discrepancy).",
+          "locator": "xml:#sec18",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO commit 800c9d27913158efdf466edf2cd710dbf1ce893f has no total cell abundance or DAPI epifluorescence count phenotype class."
+    },
+    {
+      "scope": "controls",
+      "reason": "No procedural sterile-medium or 0.2 um filtrate negative blank filter was reported for DAPI microscopy counting."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "DAPI working concentration, staining duration/temperature, antifade mountant, filtration area/vacuum, epifluorescence microscope model, fields counted per filter, and bulk volumetric count units (e.g., cells/mL) are omitted from XML prose."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:35:32Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/dapi-epifluorescence-total-cell-count-assay/2026-12-10T133532Z-assay-microbio-curation-d94c45.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:10:59Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/dapi-epifluorescence-total-cell-count-assay/2026-12-10T141059Z-assay-microbio-curation-a8cb33.yaml"
+    }
+  ]
+}

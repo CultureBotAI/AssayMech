@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/dna-gc-content-hplc-nucleoside-assay.yaml",
+    "slug": "dna-gc-content-hplc-nucleoside-assay"
+  },
+  "session": {
+    "id": "2026-12-10T133545Z-assay-microbio-curation-587077",
+    "timestamp": "2026-12-10T13:35:45Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "details": "Author Wave 2 operational microbiology characterization assay AssayMech:dna-gc-content-hplc-nucleoside-assay (Nuclease P1 digestion reversed-phase HPLC-UV (270 nm) genomic DNA G+C content assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC12959844/ and pinned METPO metadata."
+    }
+  ]
+}

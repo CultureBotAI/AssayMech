@@ -1,0 +1,162 @@
+{
+  "id": "AssayMech:biofilm-persister-biphasic-time-kill-assay",
+  "name": "Biofilm-associated antibiotic persister biphasic time-kill CFU assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify biofilm-associated bacterial survival and biphasic killing dynamics under supra-MIC bactericidal antibiotic challenge (5 ug/mL ciprofloxacin or 200 ug/mL gentamicin) in 96-well flat-bottom microtiter plates by mechanical vortex-sonication detachment and triplicate 10 uL spot-dilution CFU enumeration at 0, 4, and 24 h alongside matched no-antibiotic biofilm controls.",
+  "limitations": [
+    "Sampling is limited to three time points (0, 4, and 24 h) across 13 strong biofilm-forming clinical uropathogenic Escherichia coli isolates, and surviving 24 h colonies were not re-tested for MIC or regrown and re-challenged to distinguish transient non-heritable phenotypic persistence from heritable resistant mutants.",
+    "Source-internal volumetric contradiction in s4-9 (referenced by s4-10 for initial biofilm setup): adding 20 uL overnight culture to 180 uL LB broth per well is stated verbatim as 'final inoculum approximately 1% [vol/vol]', whereas 20 uL in 200 uL total volume equals 10% (vol/vol).",
+    "High-dose survival plateaus occurred both in ciprofloxacin-susceptible isolates (low MIC) and heterogeneously in ciprofloxacin-resistant isolates (s2-6), confirming that persister survival dynamics are distinct from MIC-defined growth resistance.",
+    "This record defines an operational biofilm persister time-kill assay and assigns no persistence or antimicrobial-susceptibility outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13436075/",
+      "title": "Types I, II, V, and VI secretion system genes in clinical uropathogenic Escherichia coli associate with antibiotic susceptibility, biofilm formation, and persister cells",
+      "claim": "Initial 24 h static biofilms at 37 °C were formed in flat-bottom 96-well microtiter plates from overnight 3 mL BHI cultures (140 RPM, 37 °C) by inoculating 20 uL into 180 uL LB broth (stated verbatim as ~1% [vol/vol] despite 10% ratio) and washing biofilms twice with PBS.",
+      "locator": "xml:#s4-9",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13436075/",
+      "title": "Types I, II, V, and VI secretion system genes in clinical uropathogenic Escherichia coli associate with antibiotic susceptibility, biofilm formation, and persister cells",
+      "claim": "Biofilms prepared through the PBS washing step received 120 uL LB with 5 ug/mL ciprofloxacin (>=20x highest susceptible MIC) or 200 ug/mL gentamicin (for ciprofloxacin-resistant isolates) vs matched no-antibiotic controls at 37 °C; at 0, 4, and 24 h cells were detached (900 RPM vortex 5 min, water-bath sonication 5 min), pelleted (6,000 RPM, 3 min), resuspended in PBS, 10-fold diluted, and 10 uL spotted in triplicate on LB agar (24 h, 37 °C; at least three independent biological replicates, printed n = 3).",
+      "locator": "xml:#s4-10",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13436075/",
+      "title": "Types I, II, V, and VI secretion system genes in clinical uropathogenic Escherichia coli associate with antibiotic susceptibility, biofilm formation, and persister cells",
+      "claim": "Across 13 strong biofilm-forming clinical UPEC isolates, ciprofloxacin-susceptible strains showed rapid ~3-4 log10 CFU/mL killing by 4 h followed by a plateau through 24 h (Fig. 3a), whereas four ciprofloxacin-resistant isolates showed heterogeneous responses (two with limited killing, two with reduction-and-plateau dynamics, Fig. 3b) and variable killing under 200 ug/mL gentamicin.",
+      "locator": "xml:#s2-6",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13436075/",
+      "title": "Types I, II, V, and VI secretion system genes in clinical uropathogenic Escherichia coli associate with antibiotic susceptibility, biofilm formation, and persister cells",
+      "claim": "At 24 h under ciprofloxacin challenge, surviving biofilm counts ranged from 2.98 x 10^6 to 1.23 x 10^8 CFU/mL in hcp-positive strong biofilm producers compared with 6.13 x 10^6 to 1.73 x 10^7 CFU/mL in hcp-negative isolates.",
+      "locator": "xml:#s2-7",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13436075/",
+      "title": "Types I, II, V, and VI secretion system genes in clinical uropathogenic Escherichia coli associate with antibiotic susceptibility, biofilm formation, and persister cells",
+      "claim": "Viable counts in matched no-antibiotic biofilm controls remained stable over the same time course (Fig. S3).",
+      "locator": "xml:#s3-6",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Grow overnight cultures in 3 mL BHI broth (37 °C, 140 RPM), inoculate 20 uL into 180 uL LB broth in sterile flat-bottom 96-well plates, incubate statically at 37 °C for 24 h, remove supernatant, and wash biofilms twice with PBS (s4-9). Add 120 uL LB containing ciprofloxacin (final 5 ug/mL, >=20x highest susceptible MIC) or gentamicin (200 ug/mL for ciprofloxacin-resistant isolates) versus matched no-antibiotic controls, and incubate at 37 °C for 24 h (s4-10). At 0, 4, and 24 h, detach biofilms by vortexing at 900 RPM for 5 min and water-bath sonicating for 5 min, homogenize by pipetting, pool into microcentrifuge tubes, centrifuge at 6,000 RPM for 3 min, resuspend in PBS, prepare 10-fold serial dilutions in 96-well plates, and spot 10 uL in triplicate onto LB agar (37 °C, 24 h; at least three independent biological replicates, printed n = 3).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13436075/",
+        "title": "Types I, II, V, and VI secretion system genes in clinical uropathogenic Escherichia coli associate with antibiotic susceptibility, biofilm formation, and persister cells",
+        "claim": "Biofilms prepared through the PBS washing step received 120 uL LB with 5 ug/mL ciprofloxacin (>=20x highest susceptible MIC) or 200 ug/mL gentamicin (for ciprofloxacin-resistant isolates) vs matched no-antibiotic controls at 37 °C; at 0, 4, and 24 h cells were detached (900 RPM vortex 5 min, water-bath sonication 5 min), pelleted (6,000 RPM, 3 min), resuspended in PBS, 10-fold diluted, and 10 uL spotted in triplicate on LB agar (24 h, 37 °C; at least three independent biological replicates, printed n = 3).",
+        "locator": "xml:#s4-10",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13436075/",
+        "title": "Types I, II, V, and VI secretion system genes in clinical uropathogenic Escherichia coli associate with antibiotic susceptibility, biofilm formation, and persister cells",
+        "claim": "Initial 24 h static biofilms at 37 °C were formed in flat-bottom 96-well microtiter plates from overnight 3 mL BHI cultures (140 RPM, 37 °C) by inoculating 20 uL into 180 uL LB broth (stated verbatim as ~1% [vol/vol] despite 10% ratio) and washing biofilms twice with PBS.",
+        "locator": "xml:#s4-9",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Viable biofilm-embedded bacterial subpopulation survival kinetics under high-dose bactericidal antibiotic exposure.",
+    "readout": "Quantitative viable counts at 0, 4, and 24 h post-antibiotic addition from triplicate 10 uL spot dilutions on LB agar, reported as CFU/mL (and plotted as log10 CFU/mL in Fig. 3).",
+    "unit": "CFU/mL",
+    "interpretation": "A rapid 3-4 log10 CFU/mL drop within 4 h followed by a survival plateau through 24 h (with matched no-antibiotic biofilm controls remaining stable) is consistent with a persister-like surviving subpopulation, whereas minimal killing in resistant strains reflects elevated MIC; distinguishing transient tolerance/persistence from genetic resistance requires post-survival MIC verification.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13436075/",
+        "title": "Types I, II, V, and VI secretion system genes in clinical uropathogenic Escherichia coli associate with antibiotic susceptibility, biofilm formation, and persister cells",
+        "claim": "Biofilms prepared through the PBS washing step received 120 uL LB with 5 ug/mL ciprofloxacin (>=20x highest susceptible MIC) or 200 ug/mL gentamicin (for ciprofloxacin-resistant isolates) vs matched no-antibiotic controls at 37 °C; at 0, 4, and 24 h cells were detached (900 RPM vortex 5 min, water-bath sonication 5 min), pelleted (6,000 RPM, 3 min), resuspended in PBS, 10-fold diluted, and 10 uL spotted in triplicate on LB agar (24 h, 37 °C; at least three independent biological replicates, printed n = 3).",
+        "locator": "xml:#s4-10",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13436075/",
+        "title": "Types I, II, V, and VI secretion system genes in clinical uropathogenic Escherichia coli associate with antibiotic susceptibility, biofilm formation, and persister cells",
+        "claim": "Across 13 strong biofilm-forming clinical UPEC isolates, ciprofloxacin-susceptible strains showed rapid ~3-4 log10 CFU/mL killing by 4 h followed by a plateau through 24 h (Fig. 3a), whereas four ciprofloxacin-resistant isolates showed heterogeneous responses (two with limited killing, two with reduction-and-plateau dynamics, Fig. 3b) and variable killing under 200 ug/mL gentamicin.",
+        "locator": "xml:#s2-6",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13436075/",
+        "title": "Types I, II, V, and VI secretion system genes in clinical uropathogenic Escherichia coli associate with antibiotic susceptibility, biofilm formation, and persister cells",
+        "claim": "At 24 h under ciprofloxacin challenge, surviving biofilm counts ranged from 2.98 x 10^6 to 1.23 x 10^8 CFU/mL in hcp-positive strong biofilm producers compared with 6.13 x 10^6 to 1.73 x 10^7 CFU/mL in hcp-negative isolates.",
+        "locator": "xml:#s2-7",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13436075/",
+        "title": "Types I, II, V, and VI secretion system genes in clinical uropathogenic Escherichia coli associate with antibiotic susceptibility, biofilm formation, and persister cells",
+        "claim": "Viable counts in matched no-antibiotic biofilm controls remained stable over the same time course (Fig. S3).",
+        "locator": "xml:#s3-6",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Matched no-antibiotic biofilm controls for each tested strain processed in parallel through identical PBS washing, vortexing, sonication, and CFU enumeration over 0, 4, and 24 h, maintaining stable viable counts throughout the time course.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13436075/",
+          "title": "Types I, II, V, and VI secretion system genes in clinical uropathogenic Escherichia coli associate with antibiotic susceptibility, biofilm formation, and persister cells",
+          "claim": "Biofilms prepared through the PBS washing step received 120 uL LB with 5 ug/mL ciprofloxacin (>=20x highest susceptible MIC) or 200 ug/mL gentamicin (for ciprofloxacin-resistant isolates) vs matched no-antibiotic controls at 37 °C; at 0, 4, and 24 h cells were detached (900 RPM vortex 5 min, water-bath sonication 5 min), pelleted (6,000 RPM, 3 min), resuspended in PBS, 10-fold diluted, and 10 uL spotted in triplicate on LB agar (24 h, 37 °C; at least three independent biological replicates, printed n = 3).",
+          "locator": "xml:#s4-10",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13436075/",
+          "title": "Types I, II, V, and VI secretion system genes in clinical uropathogenic Escherichia coli associate with antibiotic susceptibility, biofilm formation, and persister cells",
+          "claim": "Viable counts in matched no-antibiotic biofilm controls remained stable over the same time course (Fig. S3).",
+          "locator": "xml:#s3-6",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No post-exposure MIC re-test of 24 h recovered colonies, no planktonic exponential-phase killing comparator, no sterile LB uninoculated well blank, and no reference high-/low-persister control strains were included in the biofilm persister assay."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Water-bath sonicator frequency/power, number of pooled wells per microcentrifuge tube, PBS resuspension volume, serial-dilution diluent, spot-plating lower limit of detection (LOD), and antimicrobial neutralization/carryover controls are omitted in s4-10; s4-9 states 20 uL + 180 uL as ~1% (vol/vol) rather than 10%."
+    },
+    {
+      "scope": "metpo",
+      "reason": "METPO:2000064 (tolerates) and METPO:2000065 (does not tolerate) define growth non-inhibition versus growth inhibition (antimicrobial resistance/susceptibility) rather than transient non-growing bactericidal persistence/biphasic survival plateaus of MIC-susceptible subpopulations, and no dedicated METPO persistence term exists at the pinned commit."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T15:58:02Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/biofilm-persister-biphasic-time-kill-assay/2026-12-10T155802Z-assay-microbio-curation-c76364.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:37:53Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "history_file": "history/records/biofilm-persister-biphasic-time-kill-assay/2026-12-10T163753Z-assay-microbio-curation-aab9fc.yaml"
+    }
+  ]
+}

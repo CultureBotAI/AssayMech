@@ -1,0 +1,207 @@
+{
+  "id": "AssayMech:live-dead-syto9-pi-membrane-integrity-assay",
+  "name": "SYTO 9 and propidium iodide dual-fluorescence membrane-integrity assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Assess bacterial cytoplasmic membrane integrity in black 96-well microplates by sequentially staining 100 uL cell suspensions with 50 uL of 2.5 uM SYTO 9 (15 min dark, shaking; Ex 488 nm / Em 528 nm) followed by 50 uL of 15 uM propidium iodide (15 min dark, shaking; Ex 488 nm / Em 645 nm), applying empirical photobleaching, spectral cross-signal, and unbound-PI background corrections.",
+  "limitations": [
+    "Membrane integrity is an indirect viability proxy, NOT a direct proof of growth/replication: metabolically inactive cells can retain intact membranes, while rapidly dividing or stressed viable cells can transiently allow dye entry.",
+    "In Gram-negative bacteria (e.g., Pseudomonas aeruginosa, E. coli), intact outer membranes impede SYTO 9 entry so 100% dead cells exhibit ~18-fold stronger SYTO 9 fluorescence than live cells and retain 2.7-fold higher SYTO 9 fluorescence even after PI counterstaining, invalidating naive premixed green/red live-dead ratios.",
+    "SYTO 9 undergoes rapid photobleaching (4%-8% signal loss every 5 min, varying with cell state and density), produces 2.7% spectral bleed-through into the 645 nm PI channel, and unbound PI generates substantial background fluorescence (~700 RFU vs ~1,200 RFU for dead cells after subtraction).",
+    "Sequential staining with matched NaCl bleaching controls and dye-only blanks is therefore required rather than premixed kits without background subtraction; this record assigns no viability outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4337318/",
+      "title": "Critical aspects of using bacterial cell viability assays with the fluorophores SYTO9 and propidium iodide",
+      "claim": "Membrane integrity is an indirect viability proxy distinct from culturable replication; premixed SYTO 9/PI kits prevent separate background subtraction.",
+      "locator": "xml:#Sec1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4337318/",
+      "title": "Critical aspects of using bacterial cell viability assays with the fluorophores SYTO9 and propidium iodide",
+      "claim": "Live (0.9% NaCl) and dead (70% isopropanol, verified 0 CFU with <10% OD change) calibration standards establish controlled live/dead ratios.",
+      "locator": "xml:#Sec3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4337318/",
+      "title": "Critical aspects of using bacterial cell viability assays with the fluorophores SYTO9 and propidium iodide",
+      "claim": "Dead Gram-negative P. aeruginosa cells display 18-fold higher SYTO 9 fluorescence than equal numbers of live cells (also observed in E. coli, unlike Gram-positive S. aureus/B. subtilis).",
+      "locator": "xml:#Sec4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4337318/",
+      "title": "Critical aspects of using bacterial cell viability assays with the fluorophores SYTO9 and propidium iodide",
+      "claim": "PI displaces 85%-87% of dead-cell SYTO 9 signal, yet dead P. aeruginosa still retain 2.7-fold higher SYTO 9 RFU than live cells; SYTO 9 bleaches 4%-8% every 5 min.",
+      "locator": "xml:#Sec5",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4337318/",
+      "title": "Critical aspects of using bacterial cell viability assays with the fluorophores SYTO9 and propidium iodide",
+      "claim": "Unbound PI produces ~700 RFU background at 645 nm compared with ~1,200 RFU from dead cells after background subtraction.",
+      "locator": "xml:#Sec6",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4337318/",
+      "title": "Critical aspects of using bacterial cell viability assays with the fluorophores SYTO9 and propidium iodide",
+      "claim": "Explains how Gram-negative SYTO 9 permeability artifacts cause live-cell overestimation in combined staining.",
+      "locator": "xml:#Sec10",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4337318/",
+      "title": "Critical aspects of using bacterial cell viability assays with the fluorophores SYTO9 and propidium iodide",
+      "claim": "Requires parallel 0.9% NaCl buffer-substitution replicates to quantify and subtract empirical SYTO 9 photobleaching.",
+      "locator": "xml:#Sec11",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4337318/",
+      "title": "Critical aspects of using bacterial cell viability assays with the fluorophores SYTO9 and propidium iodide",
+      "claim": "Quantifies 2.7% SYTO 9 cross-signal bleed-through into the 645 nm channel and demonstrates nonlinear G/R curves after background correction.",
+      "locator": "xml:#Sec12",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4337318/",
+      "title": "Critical aspects of using bacterial cell viability assays with the fluorophores SYTO9 and propidium iodide",
+      "claim": "Microplate protocol uses 100 uL suspension + 50 uL 2.5 uM SYTO 9 (15 min dark, Ex 488/20 Em 528/20 & 645/40) followed by 50 uL 15 uM PI (15 min dark).",
+      "locator": "xml:#Sec19",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Add 100 uL bacterial cell suspension (standardized OD, e.g., 0.12-0.25) to black 96-well plates, add 50 uL of 2.5 uM SYTO 9, shake 15 min in the dark, read fluorescence (Ex 488/20 nm; Em 528/20 nm and 645/40 nm), then add 50 uL of 15 uM propidium iodide (or 0.9% NaCl in parallel bleaching-control wells), shake an additional 15 min in the dark, re-read both channels, and subtract SYTO 9 bleed-through (2.7% of 528 nm signal at 645 nm) and unbound-PI blank RFU.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4337318/",
+        "title": "Critical aspects of using bacterial cell viability assays with the fluorophores SYTO9 and propidium iodide",
+        "claim": "Live (0.9% NaCl) and dead (70% isopropanol, verified 0 CFU with <10% OD change) calibration standards establish controlled live/dead ratios.",
+        "locator": "xml:#Sec3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4337318/",
+        "title": "Critical aspects of using bacterial cell viability assays with the fluorophores SYTO9 and propidium iodide",
+        "claim": "Microplate protocol uses 100 uL suspension + 50 uL 2.5 uM SYTO 9 (15 min dark, Ex 488/20 Em 528/20 & 645/40) followed by 50 uL 15 uM PI (15 min dark).",
+        "locator": "xml:#Sec19",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Cytoplasmic membrane permeability to propidium iodide (disrupted membranes) vs nucleic-acid binding of SYTO 9.",
+    "readout": "Relative fluorescence units (RFU) at 528 nm (SYTO 9 green) and 645 nm (PI red) under 488 nm excitation after subtracting photobleaching, 2.7% SYTO 9 cross-signal, and unbound-PI background.",
+    "unit": "RFU",
+    "interpretation": "Background- and cross-signal-corrected red PI fluorescence indicates membrane-compromised cells; never interpret raw premixed SYTO 9/PI G/R ratios linearly without species-specific live/dead calibration curves and Gram-negative permeability checks.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4337318/",
+        "title": "Critical aspects of using bacterial cell viability assays with the fluorophores SYTO9 and propidium iodide",
+        "claim": "Membrane integrity is an indirect viability proxy distinct from culturable replication; premixed SYTO 9/PI kits prevent separate background subtraction.",
+        "locator": "xml:#Sec1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4337318/",
+        "title": "Critical aspects of using bacterial cell viability assays with the fluorophores SYTO9 and propidium iodide",
+        "claim": "Dead Gram-negative P. aeruginosa cells display 18-fold higher SYTO 9 fluorescence than equal numbers of live cells (also observed in E. coli, unlike Gram-positive S. aureus/B. subtilis).",
+        "locator": "xml:#Sec4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4337318/",
+        "title": "Critical aspects of using bacterial cell viability assays with the fluorophores SYTO9 and propidium iodide",
+        "claim": "PI displaces 85%-87% of dead-cell SYTO 9 signal, yet dead P. aeruginosa still retain 2.7-fold higher SYTO 9 RFU than live cells; SYTO 9 bleaches 4%-8% every 5 min.",
+        "locator": "xml:#Sec5",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4337318/",
+        "title": "Critical aspects of using bacterial cell viability assays with the fluorophores SYTO9 and propidium iodide",
+        "claim": "Unbound PI produces ~700 RFU background at 645 nm compared with ~1,200 RFU from dead cells after background subtraction.",
+        "locator": "xml:#Sec6",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4337318/",
+        "title": "Critical aspects of using bacterial cell viability assays with the fluorophores SYTO9 and propidium iodide",
+        "claim": "Explains how Gram-negative SYTO 9 permeability artifacts cause live-cell overestimation in combined staining.",
+        "locator": "xml:#Sec10",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4337318/",
+        "title": "Critical aspects of using bacterial cell viability assays with the fluorophores SYTO9 and propidium iodide",
+        "claim": "Quantifies 2.7% SYTO 9 cross-signal bleed-through into the 645 nm channel and demonstrates nonlinear G/R curves after background correction.",
+        "locator": "xml:#Sec12",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Live-cell control (0.9% NaCl-treated cells confirmed culturable), dead-cell control (70% isopropanol-killed cells confirmed 0 CFU while retaining optical density), SYTO 9 photobleaching/dilution control (0.9% NaCl added instead of PI), and cell-free dye background controls for unbound PI RFU.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4337318/",
+          "title": "Critical aspects of using bacterial cell viability assays with the fluorophores SYTO9 and propidium iodide",
+          "claim": "Live (0.9% NaCl) and dead (70% isopropanol, verified 0 CFU with <10% OD change) calibration standards establish controlled live/dead ratios.",
+          "locator": "xml:#Sec3",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4337318/",
+          "title": "Critical aspects of using bacterial cell viability assays with the fluorophores SYTO9 and propidium iodide",
+          "claim": "Dead Gram-negative P. aeruginosa cells display 18-fold higher SYTO 9 fluorescence than equal numbers of live cells (also observed in E. coli, unlike Gram-positive S. aureus/B. subtilis).",
+          "locator": "xml:#Sec4",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4337318/",
+          "title": "Critical aspects of using bacterial cell viability assays with the fluorophores SYTO9 and propidium iodide",
+          "claim": "Requires parallel 0.9% NaCl buffer-substitution replicates to quantify and subtract empirical SYTO 9 photobleaching.",
+          "locator": "xml:#Sec11",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4337318/",
+          "title": "Critical aspects of using bacterial cell viability assays with the fluorophores SYTO9 and propidium iodide",
+          "claim": "Quantifies 2.7% SYTO 9 cross-signal bleed-through into the 645 nm channel and demonstrates nonlinear G/R curves after background correction.",
+          "locator": "xml:#Sec12",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO commit 800c9d27913158efdf466edf2cd710dbf1ce893f has no fluorescent membrane-integrity viability assay or phenotype class."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact orbital shaker speed (rpm) during the two 15 min dark incubations and reader gain settings are not specified in Section Sec19."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:39:22Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/live-dead-syto9-pi-membrane-integrity-assay/2026-12-10T063922Z-assay-microbio-curation-3eb34d.yaml"
+    }
+  ]
+}

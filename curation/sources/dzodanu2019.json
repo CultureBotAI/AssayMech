@@ -1,0 +1,40 @@
+{
+  "source_id": "dzodanu2019",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6481031/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec1": {
+      "section_title": "1. Introduction",
+      "facts": [
+        "Ziehl-Neelsen sputum smear microscopy has low and variable sensitivity (20%-80%) depending on specimen collection, smear quality, and microscopic examination.",
+        "Introduction explicitly cautions that fluorochrome dyes can bind inorganic objects and produce false-positive fluorescence microscopy readings."
+      ]
+    },
+    "xml:#sec2.1": {
+      "section_title": "2.1. Sample Collection and Preparation",
+      "facts": [
+        "Duplicate smears are prepared from each sputum sample together with positive and negative control smears.",
+        "Duplicate smears are prepared together with positive and negative control smears."
+      ]
+    },
+    "xml:#sec2.2": {
+      "section_title": "2.2. Ziehl-Neelsen (ZN) Staining Procedure",
+      "facts": [
+        "Smears are flooded with filtered 0.1% carbol fuchsin, steamed and stained for 5 min, rinsed, decolorized with 25% sulfuric acid for 5 min, rinsed, counterstained with 0.1% methylene blue for 1 min, air-dried, and examined under 100x oil immersion."
+      ]
+    },
+    "xml:#sec2.3": {
+      "section_title": "2.3. Fluorescence Microscopy Staining Procedure",
+      "facts": [
+        "Smears are stained with filtered 0.1% auramine for at least 20 min, decolorized with 0.5% acid-alcohol for 30-60 s, counterstained with 0.5% potassium permanganate for a maximum of 1 min, air-dried, and examined with a 40x dry LED fluorescence objective."
+      ]
+    },
+    "xml:#sec5": {
+      "section_title": "5. Discussion",
+      "facts": [
+        "In the cited evaluation against Xpert MTB/RIF, Ziehl-Neelsen staining yielded 45.2% false negatives and required roughly three times the slide-reading time of LED fluorescence microscopy.",
+        "LED fluorescence microscopy produced higher yield than Ziehl-Neelsen staining and read slides roughly three times faster (~2 min saved per slide), while still detecting ~15% fewer positive specimens than Xpert MTB/RIF."
+      ]
+    }
+  }
+}

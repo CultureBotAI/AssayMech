@@ -1,0 +1,203 @@
+{
+  "id": "AssayMech:maldi-tof-blood-culture-identification-assay",
+  "name": "Direct-from-blood-culture MALDI-TOF MS microbial protein-fingerprint identification assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Identify bacteria directly from positive Bactec blood culture broths (1 mL) by differential centrifugation (removing RBCs at 500 rpm, pelleting bacteria at 14,000 rpm), water washing, acetonitrile/TFA or formic-acid/acetonitrile protein extraction, alpha-HCCA matrix crystallization on MTP 384 targets, and 337-nm linear-mode Bruker Autoflex II MALDI-TOF MS matching across 3-15 kDa.",
+  "limitations": [
+    "This protocol targets direct blood-culture broth extracts rather than standard direct-colony smears, and exhibited low identification sensitivity for viridans streptococci (0%), Streptococcus spp. (16%-23%), and Ochrobactrum anthropi (0/4) while typically detecting only one organism in polymicrobial bottles (18/22).",
+    "Legacy BioTyper v2.0 (2008, 2,881 species) scoring rules (>=2/4 spectra >=1.9 or 4/4 >=1.2) differ from contemporary Bruker cutoffs (>=2.0 species / >=1.7 genus); centrifugation speeds lack rotor/g-force, Protocol 2 formic acid % is unstated, and no matrix blank or external mass-calibration standard (e.g., BTS) is documented.",
+    "Source-internal discrepancies: (1) Table 1 caption states '599 monomicrobial positive blood culture bottles' contradicting s3a (562 monomicrobial of 599 total; 322+240=562); (2) Table 1 Protocol 2 percentages contain arithmetic errors (S. aureus 15/21 printed 58% vs 71.4%; S. capitis 2/3 printed 33% vs 66.7%; E. coli 31/34 printed 94% vs 91.2%); (3) Gram-negative P2 rate is 87% in Table 1 vs 88% in s4.",
+    "This record defines an operational MALDI-TOF proteomic identification assay and assigns no taxonomic identity to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2777307/",
+      "title": "Direct Identification of Bacteria in Positive Blood Culture Bottles by Matrix-Assisted Laser Desorption Ionisation Time-of-Flight Mass Spectrometry",
+      "claim": "Positive Bactec Plus aerobic and Lytic 10 anaerobic blood-culture bottles were identified in parallel by reference agar subculture plus VITEK 2/API ANA/colony MALDI-TOF.",
+      "locator": "xml:#s2a",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2777307/",
+      "title": "Direct Identification of Bacteria in Positive Blood Culture Bottles by Matrix-Assisted Laser Desorption Ionisation Time-of-Flight Mass Spectrometry",
+      "claim": "Protocol 1 centrifuged 1 mL broth at 500 rpm (15 min) and 14,000 rpm (20 min), washed in 1 mL water, extracted with 5 uL acetonitrile + 5 uL 20% TFA (15 min RT), and spotted 2 uL (4x) with 2 uL saturated alpha-HCCA.",
+      "locator": "xml:#s2b1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2777307/",
+      "title": "Direct Identification of Bacteria in Positive Blood Culture Bottles by Matrix-Assisted Laser Desorption Ionisation Time-of-Flight Mass Spectrometry",
+      "claim": "Protocol 2 shortened spins to 5 min and extracted washed pellets with 5 uL formic acid (5 min RT) followed by 5 uL acetonitrile prior to 2 uL alpha-HCCA spotting.",
+      "locator": "xml:#s2b2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2777307/",
+      "title": "Direct Identification of Bacteria in Positive Blood Culture Bottles by Matrix-Assisted Laser Desorption Ionisation Time-of-Flight Mass Spectrometry",
+      "claim": "Bruker Autoflex II (337-nm N2 laser, positive linear mode, 2-20 kDa, 675 shots/spot) acquired spectra matched in BioTyper v2.0 (2,881 reference species; up to 100 peaks across 3-15 kDa).",
+      "locator": "xml:#s2c",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2777307/",
+      "title": "Direct Identification of Bacteria in Positive Blood Culture Bottles by Matrix-Assisted Laser Desorption Ionisation Time-of-Flight Mass Spectrometry",
+      "claim": "Species-level identification required >=2/4 replicate spots scoring >=1.9 or all 4/4 spots scoring >=1.2.",
+      "locator": "xml:#s2d",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2777307/",
+      "title": "Direct Identification of Bacteria in Positive Blood Culture Bottles by Matrix-Assisted Laser Desorption Ionisation Time-of-Flight Mass Spectrometry",
+      "claim": "Out of 599 positive bottles (584 analyzable: 562 monomicrobial, 22 polymicrobial), overall identification rates were established.",
+      "locator": "xml:#s3a",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2777307/",
+      "title": "Direct Identification of Bacteria in Positive Blood Culture Bottles by Matrix-Assisted Laser Desorption Ionisation Time-of-Flight Mass Spectrometry",
+      "claim": "Table 1 reports 59% concordant monomicrobial identification for Protocol 1 (94% Gram-negative, 37% Gram-positive) and 76% for Protocol 2 (87% Gram-negative, 67% Gram-positive; noting Table 1 caption and percentage arithmetic errors).",
+      "locator": "xml:#s3b",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2777307/",
+      "title": "Direct Identification of Bacteria in Positive Blood Culture Bottles by Matrix-Assisted Laser Desorption Ionisation Time-of-Flight Mass Spectrometry",
+      "claim": "Reports 1 monomicrobial erroneous identification in prose (S. marcescens misidentified as A. hydrophila) and 2 erroneous identifications among 22 polymicrobial blood-culture bottles in Table 2.",
+      "locator": "xml:#s3c",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2777307/",
+      "title": "Direct Identification of Bacteria in Positive Blood Culture Bottles by Matrix-Assisted Laser Desorption Ionisation Time-of-Flight Mass Spectrometry",
+      "claim": "Discussion reports a 99.2% positive predictive value (PPV), low sensitivity on viridans streptococci, and 88% Gram-negative Protocol 2 rate (vs 87% in Table 1).",
+      "locator": "xml:#s4",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Centrifuge 1 mL positive blood culture broth at 500 rpm (15 min P1 or 5 min P2) to sediment erythrocytes, pellet bacteria from supernatant at 14,000 rpm (20 min P1 or 5 min P2), wash once in 1 mL sterile distilled water, extract pellet with 5 uL acetonitrile + 5 uL 20% TFA (15 min RT, P1) or 5 uL formic acid (5 min RT) + 5 uL acetonitrile (P2), centrifuge 14,000 rpm 2 min, spot 2 uL in quadruplicate on MTP 384 targets with 2 uL saturated alpha-HCCA (50% AN / 2.5% TFA, air-dried 5 min at room temperature), acquire 2-20 kDa positive linear spectra (337-nm N2 laser, 675 shots) on a Bruker Autoflex II, and match 3-15 kDa peaks in BioTyper v2.0.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2777307/",
+        "title": "Direct Identification of Bacteria in Positive Blood Culture Bottles by Matrix-Assisted Laser Desorption Ionisation Time-of-Flight Mass Spectrometry",
+        "claim": "Protocol 1 centrifuged 1 mL broth at 500 rpm (15 min) and 14,000 rpm (20 min), washed in 1 mL water, extracted with 5 uL acetonitrile + 5 uL 20% TFA (15 min RT), and spotted 2 uL (4x) with 2 uL saturated alpha-HCCA.",
+        "locator": "xml:#s2b1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2777307/",
+        "title": "Direct Identification of Bacteria in Positive Blood Culture Bottles by Matrix-Assisted Laser Desorption Ionisation Time-of-Flight Mass Spectrometry",
+        "claim": "Protocol 2 shortened spins to 5 min and extracted washed pellets with 5 uL formic acid (5 min RT) followed by 5 uL acetonitrile prior to 2 uL alpha-HCCA spotting.",
+        "locator": "xml:#s2b2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2777307/",
+        "title": "Direct Identification of Bacteria in Positive Blood Culture Bottles by Matrix-Assisted Laser Desorption Ionisation Time-of-Flight Mass Spectrometry",
+        "claim": "Bruker Autoflex II (337-nm N2 laser, positive linear mode, 2-20 kDa, 675 shots/spot) acquired spectra matched in BioTyper v2.0 (2,881 reference species; up to 100 peaks across 3-15 kDa).",
+        "locator": "xml:#s2c",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2777307/",
+        "title": "Direct Identification of Bacteria in Positive Blood Culture Bottles by Matrix-Assisted Laser Desorption Ionisation Time-of-Flight Mass Spectrometry",
+        "claim": "Species-level identification required >=2/4 replicate spots scoring >=1.9 or all 4/4 spots scoring >=1.2.",
+        "locator": "xml:#s2d",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Whole-cell ribosomal and abundant microbial protein mass-to-charge (m/z 3-15 kDa) fingerprints extracted from positive blood-culture pellets.",
+    "readout": "Dimensionless BioTyper log identification match score across quadruplicate spots (threshold >=2/4 spots >=1.9 or 4/4 >=1.2) and concordant species-level identification rate (%; Protocol 1: 59% of 322 monomicrobial bottles; Protocol 2: 76% of 240; 99.2% PPV).",
+    "interpretation": "High log-score spectral matches against reference proteomic libraries provide rapid species-level identification for monomicrobial Gram-negative and many Gram-positive isolates; low-score, streptococcal, or suspected polymicrobial bottles require subculture and Gram-stain verification.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2777307/",
+        "title": "Direct Identification of Bacteria in Positive Blood Culture Bottles by Matrix-Assisted Laser Desorption Ionisation Time-of-Flight Mass Spectrometry",
+        "claim": "Species-level identification required >=2/4 replicate spots scoring >=1.9 or all 4/4 spots scoring >=1.2.",
+        "locator": "xml:#s2d",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2777307/",
+        "title": "Direct Identification of Bacteria in Positive Blood Culture Bottles by Matrix-Assisted Laser Desorption Ionisation Time-of-Flight Mass Spectrometry",
+        "claim": "Out of 599 positive bottles (584 analyzable: 562 monomicrobial, 22 polymicrobial), overall identification rates were established.",
+        "locator": "xml:#s3a",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2777307/",
+        "title": "Direct Identification of Bacteria in Positive Blood Culture Bottles by Matrix-Assisted Laser Desorption Ionisation Time-of-Flight Mass Spectrometry",
+        "claim": "Table 1 reports 59% concordant monomicrobial identification for Protocol 1 (94% Gram-negative, 37% Gram-positive) and 76% for Protocol 2 (87% Gram-negative, 67% Gram-positive; noting Table 1 caption and percentage arithmetic errors).",
+        "locator": "xml:#s3b",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2777307/",
+        "title": "Direct Identification of Bacteria in Positive Blood Culture Bottles by Matrix-Assisted Laser Desorption Ionisation Time-of-Flight Mass Spectrometry",
+        "claim": "Reports 1 monomicrobial erroneous identification in prose (S. marcescens misidentified as A. hydrophila) and 2 erroneous identifications among 22 polymicrobial blood-culture bottles in Table 2.",
+        "locator": "xml:#s3c",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2777307/",
+        "title": "Direct Identification of Bacteria in Positive Blood Culture Bottles by Matrix-Assisted Laser Desorption Ionisation Time-of-Flight Mass Spectrometry",
+        "claim": "Discussion reports a 99.2% positive predictive value (PPV), low sensitivity on viridans streptococci, and 88% Gram-negative Protocol 2 rate (vs 87% in Table 1).",
+        "locator": "xml:#s4",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Reference subculture identification comparator (Chocolat polyvitex and Columbia sheep blood agar + VITEK 2 / API ANA + colony MALDI-TOF during Protocol 1; colony MALDI-TOF during Protocol 2) verifying direct blood-culture accuracy.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2777307/",
+          "title": "Direct Identification of Bacteria in Positive Blood Culture Bottles by Matrix-Assisted Laser Desorption Ionisation Time-of-Flight Mass Spectrometry",
+          "claim": "Positive Bactec Plus aerobic and Lytic 10 anaerobic blood-culture bottles were identified in parallel by reference agar subculture plus VITEK 2/API ANA/colony MALDI-TOF.",
+          "locator": "xml:#s2a",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO commit 800c9d27913158efdf466edf2cd710dbf1ce893f has no MALDI-TOF proteomic fingerprint phenotype class."
+    },
+    {
+      "scope": "controls",
+      "reason": "No matrix-only blank spot, uninoculated sterile blood-culture bottle negative control, or external Bruker mass-calibration standard (BTS) was reported."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Centrifuge rotor radius / relative centrifugal force (x g) for 500 and 14,000 rpm and formic acid concentration in Protocol 2 are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:39:20Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/maldi-tof-blood-culture-identification-assay/2026-12-10T133920Z-assay-microbio-curation-305cf2.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:13:46Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/maldi-tof-blood-culture-identification-assay/2026-12-10T141346Z-assay-microbio-curation-262af9.yaml"
+    }
+  ]
+}

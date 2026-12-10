@@ -1,0 +1,256 @@
+{
+  "id": "AssayMech:anammox-15n-isotope-pairing-gc-irms-assay",
+  "name": "15N isotope-pairing Exetainer GC/IRMS anaerobic ammonium oxidation (anammox) assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify anaerobic ammonium oxidation (anammox) and discriminate it from heterotrophic denitrification in water samples by amending 12-mL Labco Exetainers with 15NH4+ (+14NO2-), 15NO2- (+14NH4+), or 15NO3- (+14NO2-), terminating time-series incubations (0, 6, 12, 24, 48 h) with saturated HgCl2, and quantifying linear 29N2 (15N14N) versus 30N2 (15N15N) production rates (nmol N L^-1 d^-1) by GC/IRMS.",
+  "limitations": [
+    "Environmental water-column incubations measure community-level N-transformation rates in mixed marine oxygen minimum zone (OMZ) assemblages rather than axenic isolates, and reported net rates are corrected for initial substrate 15N mole fractions but not for isotope dilution from concurrent N-cycling processes (s2c).",
+    "In O2-sensitivity treatments, allylthiourea (ATU, 84 uM) specificity controls to exclude coupled nitrification-denitrification were performed only at the highest O2 level (~11.5 uM) at the two Namibian stations (St. 206 and St. 252) and omitted at all Peruvian stations, and O2 stability over 0-48 h was monitored only at St. 206 and St. 252 (s2c, s2d, s3d1).",
+    "Source-internal contradictions and discrepancies: (1) s2c and s2d name the four Peruvian stations 'St. 36, 44, 54 and 63', whereas Table 1 (s2c), s3c1, Table 2 (s3d1), and Table 3 (s4a) consistently designate the fourth station 'St. 62' (M77-62) and never St. 63; (2) Table 3 (s4a) swaps in situ O2 between the two Namibian 15NO2- rows (printing 0.0 uM for St. 206 at 100 m and 2.1 uM for St. 252 at 105 m, opposite to Table 1 and all other rows in Table 3); and (3) He-purged 'anoxic control' bottles (s2d) still contained 0.5-2.0 uM measured O2 in Table 2 (s3d1).",
+    "This record defines an operational stable-isotope gas-chromatography/isotope-ratio mass spectrometry assay and assigns no anammox or nitrogen-metabolism outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+      "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+      "claim": "At Namibian (St. 206, 252) and Peruvian (printed 'St. 36, 44, 54 and 63' in prose vs 'M77-62' in Table 1) OMZ stations, 12-mL Exetainers (Labco) amended with 15NH4+ (+14NO2-), 15NO2- (+14NH4+), or 15NO3- (+14NO2-) were terminated at ~0, 6, 12, 24, and 48 h with saturated HgCl2 and analyzed for N2 isotopes by GC/IRMS (Fisons VG Optima); rates (nmol N L^-1 d^-1, Table 1) were taken from significant linear regressions without lag (p < 0.05, R^2 > 0.8), corrected for initial 15N mole fractions but not isotope dilution.",
+      "locator": "xml:#s2c",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+      "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+      "claim": "For O2-sensitivity assays, 250-mL serum bottles were He-purged ~15 min, topped up headspace-free, adjusted with air-saturated water (~3.5-12 uM O2 off Namibia; ~1.5-24 uM off Peru; plus He-purged anoxic control), amended with 15N/14N substrates and 84 uM ATU in extra ~11.5 uM O2 samples at St. 206/252, checked by Clark O2 micro-sensor (~0.5 uM LOD) or STOX sensor, and transferred to Exetainers (O2 monitored at every incubation time point at St. 206/252 only, vs initial time point only at remaining stations).",
+      "locator": "xml:#s2d",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+      "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+      "claim": "15N14N (29N2) formed at all 6 Namibian depths (13-496 nmol N L^-1 d^-1) and 22 of 24 Peruvian depths (2.2-108 nmol N L^-1 d^-1, including St. 62; undetectable at St. 36 150 and 337 m) with no detectable 15N15N (30N2) in 15NO2- or 15NO3- incubations, attributing N2 loss to anammox rather than denitrification.",
+      "locator": "xml:#s3c1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+      "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+      "claim": "Anammox 15N14N rates showed significant linear negative correlations with O2 at St. 206 (15NH4+/15NO2-), St. 252 (15NH4+), St. 44, and St. 62 (r = -0.95 to -0.99, P < 0.05; open-ocean St. 36 180 m and St. 54 75 m dropped to zero by 2.8-4.0 uM; Table 2 shows St. 62 and anammox anoxic-control O2 readings of 0.5-2.0 uM), O2 drift averaged +/-0.44 uM over 0-48 h, and ATU addition did not substantially alter 15N14N formation at 11-12 uM O2 (78 +/- 7 vs 77 +/- 4 at St. 206; 179 +/- 7 vs 167 +/- 7 nmol N L^-1 d^-1 at St. 252).",
+      "locator": "xml:#s3d1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+      "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+      "claim": "Table 3 reports O2 at 50% anammox rate reduction (1.9-16.0 uM across Namibian and Peruvian OMZs, estimated upper limit ~20 uM O2) and transposes in situ O2 between Namibian 15NO2- rows (St. 206 100 m printed 0.0 vs St. 252 105 m printed 2.1 uM).",
+      "locator": "xml:#s4a",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000016",
+      "term_name": "oxidizes",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO oxidizes captures anaerobic oxidation of 15NH4+ (ammonium) to 29N2 in 15NH4+ + 14NO2- isotope-pairing Exetainer incubations (and parallel 15NH4+ oxidation to 15NO2- in the same samples).",
+          "locator": "/graphs/0/nodes/1471",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000017",
+      "term_name": "reduces",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO reduces captures reduction of 15NO2- (nitrite) to 29N2 in 15NO2- (+14NH4+) anammox incubations (as well as diagnostic testing for 15NO2-/15NO3- reduction to 30N2 or 15NO2-).",
+          "locator": "/graphs/0/nodes/1472",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000202",
+      "term_name": "produces",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO produces captures net microbial production of isotopically labeled dinitrogen gas (29N2 / 15N14N, discriminated from 30N2 / 15N15N) quantified by GC/IRMS.",
+          "locator": "/graphs/0/nodes/1522",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Collect water samples across target depths and dispense into 12-mL Exetainers (Labco, UK) for time-series incubations amended with 15NH4+ (+14NO2-), 15NO2- (+14NH4+), or 15NO3- (+14NO2-) (Campro Scientific) (s2c). For O2-sensitivity manipulations, purge 250-mL serum bottles with helium for ~15 min to remove O2 and lower N2 background, top up with He-purged water from the same depth to eliminate headspace, exchange defined volumes with air-saturated water from the same depth to establish stepped O2 concentrations (~1.5-24 uM) alongside a He-purged anoxic control, amend with 15N/14N substrates (plus 84 uM allylthiourea [ATU] in an additional ~11.5 uM O2 control at Namibian stations), verify O2 with a Clark-type micro-sensor (~0.5 uM LOD) or STOX sensor, and transfer into replicate Exetainers (s2d). Terminate one replicate Exetainer per time point (~0, 6, 12, 24, and 48 h) with saturated mercuric chloride (HgCl2), measure N2 isotopic composition (29N2, 30N2) by GC/IRMS (Fisons VG Optima), and compute net anammox rates (nmol N L^-1 d^-1) from significant linear regression slopes without lag phase (t-test p < 0.05, R^2 > 0.8), corrected for original 15N substrate mole fractions (s2c).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+        "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+        "claim": "At Namibian (St. 206, 252) and Peruvian (printed 'St. 36, 44, 54 and 63' in prose vs 'M77-62' in Table 1) OMZ stations, 12-mL Exetainers (Labco) amended with 15NH4+ (+14NO2-), 15NO2- (+14NH4+), or 15NO3- (+14NO2-) were terminated at ~0, 6, 12, 24, and 48 h with saturated HgCl2 and analyzed for N2 isotopes by GC/IRMS (Fisons VG Optima); rates (nmol N L^-1 d^-1, Table 1) were taken from significant linear regressions without lag (p < 0.05, R^2 > 0.8), corrected for initial 15N mole fractions but not isotope dilution.",
+        "locator": "xml:#s2c",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+        "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+        "claim": "For O2-sensitivity assays, 250-mL serum bottles were He-purged ~15 min, topped up headspace-free, adjusted with air-saturated water (~3.5-12 uM O2 off Namibia; ~1.5-24 uM off Peru; plus He-purged anoxic control), amended with 15N/14N substrates and 84 uM ATU in extra ~11.5 uM O2 samples at St. 206/252, checked by Clark O2 micro-sensor (~0.5 uM LOD) or STOX sensor, and transferred to Exetainers (O2 monitored at every incubation time point at St. 206/252 only, vs initial time point only at remaining stations).",
+        "locator": "xml:#s2d",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Isotope-paired production of 29N2 (15N14N) versus 30N2 (15N15N) gas quantifying anaerobic ammonium oxidation (anammox) versus heterotrophic denitrification across ambient and manipulated O2 regimes.",
+    "readout": "Linear time-series net production rates of 15N14N (29N2) and 15N15N (30N2) in nmol N L^-1 d^-1 determined by GC/IRMS (with Namibian shelf rates 13-496 nmol N L^-1 d^-1 and Peruvian OMZ rates 2.2-108 nmol N L^-1 d^-1; zero detectable 30N2 across all stations), plus O2 concentration at 50% rate reduction (1.9-16.0 uM O2 in s4a Table 3).",
+    "unit": "nmol N L^-1 d^-1",
+    "interpretation": "Significant linear accumulation of 29N2 (15N14N) in 15NH4+ (+14NO2-) and 15NO2- (+14NH4+) incubations without detectable 30N2 (15N15N) in 15NO2- or 15NO3- incubations—and insensitive to 84 uM ATU—attributes N2 production to anammox rather than heterotrophic denitrification or coupled nitrification-denitrification (s3c1, s3d1).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+        "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+        "claim": "At Namibian (St. 206, 252) and Peruvian (printed 'St. 36, 44, 54 and 63' in prose vs 'M77-62' in Table 1) OMZ stations, 12-mL Exetainers (Labco) amended with 15NH4+ (+14NO2-), 15NO2- (+14NH4+), or 15NO3- (+14NO2-) were terminated at ~0, 6, 12, 24, and 48 h with saturated HgCl2 and analyzed for N2 isotopes by GC/IRMS (Fisons VG Optima); rates (nmol N L^-1 d^-1, Table 1) were taken from significant linear regressions without lag (p < 0.05, R^2 > 0.8), corrected for initial 15N mole fractions but not isotope dilution.",
+        "locator": "xml:#s2c",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+        "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+        "claim": "15N14N (29N2) formed at all 6 Namibian depths (13-496 nmol N L^-1 d^-1) and 22 of 24 Peruvian depths (2.2-108 nmol N L^-1 d^-1, including St. 62; undetectable at St. 36 150 and 337 m) with no detectable 15N15N (30N2) in 15NO2- or 15NO3- incubations, attributing N2 loss to anammox rather than denitrification.",
+        "locator": "xml:#s3c1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+        "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+        "claim": "Anammox 15N14N rates showed significant linear negative correlations with O2 at St. 206 (15NH4+/15NO2-), St. 252 (15NH4+), St. 44, and St. 62 (r = -0.95 to -0.99, P < 0.05; open-ocean St. 36 180 m and St. 54 75 m dropped to zero by 2.8-4.0 uM; Table 2 shows St. 62 and anammox anoxic-control O2 readings of 0.5-2.0 uM), O2 drift averaged +/-0.44 uM over 0-48 h, and ATU addition did not substantially alter 15N14N formation at 11-12 uM O2 (78 +/- 7 vs 77 +/- 4 at St. 206; 179 +/- 7 vs 167 +/- 7 nmol N L^-1 d^-1 at St. 252).",
+        "locator": "xml:#s3d1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+        "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+        "claim": "Table 3 reports O2 at 50% anammox rate reduction (1.9-16.0 uM across Namibian and Peruvian OMZs, estimated upper limit ~20 uM O2) and transposes in situ O2 between Namibian 15NO2- rows (St. 206 100 m printed 0.0 vs St. 252 105 m printed 2.1 uM).",
+        "locator": "xml:#s4a",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "He-purged anoxic control incubation (no air-saturated water added) run at every O2-sensitivity station as the baseline comparator for O2-inhibition curves (though micro-sensor readings showed 0.5-2.0 uM residual O2 in Table 2).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+          "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+          "claim": "For O2-sensitivity assays, 250-mL serum bottles were He-purged ~15 min, topped up headspace-free, adjusted with air-saturated water (~3.5-12 uM O2 off Namibia; ~1.5-24 uM off Peru; plus He-purged anoxic control), amended with 15N/14N substrates and 84 uM ATU in extra ~11.5 uM O2 samples at St. 206/252, checked by Clark O2 micro-sensor (~0.5 uM LOD) or STOX sensor, and transferred to Exetainers (O2 monitored at every incubation time point at St. 206/252 only, vs initial time point only at remaining stations).",
+          "locator": "xml:#s2d",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+          "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+          "claim": "Anammox 15N14N rates showed significant linear negative correlations with O2 at St. 206 (15NH4+/15NO2-), St. 252 (15NH4+), St. 44, and St. 62 (r = -0.95 to -0.99, P < 0.05; open-ocean St. 36 180 m and St. 54 75 m dropped to zero by 2.8-4.0 uM; Table 2 shows St. 62 and anammox anoxic-control O2 readings of 0.5-2.0 uM), O2 drift averaged +/-0.44 uM over 0-48 h, and ATU addition did not substantially alter 15N14N formation at 11-12 uM O2 (78 +/- 7 vs 77 +/- 4 at St. 206; 179 +/- 7 vs 167 +/- 7 nmol N L^-1 d^-1 at St. 252).",
+          "locator": "xml:#s3d1",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "Allylthiourea (ATU, 84 uM final concentration) aerobic ammonia-oxidation inhibitor control added to ~11.5 uM O2 15NH4+-labeled incubations at Namibian St. 206 and St. 252, showing unchanged 15N14N rates (78 +/- 7 vs 77 +/- 4 and 179 +/- 7 vs 167 +/- 7 nmol N L^-1 d^-1) and excluding coupled nitrification-denitrification.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+          "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+          "claim": "For O2-sensitivity assays, 250-mL serum bottles were He-purged ~15 min, topped up headspace-free, adjusted with air-saturated water (~3.5-12 uM O2 off Namibia; ~1.5-24 uM off Peru; plus He-purged anoxic control), amended with 15N/14N substrates and 84 uM ATU in extra ~11.5 uM O2 samples at St. 206/252, checked by Clark O2 micro-sensor (~0.5 uM LOD) or STOX sensor, and transferred to Exetainers (O2 monitored at every incubation time point at St. 206/252 only, vs initial time point only at remaining stations).",
+          "locator": "xml:#s2d",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+          "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+          "claim": "Anammox 15N14N rates showed significant linear negative correlations with O2 at St. 206 (15NH4+/15NO2-), St. 252 (15NH4+), St. 44, and St. 62 (r = -0.95 to -0.99, P < 0.05; open-ocean St. 36 180 m and St. 54 75 m dropped to zero by 2.8-4.0 uM; Table 2 shows St. 62 and anammox anoxic-control O2 readings of 0.5-2.0 uM), O2 drift averaged +/-0.44 uM over 0-48 h, and ATU addition did not substantially alter 15N14N formation at 11-12 uM O2 (78 +/- 7 vs 77 +/- 4 at St. 206; 179 +/- 7 vs 167 +/- 7 nmol N L^-1 d^-1 at St. 252).",
+          "locator": "xml:#s3d1",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "Parallel 15NO2- and 15NO3- incubations tracking 30N2 (15N15N) alongside 29N2 (15N14N) to test for heterotrophic denitrification (no detectable 30N2 increase across all stations).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+          "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+          "claim": "At Namibian (St. 206, 252) and Peruvian (printed 'St. 36, 44, 54 and 63' in prose vs 'M77-62' in Table 1) OMZ stations, 12-mL Exetainers (Labco) amended with 15NH4+ (+14NO2-), 15NO2- (+14NH4+), or 15NO3- (+14NO2-) were terminated at ~0, 6, 12, 24, and 48 h with saturated HgCl2 and analyzed for N2 isotopes by GC/IRMS (Fisons VG Optima); rates (nmol N L^-1 d^-1, Table 1) were taken from significant linear regressions without lag (p < 0.05, R^2 > 0.8), corrected for initial 15N mole fractions but not isotope dilution.",
+          "locator": "xml:#s2c",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+          "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+          "claim": "15N14N (29N2) formed at all 6 Namibian depths (13-496 nmol N L^-1 d^-1) and 22 of 24 Peruvian depths (2.2-108 nmol N L^-1 d^-1, including St. 62; undetectable at St. 36 150 and 337 m) with no detectable 15N15N (30N2) in 15NO2- or 15NO3- incubations, attributing N2 loss to anammox rather than denitrification.",
+          "locator": "xml:#s3c1",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No time-zero HgCl2-killed abiotic incubation series over 0-48 h (to rule out abiotic 29N2 formation or septum leakage) and no axenic/enrichment anammox positive control were reported; ATU specificity controls were omitted at all Peruvian stations."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Final added concentrations of 15NH4+, 15NO2-, 15NO3-, 14NO2-, and 14NH4+ tracers, volume of saturated HgCl2 added, incubation temperature, dark/light shielding, GC/IRMS calibration standards and 29N2/30N2 limits of detection, and Exetainer headspace-generation volumes are omitted inline (delegated to cited references); O2 was tracked across 0-48 h only at St. 206 and St. 252."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO deprecated METPO:1000812 (obsolete Anaerobic ammonium oxidation) with no active replacement phenotype class for anammox, so ontology grounding is restricted to the active transformation predicates METPO:2000016 (oxidizes), METPO:2000017 (reduces), and METPO:2000202 (produces)."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T15:57:25Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/anammox-15n-isotope-pairing-gc-irms-assay/2026-12-10T155725Z-assay-microbio-curation-f3044e.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:37:25Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "history_file": "history/records/anammox-15n-isotope-pairing-gc-irms-assay/2026-12-10T163725Z-assay-microbio-curation-4936aa.yaml"
+    }
+  ]
+}

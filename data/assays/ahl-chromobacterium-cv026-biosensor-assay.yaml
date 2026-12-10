@@ -1,0 +1,149 @@
+{
+  "id": "AssayMech:ahl-chromobacterium-cv026-biosensor-assay",
+  "name": "Chromobacterium violaceum CV026 parallel-streak AHL quorum-sensing biosensor assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Detect short-chain N-acyl-homoserine lactone (AHL) quorum-sensing signal production by streaking a test isolate, AHL-non-producing negative control E. coli DH5alpha, and reporter strain Chromobacterium violaceum CV026 in parallel on LB agar, incubating at 28 °C for 24 h, and scoring purple violacein induction (optionally confirmed by acidified ethyl-acetate LC-MS).",
+  "limitations": [
+    "The CV026 biosensor specifically responds to short-chain AHLs (principally C4-HSL to C8-HSL, e.g., C4-HSL confirmed in the cited study) and does not reliably detect long-chain AHLs (which can even antagonize CV026 violacein induction).",
+    "Tested on a single Aeromonas salmonicida isolate (AS09) without a known AHL-producing positive control strain or synthetic AHL disk on the CV026 agar plate; plate replicate count, streak spacing, and inoculum densities are omitted.",
+    "Source-internal minor defects: sec2dot5 contains a redundant near-duplicate parallel-streak sentence (the first omitting E. coli DH5alpha), describes extracting 'culture supernatants' from '50 mL of culture' without naming a centrifugation step, and writes m/z 172.09 in sec2dot5 vs 172.0991 in sec3dot4.",
+    "This record defines an operational biosensor AHL-detection assay and assigns no quorum-sensing signal production to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13807048/",
+      "title": "Integrating Genomics and Phenomics Reveals Virulence, Spoilage, and Antimicrobial Resistance in Aeromonas salmonicida AS09",
+      "claim": "Test strain Aeromonas salmonicida AS09, biosensor C. violaceum CV026, and negative control E. coli DH5alpha were propagated in LB medium.",
+      "locator": "xml:#sec2dot1-pathogens-15-01180",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13807048/",
+      "title": "Integrating Genomics and Phenomics Reveals Virulence, Spoilage, and Antimicrobial Resistance in Aeromonas salmonicida AS09",
+      "claim": "Test strain, E. coli DH5alpha negative control, and C. violaceum CV026 were streaked in parallel on LB agar and incubated at 28 °C for 24 h; companion confirmatory LCMS-IT-TOF analyzed acidified ethyl-acetate extracts against authentic C4-HSL standard.",
+      "locator": "xml:#sec2dot5-pathogens-15-01180",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13807048/",
+      "title": "Integrating Genomics and Phenomics Reveals Virulence, Spoilage, and Antimicrobial Resistance in Aeromonas salmonicida AS09",
+      "claim": "CV026 colonies adjacent to AS09 turned purple whereas colonies adjacent to E. coli DH5alpha remained colorless (Fig. 8a), and LC-MS confirmed C4-HSL (1.18 min, [M+H]+ m/z 172.0991).",
+      "locator": "xml:#sec3dot4-pathogens-15-01180",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000202",
+      "term_name": "produces",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO produces captures microbial biosynthesis and extracellular diffusion of short-chain N-acyl-homoserine lactone (AHL) quorum-sensing signals detected by CV026 violacein induction.",
+          "locator": "/graphs/0/nodes/1522",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Streak the test bacterial isolate, AHL-non-producing negative control E. coli DH5alpha, and reporter strain Chromobacterium violaceum CV026 in parallel on LB agar plates, incubate at 28 °C for 24 h, and inspect CV026 streaks visually for purple violacein pigment induction; optionally confirm AHL identity by extracting 50 mL culture with 3 volumes acidified ethyl acetate (0.1% glacial acetic acid, standing 30 min), vacuum drying, reconstituting in 500 uL methanol (0.22 um filtered), and analyzing by ESI+ LCMS-IT-TOF (m/z 150-400) against an authentic C4-HSL standard.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13807048/",
+        "title": "Integrating Genomics and Phenomics Reveals Virulence, Spoilage, and Antimicrobial Resistance in Aeromonas salmonicida AS09",
+        "claim": "Test strain, E. coli DH5alpha negative control, and C. violaceum CV026 were streaked in parallel on LB agar and incubated at 28 °C for 24 h; companion confirmatory LCMS-IT-TOF analyzed acidified ethyl-acetate extracts against authentic C4-HSL standard.",
+        "locator": "xml:#sec2dot5-pathogens-15-01180",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13807048/",
+        "title": "Integrating Genomics and Phenomics Reveals Virulence, Spoilage, and Antimicrobial Resistance in Aeromonas salmonicida AS09",
+        "claim": "Test strain Aeromonas salmonicida AS09, biosensor C. violaceum CV026, and negative control E. coli DH5alpha were propagated in LB medium.",
+        "locator": "xml:#sec2dot1-pathogens-15-01180",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Diffusible short-chain N-acyl-homoserine lactone (AHL) autoinducers activating violacein pigment synthesis in the mini-Tn5 cviI-deficient reporter C. violaceum CV026.",
+    "readout": "Qualitative visual induction of purple violacein pigment along the C. violaceum CV026 streak adjacent to the test strain versus colorless CV026 adjacent to E. coli DH5alpha (Fig. 8a; orthogonally confirmed by LC-MS C4-HSL [M+H]+ at m/z 172.0991, retention time 1.18 min).",
+    "interpretation": "Purple violacein pigmentation in CV026 adjacent to the test streak (with colorless CV026 next to the DH5alpha negative control) indicates exogenous short-chain AHL production; structural assignment requires LC-MS confirmation against authentic standards.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13807048/",
+        "title": "Integrating Genomics and Phenomics Reveals Virulence, Spoilage, and Antimicrobial Resistance in Aeromonas salmonicida AS09",
+        "claim": "Test strain, E. coli DH5alpha negative control, and C. violaceum CV026 were streaked in parallel on LB agar and incubated at 28 °C for 24 h; companion confirmatory LCMS-IT-TOF analyzed acidified ethyl-acetate extracts against authentic C4-HSL standard.",
+        "locator": "xml:#sec2dot5-pathogens-15-01180",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13807048/",
+        "title": "Integrating Genomics and Phenomics Reveals Virulence, Spoilage, and Antimicrobial Resistance in Aeromonas salmonicida AS09",
+        "claim": "CV026 colonies adjacent to AS09 turned purple whereas colonies adjacent to E. coli DH5alpha remained colorless (Fig. 8a), and LC-MS confirmed C4-HSL (1.18 min, [M+H]+ m/z 172.0991).",
+        "locator": "xml:#sec3dot4-pathogens-15-01180",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "AHL-non-producing negative control strain E. coli DH5alpha streaked in parallel with C. violaceum CV026 on LB agar (confirmed colorless, Fig. 8a), plus authentic C4-HSL standard for confirmatory LC-MS.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13807048/",
+          "title": "Integrating Genomics and Phenomics Reveals Virulence, Spoilage, and Antimicrobial Resistance in Aeromonas salmonicida AS09",
+          "claim": "Test strain, E. coli DH5alpha negative control, and C. violaceum CV026 were streaked in parallel on LB agar and incubated at 28 °C for 24 h; companion confirmatory LCMS-IT-TOF analyzed acidified ethyl-acetate extracts against authentic C4-HSL standard.",
+          "locator": "xml:#sec2dot5-pathogens-15-01180",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13807048/",
+          "title": "Integrating Genomics and Phenomics Reveals Virulence, Spoilage, and Antimicrobial Resistance in Aeromonas salmonicida AS09",
+          "claim": "CV026 colonies adjacent to AS09 turned purple whereas colonies adjacent to E. coli DH5alpha remained colorless (Fig. 8a), and LC-MS confirmed C4-HSL (1.18 min, [M+H]+ m/z 172.0991).",
+          "locator": "xml:#sec3dot4-pathogens-15-01180",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No AHL-producing positive control strain or synthetic AHL disk was included on the CV026 agar plate, and no uninoculated LB extraction blank was reported for confirmatory LC-MS."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "CV026 plate replicate count, streak spacing, inoculum turbidity, reporter/control pre-culture temperatures, and supernatant centrifugation step prior to acidified ethyl-acetate extraction are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:32:47Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/ahl-chromobacterium-cv026-biosensor-assay/2026-12-10T133247Z-assay-microbio-curation-1732a9.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:10:05Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/ahl-chromobacterium-cv026-biosensor-assay/2026-12-10T141005Z-assay-microbio-curation-419553.yaml"
+    }
+  ]
+}

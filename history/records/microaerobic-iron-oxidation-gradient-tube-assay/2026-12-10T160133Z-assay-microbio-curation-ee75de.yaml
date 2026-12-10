@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/microaerobic-iron-oxidation-gradient-tube-assay.yaml",
+    "slug": "microaerobic-iron-oxidation-gradient-tube-assay"
+  },
+  "session": {
+    "id": "2026-12-10T160133Z-assay-microbio-curation-ee75de",
+    "timestamp": "2026-12-10T16:01:33Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "details": "Author Wave 3 operational microbiology characterization assay AssayMech:microaerobic-iron-oxidation-gradient-tube-assay (FeS-plug semi-solid gradient-tube microaerobic Fe(II) oxidation MPN assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC3866512/ and pinned METPO metadata."
+    }
+  ]
+}

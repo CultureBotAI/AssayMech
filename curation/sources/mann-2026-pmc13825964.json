@@ -1,0 +1,25 @@
+{
+  "source_id": "mann-2026-pmc13825964",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13825964/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s2-5": {
+      "section_title": "Resistance to 284 is slow to develop at 8×–16× MIC concentrations",
+      "facts": [
+        "Table 6 (performed at Microbiologics, LLC) reports agar MICs for five S. aureus isolates: ATCC 29213 (284: 0.25 μg/mL; ciprofloxacin: 0.5 μg/mL), NRS382 USA100 HA-MRSA (0.12; >16 μg/mL), NRS384 USA300 CA-MRSA (0.25; 4 μg/mL), NRS271 linezolid-resistant MRSA (0.25; >16 μg/mL), and NRS1 VISA (0.12; >16 μg/mL)."
+      ]
+    },
+    "xml:#s4-10": {
+      "section_title": "Minimal inhibitory concentration assay",
+      "facts": [
+        "Other minimal inhibitory concentrations in the same article were assayed by microbroth dilution per CLSI guidelines (Tables 3-4 generated at JMI Laboratories) and are excluded from this agar dilution record."
+      ]
+    },
+    "xml:#s4-12-1": {
+      "section_title": "Agar dilution MIC determination",
+      "facts": [
+        "Agar dilution MICs for compound 284 and ciprofloxacin were determined per CLSI using triplicate-independent inocula: 0.2 mL of 100x agent (<=1% final DMSO) was mixed with 19.8 mL molten agar (45-50 °C) in 100 x 15 mm Petri dishes, dried 30 min in a laminar flow hood, stamped (~1-2 uL, ~10^4 CFU/spot) with a stainless-steel replicator from a 1:10 saline dilution of a 0.5 McFarland suspension, incubated inverted at 35 +/- 2 °C for 16-20 h, and visually scored as the lowest concentration completely inhibiting surface growth."
+      ]
+    }
+  }
+}

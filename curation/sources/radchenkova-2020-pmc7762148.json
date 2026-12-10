@@ -1,0 +1,37 @@
+{
+  "source_id": "radchenkova-2020-pmc7762148",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7762148/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec2dot1-microorganisms-08-01935": {
+      "section_title": "2.1. Bacterial Strain",
+      "facts": [
+        "Chromohalobacter canadensis 28 (printed both NBIMCC 8836 and NBIMCC 8924) was grown in optimal medium (1.0% lactose, 15% NaCl, 1.0% tryptone, 0.5% yeast extract, pH 7.5): single colony in 20 mL (72 h, 30 °C, rotary shaker), 3 mL into 100 mL fresh medium (18 h to OD660 2-2.5), and 3.0% (v/v) seed inoculated into the bioreactor."
+      ]
+    },
+    "xml:#sec2dot2-microorganisms-08-01935": {
+      "section_title": "2.2. Operation Conditions",
+      "facts": [
+        "Fermentations ran in a 5 L jacketed glass reactor (LF-2, 0.05 m Narcissus hydrofoil impeller, 2.4 L working volume) at 900 rpm, 1.0 vvm (2.4 L/min filtered air), 55 °C, pH 7.2-7.8 (~7.4 steady), and Antifoam 204; batch ran to OD660 3.7 before continuous chemostat operation (D = F/V, peristaltic pumps) at D = 0.02, 0.035, 0.05, 0.075, and 0.1 h^-1 (D = 0.035 and 0.075 repeated three times; others twice; sampled every 3 h in batch and 6 h in continuous mode)."
+      ]
+    },
+    "xml:#sec2dot3-microorganisms-08-01935": {
+      "section_title": "2.3. Analytical Methods",
+      "facts": [
+        "Growth was measured at OD660 and by constant-weight dry biomass (4000 x g 10 min, washed twice with distilled water; 1 OD660 = 1.05-1.1 mg/mL dry cells); supernatant EP was ethanol-precipitated (-18 °C overnight, 13,000 x g 30 min, washed twice with 50% ethanol, hot-water redissolved, dialyzed, dried) and assayed by phenol/sulfuric acid (glucose standard; 14.3% w/w EPS), Lowry (BSA standard; 72% w/w protein/PGA), UV 260/280 nm (<=0.9% nucleic acid), and DNS (lactose standard), averaging five 20 mL samples (printed verbatim 'Five samples were taken each hour') after >=3 residence times once SD <=15% (biomass) and <=5% (EP)."
+      ]
+    },
+    "xml:#sec3dot1-microorganisms-08-01935": {
+      "section_title": "3.1. Effect of the Dilution Rate on EP Production",
+      "facts": [
+        "Batch reached OD660 3.7 (printed 1.7 mg/mL, pO2 75%) at 18 h; continuous dry biomass held at 2.5 mg/mL (D = 0.02-0.05 h^-1), 2.2 mg/mL (D = 0.075 h^-1), and 0.5 mg/mL (D = 0.1 h^-1, near washout), with EP peaking at 2.1 mg/mL at D = 0.035 h^-1 vs 0.27 mg/mL at D = 0.1 h^-1, used lactose 5.3-6.6 mg/mL (7 mg/mL batch; Table 1 referenced), highest productivity at D = 0.075 h^-1 (~250% above batch), EP pellet purity 88%-96% vs 78% batch (Table 2 referenced), and a 10-day stability run misprinted as D = 0.35 h^-1."
+      ]
+    },
+    "xml:#sec4-microorganisms-08-01935": {
+      "section_title": "4. Discussion",
+      "facts": [
+        "Discussion reports continuous EP of 2.15 mg/mL vs batch 2.34 mg/mL, 48-h total EP in 2.4 L of 2.9 g (batch), 8.67 g (D = 0.035 h^-1, 84 mL/h feed), and 12.00 g (D = 0.075 h^-1, 180 mL/h feed), with ~140% higher productivity at D = 0.075 h^-1 than at D = 0.035 h^-1."
+      ]
+    }
+  }
+}

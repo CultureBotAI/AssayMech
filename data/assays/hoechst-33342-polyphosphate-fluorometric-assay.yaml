@@ -1,0 +1,210 @@
+{
+  "id": "AssayMech:hoechst-33342-polyphosphate-fluorometric-assay",
+  "name": "Hoechst 33342 (NucBlue) 96-well fluorometric intracellular polyphosphate assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify relative intracellular inorganic polyphosphate (polyP) accumulation in washed whole bacterial cells (OD600 0.5) using the DAPI-equivalent dye Hoechst 33342 (NucBlue Live ReadyProbes Reagent, 30 min at 25 °C) in black 96-well microplates with yellow-shifted fluorescence readout normalized to OD600 (note: this is a microplate fluorometric assay, NOT a Neisser volutin stain or microscopic granule count).",
+  "limitations": [
+    "This assay measures bulk OD600-normalized Hoechst 33342 fluorescence in 96-well microplates rather than performing Neisser metachromatic staining or microscopic volutin-granule imaging, and biological sample readouts are reported only as relative fold/percent changes without absolute ug/mL conversion.",
+    "Source-internal emission-wavelength contradiction verbatim in the XML: s2-23 Methods specifies polyP fluorescence measurement at 415/550 nm (Ex/Em), whereas s3-5 Fig. 3C caption states fluorescence was measured at 415/520 nm (ex./em.) (and prints 'polyp' for 'polyP').",
+    "Source-internal BMM8 inorganic phosphate (Pi) concentration discrepancy verbatim in the XML: s2-1 defines BMM (and BMM8, same composition with 0.08 mM MgSO4) as containing 0.15 mM NaH2PO4 + 0.34 mM K2HPO4 = 0.49 mM total Pi, whereas s2-18, s2-23, s3-5 Fig. 3C, and s3-6 state high-Pi BMM/BMM8 contains 0.58 mM (580 uM) Pi.",
+    "This record defines an operational fluorometric polyphosphate assay and assigns no polyphosphate-accumulation outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12632274/",
+      "title": "The PA2803-encoded PcrP exhibits a novel non-catalytic function and contributes to polymyxin B resistance in P. aeruginosa",
+      "claim": "Defines room temperature (RT) as 25 °C and recipes BMM (and BMM8 with 0.08 mM MgSO4) with 0.15 mM NaH2PO4 + 0.34 mM K2HPO4 (summing to 0.49 mM total Pi), while defining high-Pi BMMH8 as 580 uM K2HPO4.",
+      "locator": "xml:#s2-1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12632274/",
+      "title": "The PA2803-encoded PcrP exhibits a novel non-catalytic function and contributes to polymyxin B resistance in P. aeruginosa",
+      "claim": "States high Pi in BMMH8 is 0.58 mM K2HPO4 and asserts 'The high Pi level (0.58 mM) equals that in BMM'.",
+      "locator": "xml:#s2-18",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12632274/",
+      "title": "The PA2803-encoded PcrP exhibits a novel non-catalytic function and contributes to polymyxin B resistance in P. aeruginosa",
+      "claim": "Validates Hoechst 33342 (NucBlue Live ReadyProbes Reagent) against DNA and 0.1-100 ug/mL polyP standards (R^2 = 0.93 at 415/550 nm vs 0.35 at 361/497 nm); mid-log BMM8 (+/- 5 mM CaCl2, stated as 580 uM Pi) cells pelleted (2,348 x g, 10 min), given one PBS wash, normalized to OD600 0.5, stained (500 uL cells + 100 uL NucBlue, 30 min RT), and read (200 uL, black 96-well plate, Biotek Synergy-Mx) at 415/550 nm Ex/Em normalized to OD600.",
+      "locator": "xml:#s2-23",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12632274/",
+      "title": "The PA2803-encoded PcrP exhibits a novel non-catalytic function and contributes to polymyxin B resistance in P. aeruginosa",
+      "claim": "All quantitative assays used three independent biological replicates (n = 3), repeated at least two to three times, analyzed by one-way and two-way ANOVA (P < 0.05).",
+      "locator": "xml:#s2-24",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12632274/",
+      "title": "The PA2803-encoded PcrP exhibits a novel non-catalytic function and contributes to polymyxin B resistance in P. aeruginosa",
+      "claim": "Fig. 3C caption reports polyP quantification in WT, ΔpcrP, and ΔpcrP::pcrP grown in 0.58 mM Pi BMM8 +/- 5 mM Ca2+ using Hoechst 33342 (30 min RT, n = 3) with fluorescence measured at 415/520 nm (ex./em.).",
+      "locator": "xml:#s3-5",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12632274/",
+      "title": "The PA2803-encoded PcrP exhibits a novel non-catalytic function and contributes to polymyxin B resistance in P. aeruginosa",
+      "claim": "WT PAO1 grown in BMM8 (stated as 580 uM Pi) exhibited a 25-fold Ca2+-dependent increase in polyP at 5 mM Ca2+, reduced 48% in ΔpcrP and restored to WT levels by complementation.",
+      "locator": "xml:#s3-6",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000210",
+      "term_name": "accumulates",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO accumulates captures microbial intracellular accumulation of inorganic polyphosphate (polyP) storage polymers quantified via yellow-shifted Hoechst 33342 fluorescence normalized to OD600.",
+          "locator": "/graphs/0/nodes/1530",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Validate polyP fluorescence selectivity using commercial polyP (0.1-100 ug/mL, Thermo #390932500) and DNA standards at polyP (415/550 nm) versus DNA (361/497 nm) Ex/Em wavelengths (s2-23). Pre-grow cultures in high-Pi BMM8 (stated as 580 uM Pi in s2-23, though s2-1 recipe sums to 0.49 mM Pi) without added Ca2+ for 12 h at 37 °C (200 rpm), normalize to OD600 0.3, inoculate 1:1,000 into 50 mL BMM8 with 0 or 5 mM CaCl2, grow 12 h (mid-log, 37 °C, 200 rpm), pellet (2,348 x g, 10 min), wash once with PBS, and normalize to OD600 0.5 (s2-23). Stain 500 uL cell suspension with 100 uL NucBlue Live ReadyProbes Reagent (Hoechst 33342) for 30 min at RT (25 °C per s2-1), transfer 200 uL to black 96-well plates (Corning), read fluorescence on a Biotek Synergy-Mx plate reader (415/550 nm in s2-23; 415/520 nm in s3-5 Fig. 3C), and normalize fluorescence by OD600 (n = 3 biological replicates, s2-23, s2-24).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12632274/",
+        "title": "The PA2803-encoded PcrP exhibits a novel non-catalytic function and contributes to polymyxin B resistance in P. aeruginosa",
+        "claim": "Validates Hoechst 33342 (NucBlue Live ReadyProbes Reagent) against DNA and 0.1-100 ug/mL polyP standards (R^2 = 0.93 at 415/550 nm vs 0.35 at 361/497 nm); mid-log BMM8 (+/- 5 mM CaCl2, stated as 580 uM Pi) cells pelleted (2,348 x g, 10 min), given one PBS wash, normalized to OD600 0.5, stained (500 uL cells + 100 uL NucBlue, 30 min RT), and read (200 uL, black 96-well plate, Biotek Synergy-Mx) at 415/550 nm Ex/Em normalized to OD600.",
+        "locator": "xml:#s2-23",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12632274/",
+        "title": "The PA2803-encoded PcrP exhibits a novel non-catalytic function and contributes to polymyxin B resistance in P. aeruginosa",
+        "claim": "Defines room temperature (RT) as 25 °C and recipes BMM (and BMM8 with 0.08 mM MgSO4) with 0.15 mM NaH2PO4 + 0.34 mM K2HPO4 (summing to 0.49 mM total Pi), while defining high-Pi BMMH8 as 580 uM K2HPO4.",
+        "locator": "xml:#s2-1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12632274/",
+        "title": "The PA2803-encoded PcrP exhibits a novel non-catalytic function and contributes to polymyxin B resistance in P. aeruginosa",
+        "claim": "All quantitative assays used three independent biological replicates (n = 3), repeated at least two to three times, analyzed by one-way and two-way ANOVA (P < 0.05).",
+        "locator": "xml:#s2-24",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12632274/",
+        "title": "The PA2803-encoded PcrP exhibits a novel non-catalytic function and contributes to polymyxin B resistance in P. aeruginosa",
+        "claim": "Fig. 3C caption reports polyP quantification in WT, ΔpcrP, and ΔpcrP::pcrP grown in 0.58 mM Pi BMM8 +/- 5 mM Ca2+ using Hoechst 33342 (30 min RT, n = 3) with fluorescence measured at 415/520 nm (ex./em.).",
+        "locator": "xml:#s3-5",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Intracellular inorganic polyphosphate (polyP) polymer abundance in whole bacterial cells.",
+    "readout": "OD600-normalized Hoechst 33342 fluorescence intensity in black 96-well plates (reported in text as relative fold and percent changes across strains and Ca2+ conditions; three independent biological replicates).",
+    "interpretation": "Yellow-shifted Hoechst 33342 fluorescence tracks polyP standards linearly (0.1-100 ug/mL, R^2 = 0.93 at polyP wavelengths vs R^2 = 0.35 at DNA wavelengths) and resolves treatment- or genotype-dependent polyP accumulation (e.g., 25-fold increase in WT PAO1 at 5 mM vs 0 mM Ca2+, reduced 48% in ΔpcrP and restored by complementation), though non-polyP cellular fluorophores and the 550 vs 520 nm emission discrepancy limit absolute quantification.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12632274/",
+        "title": "The PA2803-encoded PcrP exhibits a novel non-catalytic function and contributes to polymyxin B resistance in P. aeruginosa",
+        "claim": "Validates Hoechst 33342 (NucBlue Live ReadyProbes Reagent) against DNA and 0.1-100 ug/mL polyP standards (R^2 = 0.93 at 415/550 nm vs 0.35 at 361/497 nm); mid-log BMM8 (+/- 5 mM CaCl2, stated as 580 uM Pi) cells pelleted (2,348 x g, 10 min), given one PBS wash, normalized to OD600 0.5, stained (500 uL cells + 100 uL NucBlue, 30 min RT), and read (200 uL, black 96-well plate, Biotek Synergy-Mx) at 415/550 nm Ex/Em normalized to OD600.",
+        "locator": "xml:#s2-23",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12632274/",
+        "title": "The PA2803-encoded PcrP exhibits a novel non-catalytic function and contributes to polymyxin B resistance in P. aeruginosa",
+        "claim": "Fig. 3C caption reports polyP quantification in WT, ΔpcrP, and ΔpcrP::pcrP grown in 0.58 mM Pi BMM8 +/- 5 mM Ca2+ using Hoechst 33342 (30 min RT, n = 3) with fluorescence measured at 415/520 nm (ex./em.).",
+        "locator": "xml:#s3-5",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12632274/",
+        "title": "The PA2803-encoded PcrP exhibits a novel non-catalytic function and contributes to polymyxin B resistance in P. aeruginosa",
+        "claim": "WT PAO1 grown in BMM8 (stated as 580 uM Pi) exhibited a 25-fold Ca2+-dependent increase in polyP at 5 mM Ca2+, reduced 48% in ΔpcrP and restored to WT levels by complementation.",
+        "locator": "xml:#s3-6",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Commercial polyP (0.1-100 ug/mL, Thermo #390932500) and DNA validation standards measured at polyP (415/550 nm) versus DNA (361/497 nm) Ex/Em wavelengths to verify polyP fluorescence specificity over DNA interference (R^2 = 0.93 vs 0.35).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12632274/",
+          "title": "The PA2803-encoded PcrP exhibits a novel non-catalytic function and contributes to polymyxin B resistance in P. aeruginosa",
+          "claim": "Validates Hoechst 33342 (NucBlue Live ReadyProbes Reagent) against DNA and 0.1-100 ug/mL polyP standards (R^2 = 0.93 at 415/550 nm vs 0.35 at 361/497 nm); mid-log BMM8 (+/- 5 mM CaCl2, stated as 580 uM Pi) cells pelleted (2,348 x g, 10 min), given one PBS wash, normalized to OD600 0.5, stained (500 uL cells + 100 uL NucBlue, 30 min RT), and read (200 uL, black 96-well plate, Biotek Synergy-Mx) at 415/550 nm Ex/Em normalized to OD600.",
+          "locator": "xml:#s2-23",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "Wild-type Pseudomonas aeruginosa PAO1, ΔpcrP deletion mutant, and genetically complemented ΔpcrP::pcrP strains assayed in parallel under 0 mM versus 5 mM CaCl2.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12632274/",
+          "title": "The PA2803-encoded PcrP exhibits a novel non-catalytic function and contributes to polymyxin B resistance in P. aeruginosa",
+          "claim": "Validates Hoechst 33342 (NucBlue Live ReadyProbes Reagent) against DNA and 0.1-100 ug/mL polyP standards (R^2 = 0.93 at 415/550 nm vs 0.35 at 361/497 nm); mid-log BMM8 (+/- 5 mM CaCl2, stated as 580 uM Pi) cells pelleted (2,348 x g, 10 min), given one PBS wash, normalized to OD600 0.5, stained (500 uL cells + 100 uL NucBlue, 30 min RT), and read (200 uL, black 96-well plate, Biotek Synergy-Mx) at 415/550 nm Ex/Em normalized to OD600.",
+          "locator": "xml:#s2-23",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12632274/",
+          "title": "The PA2803-encoded PcrP exhibits a novel non-catalytic function and contributes to polymyxin B resistance in P. aeruginosa",
+          "claim": "Fig. 3C caption reports polyP quantification in WT, ΔpcrP, and ΔpcrP::pcrP grown in 0.58 mM Pi BMM8 +/- 5 mM Ca2+ using Hoechst 33342 (30 min RT, n = 3) with fluorescence measured at 415/520 nm (ex./em.).",
+          "locator": "xml:#s3-5",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12632274/",
+          "title": "The PA2803-encoded PcrP exhibits a novel non-catalytic function and contributes to polymyxin B resistance in P. aeruginosa",
+          "claim": "WT PAO1 grown in BMM8 (stated as 580 uM Pi) exhibited a 25-fold Ca2+-dependent increase in polyP at 5 mM Ca2+, reduced 48% in ΔpcrP and restored to WT levels by complementation.",
+          "locator": "xml:#s3-6",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No unstained cell autofluorescence blank, no dye-only PBS reagent blank, and no enzymatic exopolyphosphatase-digested or polyP-kinase-null (Δppk) biological negative control were reported in s2-23 or s3-5."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Resolve the 415/550 nm (s2-23) versus 415/520 nm (s3-5 Fig. 3C) Ex/Em wavelength contradiction and the 0.49 mM (s2-1 recipe) versus 0.58 mM (s2-18, s2-23, s3-5, s3-6) BMM8 Pi concentration discrepancy; exact NucBlue reagent molar concentration, bandwidth/gain settings, and absolute polyP sample units are also omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T16:00:47Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/hoechst-33342-polyphosphate-fluorometric-assay/2026-12-10T160047Z-assay-microbio-curation-b404f6.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:39:49Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "history_file": "history/records/hoechst-33342-polyphosphate-fluorometric-assay/2026-12-10T163949Z-assay-microbio-curation-37c33d.yaml"
+    }
+  ]
+}

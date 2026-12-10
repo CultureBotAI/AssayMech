@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/manganese-lignin-peroxidase-spectrophotometric-assay.yaml",
+    "slug": "manganese-lignin-peroxidase-spectrophotometric-assay"
+  },
+  "session": {
+    "id": "2026-12-10T160105Z-assay-microbio-curation-ed38f8",
+    "timestamp": "2026-12-10T16:01:05Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "details": "Author Wave 3 operational microbiology characterization assay AssayMech:manganese-lignin-peroxidase-spectrophotometric-assay (Crude-supernatant manganese peroxidase (2,6-DMP) and lignin peroxidase (veratryl alcohol) spectrophotometric assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC10269927/ and pinned METPO metadata."
+    }
+  ]
+}

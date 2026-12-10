@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/cmc-congo-red-cellulase-assay.yaml",
+    "slug": "cmc-congo-red-cellulase-assay"
+  },
+  "session": {
+    "id": "2026-12-10T063713Z-assay-microbio-curation-5d5666",
+    "timestamp": "2026-12-10T06:37:13Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "details": "Author operational microbiology characterization assay AssayMech:cmc-congo-red-cellulase-assay (Carboxymethyl cellulose (CMC) Congo-red cellulase plate assay) grounded in verified primary method source https://pmc.ncbi.nlm.nih.gov/articles/PMC12043392/ and pinned METPO metadata."
+    }
+  ]
+}

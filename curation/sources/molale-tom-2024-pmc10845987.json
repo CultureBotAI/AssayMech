@@ -1,0 +1,25 @@
+{
+  "source_id": "molale-tom-2024-pmc10845987",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10845987/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s2-1": {
+      "section_title": "Bacterial isolates and description of treatment plants",
+      "facts": [
+        "Heterotrophic plate count bacterial isolates recovered from raw and treated drinking water at two South African treatment plants served as test organisms."
+      ]
+    },
+    "xml:#s2-3": {
+      "section_title": "Phenotypic pathogenicity assays",
+      "facts": [
+        "Isolates were cultured on McClung-Toabe egg yolk agar supplemented with 50% egg yolk mix (Merck) at 28-30 °C for 24 h and examined for egg yolk degradation to confirm lecithinase activity."
+      ]
+    },
+    "xml:#s3-2": {
+      "section_title": "Potential pathogenicity of the isolates",
+      "facts": [
+        "Table 2 reports lecithinase positivity across 105 tested isolates: NWC raw 18/20 (90%), NWC drinking 32/33 (97%), NWG raw 25/26 (96.2%), and NWG drinking 25/26 (96.2%), alongside internal count/P-value inconsistencies."
+      ]
+    }
+  }
+}

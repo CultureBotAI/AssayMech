@@ -1,0 +1,135 @@
+{
+  "id": "AssayMech:fluid-thioglycollate-aerobic-anaerobic-growth-assay",
+  "name": "Fluid thioglycollate and soybean-casein digest direct-inoculation sterility growth assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Detect viable culturable aerobic bacteria, anaerobic bacteria, yeasts, and fungi in test articles by direct inoculation into paired sterile Fluid Thioglycollate Medium (30-35 C, 14 days) and Soybean-Casein Digest Medium (CASO broth, 20-25 C, 14 days) following European Pharmacopoeia sterility-testing principles, scoring binary broth turbidity or sediment relative to uninoculated negative controls and positive growth-promotion controls.",
+  "limitations": [
+    "Antimicrobial agents present in test articles (e.g., ciprofloxacin-loaded implants) can inhibit microbial outgrowth and produce false-negative sterility results; the cited study explicitly excluded ciprofloxacin from test specimens and verified Bacillus subtilis growth in the presence of the matrix.",
+    "Turbidity/sediment scoring over 14 days provides binary presence/absence detection of culturable contaminants rather than quantitative CFU counts, species identification, or isolate oxygen-preference classification: FTM (30-35 C) supports both aerobic and anaerobic growth without scoring vertical redox depth bands, and CASO (20-25 C) differs in incubation temperature.",
+    "In the cited study, positive growth-promotion control was confirmed using aerobic Bacillus subtilis, whereas separate obligate-anaerobic (e.g., Clostridium sporogenes) and fungal positive controls were not explicitly reported in Section 2.9.",
+    "This record defines an operational pharmacopoeial direct-inoculation sterility growth assay (not an isolate oxygen-preference classifier; see AssayMech:semisolid-agar-oxygen-requirement-assay) and assigns no sterility result."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9228097/",
+      "title": "Individualized, Additively Manufactured Drug-Releasing External Ear Canal Implant for Prevention of Postoperative Restenosis: Development, In Vitro Testing, and Proof of Concept in an Individual Curative Trial",
+      "claim": "Triplicate samples in 5 mL CASO broth (20-25 C, 14 days) and 5 mL Fluid Thioglycollate Medium (30-35 C, 14 days) are monitored for turbidity/sediment alongside duplicate uninoculated negative controls and B. subtilis positive controls.",
+      "locator": "xml:#sec2dot9-pharmaceutics-14-01242",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9228097/",
+      "title": "Individualized, Additively Manufactured Drug-Releasing External Ear Canal Implant for Prevention of Postoperative Restenosis: Development, In Vitro Testing, and Proof of Concept in an Individual Curative Trial",
+      "claim": "Results confirm clarity of negative controls, visible turbidity in B. subtilis positive controls even with implant specimens present, and absence of growth in tested samples.",
+      "locator": "xml:#sec3dot3-pharmaceutics-14-01242",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000517",
+      "term_name": "grows in",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO grows in is an object property detected visually by turbidity or sediment formation over 14 days of incubation.",
+          "locator": "/graphs/0/nodes/1579",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Under laminar-airflow aseptic conditions, place triplicate test specimens into sterile tubes containing 5 mL Fluid Thioglycollate Medium (incubated at 30-35 C for 14 days for anaerobic and aerobic bacteria) and parallel tubes with 5 mL Soybean-Casein Digest Medium (CASO broth, incubated at 20-25 C for 14 days for aerobes, yeasts, and fungi) alongside duplicate pure-medium negative controls and Bacillus subtilis-spiked positive growth controls; inspect regularly over 14 days for turbidity or sediment.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9228097/",
+        "title": "Individualized, Additively Manufactured Drug-Releasing External Ear Canal Implant for Prevention of Postoperative Restenosis: Development, In Vitro Testing, and Proof of Concept in an Individual Curative Trial",
+        "claim": "Triplicate samples in 5 mL CASO broth (20-25 C, 14 days) and 5 mL Fluid Thioglycollate Medium (30-35 C, 14 days) are monitored for turbidity/sediment alongside duplicate uninoculated negative controls and B. subtilis positive controls.",
+        "locator": "xml:#sec2dot9-pharmaceutics-14-01242",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Viable aerobic bacteria, anaerobic bacteria, fungi, and yeasts capable of proliferating in reducing Fluid Thioglycollate and aerobic CASO liquid media.",
+    "readout": "Qualitative visual observation of broth turbidity or microbial sediment over a 14-day incubation period relative to clear negative controls and turbid positive controls.",
+    "interpretation": "Absence of turbidity/sediment over 14 days indicates no detectable culturable aerobic or anaerobic contamination ONLY when negative controls remain clear and positive controls demonstrate visible growth without matrix inhibition.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9228097/",
+        "title": "Individualized, Additively Manufactured Drug-Releasing External Ear Canal Implant for Prevention of Postoperative Restenosis: Development, In Vitro Testing, and Proof of Concept in an Individual Curative Trial",
+        "claim": "Triplicate samples in 5 mL CASO broth (20-25 C, 14 days) and 5 mL Fluid Thioglycollate Medium (30-35 C, 14 days) are monitored for turbidity/sediment alongside duplicate uninoculated negative controls and B. subtilis positive controls.",
+        "locator": "xml:#sec2dot9-pharmaceutics-14-01242",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9228097/",
+        "title": "Individualized, Additively Manufactured Drug-Releasing External Ear Canal Implant for Prevention of Postoperative Restenosis: Development, In Vitro Testing, and Proof of Concept in an Individual Curative Trial",
+        "claim": "Results confirm clarity of negative controls, visible turbidity in B. subtilis positive controls even with implant specimens present, and absence of growth in tested samples.",
+        "locator": "xml:#sec3dot3-pharmaceutics-14-01242",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Duplicate uninoculated pure-medium negative sterility controls (controlling aseptic filling) and duplicate positive growth controls spiked with Bacillus subtilis (plus verification that B. subtilis grows visibly in the presence of test specimens).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9228097/",
+          "title": "Individualized, Additively Manufactured Drug-Releasing External Ear Canal Implant for Prevention of Postoperative Restenosis: Development, In Vitro Testing, and Proof of Concept in an Individual Curative Trial",
+          "claim": "Triplicate samples in 5 mL CASO broth (20-25 C, 14 days) and 5 mL Fluid Thioglycollate Medium (30-35 C, 14 days) are monitored for turbidity/sediment alongside duplicate uninoculated negative controls and B. subtilis positive controls.",
+          "locator": "xml:#sec2dot9-pharmaceutics-14-01242",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9228097/",
+          "title": "Individualized, Additively Manufactured Drug-Releasing External Ear Canal Implant for Prevention of Postoperative Restenosis: Development, In Vitro Testing, and Proof of Concept in an Individual Curative Trial",
+          "claim": "Results confirm clarity of negative controls, visible turbidity in B. subtilis positive controls even with implant specimens present, and absence of growth in tested samples.",
+          "locator": "xml:#sec3dot3-pharmaceutics-14-01242",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No dedicated obligate-anaerobic positive control strain (e.g., Clostridium sporogenes per Ph. Eur. 2.6.1) was reported alongside the aerobic B. subtilis positive control in Section 2.9."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact Fluid Thioglycollate formulation (sodium thioglycollate, agar, resazurin redox zone threshold) is deferred to the VWR commercial medium specification and European Pharmacopoeia sterility procedure."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:38:01Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/fluid-thioglycollate-aerobic-anaerobic-growth-assay/2026-12-10T063801Z-assay-microbio-curation-ade3ee.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:18:32Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/fluid-thioglycollate-aerobic-anaerobic-growth-assay/2026-12-10T071832Z-assay-microbio-curation-79b41d.yaml"
+    }
+  ]
+}

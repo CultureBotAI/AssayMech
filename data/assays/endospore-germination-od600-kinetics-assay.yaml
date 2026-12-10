@@ -1,0 +1,158 @@
+{
+  "id": "AssayMech:endospore-germination-od600-kinetics-assay",
+  "name": "96-well microplate heat-activated endospore L-alanine germination OD600 reduction kinetics assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Measure real-time bacterial endospore germination kinetics in clear flat-bottom 96-well plates by normalizing purified phase-bright spores (>95% pure) to OD600 = 1.2 in 25 mM HEPES (pH 7.4), heat-activating at 70 °C for 30 min (ice 15 min), mixing 100 uL spores with 100 uL L-alanine germinant or HEPES buffer control (final OD600 = 0.6), and recording OD600 every 2 min for 5 h at 30 °C.",
+  "limitations": [
+    "Optical density loss measures early endospore cortex hydrolysis and rehydration (phase-bright to phase-dark refractility drop) and does not establish downstream vegetative outgrowth or viable CFU recovery.",
+    "Demonstrated in Bacillus subtilis 168 derivatives (Delta-cwlJ background testing sleB/ypeB alleles) with L-alanine germinant; exact plate-reader agitation settings, histodenz centrifuge g-force (15K rpm without rotor), reagent vendors, and tabulated numeric % OD600 drop values (plotted graphically in Figs. 4E, S4, S5) are omitted.",
+    "Source-internal concentration discrepancy: s4-3 mixes equal volumes (100 uL + 100 uL) of spores and 10 mM L-alanine stock (diluting L-Ala to 5 mM final alongside OD600 halving from 1.2 to 0.6), whereas Fig. 4E caption states spores were induced with '10 mM L-alanine'.",
+    "This record defines an operational kinetic spore-germination assay and assigns no germination phenotype to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13556211/",
+      "title": "Bacillus subtilis YpeB holds SleB inactive, preventing cortex peptidoglycan degradation during spore dormancy",
+      "claim": "Germination experiments represented at least three independent biological replicates of B. subtilis 168 derivatives.",
+      "locator": "xml:#s4-1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13556211/",
+      "title": "Bacillus subtilis YpeB holds SleB inactive, preventing cortex peptidoglycan degradation during spore dormancy",
+      "claim": "DSM agar spores (30 °C, 96 h) were histodenz-gradient purified (20%/50%, 15K rpm, 30 min, 4 °C) to >95% phase-bright purity and assayed within 72 h.",
+      "locator": "xml:#s4-2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13556211/",
+      "title": "Bacillus subtilis YpeB holds SleB inactive, preventing cortex peptidoglycan degradation during spore dormancy",
+      "claim": "Spores (OD600 = 1.2 in 25 mM HEPES pH 7.4) were heat-activated (70 °C, 30 min; ice 15 min), mixed 1:1 (100 uL + 100 uL) with 25 mM HEPES buffer control or 10 mM L-alanine stock (final OD600 = 0.6) in technical triplicate, and read at 600 nm every 2 min for 5 h at 30 °C on a Tecan Infinite M plex.",
+      "locator": "xml:#s4-3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13556211/",
+      "title": "Bacillus subtilis YpeB holds SleB inactive, preventing cortex peptidoglycan degradation during spore dormancy",
+      "claim": "Fig. 4E plots % OD600 reduction relative to t = 0 verifying wild-type vs suppressor germination kinetics (noting '10 mM L-alanine' caption vs 1:1 dilution in s4-3).",
+      "locator": "xml:#s2-4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13556211/",
+      "title": "Bacillus subtilis YpeB holds SleB inactive, preventing cortex peptidoglycan degradation during spore dormancy",
+      "claim": "Supplemental Fig. S4 presents companion spore-germination kinetics for mutant strains.",
+      "locator": "xml:#s2-2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13556211/",
+      "title": "Bacillus subtilis YpeB holds SleB inactive, preventing cortex peptidoglycan degradation during spore dormancy",
+      "claim": "Supplemental Fig. S5 presents companion spore-germination kinetics for additional sleB/ypeB mutants.",
+      "locator": "xml:#s2-3",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Purify Bacillus subtilis endospores from 96-h 30 °C DSM agar lawns through a 20%/50% histodenz density gradient (>95% phase-bright, used within 72 h), normalize to OD600 = 1.2 in 25 mM HEPES (pH 7.4), heat-activate at 70 °C for 30 min and chill on ice 15 min, dispense 100 uL into flat-bottom 96-well plates, add 100 uL of 10 mM L-alanine in 25 mM HEPES pH 7.4 (nominally 5 mM final by 1:1 mixing, though Fig. 4E states 10 mM) or 25 mM HEPES buffer negative control (final OD600 = 0.6) in technical triplicate (>=3 biological replicates), and record OD600 every 2 min for 5 h at 30 °C with intermittent agitation on a Tecan Infinite M plex reader.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13556211/",
+        "title": "Bacillus subtilis YpeB holds SleB inactive, preventing cortex peptidoglycan degradation during spore dormancy",
+        "claim": "Spores (OD600 = 1.2 in 25 mM HEPES pH 7.4) were heat-activated (70 °C, 30 min; ice 15 min), mixed 1:1 (100 uL + 100 uL) with 25 mM HEPES buffer control or 10 mM L-alanine stock (final OD600 = 0.6) in technical triplicate, and read at 600 nm every 2 min for 5 h at 30 °C on a Tecan Infinite M plex.",
+        "locator": "xml:#s4-3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13556211/",
+        "title": "Bacillus subtilis YpeB holds SleB inactive, preventing cortex peptidoglycan degradation during spore dormancy",
+        "claim": "DSM agar spores (30 °C, 96 h) were histodenz-gradient purified (20%/50%, 15K rpm, 30 min, 4 °C) to >95% phase-bright purity and assayed within 72 h.",
+        "locator": "xml:#s4-2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13556211/",
+        "title": "Bacillus subtilis YpeB holds SleB inactive, preventing cortex peptidoglycan degradation during spore dormancy",
+        "claim": "Germination experiments represented at least three independent biological replicates of B. subtilis 168 derivatives.",
+        "locator": "xml:#s4-1",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Loss of endospore optical refractility (phase-bright to phase-dark transition during core hydration and cortex lysis) triggered by L-alanine.",
+    "readout": "Kinetic percent reduction (%) in OD600 relative to time 0 monitored every 2 min over 5 h (Fig. 4E shows restoration of wild-type-like rapid OD600 reduction in sleB/ypeB suppressor alleles in the Delta-cwlJ background; s4-3 specifies 25 mM HEPES pH 7.4 buffer-only controls, while numeric/visual buffer-curve outcomes are not reported in Fig. 4E caption).",
+    "unit": "%",
+    "interpretation": "A rapid drop in normalized OD600 upon germinant addition (absent in HEPES buffer-only negative controls) quantifies endospore germination rate and extent; phase-contrast microscopy or plating is required to confirm outgrowth.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13556211/",
+        "title": "Bacillus subtilis YpeB holds SleB inactive, preventing cortex peptidoglycan degradation during spore dormancy",
+        "claim": "Spores (OD600 = 1.2 in 25 mM HEPES pH 7.4) were heat-activated (70 °C, 30 min; ice 15 min), mixed 1:1 (100 uL + 100 uL) with 25 mM HEPES buffer control or 10 mM L-alanine stock (final OD600 = 0.6) in technical triplicate, and read at 600 nm every 2 min for 5 h at 30 °C on a Tecan Infinite M plex.",
+        "locator": "xml:#s4-3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13556211/",
+        "title": "Bacillus subtilis YpeB holds SleB inactive, preventing cortex peptidoglycan degradation during spore dormancy",
+        "claim": "Fig. 4E plots % OD600 reduction relative to t = 0 verifying wild-type vs suppressor germination kinetics (noting '10 mM L-alanine' caption vs 1:1 dilution in s4-3).",
+        "locator": "xml:#s2-4",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "25 mM HEPES (pH 7.4) germinant-free buffer negative control specified in s4-3 paired with wild-type sleB-ypeB allele comparator in the Delta-cwlJ background (Fig. 4E; all Fig. 4E strains lack cwlJ).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13556211/",
+          "title": "Bacillus subtilis YpeB holds SleB inactive, preventing cortex peptidoglycan degradation during spore dormancy",
+          "claim": "Spores (OD600 = 1.2 in 25 mM HEPES pH 7.4) were heat-activated (70 °C, 30 min; ice 15 min), mixed 1:1 (100 uL + 100 uL) with 25 mM HEPES buffer control or 10 mM L-alanine stock (final OD600 = 0.6) in technical triplicate, and read at 600 nm every 2 min for 5 h at 30 °C on a Tecan Infinite M plex.",
+          "locator": "xml:#s4-3",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13556211/",
+          "title": "Bacillus subtilis YpeB holds SleB inactive, preventing cortex peptidoglycan degradation during spore dormancy",
+          "claim": "Fig. 4E plots % OD600 reduction relative to t = 0 verifying wild-type vs suppressor germination kinetics (noting '10 mM L-alanine' caption vs 1:1 dilution in s4-3).",
+          "locator": "xml:#s2-4",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO commit 800c9d27913158efdf466edf2cd710dbf1ce893f has no endospore germination phenotype class (sporulation refers to spore formation rather than germination)."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Plate-reader agitation speed/mode, centrifuge rotor/g-force for histodenz purification (15K rpm), L-alanine/plate vendor, reconciliation of 5 mM vs 10 mM final L-alanine, and tabulated numeric % OD600 reductions are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:36:08Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/endospore-germination-od600-kinetics-assay/2026-12-10T133608Z-assay-microbio-curation-8d00f1.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:11:25Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/endospore-germination-od600-kinetics-assay/2026-12-10T141125Z-assay-microbio-curation-18709b.yaml"
+    }
+  ]
+}

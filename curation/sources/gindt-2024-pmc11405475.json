@@ -1,0 +1,49 @@
+{
+  "source_id": "gindt-2024-pmc11405475",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11405475/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#Sec10": {
+      "section_title": "Bioinformatic prediction of the central energy and carbon metabolism of P. vulgatus during growth on xylose",
+      "facts": [
+        "Reconstructs P. vulgatus xylose central carbon metabolism dividing at PEP into a fermentative branch (lactate, formate, acetate) and an endogenous fumarate-reduction branch (succinate, propionate)."
+      ]
+    },
+    "xml:#Sec11": {
+      "section_title": "Deletion of the methylmalonyl-CoA mutase to prevent propionate formation",
+      "facts": [
+        "Fig. 2 correlates supernatant metabolites (at least 20 cultures) to dry weight (345 mg/L at OD600 1.0): WT produced 3.9 +/- 0.14 mmol succinate/gDW and 9.7 mmol acetate/gDW plus propionate, whereas Δmcm eliminated propionate and produced 7.6 +/- 0.13 mmol succinate/gDW and 10 mmol acetate/gDW."
+      ]
+    },
+    "xml:#Sec12": {
+      "section_title": "Elimination of unwanted by-products through deletion of ldh and pfl",
+      "facts": [
+        "Twelve cultures per strain (Fig. 3) showed Δmcm Δldh eliminated propionate and lactate (8.3 +/- 0.3 mmol succinate/gDW, 11.9 mmol acetate/gDW, 2.6 vs WT 2.1 mmol formate/gDW) and Δmcm Δldh Δpfl eliminated propionate, lactate, and formate (9.0 mmol succinate/gDW [no SD], 11.4 +/- 0.5 mmol acetate/gDW)."
+      ]
+    },
+    "xml:#Sec13": {
+      "section_title": "Overexpression of the gene encoding the transketolase",
+      "facts": [
+        "Across at least 12 cultures (Fig. 5), tkt overexpression in the triple mutant yielded 10.9 +/- 0.4 mmol succinate/gDW (2.8-fold WT) with no detectable formate, lactate, or propionate."
+      ]
+    },
+    "xml:#Sec14": {
+      "section_title": "Discussion",
+      "facts": [
+        "Discussion notes Bacteroides/Phocaeicola perform mixed-acid fermentation forming succinate, propionate, acetate, lactate, and formate, and reports WT lactate production of 0.15 mmol/gDW under the defined conditions."
+      ]
+    },
+    "xml:#Sec3": {
+      "section_title": "Bacterial strains and culture conditions",
+      "facts": [
+        "P. vulgatus DSM 1447 strains grew anaerobically at 37 °C in N2/CO2 (80%/20%) butyl-stoppered serum flasks in modified DMMX supplemented with 18 mM xylose, 0.5 g/L L-cysteine, 1 uL/L vitamin K1, 1 mL/L vitamin solution, 5 mg/L hemin, and 2 mM potassium butyrate, monitoring OD600."
+      ]
+    },
+    "xml:#Sec7": {
+      "section_title": "HPLC analysis of culture supernatants",
+      "facts": [
+        "1 mL samples from at least 12 exponential-phase cultures were centrifuged (10,000 rpm, 2 min, 10 °C) and supernatants analyzed on a Knauer Smartline HPLC (Aminex HPX-87H 300 x 7.8 mm, 5 mM H2SO4, 65 °C, 1.2 mL/min, refractive index detector) using calibration curves."
+      ]
+    }
+  }
+}

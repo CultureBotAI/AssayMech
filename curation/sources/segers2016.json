@@ -1,0 +1,31 @@
+{
+  "source_id": "segers2016",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4988216/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec2-2": {
+      "section_title": "Growth at steady-state aw.",
+      "facts": [
+        "MEA with 0%-50% glycerol (aw 0.99-0.75, verified pre- and post-growth with Novasina labmaster-aw) is inoculated with 3 uL of 1 x 10^6 conidia/mL in ACES/Tween 80 buffer and colony diameters are measured 3x/week for 3 weeks for linear regression growth speed."
+      ]
+    },
+    "xml:#sec3-1": {
+      "section_title": "Minimal and optimal water activities for fungal growth.",
+      "facts": [
+        "Determines optimal radial growth speed (mm/day at aw 0.96-0.98) and minimal permissive aw (0.80-0.82) across tested indoor fungi."
+      ]
+    },
+    "xml:#sec4": {
+      "section_title": "DISCUSSION",
+      "facts": [
+        "Discussion emphasizes temperature dependence of minimal aw (25 C vs 30 C) and contrasts static aw growth with dynamic relative-humidity desiccation survival."
+      ]
+    },
+    "xml:#sec2-1": {
+      "section_title": "Organisms and growth conditions.",
+      "facts": [
+        "Test fungal strains (Aspergillus niger N402, Cladosporium halotolerans CBS 139586, Penicillium rubens CBS 401.92) are routinely cultivated at 25 C on DG18 agar (aw = 0.96)."
+      ]
+    }
+  }
+}

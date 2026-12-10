@@ -1,0 +1,125 @@
+{
+  "id": "AssayMech:gelatin-liquefaction-hydrolysis-assay",
+  "name": "Nutrient-gelatin liquefaction gelatinase hydrolysis tube assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Detect extracellular microbial gelatinase activity by heavily stab-inoculating nutrient-gelatin tubes (120 g/L gelatin), incubating at 37 C for 72 h, chilling tubes at 4 C for 30 min alongside an uninoculated solidifying control tube, and tilting to test whether gelatin remains liquefied.",
+  "limitations": [
+    "Because gelatin melts spontaneously above ~25-28 C, tubes incubated at 37 C are always liquid at incubation temperature; chilling at 4 C for 30 min until the uninoculated control tube resolidifies is mandatory before scoring liquefaction.",
+    "Slow gelatinase producers can require prolonged incubation (up to 7-14 days in extended protocols) beyond the 72 h window used in the cited study.",
+    "The cited formulation adjusted nutrient gelatin to pH 10.5 with 20% Na2CO3 for alkaliphilic isolates; neutrophilic organisms require neutral pH (~6.8-7.0).",
+    "This record defines an operational gelatinase assay and assigns no gelatin-hydrolysis result to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+      "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+      "claim": "Heavy inocula are stabbed into nutrient gelatin (5 g/L peptone, 3 g/L beef extract, 120 g/L gelatin), incubated at 37 C for 72 h, chilled at 4 C for 30 min, and tilted; liquid medium relative to a solid uninoculated control indicates gelatin hydrolysis.",
+      "locator": "xml:#mbo370058-sec-0180",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000013",
+      "term_name": "hydrolyzes",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO hydrolyzes is an object property assessed operationally by irreversible enzymatic liquefaction of 120 g/L nutrient gelatin.",
+          "locator": "/graphs/0/nodes/1468",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000302",
+      "term_name": "shows activity of",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO shows activity of is an object property tested operationally for extracellular gelatinase/protease activity.",
+          "locator": "/graphs/0/nodes/1561",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Prepare nutrient-gelatin medium tubes (5 g/L peptone, 3 g/L beef extract, 120 g/L gelatin; pH adjusted for target organism, pH 10.5 for alkaliphiles in the cited study), stab-inoculate heavily with each isolate, incubate at 37 C for 72 h alongside an uninoculated control tube, refrigerate all tubes at 4 C for 30 min, gently tilt, and score persistent liquid state vs solid resolidification.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+        "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+        "claim": "Heavy inocula are stabbed into nutrient gelatin (5 g/L peptone, 3 g/L beef extract, 120 g/L gelatin), incubated at 37 C for 72 h, chilled at 4 C for 30 min, and tilted; liquid medium relative to a solid uninoculated control indicates gelatin hydrolysis.",
+        "locator": "xml:#mbo370058-sec-0180",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Irreversible enzymatic proteolysis of collagen-derived gelatin eliminating cold-induced gelation.",
+    "readout": "Qualitative physical state (liquid flow upon gentle tilting vs solid gel) after 30 min refrigeration at 4 C compared with the resolidified uninoculated control tube.",
+    "interpretation": "Medium remaining liquid after 30 min at 4 C while the uninoculated control tube is completely solid indicates gelatin hydrolysis (gelatinase-positive); complete resolidification indicates no detectable gelatin hydrolysis within 72 h.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+        "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+        "claim": "Heavy inocula are stabbed into nutrient gelatin (5 g/L peptone, 3 g/L beef extract, 120 g/L gelatin), incubated at 37 C for 72 h, chilled at 4 C for 30 min, and tilted; liquid medium relative to a solid uninoculated control indicates gelatin hydrolysis.",
+        "locator": "xml:#mbo370058-sec-0180",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Uninoculated nutrient-gelatin control tube incubated at 37 C and refrigerated at 4 C for 30 min in parallel to verify normal cold resolidification.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+          "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+          "claim": "Heavy inocula are stabbed into nutrient gelatin (5 g/L peptone, 3 g/L beef extract, 120 g/L gelatin), incubated at 37 C for 72 h, chilled at 4 C for 30 min, and tilted; liquid medium relative to a solid uninoculated control indicates gelatin hydrolysis.",
+          "locator": "xml:#mbo370058-sec-0180",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "The cited study included an uninoculated resolidification control but did not report known gelatinase-positive and gelatinase-negative reference control strains."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact medium fill volume per tube and autoclaving sterilization cycle (to avoid thermal gelatin degradation) are not stated in the cited section."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:38:08Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/gelatin-liquefaction-hydrolysis-assay/2026-12-10T063808Z-assay-microbio-curation-0f0330.yaml"
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "id": "AssayMech:onpg-beta-galactosidase-assay",
+  "name": "o-Nitrophenyl-beta-D-galactopyranoside (ONPG) colorimetric beta-galactosidase assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify microbial beta-galactosidase catalytic activity by incubating enzyme preparation with 5 mM ortho-nitrophenyl-beta-D-galactopyranoside (ONPG) in 50 mM McIlvaine buffer (pH 6.5) at 40 C for 10 min, stopping the reaction with 2 M Na2CO3, and measuring liberated yellow o-nitrophenolate absorbance at 410 nm.",
+  "limitations": [
+    "ONPG is a chromogenic synthetic substrate whose catalytic efficiency differs from natural lactose (the cited study measured Km = 1.4 mM and Kcat/Km = 219.7 s^-1 mM^-1 for ONPG vs Km = 12.92 mM and Kcat/Km = 7.1 s^-1 mM^-1 for lactose); note also a source-internal buffer/pH shift across sections preserved without reconciliation: Sec10 uses 50 mM McIlvaine buffer (pH 6.5), Sec14/Sec16 use 50 mM (potassium) phosphate buffer (pH 7.5), and Sec27 Table 5 states 50 mM sodium phosphate buffer (pH 7.8).",
+    "High product concentrations (D-galactose) competitively inhibit beta-galactosidase activity, and divalent cations (Mg2+, Mn2+), chelators (EDTA), or anionic detergents (SDS) strongly modulate measured activity.",
+    "The cited enzymatic assay uses clarified/purified enzyme extract rather than intact permeabilized whole cells, so whole-cell lactose transport (LacY permease) is not tested.",
+    "This record defines an operational beta-galactosidase activity assay and assigns no organism-level outcome."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7710787/",
+      "title": "Activation of LacZ gene in Escherichia coli DH5α via α-complementation mechanism for β-galactosidase production and its biochemical characterizations",
+      "claim": "25 uL enzyme is incubated with 225 uL of 5 mM ONPG in 50 mM McIlvaine buffer (pH 6.5) at 40 C for 10 min, stopped with 750 uL 2 M Na2CO3, and read at 410 nm (1 U = 1 umol product per min).",
+      "locator": "xml:#Sec10",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7710787/",
+      "title": "Activation of LacZ gene in Escherichia coli DH5α via α-complementation mechanism for β-galactosidase production and its biochemical characterizations",
+      "claim": "In effector assays, enzyme activity measured without added cations or reagents serves as the 100% reference control.",
+      "locator": "xml:#Sec14",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7710787/",
+      "title": "Activation of LacZ gene in Escherichia coli DH5α via α-complementation mechanism for β-galactosidase production and its biochemical characterizations",
+      "claim": "Kinetic characterization demonstrates higher catalytic efficiency toward ONPG (Km 1.4 mM) than natural lactose (Km 12.92 mM) and notes competitive D-galactose product inhibition.",
+      "locator": "xml:#Sec27",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7710787/",
+      "title": "Activation of LacZ gene in Escherichia coli DH5α via α-complementation mechanism for β-galactosidase production and its biochemical characterizations",
+      "locator": "xml:#Sec16",
+      "claim": "Kinetic parameters on ONPG and lactose were determined in 50 mM potassium phosphate buffer (pH 7.5) at 40 C.",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7710787/",
+      "title": "Activation of LacZ gene in Escherichia coli DH5α via α-complementation mechanism for β-galactosidase production and its biochemical characterizations",
+      "locator": "xml:#Sec23",
+      "claim": "Purification results express beta-galactosidase activity in U/mL and specific activity in U/mg protein (Table 3).",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7710787/",
+      "title": "Activation of LacZ gene in Escherichia coli DH5α via α-complementation mechanism for β-galactosidase production and its biochemical characterizations",
+      "locator": "xml:#Sec25",
+      "claim": "Section Sec25 (Table 4 and dose-titration text) shows Mg2+ and Mn2+ activate beta-galactosidase (10 mM in Table 4; optimal 5.0 mM Mn2+ and 2.5 mM Mg2+ in text), whereas chelating agent EDTA and anionic detergent SDS strongly inhibit activity.",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000302",
+      "term_name": "shows activity of",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO shows activity of is an object property quantified operationally for beta-galactosidase via ONPG hydrolysis.",
+          "locator": "/graphs/0/nodes/1561",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000013",
+      "term_name": "hydrolyzes",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO hydrolyzes is an object property tested operationally by cleavage of the synthetic beta-galactoside substrate ONPG.",
+          "locator": "/graphs/0/nodes/1468",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Add 25 uL enzyme preparation to 225 uL of 5 mM ONPG in 50 mM McIlvaine buffer (pH 6.5), incubate at 40 C for 10 min, quench with 750 uL of 2 M Na2CO3 to halt catalysis and develop yellow o-nitrophenolate color, and read absorbance at 410 nm (defining 1 U as the enzyme amount liberating 1 umol o-nitrophenol per minute under assay conditions).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7710787/",
+        "title": "Activation of LacZ gene in Escherichia coli DH5α via α-complementation mechanism for β-galactosidase production and its biochemical characterizations",
+        "claim": "25 uL enzyme is incubated with 225 uL of 5 mM ONPG in 50 mM McIlvaine buffer (pH 6.5) at 40 C for 10 min, stopped with 750 uL 2 M Na2CO3, and read at 410 nm (1 U = 1 umol product per min).",
+        "locator": "xml:#Sec10",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Enzymatic hydrolysis of ortho-nitrophenyl-beta-D-galactopyranoside (ONPG) releasing o-nitrophenolate.",
+    "readout": "Spectrophotometric absorbance at 410 nm converted to beta-galactosidase activity units (1 U = 1 umol o-nitrophenol released per min under defined assay conditions; specific activity in U/mg protein using Bradford protein assay).",
+    "unit": "U/mL",
+    "interpretation": "Higher A410 and calculated U/mL indicate faster beta-galactosidase-catalyzed ONPG cleavage; interpret substrate kinetics separately from natural lactose hydrolysis because affinity and turnover differ markedly.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7710787/",
+        "title": "Activation of LacZ gene in Escherichia coli DH5α via α-complementation mechanism for β-galactosidase production and its biochemical characterizations",
+        "claim": "25 uL enzyme is incubated with 225 uL of 5 mM ONPG in 50 mM McIlvaine buffer (pH 6.5) at 40 C for 10 min, stopped with 750 uL 2 M Na2CO3, and read at 410 nm (1 U = 1 umol product per min).",
+        "locator": "xml:#Sec10",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7710787/",
+        "title": "Activation of LacZ gene in Escherichia coli DH5α via α-complementation mechanism for β-galactosidase production and its biochemical characterizations",
+        "claim": "Kinetic characterization demonstrates higher catalytic efficiency toward ONPG (Km 1.4 mM) than natural lactose (Km 12.92 mM) and notes competitive D-galactose product inhibition.",
+        "locator": "xml:#Sec27",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7710787/",
+        "title": "Activation of LacZ gene in Escherichia coli DH5α via α-complementation mechanism for β-galactosidase production and its biochemical characterizations",
+        "locator": "xml:#Sec23",
+        "claim": "Purification results express beta-galactosidase activity in U/mL and specific activity in U/mg protein (Table 3).",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "In cation and chemical-effector assays, baseline enzymatic activity assayed without added metal ions or chemical reagents is used as the 100% control.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7710787/",
+          "title": "Activation of LacZ gene in Escherichia coli DH5α via α-complementation mechanism for β-galactosidase production and its biochemical characterizations",
+          "claim": "In effector assays, enzyme activity measured without added cations or reagents serves as the 100% reference control.",
+          "locator": "xml:#Sec14",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7710787/",
+          "title": "Activation of LacZ gene in Escherichia coli DH5α via α-complementation mechanism for β-galactosidase production and its biochemical characterizations",
+          "locator": "xml:#Sec25",
+          "claim": "Section Sec25 (Table 4 and dose-titration text) shows Mg2+ and Mn2+ activate beta-galactosidase (10 mM in Table 4; optimal 5.0 mM Mn2+ and 2.5 mM Mg2+ in text), whereas chelating agent EDTA and anionic detergent SDS strongly inhibit activity.",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "Section Sec10 does not explicitly report a no-enzyme substrate-blank tube or standard o-nitrophenol molar extinction coefficient calibration curve."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact molar extinction coefficient of o-nitrophenolate at 410 nm in the Na2CO3-quenched McIlvaine matrix is not stated in Sec10; note Sec10 defines 1 U as releasing '1 umol of oNPG per minute' (meaning liberated o-nitrophenol product)."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:40:26Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/onpg-beta-galactosidase-assay/2026-12-10T064026Z-assay-microbio-curation-8bc668.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:19:46Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/onpg-beta-galactosidase-assay/2026-12-10T071946Z-assay-microbio-curation-6c5f9d.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:34:07Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Resolve residual minor wording notes from independent re-review",
+      "history_file": "history/records/onpg-beta-galactosidase-assay/2026-12-10T073407Z-assay-microbio-curation-1f258b.yaml"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/simulated-gastric-intestinal-acid-bile-survival-assay.yaml",
+    "slug": "simulated-gastric-intestinal-acid-bile-survival-assay"
+  },
+  "session": {
+    "id": "2026-12-10T134218Z-assay-microbio-curation-84158f",
+    "timestamp": "2026-12-10T13:42:18Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "details": "Author Wave 2 operational microbiology characterization assay AssayMech:simulated-gastric-intestinal-acid-bile-survival-assay (Simulated gastric fluid (pH 2.5 pepsin) and intestinal fluid (3% ox-gall pancreatin) CFU survival assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC11003902/ and pinned METPO metadata."
+    }
+  ]
+}

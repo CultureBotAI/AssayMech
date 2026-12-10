@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/surface-desiccation-survival-cfu-assay.yaml",
+    "slug": "surface-desiccation-survival-cfu-assay"
+  },
+  "session": {
+    "id": "2026-12-10T134317Z-assay-microbio-curation-5da9a6",
+    "timestamp": "2026-12-10T13:43:17Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "details": "Author Wave 2 operational microbiology characterization assay AssayMech:surface-desiccation-survival-cfu-assay (Controlled 31% RH glass-coverslip long-term bacterial desiccation survival CFU assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC3148234/ and pinned METPO metadata."
+    }
+  ]
+}

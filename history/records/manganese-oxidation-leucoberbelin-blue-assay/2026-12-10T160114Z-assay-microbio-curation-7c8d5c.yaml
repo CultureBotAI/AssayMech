@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/manganese-oxidation-leucoberbelin-blue-assay.yaml",
+    "slug": "manganese-oxidation-leucoberbelin-blue-assay"
+  },
+  "session": {
+    "id": "2026-12-10T160114Z-assay-microbio-curation-7c8d5c",
+    "timestamp": "2026-12-10T16:01:14Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "details": "Author Wave 3 operational microbiology characterization assay AssayMech:manganese-oxidation-leucoberbelin-blue-assay (Leucoberbelin blue (LBB) colorimetric Mn(II) oxidation assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC11708043/ and pinned METPO metadata."
+    }
+  ]
+}

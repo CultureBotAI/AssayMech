@@ -1,0 +1,126 @@
+{
+  "id": "AssayMech:nacl-salinity-growth-tolerance-assay",
+  "name": "Graded NaCl salinity growth tolerance assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify microbial salt tolerance and halophily preference by cultivating isolates in liquid R2A medium supplemented with graded NaCl concentrations (0%-5% w/v at 1% increments) and measuring growth by optical density at 600 nm (OD600).",
+  "limitations": [
+    "The upper bound tested in the cited study (0%-5% w/v NaCl) detects salt-sensitive and mildly halotolerant/slight-halophilic ranges; moderate or extreme halophiles require extended NaCl gradients (e.g., up to 15%-30% w/v NaCl).",
+    "Distinguishing halotolerance (grows at 0% NaCl and tolerates added NaCl) from obligate halophily (requires >0% NaCl) requires confirming negligible residual sodium chloride in the basal 0% medium.",
+    "NaCl imposes both osmotic and specific Na+/Cl- ionic stress and therefore differs from non-ionic osmotic tolerance (such as high glycerol or glucose).",
+    "This record defines an operational NaCl-gradient growth assay and assigns no halophily phenotype to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12654729/",
+      "title": "Neobacillus terrisolis sp. nov. and Neobacillus solisequens sp. nov. Isolated from Soil",
+      "claim": "NaCl tolerance is evaluated in liquid R2A medium supplemented with 0%-5% (w/v) NaCl in 1% increments, with cell growth quantified by OD600.",
+      "locator": "xml:#sec2dot2-microorganisms-13-02437",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12654729/",
+      "title": "Neobacillus terrisolis sp. nov. and Neobacillus solisequens sp. nov. Isolated from Soil",
+      "claim": "Results report strain-specific NaCl tolerance ranges (0%-4% and 0%-3% w/v) and optimal NaCl concentration (0% w/v).",
+      "locator": "xml:#sec3dot1-microorganisms-13-02437",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1000629",
+      "term_name": "halophily preference",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO halophily preference is the qualitative salt-requirement/tolerance phenotype assessed across 0%-5% (w/v) NaCl.",
+          "locator": "/graphs/0/nodes/1139",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:1000532",
+      "term_name": "salinity phenotype with numerical limits",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO salinity phenotype with numerical limits captures the quantitative minimum, optimum, and maximum permissive NaCl concentrations (% w/v).",
+          "locator": "/graphs/0/nodes/1106",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Prepare liquid R2A medium supplemented with 0%, 1%, 2%, 3%, 4%, and 5% (w/v) NaCl (1% increments), inoculate the test strain, incubate under standardized conditions, and quantify growth spectrophotometrically via OD600 on a UV/Vis spectrophotometer.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12654729/",
+        "title": "Neobacillus terrisolis sp. nov. and Neobacillus solisequens sp. nov. Isolated from Soil",
+        "claim": "NaCl tolerance is evaluated in liquid R2A medium supplemented with 0%-5% (w/v) NaCl in 1% increments, with cell growth quantified by OD600.",
+        "locator": "xml:#sec2dot2-microorganisms-13-02437",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Microbial growth support and optimal salinity across graded NaCl concentrations (% w/v).",
+    "readout": "Spectrophotometric optical density at 600 nm (OD600) across NaCl concentrations, summarized as permissive NaCl growth range and optimal NaCl concentration in % (w/v).",
+    "unit": "% (w/v) NaCl (and OD600)",
+    "interpretation": "Growth at 0% NaCl through higher NaCl percentages indicates halotolerance, whereas absence of growth at 0% NaCl with growth at elevated NaCl indicates halophily; report exact tested upper concentration limit and step size.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12654729/",
+        "title": "Neobacillus terrisolis sp. nov. and Neobacillus solisequens sp. nov. Isolated from Soil",
+        "claim": "NaCl tolerance is evaluated in liquid R2A medium supplemented with 0%-5% (w/v) NaCl in 1% increments, with cell growth quantified by OD600.",
+        "locator": "xml:#sec2dot2-microorganisms-13-02437",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12654729/",
+        "title": "Neobacillus terrisolis sp. nov. and Neobacillus solisequens sp. nov. Isolated from Soil",
+        "claim": "Results report strain-specific NaCl tolerance ranges (0%-4% and 0%-3% w/v) and optimal NaCl concentration (0% w/v).",
+        "locator": "xml:#sec3dot1-microorganisms-13-02437",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "Section 2.2 does not explicitly report uninoculated NaCl-matched R2A blanks or replicate numbers."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact incubation temperature, incubation duration for the NaCl series, and basal trace Na+ content of 0%-supplemented R2A medium are not specified in Section 2.2."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:39:56Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/nacl-salinity-growth-tolerance-assay/2026-12-10T063956Z-assay-microbio-curation-ecdbe3.yaml"
+    }
+  ]
+}

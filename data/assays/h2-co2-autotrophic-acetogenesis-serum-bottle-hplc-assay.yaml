@@ -1,0 +1,215 @@
+{
+  "id": "AssayMech:h2-co2-autotrophic-acetogenesis-serum-bottle-hplc-assay",
+  "name": "Pressurized H2/CO2 and CO/CO2 anaerobic serum-bottle acetogenesis HPLC-RID assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Assess anaerobic Wood-Ljungdahl autotrophic acetogenesis in 260-mL serum bottles containing 50 mL modified PETC medium pressurized to 0.2 MPa with 75% H2 / 25% CO2 or 80% CO / 20% CO2 (37 °C, 100 rpm, 5-7 days) by periodic OD600 growth monitoring and HPLC-RID quantification of acetate and ethanol titers (g/l and g·l^-1·OD600^-1).",
+  "limitations": [
+    "Because the model organism Clostridium ljungdahlii DSM 13528 co-produces both acetate and ethanol via the Wood-Ljungdahl pathway under pressurized CO2/H2 and CO/CO2 (with control ethanol reaching ~1 g/l in Sec14 Fig. 5), this protocol measures Wood-Ljungdahl acetogenesis (METPO:1000845) rather than strict homoacetogenesis (METPO:1000846, where acetate is the sole reduced end product).",
+    "Modified PETC medium composition is delegated to Leang et al. (2013) without inline disclosure of any trace organic constituents, no carbon-free N2-headspace negative growth control or abiotic serum-bottle blank is reported, and headspace H2/CO/CO2 consumption is not quantified, so gas-dependent autotrophic biomass assimilation is not isolated from basal medium carryover.",
+    "Source-internal reporting discrepancies: Sec7 specifies two vector control plasmids (pMTL-Tet3n0-Control or pMTL-IPL12-Control) without stating bottle replicate count, whereas Sec13 Fig. 2 cites only pMTL-IPL12-Control and prints 'hytE1' in the caption vs 'hytE' in prose, and Sec14 displays nearly all acetate and ethanol concentrations graphically (Figs. 3-6, cultured in triplicate) with only one prose concentration value (1 g/l ethanol).",
+    "This record defines an operational anaerobic gas-fermentation assay and assigns no acetogenesis outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12852162/",
+      "title": "Elucidating the roles of essential genes in autotrophic metabolism and cell morphology of Clostridium ljungdahlii by CRISPRi",
+      "claim": "C. ljungdahlii DSM 13528 and derived strains were maintained anaerobically in YTF medium in a COY anaerobic chamber at 37 °C; autotrophic fermentation used modified PETC medium (Leang et al. 2013) with 80% CO / 20% CO2 (PETC[CO/CO2]) or 25% CO2 / 75% H2 (PETC[CO2/H2]) pressurized to 0.2 MPa (vs 5 g/l fructose for heterotrophic growth), with 5 ug/ml clarithromycin when needed.",
+      "locator": "xml:#Sec3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12852162/",
+      "title": "Elucidating the roles of essential genes in autotrophic metabolism and cell morphology of Clostridium ljungdahlii by CRISPRi",
+      "claim": "Autotrophic fermentations used 50 ml PETC medium in 260-ml serum bottles pressurized to 0.2 MPa with CO/CO2 or CO2/H2, supplemented with 5 ug/ml clarithromycin and 10 ng/ml aTc, inoculated with substrate-adapted mid-log cultures at OD600 = 0.01 alongside pMTL-Tet3n0-Control or pMTL-IPL12-Control strains, incubated overnight at 37 °C then shaken at 100 rpm for 5-7 days with 12-h (exponential) or 24-h sampling.",
+      "locator": "xml:#Sec7",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12852162/",
+      "title": "Elucidating the roles of essential genes in autotrophic metabolism and cell morphology of Clostridium ljungdahlii by CRISPRi",
+      "claim": "Centrifuged culture supernatants (1 ml) were 0.22-um syringe-filtered and 10 uL injected onto an Agilent 1200 HPLC (HPX-87H 300 x 7.8 mm column at 40 °C, RID 1 A detector, 5 mM H2SO4 at 0.6 ml/min) calibrated with pure compounds, reporting titers in g/l and biomass-normalized g·l^-1·OD600^-1.",
+      "locator": "xml:#Sec8",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12852162/",
+      "title": "Elucidating the roles of essential genes in autotrophic metabolism and cell morphology of Clostridium ljungdahlii by CRISPRi",
+      "claim": "Wood-Ljungdahl pathway converts CO2/CO or CO2/H2 into acetyl-CoA for synthesis of main products (acetate and ethanol) and biomass; CRISPRi knockdowns of fdhA, hytC, and hytE (printed 'hytE1' in Fig. 2 caption) were compared against pMTL-IPL12-Control under PETC[CO/CO2], PETC[CO2/H2], and PETC[Fructose] (representative of three replicates).",
+      "locator": "xml:#Sec13",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12852162/",
+      "title": "Elucidating the roles of essential genes in autotrophic metabolism and cell morphology of Clostridium ljungdahlii by CRISPRi",
+      "claim": "Growth curves and acetate and ethanol product concentrations (raw g/l and OD600-normalized g·l^-1·OD600^-1; cultured in triplicate) were quantified for pfor1, pfor2, aor1, aor2, gap1, and gap2 CRISPRi knockdowns vs control under CO2/CO, CO2/H2, and fructose, with control ethanol reaching 1 g/l in Fig. 5 and knockdown strains shifting biomass-normalized flux toward higher acetate and lower ethanol (Fig. 6).",
+      "locator": "xml:#Sec14",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1000845",
+      "term_name": "Acetogenesis",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO Acetogenesis captures anaerobic Wood-Ljungdahl conversion of CO2/H2 or CO/CO2 into acetate (co-produced with ethanol) monitored by serum-bottle cultivation and HPLC-RID quantification; homoacetogenesis (METPO:1000846) does not apply because acetate is not the sole reduced end product.",
+          "locator": "/graphs/0/nodes/1265",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000202",
+      "term_name": "produces",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO produces captures quantitative HPLC-RID measurement of extracellular fermentation end products (acetate and ethanol) generated from pressurized H2/CO2 or CO/CO2.",
+          "locator": "/graphs/0/nodes/1522",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Maintain Clostridium ljungdahlii DSM 13528 anaerobically in a COY chamber at 37 °C in YTF medium (Sec3). Dispense 50 mL modified PETC medium (supplemented with 5 ug/mL clarithromycin and 10 ng/mL aTc for CRISPRi plasmid maintenance/induction) into 260-mL serum bottles and pressurize the headspace to 0.2 MPa with 25% CO2 / 75% H2 (PETC[CO2/H2]) or 80% CO / 20% CO2 (PETC[CO/CO2]) (with 5 g/l fructose PETC[Fructose] as heterotrophic comparator; Sec3, Sec7). Inoculate substrate-adapted mid-log cultures to initial OD600 = 0.01, incubate overnight at 37 °C followed by shaking at 100 rpm for 5-7 days, and sample every 12 h (exponential phase) or 24 h (Sec7). Centrifuge culture samples, pass 1 mL supernatant through a 0.22-um syringe filter, and inject 10 uL onto an Agilent 1200 HPLC (HPX-87H 300 x 7.8 mm column at 40 °C, 5 mM H2SO4 mobile phase at 0.6 mL/min, RID 1 A refractive index detector) calibrated with pure-compound standard curves, reporting titers in g/l and biomass-normalized g·l^-1·OD600^-1 (Sec8).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12852162/",
+        "title": "Elucidating the roles of essential genes in autotrophic metabolism and cell morphology of Clostridium ljungdahlii by CRISPRi",
+        "claim": "C. ljungdahlii DSM 13528 and derived strains were maintained anaerobically in YTF medium in a COY anaerobic chamber at 37 °C; autotrophic fermentation used modified PETC medium (Leang et al. 2013) with 80% CO / 20% CO2 (PETC[CO/CO2]) or 25% CO2 / 75% H2 (PETC[CO2/H2]) pressurized to 0.2 MPa (vs 5 g/l fructose for heterotrophic growth), with 5 ug/ml clarithromycin when needed.",
+        "locator": "xml:#Sec3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12852162/",
+        "title": "Elucidating the roles of essential genes in autotrophic metabolism and cell morphology of Clostridium ljungdahlii by CRISPRi",
+        "claim": "Autotrophic fermentations used 50 ml PETC medium in 260-ml serum bottles pressurized to 0.2 MPa with CO/CO2 or CO2/H2, supplemented with 5 ug/ml clarithromycin and 10 ng/ml aTc, inoculated with substrate-adapted mid-log cultures at OD600 = 0.01 alongside pMTL-Tet3n0-Control or pMTL-IPL12-Control strains, incubated overnight at 37 °C then shaken at 100 rpm for 5-7 days with 12-h (exponential) or 24-h sampling.",
+        "locator": "xml:#Sec7",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12852162/",
+        "title": "Elucidating the roles of essential genes in autotrophic metabolism and cell morphology of Clostridium ljungdahlii by CRISPRi",
+        "claim": "Centrifuged culture supernatants (1 ml) were 0.22-um syringe-filtered and 10 uL injected onto an Agilent 1200 HPLC (HPX-87H 300 x 7.8 mm column at 40 °C, RID 1 A detector, 5 mM H2SO4 at 0.6 ml/min) calibrated with pure compounds, reporting titers in g/l and biomass-normalized g·l^-1·OD600^-1.",
+        "locator": "xml:#Sec8",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Anaerobic autotrophic Wood-Ljungdahl conversion of pressurized H2/CO2 or CO/CO2 into extracellular acetate and ethanol coupled with culture optical density (OD600).",
+    "readout": "Quantitative HPLC-RID extracellular acetate and ethanol concentrations in g/l and biomass-normalized yields in g·l^-1·OD600^-1, paired with longitudinal OD600 growth curves over 5-7 days.",
+    "unit": "g/l",
+    "interpretation": "Accumulation of HPLC-quantified acetate (and ethanol co-product) alongside increasing OD600 under pressurized 0.2 MPa CO2/H2 or CO/CO2 indicates active Wood-Ljungdahl acetogenesis in tested strains, whereas decreased growth or altered acetate-to-ethanol partitioning relative to empty-vector controls reflects metabolic perturbation; confirming strict autotrophic carbon fixation requires gas-consumption mass balance and substrate-free headspace controls.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12852162/",
+        "title": "Elucidating the roles of essential genes in autotrophic metabolism and cell morphology of Clostridium ljungdahlii by CRISPRi",
+        "claim": "Centrifuged culture supernatants (1 ml) were 0.22-um syringe-filtered and 10 uL injected onto an Agilent 1200 HPLC (HPX-87H 300 x 7.8 mm column at 40 °C, RID 1 A detector, 5 mM H2SO4 at 0.6 ml/min) calibrated with pure compounds, reporting titers in g/l and biomass-normalized g·l^-1·OD600^-1.",
+        "locator": "xml:#Sec8",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12852162/",
+        "title": "Elucidating the roles of essential genes in autotrophic metabolism and cell morphology of Clostridium ljungdahlii by CRISPRi",
+        "claim": "Wood-Ljungdahl pathway converts CO2/CO or CO2/H2 into acetyl-CoA for synthesis of main products (acetate and ethanol) and biomass; CRISPRi knockdowns of fdhA, hytC, and hytE (printed 'hytE1' in Fig. 2 caption) were compared against pMTL-IPL12-Control under PETC[CO/CO2], PETC[CO2/H2], and PETC[Fructose] (representative of three replicates).",
+        "locator": "xml:#Sec13",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12852162/",
+        "title": "Elucidating the roles of essential genes in autotrophic metabolism and cell morphology of Clostridium ljungdahlii by CRISPRi",
+        "claim": "Growth curves and acetate and ethanol product concentrations (raw g/l and OD600-normalized g·l^-1·OD600^-1; cultured in triplicate) were quantified for pfor1, pfor2, aor1, aor2, gap1, and gap2 CRISPRi knockdowns vs control under CO2/CO, CO2/H2, and fructose, with control ethanol reaching 1 g/l in Fig. 5 and knockdown strains shifting biomass-normalized flux toward higher acetate and lower ethanol (Fig. 6).",
+        "locator": "xml:#Sec14",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Empty-vector control transformants carrying pMTL-Tet3n0-Control or pMTL-IPL12-Control cultivated in parallel under identical PETC[CO2/H2], PETC[CO/CO2], and heterotrophic PETC[Fructose] conditions with clarithromycin (5 ug/mL) and aTc (10 ng/mL) as baseline comparators for growth and acetate/ethanol titers.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12852162/",
+          "title": "Elucidating the roles of essential genes in autotrophic metabolism and cell morphology of Clostridium ljungdahlii by CRISPRi",
+          "claim": "Autotrophic fermentations used 50 ml PETC medium in 260-ml serum bottles pressurized to 0.2 MPa with CO/CO2 or CO2/H2, supplemented with 5 ug/ml clarithromycin and 10 ng/ml aTc, inoculated with substrate-adapted mid-log cultures at OD600 = 0.01 alongside pMTL-Tet3n0-Control or pMTL-IPL12-Control strains, incubated overnight at 37 °C then shaken at 100 rpm for 5-7 days with 12-h (exponential) or 24-h sampling.",
+          "locator": "xml:#Sec7",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12852162/",
+          "title": "Elucidating the roles of essential genes in autotrophic metabolism and cell morphology of Clostridium ljungdahlii by CRISPRi",
+          "claim": "Wood-Ljungdahl pathway converts CO2/CO or CO2/H2 into acetyl-CoA for synthesis of main products (acetate and ethanol) and biomass; CRISPRi knockdowns of fdhA, hytC, and hytE (printed 'hytE1' in Fig. 2 caption) were compared against pMTL-IPL12-Control under PETC[CO/CO2], PETC[CO2/H2], and PETC[Fructose] (representative of three replicates).",
+          "locator": "xml:#Sec13",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12852162/",
+          "title": "Elucidating the roles of essential genes in autotrophic metabolism and cell morphology of Clostridium ljungdahlii by CRISPRi",
+          "claim": "Growth curves and acetate and ethanol product concentrations (raw g/l and OD600-normalized g·l^-1·OD600^-1; cultured in triplicate) were quantified for pfor1, pfor2, aor1, aor2, gap1, and gap2 CRISPRi knockdowns vs control under CO2/CO, CO2/H2, and fructose, with control ethanol reaching 1 g/l in Fig. 5 and knockdown strains shifting biomass-normalized flux toward higher acetate and lower ethanol (Fig. 6).",
+          "locator": "xml:#Sec14",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "Pure-compound calibration standards analyzed by HPLC-RID to generate standard curves for identification and quantification of fermentation products.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12852162/",
+          "title": "Elucidating the roles of essential genes in autotrophic metabolism and cell morphology of Clostridium ljungdahlii by CRISPRi",
+          "claim": "Centrifuged culture supernatants (1 ml) were 0.22-um syringe-filtered and 10 uL injected onto an Agilent 1200 HPLC (HPX-87H 300 x 7.8 mm column at 40 °C, RID 1 A detector, 5 mM H2SO4 at 0.6 ml/min) calibrated with pure compounds, reporting titers in g/l and biomass-normalized g·l^-1·OD600^-1.",
+          "locator": "xml:#Sec8",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No uninoculated abiotic serum-bottle blank, no carbon-free inert-gas (e.g., N2-only) headspace negative control, and no non-acetogenic bacterial control strain were reported in Sec7 or Sec8."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Inline modified PETC medium composition (including whether trace yeast extract or reducing agents are present), headspace flushing and gas re-pressurization schedule over 5-7 days, replicate bottle count in Sec7 (three replicates appear only in Sec13-Sec14 figure captions), centrifugation speed/duration in Sec8, OD600 spectrophotometer/blanking protocol, HPLC limits of detection/quantification, and tabulated numeric acetate/ethanol concentrations are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T16:00:32Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/h2-co2-autotrophic-acetogenesis-serum-bottle-hplc-assay/2026-12-10T160032Z-assay-microbio-curation-75ff6c.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:39:33Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "history_file": "history/records/h2-co2-autotrophic-acetogenesis-serum-bottle-hplc-assay/2026-12-10T163933Z-assay-microbio-curation-96edd2.yaml"
+    }
+  ]
+}

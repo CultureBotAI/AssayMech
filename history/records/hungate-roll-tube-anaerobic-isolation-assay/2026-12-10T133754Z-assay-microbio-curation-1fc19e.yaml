@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/hungate-roll-tube-anaerobic-isolation-assay.yaml",
+    "slug": "hungate-roll-tube-anaerobic-isolation-assay"
+  },
+  "session": {
+    "id": "2026-12-10T133754Z-assay-microbio-curation-1fc19e",
+    "timestamp": "2026-12-10T13:37:54Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "details": "Author Wave 2 operational microbiology characterization assay AssayMech:hungate-roll-tube-anaerobic-isolation-assay (Hungate roll-tube strict-anaerobic colony isolation assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC4382158/ and pinned METPO metadata."
+    }
+  ]
+}

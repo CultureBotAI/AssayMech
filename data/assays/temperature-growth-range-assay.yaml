@@ -1,0 +1,133 @@
+{
+  "id": "AssayMech:temperature-growth-range-assay",
+  "name": "Multi-temperature microbial growth range assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Determine the cardinal growth-temperature range and optimum of a microbial isolate by incubating inoculated liquid cultures across discrete temperature setpoints (4, 22, 30, 37, 42, 50, and 60 C for 72 h) and quantifying growth spectrophotometrically by optical density at 600 nm (OD600).",
+  "limitations": [
+    "Cardinal minimum, optimum, and maximum temperatures are bounded by the discrete temperature grid tested (e.g., spacing between 4 C and 22 C or 50 C and 60 C leaves intermediate limits unresolved) and by the 72 h incubation window, which can miss slow-growing psychrophiles at 4 C.",
+    "OD600 endpoints at 72 h reflect final yield rather than exponential growth rate; high temperatures can also induce evaporation in unsealed liquid tubes.",
+    "The cited study did not specify uninoculated temperature-matched media blanks or exact OD600 cutoff distinguishing minimal growth from inoculum background.",
+    "This record defines an operational temperature-range assay and assigns no thermal classification to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12654729/",
+      "title": "Neobacillus terrisolis sp. nov. and Neobacillus solisequens sp. nov. Isolated from Soil",
+      "claim": "Strains are incubated at 4, 22, 30, 37, 42, 50, and 60 C for 72 h and growth is quantified by OD600 on a SPECORD 205 UV/Vis spectrophotometer.",
+      "locator": "xml:#sec2dot2-microorganisms-13-02437",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12654729/",
+      "title": "Neobacillus terrisolis sp. nov. and Neobacillus solisequens sp. nov. Isolated from Soil",
+      "claim": "Results report observed temperature growth range (e.g., 22-50 C) and optimal growth temperature (e.g., 22 C) from the tested grid.",
+      "locator": "xml:#sec3dot1-microorganisms-13-02437",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1000613",
+      "term_name": "temperature preference",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO temperature preference is the qualitative thermal growth-preference phenotype assessed across discrete incubation temperatures.",
+          "locator": "/graphs/0/nodes/1123",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:1000533",
+      "term_name": "temperature phenotype with numerical limits",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO temperature phenotype with numerical limits captures the quantitative minimum, optimum, and maximum growth temperatures in degrees Celsius.",
+          "locator": "/graphs/0/nodes/1107",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Inoculate microbial isolate into liquid growth medium (basal medium not explicitly restated for the temperature series in Section 2.2; liquid R2A is explicitly named for the parallel NaCl/pH tests), incubate parallel cultures across discrete temperatures (4, 22, 30, 37, 42, 50, and 60 C) for 72 h, and quantify growth at each temperature by measuring optical density at 600 nm (OD600) on a UV/Vis spectrophotometer.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12654729/",
+        "title": "Neobacillus terrisolis sp. nov. and Neobacillus solisequens sp. nov. Isolated from Soil",
+        "claim": "Strains are incubated at 4, 22, 30, 37, 42, 50, and 60 C for 72 h and growth is quantified by OD600 on a SPECORD 205 UV/Vis spectrophotometer.",
+        "locator": "xml:#sec2dot2-microorganisms-13-02437",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Microbial growth support and optimal temperature across a discrete thermal gradient.",
+    "readout": "Spectrophotometric optical density at 600 nm (OD600) across tested temperature setpoints, summarized as minimum-to-maximum growth range and optimal growth temperature in degrees Celsius.",
+    "unit": "degC (and OD600)",
+    "interpretation": "Report both the exact discrete temperature grid tested and the observed growth range and optimum (degC) at 72 h; absence of growth at 4 C within 72 h does not exclude slower psychrotrophic growth over longer incubations.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12654729/",
+        "title": "Neobacillus terrisolis sp. nov. and Neobacillus solisequens sp. nov. Isolated from Soil",
+        "claim": "Strains are incubated at 4, 22, 30, 37, 42, 50, and 60 C for 72 h and growth is quantified by OD600 on a SPECORD 205 UV/Vis spectrophotometer.",
+        "locator": "xml:#sec2dot2-microorganisms-13-02437",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12654729/",
+        "title": "Neobacillus terrisolis sp. nov. and Neobacillus solisequens sp. nov. Isolated from Soil",
+        "claim": "Results report observed temperature growth range (e.g., 22-50 C) and optimal growth temperature (e.g., 22 C) from the tested grid.",
+        "locator": "xml:#sec3dot1-microorganisms-13-02437",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "Section 2.2 does not explicitly report uninoculated temperature-matched media blank tubes or replicate counts for OD600 baseline subtraction."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Basal liquid medium for the temperature series (inferred as R2A from the surrounding NaCl/pH sections), initial inoculum OD600, culture volume, shaking vs static incubation, evaporation sealing at 50-60 C, and minimum delta-OD600 positivity threshold are not stated in Section 2.2."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:41:59Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/temperature-growth-range-assay/2026-12-10T064159Z-assay-microbio-curation-06910a.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:20:26Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/temperature-growth-range-assay/2026-12-10T072026Z-assay-microbio-curation-457235.yaml"
+    }
+  ]
+}

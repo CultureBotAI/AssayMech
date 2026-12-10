@@ -1,0 +1,37 @@
+{
+  "source_id": "mills2022",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8939351/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s2-2": {
+      "section_title": "Poor correlation between zones of inhibition and MICs demonstrates that the disk diffusion method is unsuitable for Bacillus cereus group antimicrobial susceptibility testing.",
+      "facts": [
+        "Shows poor correlation (R^2 = 3.9 x 10^-5 to 0.1238) between disk diffusion zones and broth microdilution MICs in B. cereus group isolates."
+      ]
+    },
+    "xml:#s2-3": {
+      "section_title": "High error rates suggest that the disk diffusion test with results interpreted using Staphylococcus spp. breakpoints should be avoided when testing the antimicrobial susceptibility of B. cereus group isolates.",
+      "facts": [
+        "Demonstrates high minor (up to 35%), major (up to 34%), and very major (up to 35%) error rates when applying Staphylococcus spp. breakpoints to B. cereus disk diffusion."
+      ]
+    },
+    "xml:#s3-2": {
+      "section_title": "Disk diffusion assay.",
+      "facts": [
+        "Swabbed MH agar lawns receive up to 3 defined-mass antibiotic disks within 15 min, incubated at 35 C for 16-20 h with B. cereus ATCC 14579 QC and uninoculated MH sterility controls, and inhibition zones are measured in mm."
+      ]
+    },
+    "xml:#s3-3": {
+      "section_title": "Broth microdilution assay.",
+      "facts": [
+        "CLSI M45 broth microdilution loads 50 uL/well of ~5 x 10^5 CFU/mL (verified by spread plating to 10^5-10^6 CFU/mL) into 96-well trays with growth and sterility controls, incubating 18-24 h at 35 C and scoring pellets >=2 mm as growth to read MIC in ug/mL."
+      ]
+    },
+    "xml:#s3-1": {
+      "section_title": "Bacterial cultures.",
+      "facts": [
+        "Bacterial cultures resuscitated on BHI agar and grown 15-18 h at 32 C in 5 mL BHI broth are adjusted to 1-2 x 10^8 (density units omitted in s3-1, CFU/mL in s3-3) for disk diffusion."
+      ]
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/fame-midi-gc-chemotaxonomy-assay.yaml",
+    "slug": "fame-midi-gc-chemotaxonomy-assay"
+  },
+  "session": {
+    "id": "2026-12-10T133652Z-assay-microbio-curation-af12f1",
+    "timestamp": "2026-12-10T13:36:52Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "details": "Author Wave 2 operational microbiology characterization assay AssayMech:fame-midi-gc-chemotaxonomy-assay (MIDI Sherlock cellular fatty acid methyl ester (FAME) GC chemotaxonomy assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC1930151/ and pinned METPO metadata."
+    }
+  ]
+}

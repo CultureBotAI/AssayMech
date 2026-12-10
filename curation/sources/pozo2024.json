@@ -1,0 +1,31 @@
+{
+  "source_id": "pozo2024",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10904179/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec0009": {
+      "section_title": "Swarming motility assay",
+      "facts": [
+        "LB Lennox with 2% NaCl and 0.4% Bacto agar is autoclaved, cooled to 40 C, poured and dried uncovered for 5 min, center-inoculated with 3 uL suspension (6 replicates), held 1 h, incubated inverted at 30 C for 24 h, and measured every 2 h."
+      ]
+    },
+    "xml:#sec0010": {
+      "section_title": "Comparison of swarming motility curves of bacteria treated with anti-virulence products",
+      "facts": [
+        "Assay includes 6-replicate positive (untreated culture) and double-negative (uninoculated medium) controls and compares exponential-phase linear regression slopes after F-test lack-of-fit verification."
+      ]
+    },
+    "xml:#sec0012": {
+      "section_title": "Effects of agar type and concentration on swarming motility",
+      "facts": [
+        "Validation tested 0.4%, 0.5%, and 0.6% agar across LB Lennox, BHI, and Motility Test Medium using OD600 = 1.0 +/- 0.01 inoculum, showing Motility Test Medium failed to expand and 2-8 h lag points must be excluded."
+      ]
+    },
+    "xml:#sec0013": {
+      "section_title": "Effects of the drying time of culture medium and bacterial inoculum volume on swarming motility",
+      "facts": [
+        "Validation of drying time (5, 15, 30 min) and inoculum volume (3, 4, 5 uL) demonstrated significantly higher swarming slopes at 5 min drying and selected 3 uL to minimize liquid dispersion."
+      ]
+    }
+  }
+}

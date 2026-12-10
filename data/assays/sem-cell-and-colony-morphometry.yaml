@@ -1,0 +1,165 @@
+{
+  "id": "AssayMech:sem-cell-and-colony-morphometry",
+  "name": "Scanning electron microscopy (SEM) cellular morphometry assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Characterize microscopic bacterial cell shape, length, and width using glutaraldehyde-fixed, graded ethanol/HMDS-dehydrated, gold-palladium sputter-coated scanning electron microscopy (SEM).",
+  "limitations": [
+    "Chemical fixation (2.5% glutaraldehyde), graded ethanol dehydration, HMDS drying, and vacuum sputter coating can induce cell shrinkage or surface artifacts relative to hydrated living cells.",
+    "Grayscale electron-beam SEM images cellular ultrastructure and dimensions (um) only; macroscopic solid-agar colony morphology and pigmentation (listed separately in Table 1 of Section sec018) are outside the SEM modality and are curated separately in AssayMech:agar-colony-morphology-pigmentation-assay (this record retains its stable slug identifier AssayMech:sem-cell-and-colony-morphometry).",
+    "The cited study evaluated a single dairy isolate grown in MRS broth; cell dimensions depend on growth medium and phase and cannot be generalized without re-measurement.",
+    "This record defines an operational SEM cellular morphometry assay and asserts no morphological result for any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12700380/",
+      "title": "Whole-genome analysis of Lysinibacillus boronitolerans MSR1: A dairy-isolated multidrug-resistant and non-pathogenic strain",
+      "claim": "Cells from 3 mL broth are centrifuged at 16,000 rpm, suspended in PBS (pH 7.2), fixed in 2.5% glutaraldehyde for 2 h, dehydrated in 50%-100% ethanol and 33%-100% HMDS, air-dried overnight, sputter-coated with gold-palladium, and imaged on a Carl Zeiss Sigma 300 SEM.",
+      "locator": "xml:#sec004",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12700380/",
+      "title": "Whole-genome analysis of Lysinibacillus boronitolerans MSR1: A dairy-isolated multidrug-resistant and non-pathogenic strain",
+      "claim": "Results report quantitative SEM cell dimensions (um) and rod morphology imaged on a Carl Zeiss Sigma 300 SEM at 10,000x-40,000x.",
+      "locator": "xml:#sec018",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1000666",
+      "term_name": "cell shape",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO cell shape is directly observed by SEM imaging.",
+          "locator": "/graphs/0/nodes/1176",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:1000881",
+      "term_name": "cell length",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO cell length is quantified in micrometres from calibrated SEM micrographs.",
+          "locator": "/graphs/0/nodes/1293",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:1000882",
+      "term_name": "cell width",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO cell width is quantified in micrometres from calibrated SEM micrographs.",
+          "locator": "/graphs/0/nodes/1294",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Pellet bacterial cells from 3 mL cultured broth at 16,000 rpm, resuspend in PBS (pH 7.2), fix in 2.5% glutaraldehyde for 2 h, dehydrate through 50%-100% graded ethanol and 33%-100% hexamethyldisilazane (HMDS), air-dry overnight, sputter-coat with gold-palladium, and image by SEM (e.g., 10,000x-40,000x magnification) to measure cellular shape, length, and width.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12700380/",
+        "title": "Whole-genome analysis of Lysinibacillus boronitolerans MSR1: A dairy-isolated multidrug-resistant and non-pathogenic strain",
+        "claim": "Cells from 3 mL broth are centrifuged at 16,000 rpm, suspended in PBS (pH 7.2), fixed in 2.5% glutaraldehyde for 2 h, dehydrated in 50%-100% ethanol and 33%-100% HMDS, air-dried overnight, sputter-coated with gold-palladium, and imaged on a Carl Zeiss Sigma 300 SEM.",
+        "locator": "xml:#sec004",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12700380/",
+        "title": "Whole-genome analysis of Lysinibacillus boronitolerans MSR1: A dairy-isolated multidrug-resistant and non-pathogenic strain",
+        "claim": "Results report quantitative SEM cell dimensions (um) and rod morphology imaged on a Carl Zeiss Sigma 300 SEM at 10,000x-40,000x.",
+        "locator": "xml:#sec018",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Microscopic bacterial cell shape, length, and width.",
+    "readout": "Quantitative cell length and width (micrometres) and qualitative cellular shape from SEM micrographs.",
+    "unit": "um",
+    "interpretation": "Report cell length and width in micrometres together with exact chemical fixation, dehydration, drying, and sputter-coating parameters.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12700380/",
+        "title": "Whole-genome analysis of Lysinibacillus boronitolerans MSR1: A dairy-isolated multidrug-resistant and non-pathogenic strain",
+        "claim": "Cells from 3 mL broth are centrifuged at 16,000 rpm, suspended in PBS (pH 7.2), fixed in 2.5% glutaraldehyde for 2 h, dehydrated in 50%-100% ethanol and 33%-100% HMDS, air-dried overnight, sputter-coated with gold-palladium, and imaged on a Carl Zeiss Sigma 300 SEM.",
+        "locator": "xml:#sec004",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12700380/",
+        "title": "Whole-genome analysis of Lysinibacillus boronitolerans MSR1: A dairy-isolated multidrug-resistant and non-pathogenic strain",
+        "claim": "Results report quantitative SEM cell dimensions (um) and rod morphology imaged on a Carl Zeiss Sigma 300 SEM at 10,000x-40,000x.",
+        "locator": "xml:#sec018",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No calibration bead/grid standard or reference morphological control strain was specified for SEM dimensional verification."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Centrifugation duration and rotor/RCF equivalent for 16,000 rpm, accelerating voltage, working distance, dehydration step durations, and sample size (number of cells measured per mean length/width) are not specified in Section sec004."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:41:16Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/sem-cell-and-colony-morphometry/2026-12-10T064116Z-assay-microbio-curation-b9612e.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:20:08Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/sem-cell-and-colony-morphometry/2026-12-10T072008Z-assay-microbio-curation-f4a3c7.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:34:20Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Resolve residual minor wording notes from independent re-review",
+      "history_file": "history/records/sem-cell-and-colony-morphometry/2026-12-10T073420Z-assay-microbio-curation-2ace66.yaml"
+    }
+  ]
+}

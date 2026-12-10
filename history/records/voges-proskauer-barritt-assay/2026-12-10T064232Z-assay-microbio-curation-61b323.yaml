@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/voges-proskauer-barritt-assay.yaml",
+    "slug": "voges-proskauer-barritt-assay"
+  },
+  "session": {
+    "id": "2026-12-10T064232Z-assay-microbio-curation-61b323",
+    "timestamp": "2026-12-10T06:42:32Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "details": "Author operational microbiology characterization assay AssayMech:voges-proskauer-barritt-assay (Barritt's reagent (alpha-naphthol and KOH) Voges-Proskauer acetoin assay) grounded in verified primary method source https://pmc.ncbi.nlm.nih.gov/articles/PMC11293832/ and pinned METPO metadata."
+    }
+  ]
+}

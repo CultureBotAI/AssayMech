@@ -1,0 +1,31 @@
+{
+  "source_id": "lin-2026-pmc13196923",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13196923/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec008": {
+      "section_title": "Screening and confirmation of ESBL-producing E. coli ST131",
+      "facts": [
+        "Isolates screened on CHROMagar ESBL were confirmed by CLSI combination disk diffusion using ceftazidime and cefotaxime disks with and without clavulanic acid, scoring >=5 mm zone increase as ESBL-positive with K. pneumoniae ATCC 700603 (+) and E. coli ATCC 25922 (-) controls."
+      ]
+    },
+    "xml:#sec019": {
+      "section_title": "Antimicrobial susceptibility test",
+      "facts": [
+        "Table 1 reports 15 canine and 4 feline UTI E. coli ST131 isolates with 14/19 cefotaxime-resistant."
+      ]
+    },
+    "xml:#sec021": {
+      "section_title": "Detection of β-lactamase genes and conjugation test",
+      "facts": [
+        "Five of 19 (26.3%) companion-animal (15 canine, 4 feline) UTI E. coli ST131 isolates—all five recovered from dogs—carried ESBL genes (blaCTX-M and/or blaTEM), alongside one canine AmpC producer (blaCMY-178) in Table 2 (phenotypic combination-disk counts are not reported separately from PCR gene carriage)."
+      ]
+    },
+    "xml:#sec022": {
+      "section_title": "Discussion",
+      "facts": [
+        "Discussion cites 78.9% IncB/O replicon prevalence, conflicting with Abstract (69%) and Table 2 (14/19 = 73.7%)."
+      ]
+    }
+  }
+}

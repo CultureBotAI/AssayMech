@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/respiratory-quinone-hplc-chemotaxonomy-assay.yaml",
+    "slug": "respiratory-quinone-hplc-chemotaxonomy-assay"
+  },
+  "session": {
+    "id": "2026-12-10T141556Z-assay-microbio-curation-5588af",
+    "timestamp": "2026-12-10T14:15:56Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "details": "Remediate independent adversarial scientific review findings on Wave 2 record AssayMech:respiratory-quinone-hplc-chemotaxonomy-assay: fix METPO chemical-tolerance polarity/scope, align XML section locators and source projections, remove unverified protocol steps or controls, and tighten verbatim XML fidelity."
+    }
+  ]
+}

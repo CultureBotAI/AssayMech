@@ -1,0 +1,45 @@
+{
+  "source_id": "bitew2023",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10590766/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec0009": {
+      "section_title": "Carbohydrate fermentation",
+      "facts": [
+        "1 mL of 24 h culture (10^8 CFU/mL) is inoculated into 40 mL broth (10 g/L yeast extract, 10 g/L peptone, 20 g/L single carbohydrate, 4 ug/L phenol red, pH 4.5) with Durham tube, incubated at 30 C for 72 h, and inspected every 12 h for gas formation with or without color shift."
+      ]
+    },
+    "xml:#sec0010": {
+      "section_title": "Carbohydrate assimilation test",
+      "facts": [
+        "Modified YNB agar containing 2% (w/w) single carbohydrate is poured at 4 mm depth in 90 mm plates, spotted with 10 uL culture (12 x 10^8 CFU/mL), incubated at 30 C, and compared every 2 days up to 5 days against a carbohydrate-free control plate."
+      ]
+    },
+    "xml:#sec0011": {
+      "section_title": "Osmotolerance evaluation",
+      "facts": [
+        "5 mL YPD broth containing 60%, 70%, or 80% (w/w) glucose (pH 4.5) in screw-cap tubes is inoculated with 1 mL of 10^8 CFU/mL culture, incubated 72 h at 30 C, and assessed by turbidity and dry mass."
+      ]
+    },
+    "xml:#sec0012": {
+      "section_title": "Ethanol tolerance test",
+      "facts": [
+        "40 mL YPD broth (pH 4.5) with 10%, 15%, or 20% (v/v) absolute ethanol is inoculated with 1 mL of 10^8 CFU/mL culture, incubated 72 h at 30 C, and scored for gas, dry mass, and % CFU survival vs pure YPD control (>50% high, 25%-50% moderate, <25% slight tolerance)."
+      ]
+    },
+    "xml:#sec0029": {
+      "section_title": "Carbohydrate fermentation and assimilation",
+      "facts": [
+        "Results compare sugar fermentation spectra against a reference yeast strain and distinguish fermentative capacity across hexoses, disaccharides, and pentoses.",
+        "Results distinguish positive and negative carbohydrate assimilation profiles across 11 sugars and note taxonomic dependence."
+      ]
+    },
+    "xml:#sec0030": {
+      "section_title": "Osmotic and ethanol tolerance evaluation of isolate",
+      "facts": [
+        "Results report quantitative yeast dry-mass yields in mg across 60%, 70%, and 80% (w/w) glucose concentrations.",
+        "Results report survival percentage distributions across 10%-20% (v/v) ethanol and confirm progressive viability loss with rising ethanol concentration."
+      ]
+    }
+  }
+}

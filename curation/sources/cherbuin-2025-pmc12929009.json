@@ -1,0 +1,43 @@
+{
+  "source_id": "cherbuin-2025-pmc12929009",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12929009/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s003": {
+      "section_title": "Bacterial strains and culture conditions",
+      "facts": [
+        "Twenty-six Kenyan M. sciuri strains (10 camel, 16 canine, Table 1) were grown on TSA overnight at 37 °C and in TSB at 37 °C, 220 RPM; Table 1 footnote states the eight isolated prophages are marked with '*' despite misplaced asterisks on Dog031, Dog142*, and IVB6225."
+      ]
+    },
+    "xml:#s006": {
+      "section_title": "Phage induction, isolation, and determination of phage infectivity",
+      "facts": [
+        "Early-exponential cultures (OD600 ~0.3-0.5) were induced with 1 ug/mL mitomycin C for 8 h at 37 °C and 225 rpm, centrifuged (10,000 x g, 10 min), 0.22 um filtered, and 5 uL spotted on double-layer indicator agar; plaques were resuspended in 200 uL SM buffer pH 7.5 (printed 'Tris-Cl 1 M pH 7.5') and host range measured by spotting 5 uL serial dilutions of 10^8 pfu lysates for log10(plaques on strain Y / max plaques)."
+      ]
+    },
+    "xml:#s012": {
+      "section_title": "In silico screening and phage induction of East African M. sciuri reveals the presence of intact prophage sequences",
+      "facts": [
+        "In silico screening identified 36 VIBRANT / 32 PHASTEST prophage regions across 24 M. sciuri strains and zero prophages in Dog29_2 and Dog048."
+      ]
+    },
+    "xml:#s013": {
+      "section_title": "Induction of eight functional phages from three different groups: G1, G3, and G7",
+      "facts": [
+        "Mitomycin C induction isolated eight functional temperate phages (Phi031, Phi036, Phi116, Phi127, Phi6223, Phi6228, Phi6229, Phi6255) from eight distinct strains out of 36 predicted intact prophages."
+      ]
+    },
+    "xml:#s016": {
+      "section_title": "Phages from clade 2 show a broader host range but produce generally lower titers",
+      "facts": [
+        "EOP profiling across all 26 M. sciuri strains (Fig. 6) quantified host range (5-6 strains for clade 1 Phi6223/Phi6228/Phi6229; 10-18 strains for Phi31 and clade 2 phages) with 0 set to the most susceptible strain and -1 representing 10-fold fewer plaques."
+      ]
+    },
+    "xml:#s017": {
+      "section_title": "Discussion",
+      "facts": [
+        "Discussion asserts prophage-free strains Dog29_2 and Dog048 showed no OD600 change after mitomycin C addition compared to controls and zero plaque lysis on indicator lawns."
+      ]
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/tellurite-enzymatic-reduction-500nm-assay.yaml",
+    "slug": "tellurite-enzymatic-reduction-500nm-assay"
+  },
+  "session": {
+    "id": "2026-12-10T134329Z-assay-microbio-curation-4af157",
+    "timestamp": "2026-12-10T13:43:29Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "details": "Author Wave 2 operational microbiology characterization assay AssayMech:tellurite-enzymatic-reduction-500nm-assay (Cell-free extract NADH/NADPH-dependent potassium tellurite (K2TeO3) 500 nm reduction assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC7260758/ and pinned METPO metadata."
+    }
+  ]
+}

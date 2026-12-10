@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/starch-hydrolysis-iodine-assay.yaml",
+    "slug": "starch-hydrolysis-iodine-assay"
+  },
+  "session": {
+    "id": "2026-12-10T064148Z-assay-microbio-curation-7254c8",
+    "timestamp": "2026-12-10T06:41:48Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "details": "Author operational microbiology characterization assay AssayMech:starch-hydrolysis-iodine-assay (Starch agar Lugol's/Gram's iodine amylase hydrolysis assay) grounded in verified primary method source https://pmc.ncbi.nlm.nih.gov/articles/PMC7385192/ and pinned METPO metadata."
+    }
+  ]
+}

@@ -1,24 +1,37 @@
-# Initial assay seed: scope and provenance
+# Assay corpus: scope and provenance
 
-The seed contains nine records: six named METPO assay concepts and three
-operational assays drawn from primary CMM literature. There are no imported
-organism-level test results. Four links identify selected mechanisms in four
-CMM records; the iron and ferrihydrite links describe the same Ax17 experiment.
+The reviewed corpus contains 197 records: six named METPO assay concepts, three
+operational assays drawn from primary CMM literature, and 188 operational
+microbiology characterization assays drawn from 162 verified open-access primary
+JATS XML articles. There are no imported organism-level test results. Four links
+identify selected mechanisms in four CMM records; the iron and ferrihydrite
+links describe the same Ax17 experiment. The 188 microbiology characterization
+records carry explicit `cmmmech` research gaps (`cmm_targets: []`) and never
+infer CMM bindings from chemical names alone.
 
 | Records | Grounding | What the record establishes |
 | --- | --- | --- |
-| Indole, methyl red, Voges-Proskauer, catalase, oxidase, urease | Six METPO assay parent classes | Assay identity and available conceptual method/readout; no organism outcome or complete protocol |
-| Nd bioleachate ICP-MS | Explicit METPO gap; CMM neodymium mechanism | Filtered-leachate Nd in a laboratory synthetic-phosphate experiment |
-| Ax17 extracted Fe(II) ferrozine | METPO reduces object property; CMM iron and ferrihydrite mechanisms | Extraction-defined Fe(II), with abiotic controls; no mineral identity |
-| Fusarium intracellular Bi TEM-EDS | METPO accumulates object property; CMM bismuth mechanism | Intracellular elemental localization; no bulk uptake capacity or molecular-phase assignment |
+| Indole, methyl red, Voges-Proskauer, catalase, oxidase, urease (6 concepts) | Six METPO `ASSAY_IDENTITY` parent classes | Conceptual assay identity and conceptual method/readout; no organism outcome or complete protocol |
+| Nd bioleachate ICP-MS, Ax17 extracted Fe(II) ferrozine, Fusarium intracellular Bi TEM-EDS (3 CMM operational assays) | Explicit METPO gap or METPO `reduces`/`accumulates` object properties; four CMM mechanisms | Scoped laboratory bioleaching, extraction-defined Fe(II), and intracellular Bi localization endpoints |
+| Microbiology operational assays (188 operational records across staining/morphology, chemotaxonomy, colony/SEM morphometry, motility/biofilm/coaggregation, named biochemical tests, carbohydrate/nitrogen/sulfur/hydrolysis/enzyme panels, biogeochemical redox/fermentation/syntrophy/phototrophy/EET, growth/viability/enumeration/phage/HGT/AST/persisters, physiological/radiation/stress limits, host-interaction/virulence, and environmental/biosurfactant screens) | Pinned METPO `ASSAY_IDENTITY` (operational realizations of the 6 named tests), 39 `MEASURES_PHENOTYPE` classes, 29 `TESTS_PREDICATE` object properties, or explicit `metpo` research gaps where METPO has no term | Sourced operational method, measurement readout, verified controls (or explicit `controls` gap), and explicit methodological limitations; no organism-level test results |
 
-`ASSAY_IDENTITY` is reserved for the six selected assay classes. Positive and
-negative outcome classes are distinct entities. The Gram-stain node is a
-phenotype, while `reduces` and `accumulates` are object properties. A process
-predicate can be tested by an assay; it is not that assay's identity.
-The 21-row METPO inventory retains all six selected parents, their twelve
-outcome classes, the Gram-stain phenotype and the two process predicates. It
-is a bounded selection and does not claim to catalogue every assay in METPO.
+`ASSAY_IDENTITY` is reserved strictly for the six selected METPO assay classes
+(`METPO:1005010`, `1005013`, `1005016`, `1007080`, `1007081`, `1007082`).
+Positive, negative, binned, and host-specific outcome classes (30 retained
+`OUTCOME_CONCEPT` rows with `disposition: CONTEXT_ONLY` and empty `seed_ids`)
+are distinct entities and cannot serve as assay identities or seeded groundings.
+Phenotype and metabolism classes (39 `MEASURES_PHENOTYPE` rows, including
+`METPO:1000697` `gram stain`, `METPO:1007089` `coagulase activity`,
+`METPO:1005025` `hemolysis`, `METPO:1000701` `motility`, `METPO:1000870`
+`sporulation`, `METPO:1000127` `GC content`, `METPO:1004000` `pathogenic to host`,
+physiological growth ranges, stress/radiation tolerances, biogeochemical/metabolic
+classes such as `Electron transfer`, `Acetogenesis`, `Methanogenesis`,
+`Fermentation`, `Syntrophy`, and `METPO:1005039` `nitrogen fixation` — modeled as
+`MEASURES_PHENOTYPE` because the schema's `GroundingRelation` enum has no
+separate `MEASURES_PROCESS` relation for METPO `biological process` classes)
+and object properties (29 `TESTS_PREDICATE` rows) are distinct from assay
+identities. The 104-row METPO inventory is a reviewed bounded curation inventory
+at the pinned METPO commit.
 
 ## Immutable repository sources
 
@@ -70,26 +83,44 @@ assay with the paper's separate soluble-Bi time course.
 ## Offline checks and their limits
 
 `curation/source-catalogue.json` records original-byte SHA256 values, source
-URLs, immutable repository pins, projection hashes and rights provenance.
+URLs, immutable repository pins, projection hashes and rights provenance across
+all 171 retained sources (METPO, four CMM records, four initial CMM primary
+articles/workbooks, and 162 open-access microbiology JATS XML primary articles).
 `curation/sources/` contains compact selected-source projections. METPO and CMM
-objects preserve source fields; article projections are explicitly curator
-paraphrases with precise HTML or worksheet locators. Full paper HTML and the
-original workbook remain in durable private research state outside this
-repository. Their digests make the reviewed input explicit; projection hashes
-check local integrity, not remote authenticity.
+objects preserve verbatim source fields; article projections are explicitly
+curator paraphrases with precise HTML (`html:#...`), worksheet (`xlsx:...`), or
+canonical JATS XML section (`xml:#<id>`) locators. Full paper HTML, JATS XML,
+and workbooks remain in durable private research state outside this repository.
+Their digests make the reviewed input explicit; projection hashes check local
+integrity, not remote authenticity.
 
-`just audit-seed` runs offline. It checks the reviewed initial identity set,
-source roles, per-field ontology-concept identity binding, exact target evidence
-binding, CMM bibliography-to-primary-
-study correspondence, source licences, selected study scopes and source
-projection hashes. It rejects real outcome/phenotype classes used as assay
-identity, unrelated valid study citations, substituted CMM targets and
-noncanonical JSON Pointer indices. It does not prove that prose is scientifically
-correct or that a protocol is complete. Independent scientific review must
-consult the cited original sources; the retained paraphrases are not independent
-evidence of their own accuracy. New seed scope requires deliberate extension
-of the reviewed inventory and the audit contract.
+`just audit-seed` runs offline. It checks the reviewed METPO role inventory
+(104 rows across `ASSAY_IDENTITY`, `MEASURES_PHENOTYPE`, `TESTS_PREDICATE`, and
+context-only `OUTCOME_CONCEPT`), symmetric `seed_ids` correspondence with actual
+record groundings, per-field ontology-concept identity binding, exact target
+evidence binding, operational study binding across record, method, measurement,
+and control evidence (with explicit `secondary_references` declarations),
+top-level and per-record CMM bibliography-to-primary-study correspondence,
+source licences (including omission of `source_license` when a CC version or
+license is unestablished, as for `dodge2005` and `fulweiler2015`), non-orphan
+catalogue sources, canonical JSON Pointer, `xml:#<id>`, `html:#<id>`, and
+`xlsx:<sheet>!<cell>` locator syntax, and source projection hashes. It rejects
+real outcome/phenotype classes used as assay identity, stale or missing METPO
+`seed_ids`, unrelated or undeclared study citations in methods or controls,
+substituted CMM targets, orphaned catalogue entries, malformed locators, and
+noncanonical JSON Pointer indices. It does not prove that prose is
+scientifically correct or that a protocol is complete. Independent scientific
+review must consult the cited original sources; the retained paraphrases are
+not independent evidence of their own accuracy. New corpus scope requires
+deliberate extension of the reviewed inventory and the audit contract.
 
 Data attribution and source-specific rights are in `LICENSE-DATA`. Neither a
 CMM data license nor AssayMech's annotation license is inherited by a cited
-primary paper. The Dodge article has no established CC license in this seed.
+primary paper. The Dodge (2005) article has no established CC license and the
+Fulweiler et al. (2015) XML states CC BY without an explicit version number;
+both retain explicit `rights_note` entries with `source_license` omitted. Three
+non-commercial or share-alike/no-derivatives open-access sources (`pozo2024`
+`CC-BY-NC-4.0`, `yangzom2019` `CC-BY-NC-SA-4.0`, and `gupta2022`
+`CC-BY-NC-ND-4.0`) retain exact per-source SPDX labels and contain only factual
+curator paraphrases without redistributing or relicensing original article text
+or figures.

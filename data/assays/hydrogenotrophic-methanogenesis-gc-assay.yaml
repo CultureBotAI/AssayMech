@@ -1,0 +1,247 @@
+{
+  "id": "AssayMech:hydrogenotrophic-methanogenesis-gc-assay",
+  "name": "Headspace GC-TCD hydrogenotrophic methanogenesis (CH4 production rate) serum-bottle assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify anaerobic hydrogenotrophic methanogenesis rates (me-eq/d) and H2-to-CH4 conversion yield (%) in 120 mL sealed serum bottles (40 mL bicarbonate-buffered mineral medium, N2-flushed, spiked with 20 mL H2 per cycle) incubated at 22 +/- 1 °C (150 rpm) by injecting 50 uL headspace gas into an Agilent 8860 GC-TCD.",
+  "limitations": [
+    "Conducted on a mixed municipal-sludge hydrogenotrophic enrichment consortium (dominated by Methanobrevibacter arboriphilus and Methanobacterium formicicum) rather than an axenic methanogen pure culture.",
+    "The assay monitors headspace H2/CH4 gas turnover only (zero biomass/OD600/cell-count growth kinetics), so it quantifies methanogenic gas metabolism rather than anaerobic growth.",
+    "No abiotic (cell-free), killed-cell, or H2-free negative control microcosms were reported (only unamended 0 gFe/L biological controls vs magnetite-amended microcosms); GC column, carrier gas, oven/TCD temperatures, external calibration standard concentrations, absolute cycle 5-6 rates, and total microcosm days are omitted.",
+    "Source-internal contradictions: (1) gch270035-sec-0040 claims triplicate microcosms for all conditions whereas sec-0140 and Fig. 2 specify n = 3 for controls and n = 2 for magnetite treatments; (2) H2-to-CH4 conversion yields reach 107% (78%-107%) without mass-balance reconciliation; (3) sec-0030 cites nonexistent 'paragraph 3.2'.",
+    "This record defines an operational anaerobic methanogenesis gas-chromatography assay and assigns no methanogenic rate to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12418360/",
+      "title": "Magnetite Nanoparticles Enhancing H2‐Driven Biomethanation in a Mixed Microbial Community",
+      "claim": "Specifies the anaerobic bicarbonate-buffered mineral medium, trace-metal and vitamin recipes, and fill-and-draw bioreactor enrichment seed.",
+      "locator": "xml:#gch270035-sec-0130",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12418360/",
+      "title": "Magnetite Nanoparticles Enhancing H2‐Driven Biomethanation in a Mixed Microbial Community",
+      "claim": "Batch microcosms (120 mL serum bottles, 40 mL liquid, N2 headspace + 20 mL H2 per cycle, 22 +/- 1 °C, 150 rpm) compared triplicate unamended controls against duplicate magnetite treatments.",
+      "locator": "xml:#gch270035-sec-0140",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12418360/",
+      "title": "Magnetite Nanoparticles Enhancing H2‐Driven Biomethanation in a Mixed Microbial Community",
+      "claim": "Fifty-microliter headspace aliquots were injected via gastight syringe into an Agilent 8860 GC-TCD with external standards and converted to me-eq/d (2 e-eq/mol H2, 8 e-eq/mol CH4).",
+      "locator": "xml:#gch270035-sec-0150",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12418360/",
+      "title": "Magnetite Nanoparticles Enhancing H2‐Driven Biomethanation in a Mixed Microbial Community",
+      "claim": "Bioreactor steady-state methanogenesis reached 0.72 +/- 0.02 me-eq/d with 85 +/- 1% H2-to-CH4 yield.",
+      "locator": "xml:#gch270035-sec-0030",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12418360/",
+      "title": "Magnetite Nanoparticles Enhancing H2‐Driven Biomethanation in a Mixed Microbial Community",
+      "claim": "Microcosm cycle 1 control CH4 production was 0.09 +/- 0.02 me-eq/d, with magnetite-supplemented microcosms reaching 7- to 13-fold stimulation by cycles 5-6.",
+      "locator": "xml:#gch270035-sec-0040",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12418360/",
+      "title": "Magnetite Nanoparticles Enhancing H2‐Driven Biomethanation in a Mixed Microbial Community",
+      "claim": "During each feeding cycle, H2-to-CH4 conversion yield in magnetite-supplemented microcosms remained high, ranging between 78% and 107%.",
+      "locator": "xml:#gch270035-sec-0050",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1000844",
+      "term_name": "Methanogenesis",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO Methanogenesis denotes methane production as primary end product from CO2/bicarbonate reduction quantified by headspace GC-TCD.",
+          "locator": "/graphs/0/nodes/1264",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000202",
+      "term_name": "produces",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO produces captures anaerobic microbial CH4 gas production measured in me-eq/d.",
+          "locator": "/graphs/0/nodes/1522",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000009",
+      "term_name": "uses as electron donor",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO uses as electron donor captures H2 oxidation coupled to CO2/bicarbonate methanogenesis.",
+          "locator": "/graphs/0/nodes/1464",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000010",
+      "term_name": "uses as energy source",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO uses as energy source reflects chemolithotrophic energy generation from H2/CO2 methanogenesis.",
+          "locator": "/graphs/0/nodes/1465",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Assemble 120 mL serum bottles (40 mL working volume, butyl stoppers/aluminum crimps) with anaerobic mineral medium (4.2 g/L NaHCO3, NH4Cl, phosphate buffer pH ~7.0, trace metals, vitamins), 15 mL enriched inoculum, 4 mL 10% (w/v) NaHCO3, (21/16/11 mL medium + 0/5/10 mL magnetite suspension giving 0, 1.25, or 2.50 gFe/L magnetite); flush headspace with N2, spike 20 mL H2 per feeding cycle, incubate at 22 +/- 1 °C and 150 rpm across 6 cycles (with twice-weekly 2-mL liquid sampling for pH replaced by fresh anaerobic medium), and inject 50 uL headspace via Hamilton gastight syringe into an Agilent 8860 GC-TCD calibrated with external standards to calculate CH4 rate (me-eq/d) and H2-to-CH4 yield (%).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12418360/",
+        "title": "Magnetite Nanoparticles Enhancing H2‐Driven Biomethanation in a Mixed Microbial Community",
+        "claim": "Batch microcosms (120 mL serum bottles, 40 mL liquid, N2 headspace + 20 mL H2 per cycle, 22 +/- 1 °C, 150 rpm) compared triplicate unamended controls against duplicate magnetite treatments.",
+        "locator": "xml:#gch270035-sec-0140",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12418360/",
+        "title": "Magnetite Nanoparticles Enhancing H2‐Driven Biomethanation in a Mixed Microbial Community",
+        "claim": "Fifty-microliter headspace aliquots were injected via gastight syringe into an Agilent 8860 GC-TCD with external standards and converted to me-eq/d (2 e-eq/mol H2, 8 e-eq/mol CH4).",
+        "locator": "xml:#gch270035-sec-0150",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12418360/",
+        "title": "Magnetite Nanoparticles Enhancing H2‐Driven Biomethanation in a Mixed Microbial Community",
+        "claim": "Specifies the anaerobic bicarbonate-buffered mineral medium, trace-metal and vitamin recipes, and fill-and-draw bioreactor enrichment seed.",
+        "locator": "xml:#gch270035-sec-0130",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Anaerobic microbial reduction of bicarbonate/CO2 with H2 to headspace methane (CH4).",
+    "readout": "Methane production rate in me-eq/d (millielectron equivalents per day; 8 e-eq/mol CH4, 2 e-eq/mol H2) and H2-to-CH4 conversion yield (%) (bioreactor steady-state 0.72 +/- 0.02 me-eq/d, 85 +/- 1% yield; microcosm cycle 1 control 0.09 +/- 0.02 me-eq/d; 78%-107% H2-to-CH4 yield across feeding cycles in magnetite-supplemented microcosms in sec-0050).",
+    "unit": "me-eq/d",
+    "interpretation": "Stoichiometric headspace H2 depletion coupled to CH4 accumulation quantified by GC-TCD demonstrates active hydrogenotrophic methanogenesis; yields >100% indicate endogenous carbon or measurement-uncertainty contributions requiring abiotic/H2-free blanks.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12418360/",
+        "title": "Magnetite Nanoparticles Enhancing H2‐Driven Biomethanation in a Mixed Microbial Community",
+        "claim": "Fifty-microliter headspace aliquots were injected via gastight syringe into an Agilent 8860 GC-TCD with external standards and converted to me-eq/d (2 e-eq/mol H2, 8 e-eq/mol CH4).",
+        "locator": "xml:#gch270035-sec-0150",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12418360/",
+        "title": "Magnetite Nanoparticles Enhancing H2‐Driven Biomethanation in a Mixed Microbial Community",
+        "claim": "Bioreactor steady-state methanogenesis reached 0.72 +/- 0.02 me-eq/d with 85 +/- 1% H2-to-CH4 yield.",
+        "locator": "xml:#gch270035-sec-0030",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12418360/",
+        "title": "Magnetite Nanoparticles Enhancing H2‐Driven Biomethanation in a Mixed Microbial Community",
+        "claim": "Microcosm cycle 1 control CH4 production was 0.09 +/- 0.02 me-eq/d, with magnetite-supplemented microcosms reaching 7- to 13-fold stimulation by cycles 5-6.",
+        "locator": "xml:#gch270035-sec-0040",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12418360/",
+        "title": "Magnetite Nanoparticles Enhancing H2‐Driven Biomethanation in a Mixed Microbial Community",
+        "claim": "During each feeding cycle, H2-to-CH4 conversion yield in magnetite-supplemented microcosms remained high, ranging between 78% and 107%.",
+        "locator": "xml:#gch270035-sec-0050",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Triplicate unamended biological control microcosms (0 gFe/L magnetite; inoculum + mineral medium + bicarbonate + 20 mL H2) establishing baseline hydrogenotrophic methanogenesis rates.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12418360/",
+          "title": "Magnetite Nanoparticles Enhancing H2‐Driven Biomethanation in a Mixed Microbial Community",
+          "claim": "Batch microcosms (120 mL serum bottles, 40 mL liquid, N2 headspace + 20 mL H2 per cycle, 22 +/- 1 °C, 150 rpm) compared triplicate unamended controls against duplicate magnetite treatments.",
+          "locator": "xml:#gch270035-sec-0140",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12418360/",
+          "title": "Magnetite Nanoparticles Enhancing H2‐Driven Biomethanation in a Mixed Microbial Community",
+          "claim": "Microcosm cycle 1 control CH4 production was 0.09 +/- 0.02 me-eq/d, with magnetite-supplemented microcosms reaching 7- to 13-fold stimulation by cycles 5-6.",
+          "locator": "xml:#gch270035-sec-0040",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No abiotic cell-free control, killed-inoculum control, or H2-free endogenous-methanogenesis control bottle was reported."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "GC-TCD column type, carrier gas, oven/detector temperatures, external gas standard concentrations, total microcosm run duration in days, and absolute cycle 5-6 numeric rates are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:38:17Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/hydrogenotrophic-methanogenesis-gc-assay/2026-12-10T133817Z-assay-microbio-curation-d813c0.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:12:59Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/hydrogenotrophic-methanogenesis-gc-assay/2026-12-10T141259Z-assay-microbio-curation-7c0741.yaml"
+    }
+  ]
+}

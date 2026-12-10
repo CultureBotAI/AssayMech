@@ -1,0 +1,25 @@
+{
+  "source_id": "zhang-2013-pmc3679023",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3679023/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s2a": {
+      "section_title": "Bacterial isolates",
+      "facts": [
+        "Evaluated 108 S. hominis isolates comprising 106 clinical isolates (68 USA, 17 Spain, 5 Brazil, 16 diverse) plus prototype reference strains ATCC 27844T and ATCC 700236T."
+      ]
+    },
+    "xml:#s2b": {
+      "section_title": "Phenotypic characterization",
+      "facts": [
+        "Colonies grown in 1 mL TSB to 0.5 McFarland turbidity were inoculated (100 uL) onto Oxoid Mueller-Hinton agar with a 5 ug Remel novobiocin disk (co-placed with a 1 ug Oxoid oxacillin disk) and incubated at 35 °C for 18 h, defining <16 mm as novobiocin-resistant per the manufacturer's recommendation."
+      ]
+    },
+    "xml:#s3a": {
+      "section_title": "Phenotypic and genetic identification of S. hominis subspecies",
+      "facts": [
+        "Tables 1-2 report 70 novobiocin-sensitive and 38 novobiocin-resistant S. hominis isolates (37/37 subsp. novobiosepticus and 1/71 subsp. hominis), showing 100% concordance with the gyrB G431T (R144L) SNP."
+      ]
+    }
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "id": "AssayMech:viable-plate-count-cfu-assay",
+  "name": "Serial-dilution agar plate count (CFU) culturable enumeration assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Enumerate culturable, proliferation-competent microorganisms in liquid or homogenized solid samples by preparing serial decimal dilutions, plating selected dilutions in triplicate onto suitable growth agar, counting plates within the 25-250 colony countable range, and reporting concentration as CFU/g or Log10 CFU/g with explicit measurement uncertainty.",
+  "limitations": [
+    "Agar plate counts measure only culturable colony-forming units capable of replicating under the chosen nutrients, temperature, and atmosphere; viable-but-non-culturable (VBNC) cells, injured cells, or multi-cell clumps/chains are underestimated or collapsed into single colonies.",
+    "Culture-based plate counts exhibit substantial intrinsic total error (typically 15%-30% CV, with 0.2-0.5 Log10 critical differences at 95% CI in international standards), encompassing technical, matrix, and Poisson distributional uncertainty.",
+    "Accuracy/bias cannot generally be certified directly because few stable proliferation-based certified reference materials exist and culturable cell counts change over time; method validation therefore focuses on repeatability and intermediate precision.",
+    "This record defines an operational CFU enumeration framework and assigns no viable count to any organism or sample."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8312684/",
+      "title": "Improving and Comparing Probiotic Plate Count Methods by Analytical Procedure Lifecycle Management",
+      "claim": "Standardized plate counts (ISO/IDF/USP) quantify culturable viability with 15%-30% CV and 0.2-0.5 Log10 critical differences, and no single plating medium suits all taxa.",
+      "locator": "xml:#S1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8312684/",
+      "title": "Improving and Comparing Probiotic Plate Count Methods by Analytical Procedure Lifecycle Management",
+      "claim": "Example enumeration workflow plates serial dilutions in triplicate spanning +/- 2 Log10 around target release specification and uses a 25-250 colonies/plate counting range reported in CFU/g and Log10 CFU/g.",
+      "locator": "xml:#S3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8312684/",
+      "title": "Improving and Comparing Probiotic Plate Count Methods by Analytical Procedure Lifecycle Management",
+      "claim": "Explains why direct bias/accuracy assessment is generally omitted for CFU assays due to scarce certified proliferation standards and dynamic analyte viability.",
+      "locator": "xml:#S4.SS2.SSS1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8312684/",
+      "title": "Improving and Comparing Probiotic Plate Count Methods by Analytical Procedure Lifecycle Management",
+      "claim": "Details replicated dilution series and triplicate plating to partition sample-preparation variance from plating/counting variance.",
+      "locator": "xml:#S4.SS2.SSS2.Px1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8312684/",
+      "title": "Improving and Comparing Probiotic Plate Count Methods by Analytical Procedure Lifecycle Management",
+      "claim": "Categorizes plate-count measurement risks into technical/operational, matrix, and intrinsic distributional uncertainty per ISO 19036:2019.",
+      "locator": "xml:#S4.SS2.SSS3",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000517",
+      "term_name": "grows in",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO grows in is an object property quantified operationally as culturable colony-forming units proliferating on solid agar media.",
+          "locator": "/graphs/0/nodes/1579",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Prepare an initial homogenized suspension from a representative test portion, generate serial decimal dilution series spanning target specification limits (e.g., +/- 2 Log10 around expected count), plate selected dilutions in triplicate onto appropriate nutrient agar medium, incubate under organism-specific temperature and atmosphere, enumerate plates yielding 25-250 colonies, and compute CFU/g (or CFU/mL) and Log10 CFU/g alongside replicate variance estimates.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8312684/",
+        "title": "Improving and Comparing Probiotic Plate Count Methods by Analytical Procedure Lifecycle Management",
+        "claim": "Standardized plate counts (ISO/IDF/USP) quantify culturable viability with 15%-30% CV and 0.2-0.5 Log10 critical differences, and no single plating medium suits all taxa.",
+        "locator": "xml:#S1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8312684/",
+        "title": "Improving and Comparing Probiotic Plate Count Methods by Analytical Procedure Lifecycle Management",
+        "claim": "Example enumeration workflow plates serial dilutions in triplicate spanning +/- 2 Log10 around target release specification and uses a 25-250 colonies/plate counting range reported in CFU/g and Log10 CFU/g.",
+        "locator": "xml:#S3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8312684/",
+        "title": "Improving and Comparing Probiotic Plate Count Methods by Analytical Procedure Lifecycle Management",
+        "claim": "Details replicated dilution series and triplicate plating to partition sample-preparation variance from plating/counting variance.",
+        "locator": "xml:#S4.SS2.SSS2.Px1",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Culturable, replication-competent colony-forming units (CFU) per unit sample mass or volume.",
+    "readout": "Visible colony counts within the 25-250 CFU/plate countable range back-calculated via dilution factor and plated volume to CFU/g or CFU/mL (commonly log-transformed to Log10 CFU/g).",
+    "unit": "CFU/g (or CFU/mL)",
+    "interpretation": "Report CFU with replicate-derived measurement uncertainty (technical, matrix, and distributional components per ISO 19036) and exact medium/atmosphere; CFU counts cannot be equated with total cell counts or non-culturable viable cells.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8312684/",
+        "title": "Improving and Comparing Probiotic Plate Count Methods by Analytical Procedure Lifecycle Management",
+        "claim": "Standardized plate counts (ISO/IDF/USP) quantify culturable viability with 15%-30% CV and 0.2-0.5 Log10 critical differences, and no single plating medium suits all taxa.",
+        "locator": "xml:#S1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8312684/",
+        "title": "Improving and Comparing Probiotic Plate Count Methods by Analytical Procedure Lifecycle Management",
+        "claim": "Example enumeration workflow plates serial dilutions in triplicate spanning +/- 2 Log10 around target release specification and uses a 25-250 colonies/plate counting range reported in CFU/g and Log10 CFU/g.",
+        "locator": "xml:#S3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8312684/",
+        "title": "Improving and Comparing Probiotic Plate Count Methods by Analytical Procedure Lifecycle Management",
+        "claim": "Explains why direct bias/accuracy assessment is generally omitted for CFU assays due to scarce certified proliferation standards and dynamic analyte viability.",
+        "locator": "xml:#S4.SS2.SSS1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8312684/",
+        "title": "Improving and Comparing Probiotic Plate Count Methods by Analytical Procedure Lifecycle Management",
+        "claim": "Categorizes plate-count measurement risks into technical/operational, matrix, and intrinsic distributional uncertainty per ISO 19036:2019.",
+        "locator": "xml:#S4.SS2.SSS3",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "The cited analytical-lifecycle framework specifies replicate dilution series and triplicate plating for precision/QRM uncertainty modeling but does not specify a single sterility-blank or positive-recovery strain protocol applicable across all taxa."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Specific agar formulation, diluent composition, pour-plate vs spread-plate volume, incubation time, and atmosphere depend on the target taxon (per ISO/IDF/USP standards)."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:42:27Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/viable-plate-count-cfu-assay/2026-12-10T064227Z-assay-microbio-curation-40ab9b.yaml"
+    }
+  ]
+}

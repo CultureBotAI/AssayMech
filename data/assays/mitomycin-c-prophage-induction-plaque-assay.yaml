@@ -1,0 +1,182 @@
+{
+  "id": "AssayMech:mitomycin-c-prophage-induction-plaque-assay",
+  "name": "Mitomycin C SOS prophage induction and double-layer indicator plaque assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Induce inducible temperate prophages from early-exponential bacterial cultures (OD600 ~0.3-0.5) with 1 ug/mL mitomycin C for 8 h at 37 °C (225 rpm), filter-sterilize supernatants (0.22 um), detect viable lytic virions by spotting 5 uL onto double-layer indicator lawns, and profile host range via log10 relative efficiency of plating (EOP).",
+  "limitations": [
+    "Only functional plaque-forming prophages capable of infecting at least one strain in the indicator panel are detected; defective prophages, non-mitomycin-inducible prophages, partial prophage induction (explicitly not investigated in s006), and prophages lacking a permissive indicator host go undetected (8 of 36 in silico predicted intact prophages yielded plaques across 26 Kenyan Mammaliicoccus sciuri strains).",
+    "Source-internal contradictions and annotation discrepancies verbatim in the XML: (1) s017 Discussion reports 'no change in OD600 after addition of Mitomycin C compared to controls' for prophage-free strains Dog29_2 and Dog048, whereas s006 Methods and s012-s016 Results neither describe uninduced controls/OD600 monitoring nor present OD600 lysis curves; (2) s006 lists 'Tris-Cl 1 M pH 7.5' in SM buffer (unusually high compared with standard 50 mM); (3) s003 Table 1 footnote states the eight induced/isolated prophages are marked with '*', yet Dog031 (isolated Phi031) lacks '*' while Dog142* and IVB6225 bear '*' despite no isolated phage; and (4) shaking speed is 220 RPM in s003 vs 225 rpm in s006.",
+    "Methods (s006) omit mitomycin C solvent/supplier, culture volume, double-layer agar concentrations/volumes, indicator-lawn growth stage, and replicate counts.",
+    "This record defines an operational prophage induction assay and assigns no lysogeny or prophage-inducibility outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12929009/",
+      "title": "Characterization of Phylogenetically Distinct Temperate Phages from Kenyan Mammaliicoccus sciuri",
+      "claim": "Twenty-six Kenyan M. sciuri strains (10 camel, 16 canine, Table 1) were grown on TSA overnight at 37 °C and in TSB at 37 °C, 220 RPM; Table 1 footnote states the eight isolated prophages are marked with '*' despite misplaced asterisks on Dog031, Dog142*, and IVB6225.",
+      "locator": "xml:#s003",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12929009/",
+      "title": "Characterization of Phylogenetically Distinct Temperate Phages from Kenyan Mammaliicoccus sciuri",
+      "claim": "Early-exponential cultures (OD600 ~0.3-0.5) were induced with 1 ug/mL mitomycin C for 8 h at 37 °C and 225 rpm, centrifuged (10,000 x g, 10 min), 0.22 um filtered, and 5 uL spotted on double-layer indicator agar; plaques were resuspended in 200 uL SM buffer pH 7.5 (printed 'Tris-Cl 1 M pH 7.5') and host range measured by spotting 5 uL serial dilutions of 10^8 pfu lysates for log10(plaques on strain Y / max plaques).",
+      "locator": "xml:#s006",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12929009/",
+      "title": "Characterization of Phylogenetically Distinct Temperate Phages from Kenyan Mammaliicoccus sciuri",
+      "claim": "In silico screening identified 36 VIBRANT / 32 PHASTEST prophage regions across 24 M. sciuri strains and zero prophages in Dog29_2 and Dog048.",
+      "locator": "xml:#s012",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12929009/",
+      "title": "Characterization of Phylogenetically Distinct Temperate Phages from Kenyan Mammaliicoccus sciuri",
+      "claim": "Mitomycin C induction isolated eight functional temperate phages (Phi031, Phi036, Phi116, Phi127, Phi6223, Phi6228, Phi6229, Phi6255) from eight distinct strains out of 36 predicted intact prophages.",
+      "locator": "xml:#s013",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12929009/",
+      "title": "Characterization of Phylogenetically Distinct Temperate Phages from Kenyan Mammaliicoccus sciuri",
+      "claim": "EOP profiling across all 26 M. sciuri strains (Fig. 6) quantified host range (5-6 strains for clade 1 Phi6223/Phi6228/Phi6229; 10-18 strains for Phi31 and clade 2 phages) with 0 set to the most susceptible strain and -1 representing 10-fold fewer plaques.",
+      "locator": "xml:#s016",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12929009/",
+      "title": "Characterization of Phylogenetically Distinct Temperate Phages from Kenyan Mammaliicoccus sciuri",
+      "claim": "Discussion asserts prophage-free strains Dog29_2 and Dog048 showed no OD600 change after mitomycin C addition compared to controls and zero plaque lysis on indicator lawns.",
+      "locator": "xml:#s017",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Grow single colonies from overnight 37 °C TSA plates in TSB at 37 °C (220 RPM, s003) to early exponential phase (OD600 ~0.3-0.5), add mitomycin C to 1 ug/mL final concentration, and incubate 8 h at 37 °C with shaking at 225 rpm (s006). Centrifuge at 10,000 x g for 10 min, pass supernatant through a 0.22 um filter, and spot 5 uL onto double-layer agar lawns of indicator strains; pick plaques into 200 uL SM buffer pH 7.5 (100 mM NaCl, 8 mM MgSO4·7H2O, printed verbatim 'Tris-Cl 1 M pH 7.5') and amplify by double-layer overlay (s006). For host-range EOP, serially dilute 10^8 pfu lysates in 96-well plates, spot 5 uL onto solidified soft agar, incubate overnight at 37 °C, count plaques, and compute log10(plaques on strain Y / maximal plaques on any strain) (s006).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12929009/",
+        "title": "Characterization of Phylogenetically Distinct Temperate Phages from Kenyan Mammaliicoccus sciuri",
+        "claim": "Early-exponential cultures (OD600 ~0.3-0.5) were induced with 1 ug/mL mitomycin C for 8 h at 37 °C and 225 rpm, centrifuged (10,000 x g, 10 min), 0.22 um filtered, and 5 uL spotted on double-layer indicator agar; plaques were resuspended in 200 uL SM buffer pH 7.5 (printed 'Tris-Cl 1 M pH 7.5') and host range measured by spotting 5 uL serial dilutions of 10^8 pfu lysates for log10(plaques on strain Y / max plaques).",
+        "locator": "xml:#s006",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12929009/",
+        "title": "Characterization of Phylogenetically Distinct Temperate Phages from Kenyan Mammaliicoccus sciuri",
+        "claim": "Twenty-six Kenyan M. sciuri strains (10 camel, 16 canine, Table 1) were grown on TSA overnight at 37 °C and in TSB at 37 °C, 220 RPM; Table 1 footnote states the eight isolated prophages are marked with '*' despite misplaced asterisks on Dog031, Dog142*, and IVB6225.",
+        "locator": "xml:#s003",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "SOS-induced release of viable plaque-forming temperate bacteriophages from bacterial lysogens and their relative infectivity across indicator strains.",
+    "readout": "Qualitative plaque formation from 5 uL 0.22 um-filtered mitomycin-C-induced culture supernatants on double-layer indicator lawns, followed by dimensionless log10 relative EOP normalized to the maximally susceptible indicator strain.",
+    "interpretation": "Distinct plaque formation after mitomycin C induction confirms release of a viable infectious temperate phage (8 siphoviruses recovered from 26 M. sciuri strains), whereas absence of plaques does not exclude intact prophages lacking a permissive indicator strain or mitomycin-C responsiveness; log10 EOP = 0 marks the maximal-titer host and -1 indicates 10-fold fewer plaques.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12929009/",
+        "title": "Characterization of Phylogenetically Distinct Temperate Phages from Kenyan Mammaliicoccus sciuri",
+        "claim": "Early-exponential cultures (OD600 ~0.3-0.5) were induced with 1 ug/mL mitomycin C for 8 h at 37 °C and 225 rpm, centrifuged (10,000 x g, 10 min), 0.22 um filtered, and 5 uL spotted on double-layer indicator agar; plaques were resuspended in 200 uL SM buffer pH 7.5 (printed 'Tris-Cl 1 M pH 7.5') and host range measured by spotting 5 uL serial dilutions of 10^8 pfu lysates for log10(plaques on strain Y / max plaques).",
+        "locator": "xml:#s006",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12929009/",
+        "title": "Characterization of Phylogenetically Distinct Temperate Phages from Kenyan Mammaliicoccus sciuri",
+        "claim": "In silico screening identified 36 VIBRANT / 32 PHASTEST prophage regions across 24 M. sciuri strains and zero prophages in Dog29_2 and Dog048.",
+        "locator": "xml:#s012",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12929009/",
+        "title": "Characterization of Phylogenetically Distinct Temperate Phages from Kenyan Mammaliicoccus sciuri",
+        "claim": "Mitomycin C induction isolated eight functional temperate phages (Phi031, Phi036, Phi116, Phi127, Phi6223, Phi6228, Phi6229, Phi6255) from eight distinct strains out of 36 predicted intact prophages.",
+        "locator": "xml:#s013",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12929009/",
+        "title": "Characterization of Phylogenetically Distinct Temperate Phages from Kenyan Mammaliicoccus sciuri",
+        "claim": "EOP profiling across all 26 M. sciuri strains (Fig. 6) quantified host range (5-6 strains for clade 1 Phi6223/Phi6228/Phi6229; 10-18 strains for Phi31 and clade 2 phages) with 0 set to the most susceptible strain and -1 representing 10-fold fewer plaques.",
+        "locator": "xml:#s016",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12929009/",
+        "title": "Characterization of Phylogenetically Distinct Temperate Phages from Kenyan Mammaliicoccus sciuri",
+        "claim": "Discussion asserts prophage-free strains Dog29_2 and Dog048 showed no OD600 change after mitomycin C addition compared to controls and zero plaque lysis on indicator lawns.",
+        "locator": "xml:#s017",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Genomically prophage-free M. sciuri strains (Dog029_2/Dog29_2 and Dog048, zero in silico prophages in s012) yielded no supernatant lysis on any tested indicator strain and were reported in Discussion (s017) to show no OD600 change after mitomycin C addition relative to controls; EOP normalized each phage to its maximally susceptible host (s006, s016).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12929009/",
+          "title": "Characterization of Phylogenetically Distinct Temperate Phages from Kenyan Mammaliicoccus sciuri",
+          "claim": "In silico screening identified 36 VIBRANT / 32 PHASTEST prophage regions across 24 M. sciuri strains and zero prophages in Dog29_2 and Dog048.",
+          "locator": "xml:#s012",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12929009/",
+          "title": "Characterization of Phylogenetically Distinct Temperate Phages from Kenyan Mammaliicoccus sciuri",
+          "claim": "Discussion asserts prophage-free strains Dog29_2 and Dog048 showed no OD600 change after mitomycin C addition compared to controls and zero plaque lysis on indicator lawns.",
+          "locator": "xml:#s017",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12929009/",
+          "title": "Characterization of Phylogenetically Distinct Temperate Phages from Kenyan Mammaliicoccus sciuri",
+          "claim": "Early-exponential cultures (OD600 ~0.3-0.5) were induced with 1 ug/mL mitomycin C for 8 h at 37 °C and 225 rpm, centrifuged (10,000 x g, 10 min), 0.22 um filtered, and 5 uL spotted on double-layer indicator agar; plaques were resuspended in 200 uL SM buffer pH 7.5 (printed 'Tris-Cl 1 M pH 7.5') and host range measured by spotting 5 uL serial dilutions of 10^8 pfu lysates for log10(plaques on strain Y / max plaques).",
+          "locator": "xml:#s006",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12929009/",
+          "title": "Characterization of Phylogenetically Distinct Temperate Phages from Kenyan Mammaliicoccus sciuri",
+          "claim": "EOP profiling across all 26 M. sciuri strains (Fig. 6) quantified host range (5-6 strains for clade 1 Phi6223/Phi6228/Phi6229; 10-18 strains for Phi31 and clade 2 phages) with 0 set to the most susceptible strain and -1 representing 10-fold fewer plaques.",
+          "locator": "xml:#s016",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "Methods (s006) omit an explicit uninduced (no-mitomycin-C) spontaneous-induction supernatant control, a sterile mitomycin-C broth spot control (to exclude residual antibiotic inhibition on indicator lawns), and a known inducible lysogen positive-control strain."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Mitomycin C vendor and solvent, induction culture volume, OD600 monitoring schedule (mentioned only in s017 Discussion), double-layer base/top agar formulations and overlay volumes, indicator-strain inoculation density, EOP serial dilution factor, and replicate counts are omitted from s006; verify SM buffer Tris-Cl concentration (printed '1 M')."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO contains no active phenotype class or object property for prophage lysogeny or SOS-induced bacteriophage excision/release."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T16:01:42Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/mitomycin-c-prophage-induction-plaque-assay/2026-12-10T160142Z-assay-microbio-curation-d5e16b.yaml"
+    }
+  ]
+}

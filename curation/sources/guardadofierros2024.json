@@ -1,0 +1,37 @@
+{
+  "source_id": "guardadofierros2024",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11212217/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s2_2": {
+      "section_title": "Auxins determination",
+      "facts": [
+        "Triplicate 10 mL modified TSA cultures with and without 0.1 g/L L-tryptophan and triplicate uninoculated controls are incubated 96 h at 30 +/- 2 C and centrifuged at 4,000 rpm for 10 min for parallel Salkowski and LC-MS/MS analysis."
+      ]
+    },
+    "xml:#s2_2_1": {
+      "section_title": "Salkowski colorimetric method",
+      "facts": [
+        "100 uL supernatant + 200 uL Salkowski reagent (0.5 M FeCl3, 34.3% perchloric acid) is incubated 30 min in darkness at room temperature in 96-well plates and read at 530 nm against 0-250 mg/L IAA standards."
+      ]
+    },
+    "xml:#s3_1": {
+      "section_title": "Salkowski method",
+      "facts": [
+        "Reports apparent Salkowski IAA-equivalent concentrations (4.4-160 mg/L with Trp; 5.4-27.4 mg/L without Trp) across ten strains."
+      ]
+    },
+    "xml:#s4": {
+      "section_title": "Discussion",
+      "facts": [
+        "Discussion documents non-specificity of Salkowski reagent (cross-reacting with IPA, IAM, and indole analogs) and Beer's law non-linearity at high IAA."
+      ]
+    },
+    "xml:#s5": {
+      "section_title": "Conclusions",
+      "facts": [
+        "Conclusions quantify Salkowski overestimation vs LC-MS/MS as 41-1,042-fold without tryptophan and 7-16,330-fold with tryptophan."
+      ]
+    }
+  }
+}

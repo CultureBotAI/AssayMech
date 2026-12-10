@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/xtt-menadione-tetrazolium-metabolic-activity-assay.yaml",
+    "slug": "xtt-menadione-tetrazolium-metabolic-activity-assay"
+  },
+  "session": {
+    "id": "2026-12-10T160400Z-assay-microbio-curation-83dbfa",
+    "timestamp": "2026-12-10T16:04:00Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "details": "Author Wave 3 operational microbiology characterization assay AssayMech:xtt-menadione-tetrazolium-metabolic-activity-assay (XTT-menadione 96-well tetrazolium formazan cellular metabolic-activity assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC13645139/ and pinned METPO metadata."
+    }
+  ]
+}

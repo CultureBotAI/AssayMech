@@ -1,0 +1,207 @@
+{
+  "id": "AssayMech:chemolithotrophic-sulfur-oxidation-ic-assay",
+  "name": "Ion-chromatography sulfate production and acidification chemolithotrophic sulfur-oxidation assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify aerobic microbial chemolithotrophic oxidation of reduced inorganic sulfur species (oxidized polysulfide generating thiosulfate and elemental sulfur) in low-sulfate artificial seawater (pH 7.2, 30 °C, OD600 = 0.2) by filtering 1 mL aliquots (0.2 um PES, diluted 1:5) at t = 0 and 4 h for Dionex Aquion ion chromatography sulfate quantification (mM) and hourly pH monitoring alongside abiotic and Delta-soxCD controls.",
+  "limitations": [
+    "Evaluated a single marine chemolithoautotroph (Thioclava electrotropha ElOx9T WT vs scarless Delta-soxCD); because overnight-oxidized polysulfide yields a mixed S2O3^2- / precipitated S0 donor pool, sulfate production alone does not partition thiosulfate versus elemental-sulfur oxidation without individual-substrate testing.",
+    "No biomass/growth yield readout was reported during the 4-h assay; full SWB and polysulfide stock recipes (delegated to refs. 18 & 24), flask volume, shaking rpm during incubation, IC column/eluent/calibration, pH meter model, potential LBS + Ions carryover from unwashed pellets is unaddressed, numeric Delta-soxCD values are 'data not shown', and abiotic control IC outcomes sampled in s2-7 are completely omitted from s3-3.",
+    "Source-internal discrepancies: (1) 4-h WT endpoint pH is stated as '~5.0' in s2-2 vs '~4' in s3-3; (2) heterotrophic pre-growth is 'LBS + Ions broth' in s2-2 vs 'acetate' in s3-1.",
+    "This record defines an operational ion-chromatography sulfur-oxidation assay and assigns no lithotrophic sulfur-oxidation rate to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13488337/",
+      "title": "Comparative transcriptomics and scarless genome editing uncover a periplasmic c-type cytochrome important for extracellular electron uptake in Thioclava electrotropha ElOx9T",
+      "claim": "Artificial low-sulfate SWB medium amended with 22.5 mM polysulfide was shaken overnight (200 rpm) to yield primarily thiosulfate and precipitated S0, adjusted to pH 7.2 with 1 mM phosphate buffer, and incubated at 30 °C.",
+      "locator": "xml:#s2-1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13488337/",
+      "title": "Comparative transcriptomics and scarless genome editing uncover a periplasmic c-type cytochrome important for extracellular electron uptake in Thioclava electrotropha ElOx9T",
+      "claim": "Pelleted overnight cultures (8,000 x g, 5 min) were resuspended in triplicate SWB + oxidized polysulfide flasks at OD600 = 0.2 and monitored hourly for pH (harvested around pH ~5.0 at ~4 h).",
+      "locator": "xml:#s2-2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13488337/",
+      "title": "Comparative transcriptomics and scarless genome editing uncover a periplasmic c-type cytochrome important for extracellular electron uptake in Thioclava electrotropha ElOx9T",
+      "claim": "One-milliliter samples from WT, Delta-soxCD, and abiotic controls (t = 0, 4 h; plus 24 h for Delta-soxCD) were 0.2 um PES-filtered, diluted 1:5 in Milli-Q water, and analyzed for sulfate on a Dionex Aquion ion chromatograph.",
+      "locator": "xml:#s2-7",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13488337/",
+      "title": "Comparative transcriptomics and scarless genome editing uncover a periplasmic c-type cytochrome important for extracellular electron uptake in Thioclava electrotropha ElOx9T",
+      "claim": "Wild-type sulfate increased from 2.0 +/- 0.0 mM to 10.6 +/- 0.5 mM in 4 h (pH 7.2 to ~4), whereas Delta-soxCD exhibited unchanged sulfate and pH even after 24 h ('data not shown').",
+      "locator": "xml:#s3-3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13488337/",
+      "title": "Comparative transcriptomics and scarless genome editing uncover a periplasmic c-type cytochrome important for extracellular electron uptake in Thioclava electrotropha ElOx9T",
+      "claim": "Refers to 'acetate' heterotrophic pre-growth, contradicting s2-2's 'LBS + Ions broth' overnight pre-culture specification.",
+      "locator": "xml:#s3-1",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000016",
+      "term_name": "oxidizes",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO oxidizes captures microbial aerobic oxidation of reduced inorganic sulfur compounds (thiosulfate / elemental sulfur) to sulfate.",
+          "locator": "/graphs/0/nodes/1471",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000009",
+      "term_name": "uses as electron donor",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO uses as electron donor reflects reduced sulfur species (S2O3^2-/S0) serving as inorganic electron donors.",
+          "locator": "/graphs/0/nodes/1464",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000202",
+      "term_name": "produces",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO produces captures stoichiometric sulfate (SO4^2-) and proton (acidification) generation quantified by ion chromatography and pH.",
+          "locator": "/graphs/0/nodes/1522",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Amend artificial low-sulfate saltwater base (SWB) with anaerobic polysulfide stock to 22.5 mM, oxidize overnight at 200 rpm to produce thiosulfate and precipitated elemental sulfur, buffer to pH 7.2 with sterile 1 mM phosphate buffer, resuspend pelleted cells (8,000 x g, 5 min; no wash step reported) to OD600 = 0.2 in triplicate flasks at 30 °C alongside uninoculated abiotic controls and a Delta-soxCD mutant, monitor pH hourly, and sample 1 mL at t = 0 and 4 h (plus 24 h for mutant), passing through 0.2 um PES filters, diluting 1:5 in Milli-Q water, and quantifying sulfate (mM) on a Dionex Aquion ion chromatograph.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13488337/",
+        "title": "Comparative transcriptomics and scarless genome editing uncover a periplasmic c-type cytochrome important for extracellular electron uptake in Thioclava electrotropha ElOx9T",
+        "claim": "Artificial low-sulfate SWB medium amended with 22.5 mM polysulfide was shaken overnight (200 rpm) to yield primarily thiosulfate and precipitated S0, adjusted to pH 7.2 with 1 mM phosphate buffer, and incubated at 30 °C.",
+        "locator": "xml:#s2-1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13488337/",
+        "title": "Comparative transcriptomics and scarless genome editing uncover a periplasmic c-type cytochrome important for extracellular electron uptake in Thioclava electrotropha ElOx9T",
+        "claim": "Pelleted overnight cultures (8,000 x g, 5 min) were resuspended in triplicate SWB + oxidized polysulfide flasks at OD600 = 0.2 and monitored hourly for pH (harvested around pH ~5.0 at ~4 h).",
+        "locator": "xml:#s2-2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13488337/",
+        "title": "Comparative transcriptomics and scarless genome editing uncover a periplasmic c-type cytochrome important for extracellular electron uptake in Thioclava electrotropha ElOx9T",
+        "claim": "One-milliliter samples from WT, Delta-soxCD, and abiotic controls (t = 0, 4 h; plus 24 h for Delta-soxCD) were 0.2 um PES-filtered, diluted 1:5 in Milli-Q water, and analyzed for sulfate on a Dionex Aquion ion chromatograph.",
+        "locator": "xml:#s2-7",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Aerobic microbial oxidation of reduced inorganic sulfur (thiosulfate / S0) to dissolved sulfate (SO4^2-) accompanied by proton release (medium acidification).",
+    "readout": "Dissolved sulfate concentration in mM via Dionex Aquion IC and medium pH (WT T. electrotropha ElOx9T increased sulfate from 2.0 +/- 0.0 mM at 0 h to 10.6 +/- 0.5 mM at 4 h with pH falling from 7.2 to ~4 [~5.0 in s2-2]; Delta-soxCD showed unchanged sulfate and pH over 24 h ['data not shown']; abiotic controls were sampled in s2-7 with unreported outcomes in s3-3).",
+    "unit": "mM",
+    "interpretation": "Rapid sulfate accumulation and concomitant pH decline above uninoculated abiotic controls and soxCD-deficient genetic negative controls establish active biological chemolithotrophic sulfur oxidation.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13488337/",
+        "title": "Comparative transcriptomics and scarless genome editing uncover a periplasmic c-type cytochrome important for extracellular electron uptake in Thioclava electrotropha ElOx9T",
+        "claim": "One-milliliter samples from WT, Delta-soxCD, and abiotic controls (t = 0, 4 h; plus 24 h for Delta-soxCD) were 0.2 um PES-filtered, diluted 1:5 in Milli-Q water, and analyzed for sulfate on a Dionex Aquion ion chromatograph.",
+        "locator": "xml:#s2-7",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13488337/",
+        "title": "Comparative transcriptomics and scarless genome editing uncover a periplasmic c-type cytochrome important for extracellular electron uptake in Thioclava electrotropha ElOx9T",
+        "claim": "Wild-type sulfate increased from 2.0 +/- 0.0 mM to 10.6 +/- 0.5 mM in 4 h (pH 7.2 to ~4), whereas Delta-soxCD exhibited unchanged sulfate and pH even after 24 h ('data not shown').",
+        "locator": "xml:#s3-3",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Uninoculated abiotic SWB + oxidized polysulfide medium control sampled for IC sulfate analysis in s2-7 (outcomes unreported in s3-3) paired with scarless Delta-soxCD (ARR288) loss-of-function genetic control (unchanged sulfate/pH over 24 h, 'data not shown').",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13488337/",
+          "title": "Comparative transcriptomics and scarless genome editing uncover a periplasmic c-type cytochrome important for extracellular electron uptake in Thioclava electrotropha ElOx9T",
+          "claim": "One-milliliter samples from WT, Delta-soxCD, and abiotic controls (t = 0, 4 h; plus 24 h for Delta-soxCD) were 0.2 um PES-filtered, diluted 1:5 in Milli-Q water, and analyzed for sulfate on a Dionex Aquion ion chromatograph.",
+          "locator": "xml:#s2-7",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13488337/",
+          "title": "Comparative transcriptomics and scarless genome editing uncover a periplasmic c-type cytochrome important for extracellular electron uptake in Thioclava electrotropha ElOx9T",
+          "claim": "Wild-type sulfate increased from 2.0 +/- 0.0 mM to 10.6 +/- 0.5 mM in 4 h (pH 7.2 to ~4), whereas Delta-soxCD exhibited unchanged sulfate and pH even after 24 h ('data not shown').",
+          "locator": "xml:#s3-3",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "Abiotic control samples were collected in s2-7 but their analytical outcomes (numeric or qualitative) are completely omitted from Results (s3-3); Delta-soxCD values are likewise 'data not shown'."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Complete SWB and polysulfide stock recipes (deferred to refs. 18 & 24), flask volume, assay shaking speed, cell-washing step before resuspension (potential LBS+Ions carryover), IC column/eluent/calibration standards, and pH meter model are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:34:46Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/chemolithotrophic-sulfur-oxidation-ic-assay/2026-12-10T133446Z-assay-microbio-curation-8c801b.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:10:52Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/chemolithotrophic-sulfur-oxidation-ic-assay/2026-12-10T141052Z-assay-microbio-curation-2accbf.yaml"
+    }
+  ]
+}

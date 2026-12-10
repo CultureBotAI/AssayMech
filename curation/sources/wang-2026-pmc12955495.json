@@ -1,0 +1,25 @@
+{
+  "source_id": "wang-2026-pmc12955495",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12955495/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s2-2": {
+      "section_title": "Conjugation assay",
+      "facts": [
+        "Log-phase BHI donor and recipient (E. coli J53 or Salmonella LGJ2) cultures were mixed 1:1 onto a 0.22-um filter membrane, incubated at 37 °C for 16 h, and plated in triplicate on MacConkey agar with 4 ug/mL tigecycline + 100 ug/mL NaN3 or 200 ug/mL rifampicin (stating transconjugant/recipient calculation)."
+      ]
+    },
+    "xml:#s2-4": {
+      "section_title": "Antimicrobial susceptibility testing",
+      "facts": [
+        "Broth microdilution MIC protocol in Mueller-Hinton broth (with FDA tigecycline breakpoints and E. coli ATCC 25922 QC) used for antimicrobial susceptibility testing."
+      ]
+    },
+    "xml:#s3-4": {
+      "section_title": "Vehicle location of tet(X) and transferability for tet(X)-positive plasmids",
+      "facts": [
+        "Conjugation transfer frequencies were reported as 1.0 x 10^-2 to 9.4 x 10^-2 (E. coli J53) and 9.4 x 10^-7 to 5.1 x 10^-6 (Salmonella LGJ2) cells per donor cell, with transconjugants confirmed by 16S rDNA/tet(X) PCR and S1-PFGE Southern blotting."
+      ]
+    }
+  }
+}

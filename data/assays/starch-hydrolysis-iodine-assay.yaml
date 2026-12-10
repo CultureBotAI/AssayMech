@@ -1,0 +1,132 @@
+{
+  "id": "AssayMech:starch-hydrolysis-iodine-assay",
+  "name": "Starch agar Lugol's/Gram's iodine amylase hydrolysis assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Screen bacteria for extracellular starch-hydrolyzing amylase activity by inoculating colonies onto 2% starch agar plates incubated at 30 C for 16 h, flooding with Lugol's/Gram's iodine solution (1% KI, 0.1% I2) for 5 min, and scoring transparent hydrolysis halos against a dark purple-blue starch-iodine complex background.",
+  "limitations": [
+    "Iodine flooding kills vegetative cells on the agar surface, so replicate plates or prior colony picking are needed to recover isolates, and iodine color fades over time requiring prompt reading.",
+    "Clear halos on starch agar qualitatively confirm amylolytic cleavage of starch polymers but do not distinguish alpha-amylase, beta-amylase, glucoamylase, or pullulanase, nor do they quantify enzymatic U/mL (which requires a separate supernatant reducing-sugar assay at 540 nm).",
+    "Section S2.SS1 specifies the basal plate nutrients (10 g/L tryptone, 5 g/L beef extract, 5 g/L NaCl, pH 7.0, though labeled 'R2A agar medium' by the authors rather than standard Reasoner's 2A agar), while omitting agar concentration, starch grade/source, and concurrent amylase-positive and amylase-negative reference control strains.",
+    "This record defines an operational starch-hydrolysis plate assay and assigns no organism-level outcome."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7385192/",
+      "title": "Production of Highly Active Extracellular Amylase and Cellulase From Bacillus subtilis ZIM3 and a Recombinant Strain With a Potential Application in Tobacco Fermentation",
+      "claim": "Colonies are inoculated on 2% starch agar, incubated at 30 C for 16 h, and flooded with Lugol's iodine (1% KI, 0.1% I2) for 5 min; clear zones on a purple background indicate amylase hydrolysis, distinct from separate 540 nm supernatant reducing-sugar quantification.",
+      "locator": "xml:#S2.SS4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7385192/",
+      "title": "Production of Highly Active Extracellular Amylase and Cellulase From Bacillus subtilis ZIM3 and a Recombinant Strain With a Potential Application in Tobacco Fermentation",
+      "locator": "xml:#S2.SS1",
+      "claim": "Culture conditions specify the 2% starch agar basal composition (labeled 'R2A agar medium' by the authors: 10 g/L tryptone, 5 g/L beef extract, 5 g/L NaCl, pH 7.0).",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000013",
+      "term_name": "hydrolyzes",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO hydrolyzes is an object property tested operationally for extracellular starch polysaccharide cleavage on 2% starch agar.",
+          "locator": "/graphs/0/nodes/1468",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000302",
+      "term_name": "shows activity of",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO shows activity of is an object property screened operationally for extracellular amylase activity.",
+          "locator": "/graphs/0/nodes/1561",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Inoculate an isolated colony onto 2% starch agar plates (basal formulation reported in Section S2.SS1 as 10 g/L tryptone, 5 g/L beef extract, 5 g/L NaCl, pH 7.0, labeled 'R2A agar medium' by the authors), incubate at 30 C for 16 h (triplicate assays in the cited study), flood the plate surface with Lugol's/Gram's iodine solution (1% potassium iodide and 0.1% iodine) for 5 min, and observe for clear hydrolysis halos against the dark purple-stained starch background.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7385192/",
+        "title": "Production of Highly Active Extracellular Amylase and Cellulase From Bacillus subtilis ZIM3 and a Recombinant Strain With a Potential Application in Tobacco Fermentation",
+        "claim": "Colonies are inoculated on 2% starch agar, incubated at 30 C for 16 h, and flooded with Lugol's iodine (1% KI, 0.1% I2) for 5 min; clear zones on a purple background indicate amylase hydrolysis, distinct from separate 540 nm supernatant reducing-sugar quantification.",
+        "locator": "xml:#S2.SS4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7385192/",
+        "title": "Production of Highly Active Extracellular Amylase and Cellulase From Bacillus subtilis ZIM3 and a Recombinant Strain With a Potential Application in Tobacco Fermentation",
+        "locator": "xml:#S2.SS1",
+        "claim": "Culture conditions specify the 2% starch agar basal composition (labeled 'R2A agar medium' by the authors: 10 g/L tryptone, 5 g/L beef extract, 5 g/L NaCl, pH 7.0).",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Extracellular enzymatic hydrolysis of polymeric starch into non-iodine-binding shorter oligosaccharides/glucose.",
+    "readout": "Qualitative clear zone surrounding colonies against a purple-blue iodine-stained starch agar background (complemented by separate quantitative supernatant reducing-sugar assay at 540 nm in U/mL where 1 U = 1 umol glucose/min/mL).",
+    "interpretation": "A clear zone around colonies after 5 min Lugol's iodine staining indicates extracellular starch hydrolysis (amylase activity); persistent purple-blue staining directly up to colony margins indicates no detectable starch hydrolysis.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7385192/",
+        "title": "Production of Highly Active Extracellular Amylase and Cellulase From Bacillus subtilis ZIM3 and a Recombinant Strain With a Potential Application in Tobacco Fermentation",
+        "claim": "Colonies are inoculated on 2% starch agar, incubated at 30 C for 16 h, and flooded with Lugol's iodine (1% KI, 0.1% I2) for 5 min; clear zones on a purple background indicate amylase hydrolysis, distinct from separate 540 nm supernatant reducing-sugar quantification.",
+        "locator": "xml:#S2.SS4",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "The cited methods section did not report paired amylase-positive (e.g., Bacillus subtilis) and amylase-negative (e.g., E. coli) control strains or uninoculated starch-agar blanks."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Agar concentration (g/L), starch source/grade (soluble vs potato), and quantitative plate halo measurement criteria are not specified in Sections S2.SS1 and S2.SS4."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:41:48Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/starch-hydrolysis-iodine-assay/2026-12-10T064148Z-assay-microbio-curation-7254c8.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T07:20:19Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial scientific review findings",
+      "history_file": "history/records/starch-hydrolysis-iodine-assay/2026-12-10T072019Z-assay-microbio-curation-c3fbfe.yaml"
+    }
+  ]
+}

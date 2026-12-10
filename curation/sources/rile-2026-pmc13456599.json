@@ -1,0 +1,25 @@
+{
+  "source_id": "rile-2026-pmc13456599",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13456599/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#feb270414-sec-0011": {
+      "section_title": "Preparation of membrane fractions",
+      "facts": [
+        "M. smegmatis membrane fractions were prepared by cell disruption (0.83 kbar) in 50 mM MOPS/2 mM MgCl2 pH 7.5 + lysozyme/DNase I/protease inhibitors, 222,000 x g ultracentrifugation (1 h, 4 °C), and BCA protein quantification."
+      ]
+    },
+    "xml:#feb270414-sec-0012": {
+      "section_title": "Oxygen respiration assays and proton pump experiments",
+      "facts": [
+        "Membrane oxygen respiration was measured in a Hansatech Clark-type oxygraph aerated at 37 °C and zero-calibrated with Na2S2O4, adding 500 uM NADH or malate and calculating rates from 1.5 to 2.5 min over a 3-min trace."
+      ]
+    },
+    "xml:#feb270414-sec-0019": {
+      "section_title": "Importance of AscF for malate oxidation activity",
+      "facts": [
+        "Wild-type M. smegmatis membrane vesicles consumed 81 nmol O2 min^-1 mg^-1 (NADH) and 49.6 nmol O2 min^-1 mg^-1 (malate); ascF-fs retained ~60% NADH respiration but lost malate-driven respiration, which genetic complementation restored (Fig. 3A, n = 3)."
+      ]
+    }
+  }
+}

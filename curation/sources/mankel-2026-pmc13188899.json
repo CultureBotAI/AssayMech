@@ -1,0 +1,97 @@
+{
+  "source_id": "mankel-2026-pmc13188899",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s2-1": {
+      "section_title": "Reagent and sample selection",
+      "facts": [
+        "Dual-BONCAT paired the strain-promoted AHA-DBCO click reaction with the Cu(I)-catalyzed HPG-Azide cycloaddition to avoid dye-dye cross-reactions in E. coli cultures and Little Sippewissett Salt Marsh surface sediment."
+      ]
+    },
+    "xml:#s2-2": {
+      "section_title": "Dual-BONCAT validation with E. coli cultures",
+      "facts": [
+        "In E. coli mono-BONCAT (0-50 uM HPG, 0-500 uM AHA, 0.1-100 uM Azide-Cy3 and DBCO-Cy5), ncAA >=5 uM and dye 25 or 100 uM yielded median signals 12-64x ncAA-free controls; in dual-BONCAT (5 uM each ncAA, 25 uM each dye, ncAA#2 added at 8 h), running HPG-Azide-Cy3 first gave 32% brighter median Cy3 and 151% brighter median Cy5 (P < 0.001) with 93.5%-99.8% HPG (N=1,566) and 88.2%-99.6% AHA (N=1,771) detection above controls and <=1.6% false-positive overlap, while simultaneous ncAA addition decreased median Cy3 by 36% and Cy5 by 21% (P < 0.001)."
+      ]
+    },
+    "xml:#s2-3": {
+      "section_title": "Dual-BONCAT in an environmental microbial community",
+      "facts": [
+        "In salt marsh sediment dual-BONCAT (12 h sunlit day then 12 h dark night at ~25 °C; 25 uM dyes), 5/5 uM HPG/AHA was largely indistinguishable from background whereas 50/50 uM and 50/500 uM HPG/AHA yielded statistically distinguishable single-cell subpopulations (P < 0.001 except 50/50 simultaneous Cy5 P = 0.052); sediment cell extraction lowered E. coli median intensity by 18% (Cy3) and 54% (Cy5) (P < 0.001)."
+      ]
+    },
+    "xml:#s2-4": {
+      "section_title": "Interpretation of dual-BONCAT subpopulations",
+      "facts": [
+        "Because ncAA#1 is not removed at T2, dual-labeled cells (ncAA#1 and #2) may have been active across both T1-T2 and T2-TF or solely during T2-TF; HPG and AHA substitute approximately 1 in 500 and 1 in 390 methionine residues, respectively."
+      ]
+    },
+    "xml:#s2-5": {
+      "section_title": "Dual-BONCAT-FACS reveals day- and night-active taxa in salt marsh sediment",
+      "facts": [
+        "Dual-BONCAT-FACS sorted 2.1 x 10^4 to 7.2 x 10^5 cells per active day/night subpopulation from 0-3 cm salt marsh sediment for 16S rRNA amplicon sequencing, except the Condition 1 (HPG first) ncAA#2 night-active fraction which fell below FACS detection limit."
+      ]
+    },
+    "xml:#s3-1": {
+      "section_title": "Sample growth and collection",
+      "facts": [
+        "E. coli K-12 MG1655 in methionine-free M9 (100 uL early stationary phase in 9.9 mL M9, 37 °C, 24 h; ncAA#2 at 8 h; mono-BONCAT tested 0-100 uM dyes; dual-BONCAT used 5 uM ncAAs and 25 uM dyes) and 0-3 cm salt marsh sediment slurries (5 mL sediment + 5 mL marsh water in 15 mL Falcon tubes, 12 h window light / 12 h dark at room temperature; 0-50 uM HPG, 0-500 uM AHA) were run alongside no-ncAA, single-ncAA, and simultaneous dual-ncAA controls, then fixed (0.5 mL sample + 1.5 mL 0.22 um-filtered 3% PFA in 1x PBS, 1 h RT, 8,000 x g 5 min), washed twice in 1 mL 1x PBS, and stored in 1 mL 1:1 PBS:ethanol at 4 °C."
+      ]
+    },
+    "xml:#s3-2": {
+      "section_title": "Cell extraction from sediment samples",
+      "facts": [
+        "Fixed sediment (~250 uL after 5,000 x g 3 min) underwent two PBS + 1% Tween20-stock extractions (1,450 uL sterile 1x PBS + 34.7 uL sterile 1% Tween20 stock, vortex 5 min, 500 x g 55 min; then 870 uL sterile 1x PBS + 20.8 uL sterile 1% Tween20 stock, vortex 5 min, 500 x g 35 min), with pooled supernatants pelleted at 16,000 x g for 6 min and resuspended in 250 uL 1:1 PBS:ethanol."
+      ]
+    },
+    "xml:#s3-3": {
+      "section_title": "Cell staining with click chemistry for microscopy",
+      "facts": [
+        "Ten microliters of fixed cells were dried onto Tekdon 8-82 Teflon/poly-L-lysine slide wells and dehydrated sequentially with 10 uL of 50%, 80%, and 96% ethanol (>=3 min each), with HPG-Azide recommended first to retain brighter Cy5 fluorescence."
+      ]
+    },
+    "xml:#s3-3-1": {
+      "section_title": "HPG-Azide reaction",
+      "facts": [
+        "For HPG-Azide-Cy3 click staining, Premix 1 (prepared from fresh 100 mM stock solutions of Na-ascorbate and aminoguanidine-HCl in 1x PBS, plus 1x PBS) and Premix 2 (from 20 mM CuSO4, 50 mM THPTA, and 1 mM Cy3 picolyl azide stock dye preincubated 3 min RT dark; 25 uM final) were combined; 20 uL per well was incubated 30 min at 46 °C dark in a humid 50 mL Falcon chamber, rinsed three times with 20 uL 1x PBS, dehydrated in 10 uL 50% ethanol/PBS (3 min), and air-dried."
+      ]
+    },
+    "xml:#s3-3-2": {
+      "section_title": "AHA-DBCO reaction",
+      "facts": [
+        "For AHA-DBCO-Cy5 click staining, wells received 20 uL fresh 100 mM 2-chloroacetamide in 1x PBS (1 h, 46 °C humid chamber), then 20 uL 25 uM DBCO-Cy5 dye mix (30 min, 46 °C dark), 20 uL 1:1 DMSO:PBS (20 min, RT), three 20 uL 1x PBS rinses, and 10 uL 50% ethanol/PBS dehydration (3 min)."
+      ]
+    },
+    "xml:#s3-3-3": {
+      "section_title": "DAPI counterstaining",
+      "facts": [
+        "Cells were counterstained with 6 uL of a 1:1 mixture of 5 ng/uL DAPI and VectaShield Antifade Mounting Medium under a glass coverslip."
+      ]
+    },
+    "xml:#s3-4": {
+      "section_title": "Fluorescence microscopy",
+      "facts": [
+        "Three fields of view per sample (DAPI, Cy5, Cy3) were imaged on a Leica Stellaris 5 confocal microscope (white light laser, 63x immersion objective, LAS-X) using constant settings except DAPI detector gain (adjusted from 8% due to sediment overexposure)."
+      ]
+    },
+    "xml:#s3-5": {
+      "section_title": "Image analysis",
+      "facts": [
+        "Images were analyzed in FIJI/ImageJ 2.14.0/1.54f using MultiStackReg v1.46.5 rigid-body alignment (~0.25 um DAPI offset) and Moments thresholding (0.1-2 um^2 DAPI ROIs for E. coli; Cy3/Cy5-channel ROIs [0.1-4 um^2, circularity 0.2-1, Watershed 0.5] filtered by mean DAPI fluorescence intensity >5 for sediment), reporting raw mean cell-specific intensities without DAPI normalization and scoring positives above maximum mean intensities of ncAA-free or opposite mono-labeled controls with Mann-Whitney U tests."
+      ]
+    },
+    "xml:#s3-6-1": {
+      "section_title": "BONCAT protocol modifications for FACS",
+      "facts": [
+        "For FACS suspension staining, triplicate tubes of fixed cells in 1:1 PBS:ethanol were dehydrated in 80% and 96% ethanol, treated with 500 uL 100 mM 2-chloroacetamide (1 h, 46 °C dark), stained FIRST with 1 uM DBCO-Cy5 (30 min, 46 °C dark; washed 3x PBS and 1x 50% ethanol/PBS without DMSO:PBS wash), then stained with 500 uL 25 uM Azide-Cy3 mix (30 min, room temperature dark; washed 3x PBS and 1x 50% ethanol/PBS), and stored in 1:1 PBS:ethanol at -20 °C."
+      ]
+    },
+    "xml:#s3-6-2": {
+      "section_title": "Cell sorting procedures",
+      "facts": [
+        "A BD Influx flow cytometer (70 um nozzle, 30 PSI sheath / 31 PSI sample, 40 um strainer, <5,000 events/s, 1.0 drop purity mode; Cy3 561 nm ex / 585/29 nm em, Cy5 640 nm ex / 692/40 nm em) isolated gated subpopulations calibrated with ncAA-free dyed negative controls, Cy3 and Cy5 mono-labeled bleed-through controls, and dual-labeled positive controls."
+      ]
+    }
+  }
+}

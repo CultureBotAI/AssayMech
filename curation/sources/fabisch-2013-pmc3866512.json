@@ -1,0 +1,25 @@
+{
+  "source_id": "fabisch-2013-pmc3866512",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3866512/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s2": {
+      "section_title": "Materials and methods",
+      "facts": [
+        "Culturable microaerobic FeOB from creek sediments were enumerated by 4-fold serial-dilution MPN (three replicates in sterile 0.7% NaCl) in FeS-plug semi-solid gradient tubes amended 1:60 with sterile-filtered sediment extract (26 mg L^-1 DOC), incubated at 22 °C for 24 days in the dark, and scored positive for a distinct rust-colored band versus diffuse oxidation in uninoculated controls (De Man 1983 tables); metal-tolerance gradient tubes used two overlayers (1 mL metal-free + 5 mL CoCl2/NiCl2) on FeS or one CdCl2 overlayer on a 30 mM FeSO4 plug (0.5-50 mM, 10^-1 R3 inoculum, 4-fold with two uninoculated controls each, 6 weeks) with ICP-MS dissolved-metal verification after 3,000 x g centrifugation and filtration (printed verbatim as '0.45 μM' and '0.2 μM')."
+      ]
+    },
+    "xml:#s3": {
+      "section_title": "Results",
+      "facts": [
+        "Cultured microaerobic FeOB MPN abundances fell within 10^4-10^5 cells per g wet wt (95% certainty ranges: R1, 0.2-4.8 x 10^4; R2, 0.2-4.8 x 10^5; R3, 0.4-8.9 x 10^4 cells per g wet wt); in metal-amended gradient tubes from pH 6.3 R3 sediment, distinct rust-colored iron-oxide rings formed up to nominal 50 mM Co, 50 mM Ni, and 10 mM Cd, corresponding to ICP-MS-measured dissolved concentrations in uninoculated controls of 34.45 mM Co, 24.01 mM Ni, and 1.32 mM Cd."
+      ]
+    },
+    "xml:#s4": {
+      "section_title": "Discussion",
+      "facts": [
+        "Discussion summarizes R3 microaerobic FeOB gradient-tube metal tolerance as rounded dissolved concentrations of 35 mM Co, 24 mM Ni, and 1.3 mM Cd, emphasizing that dissolved concentrations represent the biologically relevant exposure."
+      ]
+    }
+  }
+}

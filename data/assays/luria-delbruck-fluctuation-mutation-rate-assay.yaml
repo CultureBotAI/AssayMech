@@ -1,0 +1,149 @@
+{
+  "id": "AssayMech:luria-delbruck-fluctuation-mutation-rate-assay",
+  "name": "Luria-Delbrück fluctuation spontaneous mutation rate and mutant-screening assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Estimate bacterial spontaneous mutation rate per cell per division via a 24-culture parallel rifampicin (100 mg/L) Luria-Delbrück fluctuation test analyzed with bz-rates (fraction plated 0.4) paired with non-selective serial-dilution total CFU counts, and screen rare de novo florfenicol-resistant mutants across ten concentrated 20 mL parallel cultures plated on 2x and 4x MIC selective MHF agar.",
+  "limitations": [
+    "No wild-type or hypermutator reference control strain was assayed in parallel; in sec006 the PM6 rifampicin mutation rate (4.5 x 10^-10 per cell per division) is compared solely against literature Escherichia coli values (ref 18).",
+    "Source-internal unit and reporting discrepancies: sec006 states that 'approximately 9 x 10^11 CFU/mL of the susceptible wild-type strain were plated onto selective agar', using concentration units (CFU/mL) rather than total plated CFU, omits a Luria-Delbrück mutation-rate estimate for florfenicol (only one mutant with MIC 1.4 mg/L recovered), and does not specify whether that mutant arose on the 0.7 mg/L (2x MIC) or 1.4 mg/L (4x MIC) plate.",
+    "In sec021 the rifampicin fluctuation protocol omits liquid broth identity (MHF broth vs CAMHB), culture vessel format, agitation versus static incubation, and post-plating incubation temperature, and cross-references Fig. 5C (a serial-passaging diagram embedded in sec021) for total CFU enumeration; sec023 omits liquid incubation temperature, shaking conditions, and total-CFU enumeration for the ten 20 mL florfenicol fluctuation cultures.",
+    "The assay was performed on a single veterinary Pasteurella multocida isolate (PM6) on fastidious horse-blood/NAD-supplemented MHF agar and did not sequence the single recovered florfenicol mutant to identify the underlying mutation.",
+    "This record defines an operational Luria-Delbrück fluctuation mutation-rate assay and assigns no mutation-rate or hypermutator outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12186936/",
+      "title": "Selection for florfenicol resistance at sub-MIC concentrations in Pasteurella multocida",
+      "claim": "Susceptible wild-type Pasteurella multocida strain PM6 exhibited a florfenicol MIC of 0.35 mg/L (whereas floR-transformed PM6_R2 had an MIC of 25.6 mg/L).",
+      "locator": "xml:#sec003",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12186936/",
+      "title": "Selection for florfenicol resistance at sub-MIC concentrations in Pasteurella multocida",
+      "claim": "PM6 yielded a standardized rifampicin mutation rate of 4.5 x 10^-10 per cell per division (described as 10-fold and 1000-fold lower than literature wild-type and hypermutator E. coli strains) and was judged non-hypermutator alongside cumulative mutant distribution plots; for spontaneous florfenicol resistance, approximately 9 x 10^11 CFU/mL (reported in concentration units) were plated onto selective agar, yielding one resistant mutant with MIC 1.4 mg/L (4x ancestral MIC).",
+      "locator": "xml:#sec006",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12186936/",
+      "title": "Selection for florfenicol resistance at sub-MIC concentrations in Pasteurella multocida",
+      "claim": "Clinical Pasteurella multocida isolates (PM6, PM4) were recovered on MHF agar consisting of cation-adjusted Mueller-Hinton agar supplemented with 5% defibrinated horse blood and 20 mg/L beta-NAD.",
+      "locator": "xml:#sec011",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12186936/",
+      "title": "Selection for florfenicol resistance at sub-MIC concentrations in Pasteurella multocida",
+      "claim": "Florfenicol MICs were determined by CLSI 2-fold broth microdilution and 20% step refinements (0.25-2 mg/L) in MHF broth using Streptococcus pneumoniae ATCC 49619 solely as the MIC quality-control strain.",
+      "locator": "xml:#sec013",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12186936/",
+      "title": "Selection for florfenicol resistance at sub-MIC concentrations in Pasteurella multocida",
+      "claim": "The rifampicin fluctuation assay grew 24 independent PM6 replicates (~2000 CFU initial inoculum in 250 uL) overnight at 37 °C, plated 100 uL per culture (fraction plated = 0.4) onto MHF agar with 100 mg/L rifampicin alongside non-selective MHF agar serial-dilution (to 10^-7 in PBS) spot counts (Fig. 5C), counted CFU after overnight incubation, and computed mutation rate via bz-rates according to the Luria-Delbrück distribution.",
+      "locator": "xml:#sec021",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12186936/",
+      "title": "Selection for florfenicol resistance at sub-MIC concentrations in Pasteurella multocida",
+      "claim": "The florfenicol Luria-Delbrück assay grew ten independent 20 mL MHF cultures of PM6 from 8000 CFU/mL for 24 h, centrifuged at 5000 x g for 5 min, resuspended each pellet in 400 uL MHF, spread equally onto florfenicol-selective MHF agar at 2x and 4x PM6 MIC (0.7 and 1.4 mg/L), incubated at 37 °C for 48 h, and assessed resistant growth at 24 and 48 h.",
+      "locator": "xml:#sec023",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "For spontaneous mutation-rate estimation (rifampicin fluctuation test), inoculate 24 independent 250 uL parallel cultures of susceptible wild-type Pasteurella multocida PM6 at ~2000 CFU each, incubate overnight at 37 °C, plate 100 uL per culture (fraction plated = 0.4) onto MHF agar (cation-adjusted Mueller-Hinton agar + 5% defibrinated horse blood + 20 mg/L beta-NAD; sec011) containing 100 mg/L rifampicin, determine total viable counts in parallel by serial dilution to 10^-7 in PBS and spot plating on non-selective MHF agar (Fig. 5C), count CFU after overnight incubation, and calculate mutation rate via the bz-rates web tool under the Luria-Delbrück distribution (sec021). For spontaneous florfenicol-mutant screening, incubate ten independent 20 mL MHF cultures of PM6 from 8000 CFU/mL for 24 h, centrifuge at 5000 x g for 5 min, resuspend each pellet in 400 uL MHF, spread equally onto MHF agar containing florfenicol at 2x and 4x PM6 MIC (0.7 and 1.4 mg/L; PM6 MIC = 0.35 mg/L in sec003), incubate at 37 °C for 48 h, and inspect for resistant colonies at 24 and 48 h (sec023).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12186936/",
+        "title": "Selection for florfenicol resistance at sub-MIC concentrations in Pasteurella multocida",
+        "claim": "The rifampicin fluctuation assay grew 24 independent PM6 replicates (~2000 CFU initial inoculum in 250 uL) overnight at 37 °C, plated 100 uL per culture (fraction plated = 0.4) onto MHF agar with 100 mg/L rifampicin alongside non-selective MHF agar serial-dilution (to 10^-7 in PBS) spot counts (Fig. 5C), counted CFU after overnight incubation, and computed mutation rate via bz-rates according to the Luria-Delbrück distribution.",
+        "locator": "xml:#sec021",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12186936/",
+        "title": "Selection for florfenicol resistance at sub-MIC concentrations in Pasteurella multocida",
+        "claim": "The florfenicol Luria-Delbrück assay grew ten independent 20 mL MHF cultures of PM6 from 8000 CFU/mL for 24 h, centrifuged at 5000 x g for 5 min, resuspended each pellet in 400 uL MHF, spread equally onto florfenicol-selective MHF agar at 2x and 4x PM6 MIC (0.7 and 1.4 mg/L), incubated at 37 °C for 48 h, and assessed resistant growth at 24 and 48 h.",
+        "locator": "xml:#sec023",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12186936/",
+        "title": "Selection for florfenicol resistance at sub-MIC concentrations in Pasteurella multocida",
+        "claim": "Clinical Pasteurella multocida isolates (PM6, PM4) were recovered on MHF agar consisting of cation-adjusted Mueller-Hinton agar supplemented with 5% defibrinated horse blood and 20 mg/L beta-NAD.",
+        "locator": "xml:#sec011",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12186936/",
+        "title": "Selection for florfenicol resistance at sub-MIC concentrations in Pasteurella multocida",
+        "claim": "Susceptible wild-type Pasteurella multocida strain PM6 exhibited a florfenicol MIC of 0.35 mg/L (whereas floR-transformed PM6_R2 had an MIC of 25.6 mg/L).",
+        "locator": "xml:#sec003",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Spontaneous bacterial mutation rate (mutations per cell per division) and de novo antibiotic-resistant mutant emergence across parallel independent liquid cultures.",
+    "readout": "Selective-agar mutant CFU distributions across 24 parallel cultures (fraction plated = 0.4) paired with non-selective total CFU counts, converted by bz-rates into mutation rate per cell per division (rifampicin assay, 4.5 x 10^-10 per cell per division for PM6), plus total recovered spontaneous mutants across ten concentrated 20 mL cultures plated at 2x and 4x MIC (florfenicol assay, 1 mutant with MIC 1.4 mg/L).",
+    "unit": "per cell per division",
+    "interpretation": "The bz-rates Luria-Delbrück distribution fit combined with cumulative mutant distribution inspection estimates the spontaneous mutation rate per cell per division and distinguishes baseline mutators from hypermutators; recovery of only a single colony across concentrated parallel cultures indicates rare spontaneous resistance emergence under the tested selective concentrations without establishing a precise rate.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12186936/",
+        "title": "Selection for florfenicol resistance at sub-MIC concentrations in Pasteurella multocida",
+        "claim": "The rifampicin fluctuation assay grew 24 independent PM6 replicates (~2000 CFU initial inoculum in 250 uL) overnight at 37 °C, plated 100 uL per culture (fraction plated = 0.4) onto MHF agar with 100 mg/L rifampicin alongside non-selective MHF agar serial-dilution (to 10^-7 in PBS) spot counts (Fig. 5C), counted CFU after overnight incubation, and computed mutation rate via bz-rates according to the Luria-Delbrück distribution.",
+        "locator": "xml:#sec021",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12186936/",
+        "title": "Selection for florfenicol resistance at sub-MIC concentrations in Pasteurella multocida",
+        "claim": "The florfenicol Luria-Delbrück assay grew ten independent 20 mL MHF cultures of PM6 from 8000 CFU/mL for 24 h, centrifuged at 5000 x g for 5 min, resuspended each pellet in 400 uL MHF, spread equally onto florfenicol-selective MHF agar at 2x and 4x PM6 MIC (0.7 and 1.4 mg/L), incubated at 37 °C for 48 h, and assessed resistant growth at 24 and 48 h.",
+        "locator": "xml:#sec023",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12186936/",
+        "title": "Selection for florfenicol resistance at sub-MIC concentrations in Pasteurella multocida",
+        "claim": "PM6 yielded a standardized rifampicin mutation rate of 4.5 x 10^-10 per cell per division (described as 10-fold and 1000-fold lower than literature wild-type and hypermutator E. coli strains) and was judged non-hypermutator alongside cumulative mutant distribution plots; for spontaneous florfenicol resistance, approximately 9 x 10^11 CFU/mL (reported in concentration units) were plated onto selective agar, yielding one resistant mutant with MIC 1.4 mg/L (4x ancestral MIC).",
+        "locator": "xml:#sec006",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No experimental wild-type or hypermutator reference control strain, sterility/solvent blank plates, or mutant-vs-wild-type relative fitness verification was run in parallel with the rifampicin or florfenicol Luria-Delbrück assays (Streptococcus pneumoniae ATCC 49619 in sec013 served only as MIC QC, and E. coli comparisons in sec006 came from literature)."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Liquid broth identity, culture tube/plate format, agitation state, and selective-plate incubation temperature are omitted in sec021; 24-h liquid incubation temperature, shaking speed, and total-CFU counting procedure are omitted in sec023; sec006 prints total plated cell burden in concentration units ('9 x 10^11 CFU/mL') and omits per-culture mutant counts and bz-rates confidence intervals."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO contains no active phenotype class or object property for spontaneous bacterial mutation rate, Luria-Delbrück fluctuation analysis, or hypermutator status; rifampicin and florfenicol act here as selective markers to enumerate de novo mutants rather than to classify strain-level antimicrobial tolerance."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T16:00:57Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/luria-delbruck-fluctuation-mutation-rate-assay/2026-12-10T160057Z-assay-microbio-curation-ab96d6.yaml"
+    }
+  ]
+}

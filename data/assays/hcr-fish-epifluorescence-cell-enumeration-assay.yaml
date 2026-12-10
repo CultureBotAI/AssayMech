@@ -1,0 +1,382 @@
+{
+  "id": "AssayMech:hcr-fish-epifluorescence-cell-enumeration-assay",
+  "name": "Hybridization chain reaction fluorescence in situ hybridization (HCR-FISH) epifluorescence microbial detection and enumeration assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Detect and enumerate phylogenetically targeted bacterial and archaeal cells in pure cultures and marine sediments by paraformaldehyde fixation, detergent/Nycodenz density-gradient extraction, 0.22-um polycarbonate membrane capture, 10 umol/L 16S rRNA initiator probe hybridization in high-EDTA buffer (46 °C, 2 h), isothermal fluorescent hairpin HCR signal amplification (2.5 umol/L, 35 °C, 20 min), DAPI counterstaining with UV-2A minus BV-2A abiotic-particle subtraction, and epifluorescence microscopy.",
+  "limitations": [
+    "Paraformaldehyde-fixed HCR-FISH enumerates 16S rRNA probe-hybridized cells and amplifies single-cell fluorescence intensity (A.U.) without establishing cell viability or specific metabolic flux, and abiotic sediment particles of cell-like density still co-deposit on polycarbonate filters despite Nycodenz density-gradient extraction (Sec10).",
+    "No nonsense/mismatch negative probe control (e.g., NON338), no initiator-free amplifier-hairpin blank, no unstained sediment autofluorescence control, and no cross-domain negative probe test (e.g., ARCH915 on E. coli or EUB338 on M. methylutens) are reported.",
+    "Source-internal contradictions: (1) Sec10 Fig. 4b caption swaps HCR initiator suffixes as 'SEEP2-658-S1' and 'ANME-1-350-S2', directly contradicting Sec5 Table 1 ('ANME-1-350-S1' and 'SEEP2-658-S2'); (2) Sec20 prints the Fiji Analyze Particles 'target size' parameter as '0.5-100 mm2' (six orders of magnitude larger than microbial cells, an apparent mm2 vs um2 unit error); (3) volumetric cell counts switch between 'cells/ml' (Sec4 E. coli; Sec7 Table 2) and 'per nanoliter' (Sec7 detachment prose), while South China Sea sediment HCR-FISH results in Sec10 report only fluorescence intensity (10.9 +/- 2.1 vs 1.79 +/- 0.60 A.U.) without sediment HCR-FISH cell counts.",
+    "This record defines an operational molecular epifluorescence microscopy enumeration assay and assigns no organism-level metabolic or taxonomic viability outcome."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+      "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+      "claim": "Increasing EUB338-S1 initiator probe concentration from 1 to 2.5 or 10 umol/L resolved single E. coli cells; at 10 umol/L, HCR-FISH fluorescence intensity (8.85 +/- 1.3 A.U.) was ~5x traditional FISH (1.61 +/- 0.58 A.U.), E. coli HCR-FISH counts ((6.74 +/- 2.14) x 10^8 cells/ml) matched SYBR Green I ((7.56 +/- 3.25) x 10^8 cells/ml; Student's t-test, n1 = n2 = 3, P > 0.1), and ARCH915-S1 labeled M. methylutens.",
+      "locator": "xml:#Sec4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+      "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+      "claim": "Five orthogonal HCR sequence sets (S1, S2, S3, L1, L2; Table 1) were tested on E. coli; shorter 26-nt S1 and S2 gave strong specific signals colocalized with DAPI, whereas 36-nt L1/L2 were vague and S3 produced nonspecific extracellular binding; Table 1 lists ANME-1-350-S1 and SEEP2-658-S2.",
+      "locator": "xml:#Sec5",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+      "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+      "claim": "On paraformaldehyde-fixed sediment, detergent detachment (method A: 5.70 +/- 1.89 cells/nL) outperformed ultrasonic probe detachment (method B: 3.20 +/- 0.52) and control (2.80 +/- 0.25; P < 0.01, n1 = n2 = 5); Table 2 shows multi-layer density-gradient centrifugation extraction yielded 18.55 +/- 2.94 x 10^5 cells/ml in supernatant (4.51 +/- 1.07 in pellet) vs 4.30 +/- 1.54 x 10^5 cells/ml supernatant (8.74 +/- 1.07 pellet) in 1-h standing controls.",
+      "locator": "xml:#Sec7",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+      "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+      "claim": "Among three hybridization buffers tested on sediment (Table 3), high-EDTA Buffer C (20 mmol/L Tris-HCl, 250 mmol/L EDTA, 0.01% w/v SDS, X% v/v formamide) outperformed Buffer A and eukaryotic blocking Buffer B in reducing nonspecific abiotic-particle probe sorption.",
+      "locator": "xml:#Sec8",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+      "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+      "claim": "DAPI-DNA complexes fluoresced brightly under UV-2A (355/50 nm ex, 400 nm dichroic, 410 nm barrier) whereas DAPI-abiotic-particle complexes emitted under both UV-2A and BV-2A (420/40 nm ex, 455 nm dichroic, 460 nm barrier), enabling BV-2A subtraction from UV-2A to suppress abiotic particle false positives.",
+      "locator": "xml:#Sec9",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+      "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+      "claim": "On South China Sea marine sediment, optimized HCR-FISH yielded 10.9 +/- 2.1 A.U. bacterial signal intensity (~6x higher than 1.79 +/- 0.60 A.U. by traditional FISH), though abiotic particles of cell-like density remained; Fig. 4b shows Guaymas Basin ANME enrichment while its caption swaps probe suffixes as SEEP2-658-S1 and ANME-1-350-S2.",
+      "locator": "xml:#Sec10",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+      "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+      "claim": "E. coli DH5alpha (LB, 37 °C, 200 rpm), M. methylutens DSM 16625, South China Sea sediment (stored -80 °C), and anaerobic methanotroph enrichment (Max Planck Institute for Marine Microbiology) were fixed in 4% (v/v) paraformaldehyde in PBS (pH 7.2) for 6 h at 4 °C, washed twice by PBS, and stored in 1:1 (v/v) PBS/ethanol at -20 °C.",
+      "locator": "xml:#Sec14",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+      "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+      "claim": "Detachment method A mixed 8 volumes sediment with 1 volume detergent buffer (100 mmol/L EDTA, 100 mmol/L sodium pyrophosphate, 1% v/v Tween 80) and vortexed 1 h at level 5 (Vortex-Genie 2), compared against ultrasonic probe method B (3 x 30 s at 50% power on ice) and a shaken control.",
+      "locator": "xml:#Sec15",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+      "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+      "claim": "Detergent-detached samples were centrifuged at 1,500 g for 30 min over 30%, 50%, and 80% (w/v) Nycodenz layers, diluted 4x in PBS, and centrifuged at 14,500 g for 15 min to collect cells, compared with 1-h standing precipitation.",
+      "locator": "xml:#Sec16",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+      "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+      "claim": "Pretreated samples were diluted in 10 mL PBS, filtered onto 0.22-um Isopore polycarbonate membranes (GTBP02500), dehydrated in 50%, 80%, and 96% (v/v) ethanol (5 min each), and for total-cell counting stained 10 min with 100x-diluted SYBR Green I across 16 fields of view on each of three filter membranes per sample.",
+      "locator": "xml:#Sec17",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+      "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+      "claim": "Membranes cut into eight pieces were hybridized with 40 uL buffer containing 10 umol/L initiator probes (e.g., 25% v/v formamide) at 46 °C for 2 h humidified, washed in 10 mL washing buffer (0.056-0.225 mol/L NaCl matched to formamide) at 48 °C for 30 min, amplified in the dark with 40 uL initialized hairpin probes (2.5 umol/L each in 0.9 mol/L NaCl, 0.05 mol/L Na2HPO4, 0.01% w/v SDS; 95 °C 90 s, 25 °C 30 min) at 35 °C for 20 min humidified, rinsed on ice with 4 °C PBS, water, and 96% ethanol, counterstained with 20 uL 10 ng/mL DAPI (>=10 min), washed in PBS (10 min), and dehydrated in 80% ethanol.",
+      "locator": "xml:#Sec18",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+      "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+      "claim": "Traditional FISH processed membranes identically through hybridization (40 uL buffer with 10 umol/L fluorophore-labeled probes), washing, ice-cold water/96% ethanol rinse, air-drying, and DAPI counterstaining without HCR amplification.",
+      "locator": "xml:#Sec19",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+      "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+      "claim": "Epifluorescence imaging used a Nikon ECLIPSE 90i (100x oil objective, CoolSNAP HQ2 CCD, 50-800 ms exposure; Table 4 filter cubes) and Zeiss LSM 880 Airyscan (63x oil; 405, 561, 633 nm lasers for ANME); Fiji (ImageJ 1.53c) performed BV-2A channel subtraction (alpha ~ 1/8), 'Moments' thresholding, mask intersection, and 'Analyze Particles' intensity quantification across >=200 cells per group (printing 'target size' as '0.5-100 mm2').",
+      "locator": "xml:#Sec20",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Fix pure cultures (E. coli DH5alpha, Methanococcoides methylutens DSM 16625) or marine sediment/ANME enrichment slurries in 4% (v/v) paraformaldehyde-PBS (pH 7.2) for 6 h at 4 °C, wash twice with PBS, and store in 1:1 (v/v) PBS/ethanol at -20 °C (Sec14). For sediments, detach cells by vortexing 8:1 sediment:detergent buffer (100 mmol/L EDTA, 100 mmol/L sodium pyrophosphate, 1% v/v Tween 80) for 1 h at level 5 (Sec15), extract cells by multi-layer 30%/50%/80% (w/v) Nycodenz density-gradient centrifugation (1,500 g, 30 min), dilute supernatant 4x in PBS, and pellet at 14,500 g for 15 min (Sec16). Filter PBS-diluted samples onto 0.22-um Isopore polycarbonate membranes (GTBP02500), dehydrate sequentially in 50%, 80%, and 96% (v/v) ethanol (5 min each; Sec17), cut membranes into eight pieces, and hybridize with 40 uL high-EDTA Buffer C (20 mmol/L Tris-HCl, 250 mmol/L EDTA, 0.01% w/v SDS, X% formamide such as 25% v/v; Sec8, Sec18) containing 10 umol/L orthogonal S1/S2 initiator probes (Sec4, Sec5, Sec18) at 46 °C for 2 h humidified. Wash in 10 mL washing buffer (20 mmol/L Tris-HCl, 0.01% w/v SDS, 0.056-0.225 mol/L NaCl matched to formamide, e.g., 0.159 mol/L NaCl for 25% formamide) at 48 °C for 30 min; snap-initialize fluorescent hairpin amplifiers in amplification buffer (0.9 mol/L NaCl, 0.05 mol/L Na2HPO4, 0.01% w/v SDS; 95 °C 90 s then 25 °C 30 min), apply 40 uL at 2.5 umol/L each in the dark at 35 °C for 20 min humidified, rinse on ice with 10 mL 4 °C PBS, water (1 min), and 96% ethanol (1 min), counterstain with 20 uL 10 ng/mL DAPI (>=10 min), wash in PBS (10 min), and dehydrate in 80% ethanol (Sec18). Image by epifluorescence microscopy (Nikon ECLIPSE 90i, 100x oil objective, CoolSNAP HQ2 CCD, 50-800 ms exposure; or Zeiss LSM 880 63x oil Airyscan for ANME), subtract scaled BV-2A (alpha ~ 1/8) from UV-2A DAPI channels in Fiji (ImageJ 1.53c), and intersect 'Moments'-thresholded DAPI and HCR-FISH masks across >=200 cells per group (Sec9, Sec20).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+        "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+        "claim": "Increasing EUB338-S1 initiator probe concentration from 1 to 2.5 or 10 umol/L resolved single E. coli cells; at 10 umol/L, HCR-FISH fluorescence intensity (8.85 +/- 1.3 A.U.) was ~5x traditional FISH (1.61 +/- 0.58 A.U.), E. coli HCR-FISH counts ((6.74 +/- 2.14) x 10^8 cells/ml) matched SYBR Green I ((7.56 +/- 3.25) x 10^8 cells/ml; Student's t-test, n1 = n2 = 3, P > 0.1), and ARCH915-S1 labeled M. methylutens.",
+        "locator": "xml:#Sec4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+        "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+        "claim": "Five orthogonal HCR sequence sets (S1, S2, S3, L1, L2; Table 1) were tested on E. coli; shorter 26-nt S1 and S2 gave strong specific signals colocalized with DAPI, whereas 36-nt L1/L2 were vague and S3 produced nonspecific extracellular binding; Table 1 lists ANME-1-350-S1 and SEEP2-658-S2.",
+        "locator": "xml:#Sec5",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+        "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+        "claim": "Among three hybridization buffers tested on sediment (Table 3), high-EDTA Buffer C (20 mmol/L Tris-HCl, 250 mmol/L EDTA, 0.01% w/v SDS, X% v/v formamide) outperformed Buffer A and eukaryotic blocking Buffer B in reducing nonspecific abiotic-particle probe sorption.",
+        "locator": "xml:#Sec8",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+        "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+        "claim": "DAPI-DNA complexes fluoresced brightly under UV-2A (355/50 nm ex, 400 nm dichroic, 410 nm barrier) whereas DAPI-abiotic-particle complexes emitted under both UV-2A and BV-2A (420/40 nm ex, 455 nm dichroic, 460 nm barrier), enabling BV-2A subtraction from UV-2A to suppress abiotic particle false positives.",
+        "locator": "xml:#Sec9",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+        "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+        "claim": "E. coli DH5alpha (LB, 37 °C, 200 rpm), M. methylutens DSM 16625, South China Sea sediment (stored -80 °C), and anaerobic methanotroph enrichment (Max Planck Institute for Marine Microbiology) were fixed in 4% (v/v) paraformaldehyde in PBS (pH 7.2) for 6 h at 4 °C, washed twice by PBS, and stored in 1:1 (v/v) PBS/ethanol at -20 °C.",
+        "locator": "xml:#Sec14",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+        "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+        "claim": "Detachment method A mixed 8 volumes sediment with 1 volume detergent buffer (100 mmol/L EDTA, 100 mmol/L sodium pyrophosphate, 1% v/v Tween 80) and vortexed 1 h at level 5 (Vortex-Genie 2), compared against ultrasonic probe method B (3 x 30 s at 50% power on ice) and a shaken control.",
+        "locator": "xml:#Sec15",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+        "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+        "claim": "Detergent-detached samples were centrifuged at 1,500 g for 30 min over 30%, 50%, and 80% (w/v) Nycodenz layers, diluted 4x in PBS, and centrifuged at 14,500 g for 15 min to collect cells, compared with 1-h standing precipitation.",
+        "locator": "xml:#Sec16",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+        "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+        "claim": "Pretreated samples were diluted in 10 mL PBS, filtered onto 0.22-um Isopore polycarbonate membranes (GTBP02500), dehydrated in 50%, 80%, and 96% (v/v) ethanol (5 min each), and for total-cell counting stained 10 min with 100x-diluted SYBR Green I across 16 fields of view on each of three filter membranes per sample.",
+        "locator": "xml:#Sec17",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+        "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+        "claim": "Membranes cut into eight pieces were hybridized with 40 uL buffer containing 10 umol/L initiator probes (e.g., 25% v/v formamide) at 46 °C for 2 h humidified, washed in 10 mL washing buffer (0.056-0.225 mol/L NaCl matched to formamide) at 48 °C for 30 min, amplified in the dark with 40 uL initialized hairpin probes (2.5 umol/L each in 0.9 mol/L NaCl, 0.05 mol/L Na2HPO4, 0.01% w/v SDS; 95 °C 90 s, 25 °C 30 min) at 35 °C for 20 min humidified, rinsed on ice with 4 °C PBS, water, and 96% ethanol, counterstained with 20 uL 10 ng/mL DAPI (>=10 min), washed in PBS (10 min), and dehydrated in 80% ethanol.",
+        "locator": "xml:#Sec18",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+        "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+        "claim": "Epifluorescence imaging used a Nikon ECLIPSE 90i (100x oil objective, CoolSNAP HQ2 CCD, 50-800 ms exposure; Table 4 filter cubes) and Zeiss LSM 880 Airyscan (63x oil; 405, 561, 633 nm lasers for ANME); Fiji (ImageJ 1.53c) performed BV-2A channel subtraction (alpha ~ 1/8), 'Moments' thresholding, mask intersection, and 'Analyze Particles' intensity quantification across >=200 cells per group (printing 'target size' as '0.5-100 mm2').",
+        "locator": "xml:#Sec20",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Phylogenetically targeted 16S rRNA-hybridized microbial cell concentration and HCR-amplified single-cell epifluorescence signal intensity after DAPI/BV-2A abiotic-particle background subtraction.",
+    "readout": "Quantitative probe-positive cell concentration in cells/ml (e.g., E. coli HCR-FISH (6.74 +/- 2.14) x 10^8 cells/ml vs SYBR Green I (7.56 +/- 3.25) x 10^8 cells/ml, n1 = n2 = 3, P > 0.1 in Sec4; Nycodenz supernatant extraction 18.55 +/- 2.94 x 10^5 cells/ml vs 4.30 +/- 1.54 x 10^5 cells/ml standing control in Sec7 Table 2, Sec16) paired with Fiji cellular mean fluorescence intensity in arbitrary units (A.U.; 8.85 +/- 1.3 vs 1.61 +/- 0.58 A.U. on E. coli in Sec4; 10.9 +/- 2.1 vs 1.79 +/- 0.60 A.U. on South China Sea sediment in Sec10 across >=200 cells in Sec20).",
+    "unit": "cells/ml",
+    "interpretation": "Co-localized HCR-FISH fluorescence and BV-2A-subtracted DAPI cellular masks identify and quantify 16S rRNA probe-targeted bacterial or archaeal populations with ~5-6x higher single-cell signal intensity than traditional FISH; positive detection confirms probe-target rRNA hybridization in fixed cells rather than physiological activity or viability.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+        "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+        "claim": "Increasing EUB338-S1 initiator probe concentration from 1 to 2.5 or 10 umol/L resolved single E. coli cells; at 10 umol/L, HCR-FISH fluorescence intensity (8.85 +/- 1.3 A.U.) was ~5x traditional FISH (1.61 +/- 0.58 A.U.), E. coli HCR-FISH counts ((6.74 +/- 2.14) x 10^8 cells/ml) matched SYBR Green I ((7.56 +/- 3.25) x 10^8 cells/ml; Student's t-test, n1 = n2 = 3, P > 0.1), and ARCH915-S1 labeled M. methylutens.",
+        "locator": "xml:#Sec4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+        "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+        "claim": "On paraformaldehyde-fixed sediment, detergent detachment (method A: 5.70 +/- 1.89 cells/nL) outperformed ultrasonic probe detachment (method B: 3.20 +/- 0.52) and control (2.80 +/- 0.25; P < 0.01, n1 = n2 = 5); Table 2 shows multi-layer density-gradient centrifugation extraction yielded 18.55 +/- 2.94 x 10^5 cells/ml in supernatant (4.51 +/- 1.07 in pellet) vs 4.30 +/- 1.54 x 10^5 cells/ml supernatant (8.74 +/- 1.07 pellet) in 1-h standing controls.",
+        "locator": "xml:#Sec7",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+        "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+        "claim": "DAPI-DNA complexes fluoresced brightly under UV-2A (355/50 nm ex, 400 nm dichroic, 410 nm barrier) whereas DAPI-abiotic-particle complexes emitted under both UV-2A and BV-2A (420/40 nm ex, 455 nm dichroic, 460 nm barrier), enabling BV-2A subtraction from UV-2A to suppress abiotic particle false positives.",
+        "locator": "xml:#Sec9",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+        "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+        "claim": "On South China Sea marine sediment, optimized HCR-FISH yielded 10.9 +/- 2.1 A.U. bacterial signal intensity (~6x higher than 1.79 +/- 0.60 A.U. by traditional FISH), though abiotic particles of cell-like density remained; Fig. 4b shows Guaymas Basin ANME enrichment while its caption swaps probe suffixes as SEEP2-658-S1 and ANME-1-350-S2.",
+        "locator": "xml:#Sec10",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+        "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+        "claim": "Pretreated samples were diluted in 10 mL PBS, filtered onto 0.22-um Isopore polycarbonate membranes (GTBP02500), dehydrated in 50%, 80%, and 96% (v/v) ethanol (5 min each), and for total-cell counting stained 10 min with 100x-diluted SYBR Green I across 16 fields of view on each of three filter membranes per sample.",
+        "locator": "xml:#Sec17",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+        "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+        "claim": "Epifluorescence imaging used a Nikon ECLIPSE 90i (100x oil objective, CoolSNAP HQ2 CCD, 50-800 ms exposure; Table 4 filter cubes) and Zeiss LSM 880 Airyscan (63x oil; 405, 561, 633 nm lasers for ANME); Fiji (ImageJ 1.53c) performed BV-2A channel subtraction (alpha ~ 1/8), 'Moments' thresholding, mask intersection, and 'Analyze Particles' intensity quantification across >=200 cells per group (printing 'target size' as '0.5-100 mm2').",
+        "locator": "xml:#Sec20",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+        "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+        "claim": "Detergent-detached samples were centrifuged at 1,500 g for 30 min over 30%, 50%, and 80% (w/v) Nycodenz layers, diluted 4x in PBS, and centrifuged at 14,500 g for 15 min to collect cells, compared with 1-h standing precipitation.",
+        "locator": "xml:#Sec16",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Traditional directly fluorophore-labeled FISH processed in parallel with identical 10 umol/L probe hybridization, washing, and DAPI counterstaining without HCR amplification as a fluorescence-intensity comparator (~5-6x lower intensity on E. coli and South China Sea sediment).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+          "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+          "claim": "Traditional FISH processed membranes identically through hybridization (40 uL buffer with 10 umol/L fluorophore-labeled probes), washing, ice-cold water/96% ethanol rinse, air-drying, and DAPI counterstaining without HCR amplification.",
+          "locator": "xml:#Sec19",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+          "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+          "claim": "Increasing EUB338-S1 initiator probe concentration from 1 to 2.5 or 10 umol/L resolved single E. coli cells; at 10 umol/L, HCR-FISH fluorescence intensity (8.85 +/- 1.3 A.U.) was ~5x traditional FISH (1.61 +/- 0.58 A.U.), E. coli HCR-FISH counts ((6.74 +/- 2.14) x 10^8 cells/ml) matched SYBR Green I ((7.56 +/- 3.25) x 10^8 cells/ml; Student's t-test, n1 = n2 = 3, P > 0.1), and ARCH915-S1 labeled M. methylutens.",
+          "locator": "xml:#Sec4",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+          "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+          "claim": "On South China Sea marine sediment, optimized HCR-FISH yielded 10.9 +/- 2.1 A.U. bacterial signal intensity (~6x higher than 1.79 +/- 0.60 A.U. by traditional FISH), though abiotic particles of cell-like density remained; Fig. 4b shows Guaymas Basin ANME enrichment while its caption swaps probe suffixes as SEEP2-658-S1 and ANME-1-350-S2.",
+          "locator": "xml:#Sec10",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "SYBR Green I total-cell epifluorescence enumeration (16 fields of view per membrane across three 0.22-um filter membranes) benchmarking E. coli HCR-FISH cell counts, plus dual-channel DAPI (UV-2A minus scaled BV-2A) counterstaining to separate cells from abiotic sediment particles.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+          "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+          "claim": "Pretreated samples were diluted in 10 mL PBS, filtered onto 0.22-um Isopore polycarbonate membranes (GTBP02500), dehydrated in 50%, 80%, and 96% (v/v) ethanol (5 min each), and for total-cell counting stained 10 min with 100x-diluted SYBR Green I across 16 fields of view on each of three filter membranes per sample.",
+          "locator": "xml:#Sec17",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+          "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+          "claim": "Increasing EUB338-S1 initiator probe concentration from 1 to 2.5 or 10 umol/L resolved single E. coli cells; at 10 umol/L, HCR-FISH fluorescence intensity (8.85 +/- 1.3 A.U.) was ~5x traditional FISH (1.61 +/- 0.58 A.U.), E. coli HCR-FISH counts ((6.74 +/- 2.14) x 10^8 cells/ml) matched SYBR Green I ((7.56 +/- 3.25) x 10^8 cells/ml; Student's t-test, n1 = n2 = 3, P > 0.1), and ARCH915-S1 labeled M. methylutens.",
+          "locator": "xml:#Sec4",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+          "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+          "claim": "DAPI-DNA complexes fluoresced brightly under UV-2A (355/50 nm ex, 400 nm dichroic, 410 nm barrier) whereas DAPI-abiotic-particle complexes emitted under both UV-2A and BV-2A (420/40 nm ex, 455 nm dichroic, 460 nm barrier), enabling BV-2A subtraction from UV-2A to suppress abiotic particle false positives.",
+          "locator": "xml:#Sec9",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+          "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+          "claim": "Epifluorescence imaging used a Nikon ECLIPSE 90i (100x oil objective, CoolSNAP HQ2 CCD, 50-800 ms exposure; Table 4 filter cubes) and Zeiss LSM 880 Airyscan (63x oil; 405, 561, 633 nm lasers for ANME); Fiji (ImageJ 1.53c) performed BV-2A channel subtraction (alpha ~ 1/8), 'Moments' thresholding, mask intersection, and 'Analyze Particles' intensity quantification across >=200 cells per group (printing 'target size' as '0.5-100 mm2').",
+          "locator": "xml:#Sec20",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "Pure-culture bacterial (E. coli DH5alpha with EUB338) and archaeal (M. methylutens DSM 16625 with ARCH915) positive target controls, and untreated shaken / 1-h standing-precipitation sediment pretreatment comparators for detachment and Nycodenz extraction.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+          "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+          "claim": "Increasing EUB338-S1 initiator probe concentration from 1 to 2.5 or 10 umol/L resolved single E. coli cells; at 10 umol/L, HCR-FISH fluorescence intensity (8.85 +/- 1.3 A.U.) was ~5x traditional FISH (1.61 +/- 0.58 A.U.), E. coli HCR-FISH counts ((6.74 +/- 2.14) x 10^8 cells/ml) matched SYBR Green I ((7.56 +/- 3.25) x 10^8 cells/ml; Student's t-test, n1 = n2 = 3, P > 0.1), and ARCH915-S1 labeled M. methylutens.",
+          "locator": "xml:#Sec4",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+          "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+          "claim": "On paraformaldehyde-fixed sediment, detergent detachment (method A: 5.70 +/- 1.89 cells/nL) outperformed ultrasonic probe detachment (method B: 3.20 +/- 0.52) and control (2.80 +/- 0.25; P < 0.01, n1 = n2 = 5); Table 2 shows multi-layer density-gradient centrifugation extraction yielded 18.55 +/- 2.94 x 10^5 cells/ml in supernatant (4.51 +/- 1.07 in pellet) vs 4.30 +/- 1.54 x 10^5 cells/ml supernatant (8.74 +/- 1.07 pellet) in 1-h standing controls.",
+          "locator": "xml:#Sec7",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+          "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+          "claim": "E. coli DH5alpha (LB, 37 °C, 200 rpm), M. methylutens DSM 16625, South China Sea sediment (stored -80 °C), and anaerobic methanotroph enrichment (Max Planck Institute for Marine Microbiology) were fixed in 4% (v/v) paraformaldehyde in PBS (pH 7.2) for 6 h at 4 °C, washed twice by PBS, and stored in 1:1 (v/v) PBS/ethanol at -20 °C.",
+          "locator": "xml:#Sec14",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+          "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+          "claim": "Detachment method A mixed 8 volumes sediment with 1 volume detergent buffer (100 mmol/L EDTA, 100 mmol/L sodium pyrophosphate, 1% v/v Tween 80) and vortexed 1 h at level 5 (Vortex-Genie 2), compared against ultrasonic probe method B (3 x 30 s at 50% power on ice) and a shaken control.",
+          "locator": "xml:#Sec15",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+          "title": "Optimizing the hybridization chain reaction-fluorescence in situ hybridization (HCR-FISH) protocol for detection of microbes in sediments",
+          "claim": "Detergent-detached samples were centrifuged at 1,500 g for 30 min over 30%, 50%, and 80% (w/v) Nycodenz layers, diluted 4x in PBS, and centrifuged at 14,500 g for 15 min to collect cells, compared with 1-h standing precipitation.",
+          "locator": "xml:#Sec16",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO (commit 800c9d27913158efdf466edf2cd710dbf1ce893f) has no active phenotype class or object property for phylogenetic 16S rRNA hybridization detection, single-cell rRNA fluorescence intensity, or epifluorescence taxonomic cell enumeration."
+    },
+    {
+      "scope": "controls",
+      "reason": "No nonsense/scrambled negative probe control (e.g., NON338), no initiator-omitted hairpin amplifier blank, no unstained abiotic sediment autofluorescence control, and no cross-domain negative specificity control (ARCH915 on E. coli or EUB338 on M. methylutens) were reported."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact fluorophore-to-hairpin assignments (S1a/S1b, S2a/S2b dye conjugation), sample filtration volume and effective filter-area conversion factor for cells/ml calculation, HCR-FISH fields-of-view count per membrane piece, formamide percentage optimization per probe beyond the 25% simultaneous setting, exact sediment HCR-FISH cell counts, and correction of the '0.5-100 mm2' Fiji Analyze Particles target-size unit are omitted (Sec5, Sec10, Sec18, Sec20)."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T16:00:39Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/hcr-fish-epifluorescence-cell-enumeration-assay/2026-12-10T160039Z-assay-microbio-curation-06c417.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:39:41Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "history_file": "history/records/hcr-fish-epifluorescence-cell-enumeration-assay/2026-12-10T163941Z-assay-microbio-curation-da4f45.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:55:00Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Resolve Wave 3 re-review residual sub-field locator and wording notes",
+      "history_file": "history/records/hcr-fish-epifluorescence-cell-enumeration-assay/2026-12-10T165500Z-assay-microbio-curation-164e69.yaml"
+    }
+  ]
+}

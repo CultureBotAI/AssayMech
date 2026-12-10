@@ -1,0 +1,49 @@
+{
+  "source_id": "yan-2021-pmc8353737",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8353737/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#Sec11": {
+      "section_title": "Strains, plasmids, and media",
+      "facts": [
+        "P. pastoris GS115 (Invitrogen), lab vector pHMB905BDM, and lumbrokinase and fibrinogen (Sigma, USA) were used."
+      ]
+    },
+    "xml:#Sec13": {
+      "section_title": "Construction of recombinant vectors for the expression of NK-Bs",
+      "facts": [
+        "The codon-optimized B. subtilis natto aprN gene was cloned into expression vector pHBM905BDM (with N-terminal MF-4I leader and C-terminal 6x His-tag) in E. coli XL10-Gold using Biobrick assembly."
+      ]
+    },
+    "xml:#Sec15": {
+      "section_title": "Expression of recombinant NK-Bs using shake-flask fermentation",
+      "facts": [
+        "Recombinant P. pastoris strains were grown in 50 mL BMGY at 28 °C for 2 days, harvested at 4,000 x g for 5 min, induced in 30 mL BMMY with 1% (v/v) methanol every 24 h for 5 days, and clarified at 10,000 x g for 5 min at 4 °C to collect supernatant."
+      ]
+    },
+    "xml:#Sec17": {
+      "section_title": "Purification of the target protein",
+      "facts": [
+        "Supernatant collected after 120 h methanol induction (~20 mL) was purified on 1 mL Ni-NTA affinity beads (40 mM imidazole wash, 200 mM imidazole elution in 50 mM Tris-HCl, 200 mM NaCl, 50 mM NaH2PO4, pH 8.0), dialyzed with a 10-kDa cut-off membrane at 4 °C, and resuspended in storage buffer (50 mM Tris-HCl, pH 7.5)."
+      ]
+    },
+    "xml:#Sec18": {
+      "section_title": "Analysis of the serine proteinase activity of NK-Bs",
+      "facts": [
+        "Quantitative serine proteinase activity units were determined by a separate casein OD280 assay mixing 1 mL diluted enzyme with 1 mL 2% (w/v) casein in 20 mM phosphate buffer (pH 9.0) at 65 °C for 10 min, stopping with 2 mL 10% (w/v) TCA, centrifuging at 14,000 x g for 10 min, and defining 1 U as 1 ug tyrosine released per min at 65 °C and pH 9.0."
+      ]
+    },
+    "xml:#Sec21": {
+      "section_title": "Analysis of the fibrinolytic activity of NK-Bs in vitro",
+      "facts": [
+        "For in vitro fibrinolytic testing, 7.3 mL 0.5% (w/v) agarose and 200 uL bovine thrombin (1 mg/mL) were gently mixed in a Petri dish followed by 2.5 mL 1% (w/v) bovine fibrinogen to induce solid fibrin formation; 10 uL enzyme sample was injected into the bottom of the fibrin agar and incubated at 37 °C for 18 h, stating clearing-zone diameters as indicators of fibrinolytic activity."
+      ]
+    },
+    "xml:#Sec6": {
+      "section_title": "The thrombolytic/fibrinolytic effect of NK-Bs in vitro",
+      "facts": [
+        "On fibrin plates (Fig. 8, scale bar 1 cm), clear halos were explicitly reported qualitatively around 10 uL NK-Bs (spot 3) and 10 uL commercial lumbrokinase positive control (spot 2), alongside a 10 uL physiologic saline negative control (spot 1, for which prose reports no halo); no numeric halo diameters or quantitative units were reported."
+      ]
+    }
+  }
+}

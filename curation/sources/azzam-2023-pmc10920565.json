@@ -1,0 +1,49 @@
+{
+  "source_id": "azzam-2023-pmc10920565",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10920565/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#Sec15": {
+      "section_title": "Identification",
+      "facts": [
+        "Of 40 clinical isolates (37 mannitol fermenters on MSA; 32 tube coagulase positive plus 3 coagulase-negative confirmed by SA442 108 bp PCR), 32 of 35 confirmed S. aureus isolates were identified as MRSA and 3 as MSSA by cefoxitin disc diffusion and mecA PCR (530 bp amplicon in Fig. 1B), without tabulating individual zone diameters."
+      ]
+    },
+    "xml:#Sec16": {
+      "section_title": "Screening of biofilm production",
+      "facts": [
+        "Table 3 tabulates broth microdilution MICs and biofilm categories for 9 randomly selected clinical S. aureus isolates and ATCC 29213/ATCC 6538 without indicating which clinical isolates were MRSA versus MSSA."
+      ]
+    },
+    "xml:#Sec3": {
+      "section_title": "Bacterial strains",
+      "facts": [
+        "Forty clinical Staphylococcus isolates from Kasr El-Aini Teaching Hospital (July-October 2021) were collected alongside reference strains S. aureus ATCC 29213 (broth microdilution and biofilm), S. aureus ATCC 6538, and S. aureus ATCC 25923 (described as a reference strain for disc diffusion technique from Cairo MIRCEN)."
+      ]
+    },
+    "xml:#Sec4": {
+      "section_title": "Phenotypic and molecular identification of S. aureus isolates",
+      "facts": [
+        "Isolates were subjected to Gram staining, catalase, tube coagulase tests, and species-confirmation PCR according to Martineau et al. (without listing mannitol salt agar)."
+      ]
+    },
+    "xml:#Sec5": {
+      "section_title": "MRSA identification",
+      "facts": [
+        "Cefoxitin disc diffusion was performed per CLSI procedures on Mueller-Hinton agar using a 30 ug cefoxitin disc (HiMedia, Mumbai, India), scoring inhibition zone diameter <=21 mm as methicillin-resistant and >=22 mm as methicillin-sensitive, with MRSA isolates further identified by mecA gene detection."
+      ]
+    },
+    "xml:#Sec6": {
+      "section_title": "Preparation of antimicrobial agents",
+      "facts": [
+        "Antimicrobial stock solutions (ampicillin, ceftriaxone, norfloxacin, gentamicin) were prepared according to CLSI M07 2012 guidelines."
+      ]
+    },
+    "xml:#Sec8": {
+      "section_title": "MIC determination",
+      "facts": [
+        "Broth microdilution MICs for ampicillin, ceftriaxone, norfloxacin, and gentamicin were determined according to CLSI Performance Standards for Antimicrobial Susceptibility Testing, 2021."
+      ]
+    }
+  }
+}

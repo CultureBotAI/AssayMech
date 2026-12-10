@@ -1,0 +1,161 @@
+{
+  "id": "AssayMech:phage-spot-host-range-eop-assay",
+  "name": "Bacteriophage spot-on-the-lawn host-range and efficiency of plating (EOP) assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Profile bacteriophage host range and relative productive plaque formation across bacterial isolate panels by spotting 2 uL purified phage onto 0.5% LB soft-agar overlays over 1.5% LB agar (37 °C, 18-24 h) to score clear, turbid, or absent lysis, paired with quantitative efficiency of plating (EOP) normalized to a reference host strain.",
+  "limitations": [
+    "Spot clearing at high phage concentrations can reflect abortive infection or lysis from without rather than productive replication (as observed for Salmonella isolate S7 showing turbid plaques and <1 log reduction at 10^8 PFU/mL in s2-5), and high EOP on solid lawns does not always predict liquid-culture growth suppression (as observed for isolate S5).",
+    "Source-internal methodological and reporting discrepancies: s2-5 Fig. 6A displays serial dilutions 10^0-10^-6 labeled '(PFU/spot)' with a 0/1/2 ordinal clearing score, whereas s4-9 Methods omits the dilution series, starting phage titer, and ordinal rubric, and s2-5 reports EOP only graphically (Fig. 6O) and qualitatively without numeric values; additionally, s2-5 describes the panel as '12 poultry-derived' isolates whereas s4-1 and s4-9 specify ATCC 25241 reference host S12 plus 11 poultry-derived isolates.",
+    "Double-layer agar overlay volumes, bacterial inoculum volume/density, explicit EOP equation, and a phage-free buffer spot control are omitted from s4-9.",
+    "This record defines an operational phage host-range and EOP assay and assigns no phage-susceptibility outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13340146/",
+      "title": "Sequential receptor engagement dictates the broad host range and fitness trade-offs of Salmonella phage PSA5-1",
+      "claim": "Host strain S. enterica Typhimurium S12 (ATCC 25241) and 11 poultry-derived Salmonella isolates were cultured aerobically in LB broth or on LB agar at 37 °C.",
+      "locator": "xml:#s4-1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13340146/",
+      "title": "Sequential receptor engagement dictates the broad host range and fitness trade-offs of Salmonella phage PSA5-1",
+      "claim": "Purified phage PSA5-1 stocks were stored at 4 °C in phage buffer supplemented with 10 mM MgSO4 and 5 mM CaCl2, with titers determined by double-layer agar as PFU/mL.",
+      "locator": "xml:#s4-2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13340146/",
+      "title": "Sequential receptor engagement dictates the broad host range and fitness trade-offs of Salmonella phage PSA5-1",
+      "claim": "Overnight cultures mixed with molten 0.5% LB soft agar were overlaid onto 1.5% LB agar, spotted with 2 uL purified PSA5-1, incubated at 37 °C for 18-24 h, and scored as clear, turbid, or absent; EOP values were calculated relative to reference host S12 in triplicate.",
+      "locator": "xml:#s4-9",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13340146/",
+      "title": "Sequential receptor engagement dictates the broad host range and fitness trade-offs of Salmonella phage PSA5-1",
+      "claim": "Across 12 Salmonella isolates, spot-test heatmaps (Fig. 6A) scored dilutions 10^0-10^-6 (labeled PFU/spot) as 0 (no clearing), 1 (turbid), or 2 (clear), while EOP relative to S12 (Fig. 6O) separated high-EOP hosts (S5, S11) from reduced-EOP (S7, turbid plaques, <1 log reduction at 10^8 PFU/mL) and near-resistant hosts (S6, S8), showing discrepancies between EOP and liquid growth inhibition (e.g., S5).",
+      "locator": "xml:#s2-5",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Cultivate bacterial hosts (reference strain S. enterica Typhimurium S12 ATCC 25241 and test isolates) aerobically in LB broth at 37 °C (s4-1), mix overnight cultures with molten 0.5% LB soft agar, overlay onto 1.5% LB agar plates, spot 2 uL purified phage PSA5-1 (stored at 4 °C in phage buffer with 10 mM MgSO4 and 5 mM CaCl2, s4-2), incubate at 37 °C for 18-24 h, and record lysis as clear, turbid, or absent zones across serial dilutions (s4-9, s2-5). Quantify efficiency of plating (EOP) relative to reference host S12 in triplicate (s4-9).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13340146/",
+        "title": "Sequential receptor engagement dictates the broad host range and fitness trade-offs of Salmonella phage PSA5-1",
+        "claim": "Overnight cultures mixed with molten 0.5% LB soft agar were overlaid onto 1.5% LB agar, spotted with 2 uL purified PSA5-1, incubated at 37 °C for 18-24 h, and scored as clear, turbid, or absent; EOP values were calculated relative to reference host S12 in triplicate.",
+        "locator": "xml:#s4-9",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13340146/",
+        "title": "Sequential receptor engagement dictates the broad host range and fitness trade-offs of Salmonella phage PSA5-1",
+        "claim": "Host strain S. enterica Typhimurium S12 (ATCC 25241) and 11 poultry-derived Salmonella isolates were cultured aerobically in LB broth or on LB agar at 37 °C.",
+        "locator": "xml:#s4-1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13340146/",
+        "title": "Sequential receptor engagement dictates the broad host range and fitness trade-offs of Salmonella phage PSA5-1",
+        "claim": "Purified phage PSA5-1 stocks were stored at 4 °C in phage buffer supplemented with 10 mM MgSO4 and 5 mM CaCl2, with titers determined by double-layer agar as PFU/mL.",
+        "locator": "xml:#s4-2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13340146/",
+        "title": "Sequential receptor engagement dictates the broad host range and fitness trade-offs of Salmonella phage PSA5-1",
+        "claim": "Across 12 Salmonella isolates, spot-test heatmaps (Fig. 6A) scored dilutions 10^0-10^-6 (labeled PFU/spot) as 0 (no clearing), 1 (turbid), or 2 (clear), while EOP relative to S12 (Fig. 6O) separated high-EOP hosts (S5, S11) from reduced-EOP (S7, turbid plaques, <1 log reduction at 10^8 PFU/mL) and near-resistant hosts (S6, S8), showing discrepancies between EOP and liquid growth inhibition (e.g., S5).",
+        "locator": "xml:#s2-5",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Bacteriophage lytic clearing on bacterial lawns and relative plaque-forming efficiency across host strains compared to a reference propagation host.",
+    "readout": "Qualitative/ordinal spot lysis score (0 = no clearing, 1 = turbid, 2 = clear across 10^0-10^-6 serial dilutions in Fig. 6A) paired with dimensionless efficiency of plating (EOP) relative to reference host strain S12 (mean +/- SD, triplicate).",
+    "interpretation": "Clear plaques persisting across serial dilutions and elevated EOP relative to reference host S12 indicate productive phage infection, whereas turbid or high-titer-only clearing with low EOP indicates restricted infection or lysis from without; EOP on lawns should be interpreted independently of liquid-culture growth inhibition.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13340146/",
+        "title": "Sequential receptor engagement dictates the broad host range and fitness trade-offs of Salmonella phage PSA5-1",
+        "claim": "Overnight cultures mixed with molten 0.5% LB soft agar were overlaid onto 1.5% LB agar, spotted with 2 uL purified PSA5-1, incubated at 37 °C for 18-24 h, and scored as clear, turbid, or absent; EOP values were calculated relative to reference host S12 in triplicate.",
+        "locator": "xml:#s4-9",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13340146/",
+        "title": "Sequential receptor engagement dictates the broad host range and fitness trade-offs of Salmonella phage PSA5-1",
+        "claim": "Across 12 Salmonella isolates, spot-test heatmaps (Fig. 6A) scored dilutions 10^0-10^-6 (labeled PFU/spot) as 0 (no clearing), 1 (turbid), or 2 (clear), while EOP relative to S12 (Fig. 6O) separated high-EOP hosts (S5, S11) from reduced-EOP (S7, turbid plaques, <1 log reduction at 10^8 PFU/mL) and near-resistant hosts (S6, S8), showing discrepancies between EOP and liquid growth inhibition (e.g., S5).",
+        "locator": "xml:#s2-5",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Propagation reference host Salmonella enterica Typhimurium S12 (ATCC 25241) assayed in parallel as the EOP normalization denominator across the 12-isolate Salmonella panel.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13340146/",
+          "title": "Sequential receptor engagement dictates the broad host range and fitness trade-offs of Salmonella phage PSA5-1",
+          "claim": "Host strain S. enterica Typhimurium S12 (ATCC 25241) and 11 poultry-derived Salmonella isolates were cultured aerobically in LB broth or on LB agar at 37 °C.",
+          "locator": "xml:#s4-1",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13340146/",
+          "title": "Sequential receptor engagement dictates the broad host range and fitness trade-offs of Salmonella phage PSA5-1",
+          "claim": "Overnight cultures mixed with molten 0.5% LB soft agar were overlaid onto 1.5% LB agar, spotted with 2 uL purified PSA5-1, incubated at 37 °C for 18-24 h, and scored as clear, turbid, or absent; EOP values were calculated relative to reference host S12 in triplicate.",
+          "locator": "xml:#s4-9",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13340146/",
+          "title": "Sequential receptor engagement dictates the broad host range and fitness trade-offs of Salmonella phage PSA5-1",
+          "claim": "Across 12 Salmonella isolates, spot-test heatmaps (Fig. 6A) scored dilutions 10^0-10^-6 (labeled PFU/spot) as 0 (no clearing), 1 (turbid), or 2 (clear), while EOP relative to S12 (Fig. 6O) separated high-EOP hosts (S5, S11) from reduced-EOP (S7, turbid plaques, <1 log reduction at 10^8 PFU/mL) and near-resistant hosts (S6, S8), showing discrepancies between EOP and liquid growth inhibition (e.g., S5).",
+          "locator": "xml:#s2-5",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No phage-free buffer spot negative control (10 mM MgSO4, 5 mM CaCl2 phage buffer alone on lawns) and no non-host negative-control bacterial species are described in s4-9 or s2-5."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact soft-agar volume, bacterial overnight inoculum volume/OD600, starting phage titer for spot assays, whether EOP titers were measured via full-plate double-layer overlays versus countable dilution spots, exact EOP calculation formula, and numeric per-strain EOP values are omitted from s4-9 and s2-5."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO contains no active phenotype class or object property for bacteriophage host-range spot lysis or efficiency of plating (EOP)."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T16:02:20Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/phage-spot-host-range-eop-assay/2026-12-10T160220Z-assay-microbio-curation-fef849.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:40:34Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "history_file": "history/records/phage-spot-host-range-eop-assay/2026-12-10T164034Z-assay-microbio-curation-6ff0fa.yaml"
+    }
+  ]
+}

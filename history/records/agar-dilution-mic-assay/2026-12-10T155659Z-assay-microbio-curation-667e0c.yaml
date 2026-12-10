@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/agar-dilution-mic-assay.yaml",
+    "slug": "agar-dilution-mic-assay"
+  },
+  "session": {
+    "id": "2026-12-10T155659Z-assay-microbio-curation-667e0c",
+    "timestamp": "2026-12-10T15:56:59Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "details": "Author Wave 3 operational microbiology characterization assay AssayMech:agar-dilution-mic-assay (CLSI agar dilution minimum inhibitory concentration (MIC) assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC13825964/ and pinned METPO metadata."
+    }
+  ]
+}

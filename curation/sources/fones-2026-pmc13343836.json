@@ -1,0 +1,55 @@
+{
+  "source_id": "fones-2026-pmc13343836",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13343836/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s1": {
+      "section_title": "INTRODUCTION",
+      "facts": [
+        "Introduces R. palustris CGA009 anaerobic-light cyclic photophosphorylation vs aerobic oxidative phosphorylation on acetate and prints rshrp as RPA2963 (and Fig. 2 caption as ΔRshrp406-760)."
+      ]
+    },
+    "xml:#s2-1": {
+      "section_title": "Conditions of growth arrest",
+      "facts": [
+        "Routine growth arrest established in minimal salts medium with 20 mM acetate anaerobically in light, defining Day 0 (D0) when OD660 stopped increasing and sampling at D0, D1, D6, D20, and D60."
+      ]
+    },
+    "xml:#s2-2": {
+      "section_title": "Nucleotide levels and viability of the R. palustris ppGpp° strain in growth and growth arrest",
+      "facts": [
+        "Compared WT, Δrshrp64-192 (ppGpp°), and Δrshrp407-760 viability and UPLC MS/MS intracellular ppGpp (uM), GTP (uM), and ATP (mM) during anaerobic-light growth and 20-day growth arrest."
+      ]
+    },
+    "xml:#s2-3": {
+      "section_title": "Recovery from growth arrest",
+      "facts": [
+        "Adding 10 mM sodium acetate at Day 6 of anaerobic-light growth arrest (3 replicate vials per timepoint vs 3 unamended control vials per timepoint, destructive sampling) resumed CFU growth and caused a 10-fold drop in intracellular ppGpp by Days 7 and 10."
+      ]
+    },
+    "xml:#s2-4": {
+      "section_title": "R. palustris wild type grown and incubated anaerobically in light maintained constant ppGpp levels for 60 days post-growth arrest",
+      "facts": [
+        "WT anaerobic-light cultures reached OD660 ~0.8 (log 0.3-0.4) and maintained 100-200 uM ppGpp/GTP, 2-4 mM ATP, and viability for 60 days (Fig. 5A), whereas aerobic-dark cultures reached OD660 ~0.4 (log 0.1-0.2, Fig. 5B)."
+      ]
+    },
+    "xml:#s2-5": {
+      "section_title": "R. palustris wild type grown and incubated aerobically had transiently elevated ppGpp following growth arrest",
+      "facts": [
+        "Aerobically dark-grown WT R. palustris on 20 mM acetate transiently elevated ppGpp to 80 uM at stationary phase before ppGpp fell below detection by Day 10 alongside ATP depletion and loss of cell viability."
+      ]
+    },
+    "xml:#s4-1": {
+      "section_title": "Bacterial strains, growth, and incubation conditions",
+      "facts": [
+        "Anaerobic cultures grew at 30 °C under constant illumination in rubber-stoppered Balch-type glass tubes in PM + 20 mM sodium acetate; aerobic cultures grew in Erlenmeyer flasks in PM + 20 mM sodium acetate at 30 °C in the dark at 200 RPM; viability was plated on CA agar + 20 mM sodium acetate; prints rshrp as RPA2693 and mutant as Δrshrp407-760."
+      ]
+    },
+    "xml:#s4-2": {
+      "section_title": "Quantification of nucleotides",
+      "facts": [
+        "Nucleotides (ATP, GTP, ppGpp) were extracted from cells vacuum-filtered onto 0.2 um cellulose acetate filters (printed verbatim 'd = 0.47 mm') with ice-cold 1 M acetic acid, lyophilized 6 h, and quantified by ACQUITY Premier UPLC / Waters XEVO TQ-S UHPLC-MS/MS normalized to plated CFU and cell size."
+      ]
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "source_id": "kuznetsova2026",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13834732/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec-0004": {
+      "section_title": "2.2. Iron Uptake Test",
+      "facts": [
+        "Strains are grown on glucose-supplemented CAS agar at 37 C for 48 h alongside K. pneumoniae ATCC 700603; yellow-to-orange halos yield siderophore coefficient k = halo diameter (mm) / colony diameter (mm), with k >= 2.00 corresponding to Q3 high producers in that cohort."
+      ]
+    },
+    "xml:#sec-0009": {
+      "section_title": "2.7. Statistical Analysis",
+      "facts": [
+        "CAS-agar assays are performed in triplicate per strain and summarized as medians and interquartile ranges."
+      ]
+    }
+  }
+}

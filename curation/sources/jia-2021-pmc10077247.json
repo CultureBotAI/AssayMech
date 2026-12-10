@@ -1,0 +1,85 @@
+{
+  "source_id": "jia-2021-pmc10077247",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#Sec10": {
+      "section_title": "Detecting microbial cells in sediment samples",
+      "facts": [
+        "On South China Sea marine sediment, optimized HCR-FISH yielded 10.9 +/- 2.1 A.U. bacterial signal intensity (~6x higher than 1.79 +/- 0.60 A.U. by traditional FISH), though abiotic particles of cell-like density remained; Fig. 4b shows Guaymas Basin ANME enrichment while its caption swaps probe suffixes as SEEP2-658-S1 and ANME-1-350-S2."
+      ]
+    },
+    "xml:#Sec14": {
+      "section_title": "Sample preparation",
+      "facts": [
+        "E. coli DH5alpha (LB, 37 °C, 200 rpm), M. methylutens DSM 16625, South China Sea sediment (stored -80 °C), and anaerobic methanotroph enrichment (Max Planck Institute for Marine Microbiology) were fixed in 4% (v/v) paraformaldehyde in PBS (pH 7.2) for 6 h at 4 °C, washed twice by PBS, and stored in 1:1 (v/v) PBS/ethanol at -20 °C."
+      ]
+    },
+    "xml:#Sec15": {
+      "section_title": "Cell detachment",
+      "facts": [
+        "Detachment method A mixed 8 volumes sediment with 1 volume detergent buffer (100 mmol/L EDTA, 100 mmol/L sodium pyrophosphate, 1% v/v Tween 80) and vortexed 1 h at level 5 (Vortex-Genie 2), compared against ultrasonic probe method B (3 x 30 s at 50% power on ice) and a shaken control."
+      ]
+    },
+    "xml:#Sec16": {
+      "section_title": "Cell extraction",
+      "facts": [
+        "Detergent-detached samples were centrifuged at 1,500 g for 30 min over 30%, 50%, and 80% (w/v) Nycodenz layers, diluted 4x in PBS, and centrifuged at 14,500 g for 15 min to collect cells, compared with 1-h standing precipitation."
+      ]
+    },
+    "xml:#Sec17": {
+      "section_title": "Cell counting",
+      "facts": [
+        "Pretreated samples were diluted in 10 mL PBS, filtered onto 0.22-um Isopore polycarbonate membranes (GTBP02500), dehydrated in 50%, 80%, and 96% (v/v) ethanol (5 min each), and for total-cell counting stained 10 min with 100x-diluted SYBR Green I across 16 fields of view on each of three filter membranes per sample."
+      ]
+    },
+    "xml:#Sec18": {
+      "section_title": "HCR-FISH",
+      "facts": [
+        "Membranes cut into eight pieces were hybridized with 40 uL buffer containing 10 umol/L initiator probes (e.g., 25% v/v formamide) at 46 °C for 2 h humidified, washed in 10 mL washing buffer (0.056-0.225 mol/L NaCl matched to formamide) at 48 °C for 30 min, amplified in the dark with 40 uL initialized hairpin probes (2.5 umol/L each in 0.9 mol/L NaCl, 0.05 mol/L Na2HPO4, 0.01% w/v SDS; 95 °C 90 s, 25 °C 30 min) at 35 °C for 20 min humidified, rinsed on ice with 4 °C PBS, water, and 96% ethanol, counterstained with 20 uL 10 ng/mL DAPI (>=10 min), washed in PBS (10 min), and dehydrated in 80% ethanol."
+      ]
+    },
+    "xml:#Sec19": {
+      "section_title": "Traditional FISH",
+      "facts": [
+        "Traditional FISH processed membranes identically through hybridization (40 uL buffer with 10 umol/L fluorophore-labeled probes), washing, ice-cold water/96% ethanol rinse, air-drying, and DAPI counterstaining without HCR amplification."
+      ]
+    },
+    "xml:#Sec20": {
+      "section_title": "Imaging and image processing",
+      "facts": [
+        "Epifluorescence imaging used a Nikon ECLIPSE 90i (100x oil objective, CoolSNAP HQ2 CCD, 50-800 ms exposure; Table 4 filter cubes) and Zeiss LSM 880 Airyscan (63x oil; 405, 561, 633 nm lasers for ANME); Fiji (ImageJ 1.53c) performed BV-2A channel subtraction (alpha ~ 1/8), 'Moments' thresholding, mask intersection, and 'Analyze Particles' intensity quantification across >=200 cells per group (printing 'target size' as '0.5-100 mm2')."
+      ]
+    },
+    "xml:#Sec4": {
+      "section_title": "Modification of the HCR-FISH protocol",
+      "facts": [
+        "Increasing EUB338-S1 initiator probe concentration from 1 to 2.5 or 10 umol/L resolved single E. coli cells; at 10 umol/L, HCR-FISH fluorescence intensity (8.85 +/- 1.3 A.U.) was ~5x traditional FISH (1.61 +/- 0.58 A.U.), E. coli HCR-FISH counts ((6.74 +/- 2.14) x 10^8 cells/ml) matched SYBR Green I ((7.56 +/- 3.25) x 10^8 cells/ml; Student's t-test, n1 = n2 = 3, P > 0.1), and ARCH915-S1 labeled M. methylutens."
+      ]
+    },
+    "xml:#Sec5": {
+      "section_title": "Test of HCR probe sets",
+      "facts": [
+        "Five orthogonal HCR sequence sets (S1, S2, S3, L1, L2; Table 1) were tested on E. coli; shorter 26-nt S1 and S2 gave strong specific signals colocalized with DAPI, whereas 36-nt L1/L2 were vague and S3 produced nonspecific extracellular binding; Table 1 lists ANME-1-350-S1 and SEEP2-658-S2."
+      ]
+    },
+    "xml:#Sec7": {
+      "section_title": "Removal of abiotic particles",
+      "facts": [
+        "On paraformaldehyde-fixed sediment, detergent detachment (method A: 5.70 +/- 1.89 cells/nL) outperformed ultrasonic probe detachment (method B: 3.20 +/- 0.52) and control (2.80 +/- 0.25; P < 0.01, n1 = n2 = 5); Table 2 shows multi-layer density-gradient centrifugation extraction yielded 18.55 +/- 2.94 x 10^5 cells/ml in supernatant (4.51 +/- 1.07 in pellet) vs 4.30 +/- 1.54 x 10^5 cells/ml supernatant (8.74 +/- 1.07 pellet) in 1-h standing controls."
+      ]
+    },
+    "xml:#Sec8": {
+      "section_title": "Reducing the sorption of initiator probe by abiotic particles",
+      "facts": [
+        "Among three hybridization buffers tested on sediment (Table 3), high-EDTA Buffer C (20 mmol/L Tris-HCl, 250 mmol/L EDTA, 0.01% w/v SDS, X% v/v formamide) outperformed Buffer A and eukaryotic blocking Buffer B in reducing nonspecific abiotic-particle probe sorption."
+      ]
+    },
+    "xml:#Sec9": {
+      "section_title": "Imaging and image processing to reduce false counterstaining signal",
+      "facts": [
+        "DAPI-DNA complexes fluoresced brightly under UV-2A (355/50 nm ex, 400 nm dichroic, 410 nm barrier) whereas DAPI-abiotic-particle complexes emitted under both UV-2A and BV-2A (420/40 nm ex, 455 nm dichroic, 460 nm barrier), enabling BV-2A subtraction from UV-2A to suppress abiotic particle false positives."
+      ]
+    }
+  }
+}

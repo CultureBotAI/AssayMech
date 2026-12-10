@@ -1,0 +1,93 @@
+{
+  "id": "AssayMech:semisolid-agar-oxygen-requirement-assay",
+  "name": "Semisolid agar stab oxygen-requirement classification assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Classify bacterial oxygen preference (obligate aerobe, obligate anaerobe, facultative anaerobe) by stab-inoculating colonies into 0.6% (w/v) semisolid nutrient-agar tubes, incubating at 37 C for 72 h, and observing the vertical depth distribution of visible growth along the oxygen diffusion gradient.",
+  "limitations": [
+    "Unlike reducing fluid thioglycollate medium with resazurin redox indicator, plain 0.6% nutrient agar establishes a passive diffusion gradient without a visible redox-zone marker and does not strictly exclude oxygen for highly oxygen-sensitive strict anaerobes (which require anaerobic chambers or Hungate roll-tubes).",
+    "Microaerophilic vs aerotolerant anaerobic patterns can be subtle in plain 0.6% agar stabs and require controlled-gas incubation confirmation.",
+    "The cited study used pH 10.5 nutrient agar for alkaliphilic isolates without specifying uninoculated controls or known aerobic/anaerobic/facultative reference strains.",
+    "This record defines an operational oxygen-gradient stab assay and assigns no oxygen-preference class to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+      "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+      "claim": "Colonies are stab-inoculated into 0.6% (w/v) nutrient agar tubes covered with aluminum foil and incubated 72 h at 37 C: surface-only growth indicates obligate aerobe, interior-only growth indicates obligate anaerobe, and both surface and interior growth indicates facultative anaerobe.",
+      "locator": "xml:#mbo370058-sec-0100",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1000601",
+      "term_name": "oxygen preference",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO oxygen preference is the phenotype class assessed operationally by vertical growth distribution in 0.6% semisolid agar stabs.",
+          "locator": "/graphs/0/nodes/1111",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Stab-inoculate a small quantity of isolated colony vertically into test tubes containing 0.6% (w/v) semisolid nutrient agar (adjusted to organism-appropriate pH; pH 10.5 for alkaliphiles in the cited study), cover tubes with aluminum foil, incubate at 37 C for 72 h, and inspect vertical growth localization (surface only, subsurface depth only, or both surface and depth).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+        "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+        "claim": "Colonies are stab-inoculated into 0.6% (w/v) nutrient agar tubes covered with aluminum foil and incubated 72 h at 37 C: surface-only growth indicates obligate aerobe, interior-only growth indicates obligate anaerobe, and both surface and interior growth indicates facultative anaerobe.",
+        "locator": "xml:#mbo370058-sec-0100",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Vertical localization of visible microbial growth along the dissolved-oxygen gradient in semisolid agar tubes.",
+    "readout": "Qualitative spatial growth pattern after 72 h at 37 C: exclusive surface growth (obligate aerobe), subsurface deep growth only (obligate anaerobe), or growth both on the surface and throughout the stab depth (facultative anaerobe).",
+    "interpretation": "Surface-restricted growth indicates obligate aerobiosis, subsurface-only growth indicates anaerobic preference, and surface-plus-depth growth indicates facultative anaerobiosis under the tested medium; confirm strict anaerobes or microaerophiles in controlled gas atmospheres.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417805/",
+        "title": "Phenotypic Characterization of Pectinase‐Producing Alkaliphilic Microbial Isolates From Lake Bogoria, Baringo County, Kenya",
+        "claim": "Colonies are stab-inoculated into 0.6% (w/v) nutrient agar tubes covered with aluminum foil and incubated 72 h at 37 C: surface-only growth indicates obligate aerobe, interior-only growth indicates obligate anaerobe, and both surface and interior growth indicates facultative anaerobe.",
+        "locator": "xml:#mbo370058-sec-0100",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "The cited study did not report parallel obligate-aerobic, facultative-anaerobic, and anaerobic reference control strains or uninoculated agar tubes."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Tube diameter, agar column height, pre-boiling/degassing procedure before stabbing, and redox indicator absence are not detailed in Section 2.2.2.1."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:41:22Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate sourced operational microbiology characterization assay",
+      "history_file": "history/records/semisolid-agar-oxygen-requirement-assay/2026-12-10T064122Z-assay-microbio-curation-c100af.yaml"
+    }
+  ]
+}

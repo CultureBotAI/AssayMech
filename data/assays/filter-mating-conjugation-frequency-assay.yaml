@@ -1,0 +1,112 @@
+{
+  "id": "AssayMech:filter-mating-conjugation-frequency-assay",
+  "name": "0.22-um membrane filter-mating bacterial plasmid conjugation frequency assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Measure inter- and intra-species conjugative plasmid transfer frequency by mixing log-phase BHI donor and antibiotic/azide-marked recipient bacteria at a 1:1 ratio on a 0.22-um filter membrane, incubating at 37 °C for 16 h, plating on double-selective MacConkey agar in triplicate, and verifying transconjugants by 16S rDNA/PCR/S1-PFGE.",
+  "limitations": [
+    "No donor-only or recipient-only spontaneous-mutation negative control plates on double-selective agar nor positive conjugative control plasmid were reported (E. coli ATCC 25922 in s2-4 applied only to AST).",
+    "Filter membrane material/diameter, supporting mating agar plate during the 16-h filter incubation, suspension/wash volume and dilution scheme, and selective MacConkey plate incubation conditions are omitted from s2-2.",
+    "Source-internal denominator contradiction: Methods (s2-2) states transfer frequency was calculated from colony counts of transconjugant and recipient cells, whereas Results (s3-4) reports transfer frequencies explicitly in 'cells per donor cell'; s3-4 also describes twofold tigecycline MIC changes without naming the reference strain (donor vs recipient).",
+    "This record defines an operational horizontal-gene-transfer conjugation assay and assigns no plasmid-transfer rate to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12955495/",
+      "title": "Novel ST3871 Escherichia coli exhibits diverse transmission modes, carrying the tet(X4) resistance gene",
+      "claim": "Log-phase BHI donor and recipient (E. coli J53 or Salmonella LGJ2) cultures were mixed 1:1 onto a 0.22-um filter membrane, incubated at 37 °C for 16 h, and plated in triplicate on MacConkey agar with 4 ug/mL tigecycline + 100 ug/mL NaN3 or 200 ug/mL rifampicin (stating transconjugant/recipient calculation).",
+      "locator": "xml:#s2-2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12955495/",
+      "title": "Novel ST3871 Escherichia coli exhibits diverse transmission modes, carrying the tet(X4) resistance gene",
+      "claim": "Broth microdilution MIC protocol in Mueller-Hinton broth (with FDA tigecycline breakpoints and E. coli ATCC 25922 QC) used for antimicrobial susceptibility testing.",
+      "locator": "xml:#s2-4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12955495/",
+      "title": "Novel ST3871 Escherichia coli exhibits diverse transmission modes, carrying the tet(X4) resistance gene",
+      "claim": "Conjugation transfer frequencies were reported as 1.0 x 10^-2 to 9.4 x 10^-2 (E. coli J53) and 9.4 x 10^-7 to 5.1 x 10^-6 (Salmonella LGJ2) cells per donor cell, with transconjugants confirmed by 16S rDNA/tet(X) PCR and S1-PFGE Southern blotting.",
+      "locator": "xml:#s3-4",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Grow donor (tet(X4)-positive E. coli) and recipient (azide-resistant E. coli J53 or rifampicin-resistant Salmonella LGJ2) to log phase in BHI broth, mix at a 1:1 ratio onto a 0.22-um filter membrane, incubate 16 h at 37 °C, enumerate colonies in triplicate on double-selective MacConkey agar (4 ug/mL tigecycline + 100 ug/mL sodium azide or 200 ug/mL rifampicin), verify transconjugants by 16S rDNA and tet(X) PCR with Sanger sequencing, tigecycline broth microdilution MIC, and S1-PFGE Southern blot on representative transconjugants (W2, W6, W7), and compute conjugation transfer frequency.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12955495/",
+        "title": "Novel ST3871 Escherichia coli exhibits diverse transmission modes, carrying the tet(X4) resistance gene",
+        "claim": "Log-phase BHI donor and recipient (E. coli J53 or Salmonella LGJ2) cultures were mixed 1:1 onto a 0.22-um filter membrane, incubated at 37 °C for 16 h, and plated in triplicate on MacConkey agar with 4 ug/mL tigecycline + 100 ug/mL NaN3 or 200 ug/mL rifampicin (stating transconjugant/recipient calculation).",
+        "locator": "xml:#s2-2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12955495/",
+        "title": "Novel ST3871 Escherichia coli exhibits diverse transmission modes, carrying the tet(X4) resistance gene",
+        "claim": "Broth microdilution MIC protocol in Mueller-Hinton broth (with FDA tigecycline breakpoints and E. coli ATCC 25922 QC) used for antimicrobial susceptibility testing.",
+        "locator": "xml:#s2-4",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Cell-contact-dependent conjugative transfer of mobile plasmids from donor to recipient bacteria on a 0.22-um filter membrane.",
+    "readout": "Conjugation transfer frequency reported in s3-4 as cells per donor cell (1.0 x 10^-2 to 9.4 x 10^-2 for E. coli J53; 9.4 x 10^-7 to 5.1 x 10^-6 for Salmonella LGJ2; triplicate colony counts, noting Methods s2-2 vs Results s3-4 recipient/donor denominator contradiction).",
+    "interpretation": "Recovery of confirmed transconjugants on double-selective media—verified genetically to match the recipient background plus acquired donor plasmid—quantifies conjugative transfer efficiency; donor-only and recipient-only plates are essential to exclude spontaneous resistance mutants.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12955495/",
+        "title": "Novel ST3871 Escherichia coli exhibits diverse transmission modes, carrying the tet(X4) resistance gene",
+        "claim": "Log-phase BHI donor and recipient (E. coli J53 or Salmonella LGJ2) cultures were mixed 1:1 onto a 0.22-um filter membrane, incubated at 37 °C for 16 h, and plated in triplicate on MacConkey agar with 4 ug/mL tigecycline + 100 ug/mL NaN3 or 200 ug/mL rifampicin (stating transconjugant/recipient calculation).",
+        "locator": "xml:#s2-2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12955495/",
+        "title": "Novel ST3871 Escherichia coli exhibits diverse transmission modes, carrying the tet(X4) resistance gene",
+        "claim": "Conjugation transfer frequencies were reported as 1.0 x 10^-2 to 9.4 x 10^-2 (E. coli J53) and 9.4 x 10^-7 to 5.1 x 10^-6 (Salmonella LGJ2) cells per donor cell, with transconjugants confirmed by 16S rDNA/tet(X) PCR and S1-PFGE Southern blotting.",
+        "locator": "xml:#s3-4",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO commit 800c9d27913158efdf466edf2cd710dbf1ce893f has no conjugative plasmid transfer or horizontal gene transfer phenotype class."
+    },
+    {
+      "scope": "controls",
+      "reason": "No donor-only or recipient-only spontaneous-mutation negative controls on double-selective agar nor conjugative positive control plasmid were reported for filter mating."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Filter membrane polymer/diameter, mating agar base beneath the filter, post-mating cell-resuspension volume/dilutions, selective MacConkey incubation conditions, and reconciliation of recipient vs donor denominator are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:37:04Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/filter-mating-conjugation-frequency-assay/2026-12-10T133704Z-assay-microbio-curation-df5e18.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:12:09Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/filter-mating-conjugation-frequency-assay/2026-12-10T141209Z-assay-microbio-curation-4589ef.yaml"
+    }
+  ]
+}

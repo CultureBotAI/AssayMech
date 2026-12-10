@@ -1,0 +1,49 @@
+{
+  "source_id": "pan-2026-pmc13712858",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13712858/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s2-3": {
+      "section_title": "In vitro antifungal susceptibility test",
+      "facts": [
+        "Modified CLSI M27-A4 yeast broth microdilution: Pure yeast-phase cultures grown in BHI at 37 °C for 3-10 days until >95% yeast phase, hemocytometer-adjusted to 2-5 x 10^6 CFU/mL and diluted 100x in MOPS-buffered RPMI-1640 (pH 7.0) to 2-5 x 10^4 CFU/mL (2x working suspension); 100 uL yeast + 100 uL drug (final 1-2.5 x 10^4 CFU/mL) across 10 two-fold dilutions from >=10x DMSO stocks (stated AMB 16-0.031, FLC 64-0.125, ITC/VRC/POS/ISA 4-0.008 μg/mL) with growth and blank controls, incubated capped 72 h at 37 °C, read visually (100% inhibition AMB; 50% inhibition azoles) with OD530 verification and retesting on disagreement."
+      ]
+    },
+    "xml:#s2-4": {
+      "section_title": "Quality control",
+      "facts": [
+        "CLSI quality-control strains Candida krusei ATCC 6258 and C. parapsilosis ATCC 22019 were included in each assay, and batch data were accepted only when QC MICs met CLSI M27-A4 allowable ranges."
+      ]
+    },
+    "xml:#s2-5": {
+      "section_title": "Data validity and sample size explanation",
+      "facts": [
+        "Isolates with unclear growth endpoints or failed QC controls were excluded; overlapping subsets were tested across participating laboratories with one valid dataset per isolate retained, fulfilling CLSI M57 criteria (>100 isolates, >=3 laboratories, no lab >50%)."
+      ]
+    },
+    "xml:#s2-6": {
+      "section_title": "Data collection and statistical analysis",
+      "facts": [
+        "Multicenter raw MIC data (μg/mL) were fitted by maximum likelihood in ECOFFinder v2.1 per CLSI M57, selecting the 97.5% modeled wild-type upper limit as the ECV."
+      ]
+    },
+    "xml:#s3-1": {
+      "section_title": "MIC distributions and establishment of epidemiological cutoff values (ECVs)",
+      "facts": [
+        "Across 207 T. marneffei isolates, 189-204 valid MICs per drug yielded 97.5% ECVs (Table 1) of AMB 8, FLC 8, ITC 0.125, VRC 0.03, POS 0.06, and ISA 0.125 μg/mL; however, Table 2 tallies 6 ISA isolates at 0.002 and 20 at 0.004 μg/mL (Table 1 range 0.002-0.25 vs prose stating azoles were mainly distributed in 0.008-0.25 μg/mL), zero FLC isolates above 16 μg/mL (vs Table 1 range 0.25-64), and only 10 ITC isolates >0.125 μg/mL (vs Table 1 16 [8.45%])."
+      ]
+    },
+    "xml:#s3-2": {
+      "section_title": "Identification of non-WT isolates",
+      "facts": [
+        "Reports non-WT (MIC > ECV) proportions of 0.0% AMB (0/196), 3.0% FLC (6/203), 8.45% ITC (16/189), 15.5% VRC (31/200, all from patients with prior VRC exposure), 6.37% POS (13/204), and 1.02% ISA (2/196)."
+      ]
+    },
+    "xml:#s4": {
+      "section_title": "DISCUSSION",
+      "facts": [
+        "Notes testing was restricted to the pathogenic yeast phase at 37 °C (correlation with mycelial-phase CLSI M38 MICs remains unclear) and that ECVs are microbiological parameters distinct from clinical breakpoints."
+      ]
+    }
+  }
+}

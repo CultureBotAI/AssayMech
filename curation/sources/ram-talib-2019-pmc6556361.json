@@ -1,0 +1,85 @@
+{
+  "source_id": "ram-talib-2019-pmc6556361",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6556361/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec2.1": {
+      "section_title": "2.1. Isolation and Screening of Chromate-Reducing Bacteria",
+      "facts": [
+        "Soil isolates were enriched in nutrient broth (170 rpm, 28 °C, 48 h), plated on nutrient agar with 20, 50, and 100 ppm K2Cr2O7 (28 °C, 48 h), purified on 50 ppm plates, and screened by inoculating 0.1 mL overnight culture into 10 mL medium with 50 ppm (then top 7 at 100 ppm) K2Cr2O7 at 170 rpm and 28 °C, centrifuging 1 mL at 10,000 x g for 10 min prior to DPC assay."
+      ]
+    },
+    "xml:#sec2.3": {
+      "section_title": "2.3. Screening of Chromate-Reducing Media",
+      "facts": [
+        "Media screening tested autoclaved (121 °C, 15 psi, 20 min) nutrient broth, Luria Bertani, and minimal salts media with 50 ppm K2Cr2O7 at 170 rpm and 28 °C (text states incubated for 48 h yet measured at 24, 48, 72, 96, 120, and 124 h)."
+      ]
+    },
+    "xml:#sec2.4": {
+      "section_title": "2.4. Assaying Chromate Reduction by 1,5-Diphenylcarbazide",
+      "facts": [
+        "Colorimetric reagent was prepared by dissolving 0.025 g 1,5-diphenylcarbazide (Sigma, USA) in 100 mL analytical-grade acetone; 400 uL culture supernatant was mixed with '400 uL and 200 uL of the colorimetric reagent' in a 1 mL cuvette (omitting the unnamed 400 uL reagent identity) and analyzed spectrophotometrically at 540 nm."
+      ]
+    },
+    "xml:#sec2.5": {
+      "section_title": "2.5. Optimization of Chromate Reduction by Response Surface Methodology (RSM)",
+      "facts": [
+        "A 17-run Box-Behnken RSM optimization was conducted in triplicate across 3, 6.5, and 10 g/L nutrient broth, 50, 75, and 100 ppm Cr(VI), and Tris/potassium-phosphate-buffered initial pHs (24 h, 28 °C, 170 rpm, 10,000 x g 10 min; Tables 1 and 2 referenced)."
+      ]
+    },
+    "xml:#sec2.9": {
+      "section_title": "2.9. Effect of Different Initial Concentration of Hexavalent Chromium on Chromate Reduction Rate and Bacterial Growth",
+      "facts": [
+        "In the concentration-response assay, 0.1 mL overnight culture was inoculated into 10 mL medium with 50, 60, 70, 80, 90, 100, 110, 120, and 160 ppm K2Cr2O7 in universal bottles (170 rpm, 28 °C) alongside matching uninoculated media negative controls; 1 mL aliquots sampled every 2 h (0-24 h) and every 6 h (to 96 h) were centrifuged at 10,000 x g, reading supernatant at 540 nm and distilled-water-diluted pellets at 600 nm."
+      ]
+    },
+    "xml:#sec3.1": {
+      "section_title": "3.1. Isolation, Identification, and Screening of Chromium Reducing Bacteria",
+      "facts": [
+        "The top chromate-reducing isolate (SS1) was identified by 16S rRNA sequencing as Gram-negative aerobic Acinetobacter radioresistens strain NS-MIE (MK334657); 17.5% of 40 isolates reduced >70% of 50 ppm K2Cr2O7 in 48 h, and among 7 colonies screened at 100 ppm, SS1, SS6, and SS21 reduced >90% after 72 h (Table 3 referenced)."
+      ]
+    },
+    "xml:#sec3.2": {
+      "section_title": "3.2. Screening of Chromate-Reducing Media",
+      "facts": [
+        "Within 48 h, A. radioresistens NS-MIE reduced 94.21% of hexavalent chromium in nutrient broth and 83.41% in Luria Bertani (Table 4 referenced), leading to selection of nutrient broth."
+      ]
+    },
+    "xml:#sec3.3": {
+      "section_title": "3.3. Optimization of Chromate Reduction by Response Surface Methodology (RSM)",
+      "facts": [
+        "RSM regression (R^2 = 0.9974, adjusted R^2 = 0.9888; Tables 5 and 6 referenced) reported up to 95.49% chromate reduction at 75 ppm Cr(VI), 10 g/L nutrient broth, and pH 6."
+      ]
+    },
+    "xml:#sec3.5": {
+      "section_title": "3.5. Determination of Optimum Point Using RSM and ANN",
+      "facts": [
+        "Numerical RSM optimization (desirability 0.886) reported 75.13% maximum chromate reduction at 10 g/L nutrient broth, pH 6, and 100 ppm Cr(VI), alongside three ANN algorithms (Table 10 referenced)."
+      ]
+    },
+    "xml:#sec3.6": {
+      "section_title": "3.6. 3D Dimensional Analysis",
+      "facts": [
+        "Response surface interpretation states chromate reduction increased with increasing NB concentration and pH value, yet immediately states low pH is favorable and reduction declines with increasing pH (with corrupted Eq. 3 printed as 'HCrO4= + 7H+ + 3e 4 Cr3+ + 4H2O')."
+      ]
+    },
+    "xml:#sec3.7": {
+      "section_title": "3.7. Comparative Error Analysis of RSM and ANN Models",
+      "facts": [
+        "Comparative error analysis prints R^2 as 0.9974 (RSM) and 0.991 (ANN) while claiming ANN gave better fitting and lower RPD than RSM (referencing Table 11)."
+      ]
+    },
+    "xml:#sec3.8": {
+      "section_title": "3.8. Effect of Hexavalent Chromium Concentration on the Percentage of Chromate Reduction and Bacterial Growth",
+      "facts": [
+        "Across 50-160 ppm Cr(VI), NS-MIE reduced 90%-99% of 50-60 ppm in 24 h, 95% and 85% of 70-80 ppm (printed 'within the next 48 h'), and 90-100 ppm completely (printed 'in the next 78 h'), but failed to reduce >=110 ppm completely (stagnating at 39% for 160 ppm after 48 h); growth (stated as measured every 6 h from the initial point) decreased as Cr(VI) rose, reaching stationary phase at 78 h in 160 ppm."
+      ]
+    },
+    "xml:#sec4": {
+      "section_title": "4. Conclusions",
+      "facts": [
+        "Conclusions report tolerance in nutrient broth up to 160 ppm K2Cr2O7 and Cr(VI) reduction up to 94.75% under optimum conditions."
+      ]
+    }
+  }
+}

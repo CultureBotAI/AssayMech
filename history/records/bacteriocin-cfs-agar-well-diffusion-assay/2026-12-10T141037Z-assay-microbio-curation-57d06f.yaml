@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/bacteriocin-cfs-agar-well-diffusion-assay.yaml",
+    "slug": "bacteriocin-cfs-agar-well-diffusion-assay"
+  },
+  "session": {
+    "id": "2026-12-10T141037Z-assay-microbio-curation-57d06f",
+    "timestamp": "2026-12-10T14:10:37Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "details": "Remediate independent adversarial scientific review findings on Wave 2 record AssayMech:bacteriocin-cfs-agar-well-diffusion-assay: fix METPO chemical-tolerance polarity/scope, align XML section locators and source projections, remove unverified protocol steps or controls, and tighten verbatim XML fidelity."
+    }
+  ]
+}
