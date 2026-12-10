@@ -1,6 +1,6 @@
 schema_version: 2.0.0
 profile_id: assaymech-template-candidate
-profile_version: 1.0.0
+profile_version: 1.1.0
 repository_key: assaymech
 github_repository: CultureBotAI/AssayMech
 adaptation_skill: .claude/skills/evolve-mech-workflow/SKILL.md
@@ -39,9 +39,10 @@ stages:
   skill_paths:
   - .claude/skills/evolve-mech-workflow/SKILL.md
   - .claude/skills/curate-assay/SKILL.md
-  applicability: blocked
-  applicability_reason: The inspected native schema/writer has no adopted causal-graph
-    adapter; a domain design and validated writer are prerequisites.
+  applicability: enabled
+  applicability_reason: Native causal_graph classes, edge evidence, integrity checks
+    and history-backed curation are implemented and independently reviewed across
+    all nine assay records. This is candidate applicability, not runtime activation.
 - stage: 4
   key: protein_examples
   goal_text: Review all applicable records and add evidence-backed UniProt protein

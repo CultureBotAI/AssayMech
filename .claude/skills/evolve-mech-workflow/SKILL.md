@@ -235,8 +235,10 @@ blocked goal never advances silently.
 ## Repository-specific adaptation
 
 The profile in `workflow/mech-workflow.yaml` is a validated inert candidate.
-Its stage bindings point at real local skills. Causal-graph and protein-example
-stages remain blocked until native schema/writer adapters exist and are reviewed.
+Its stage bindings point at real local skills. Candidate profile 1.1.0 enables
+causal-graph curation after independent review of the native schema, writer and
+nine-record coverage. The protein-example stage remains blocked pending its
+native schema/writer adapter and review.
 No active-cycle profile, service, supervisor or freshness runner is installed by
 this template adoption. Read `docs/mech-template-adoption.md` and require a
 separate activation decision before any runtime use. Existing freshness
