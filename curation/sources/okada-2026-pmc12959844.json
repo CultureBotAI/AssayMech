@@ -1,0 +1,25 @@
+{
+  "source_id": "okada-2026-pmc12959844",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12959844/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s2-2": {
+      "section_title": "Analysis of DNA base composition and DNA-DNA hybridization",
+      "facts": [
+        "Genomic DNA extracted by Marmur/Saito-Miura was digested with nuclease P1 (Seikagaku Kogyo DNA-GC kit) and analyzed by Shimadzu LC-10 HPLC on an RP Aqueous column with SPD-10AV UV-Vis detection at 270 nm (noting a garbled sentence conflating 5-replicate DDH with G+C calculation)."
+      ]
+    },
+    "xml:#s3-1": {
+      "section_title": "Identification of the novel species",
+      "facts": [
+        "HPLC analysis of nuclease P1-digested DNA (misprinted 'nucleoside P1') yielded a genomic DNA G+C content of 42.6 mol% for strain MT/JULY 2010T."
+      ]
+    },
+    "xml:#s3-3": {
+      "section_title": "Genomic characterization",
+      "facts": [
+        "Reports an in silico whole-genome sequencing DNA G+C content of 41.8 mol% for strain MT/JULY 2010T, providing an orthogonal genome reference alongside the 42.6 mol% HPLC value."
+      ]
+    }
+  }
+}

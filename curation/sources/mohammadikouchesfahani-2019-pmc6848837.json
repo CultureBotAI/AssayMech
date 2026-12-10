@@ -1,0 +1,37 @@
+{
+  "source_id": "mohammadikouchesfahani-2019-pmc6848837",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6848837/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#fsn31229-sec-0003": {
+      "section_title": "Materials",
+      "facts": [
+        "Sodium phytate (Sigma-Aldrich) and Merck media/reagents were used for LAB phytase screening."
+      ]
+    },
+    "xml:#fsn31229-sec-0011": {
+      "section_title": "Screening of lactic acid bacteria for phytase activity in the solid medium",
+      "facts": [
+        "Five-microliter aliquots of 48-h 30 °C pre-cultures (modified Chalmers broth without neutral red + 1% sodium phytate) were spotted on CaCO3-free modified Chalmers agar + 1% sodium phytate, incubated 48 h at 30 °C, and flooded sequentially with 2% (w/v) aqueous CoCl2 and molybdate/vanadate solution."
+      ]
+    },
+    "xml:#fsn31229-sec-0012": {
+      "section_title": "Phytase assay in a liquid medium",
+      "facts": [
+        "Liquid-broth extracellular phytase confirmation assayed 0.2 um cell-free culture filtrates."
+      ]
+    },
+    "xml:#fsn31229-sec-0019": {
+      "section_title": "Phytase‐positive lactic acid bacteria (LAB) in a solid medium",
+      "facts": [
+        "Across 11 sourdough LAB isolates tested, 9 retained clearing zones of 14-20 mm after CoCl2 counterstaining whereas isolates B6 and B10 lost clearing zones, identifying them as acid-dissolution false positives."
+      ]
+    },
+    "xml:#fsn31229-sec-0020": {
+      "section_title": "Phytase assay in a liquid medium",
+      "facts": [
+        "Only 3 of the 9 solid-plate-positive isolates (B3, B7, B11) confirmed extracellular phytase activity in liquid broth (16.3-53.2 U/mL), demonstrating plate-screen false positives or intracellular-only activity."
+      ]
+    }
+  }
+}

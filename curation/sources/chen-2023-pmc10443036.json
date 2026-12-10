@@ -1,0 +1,43 @@
+{
+  "source_id": "chen-2023-pmc10443036",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10443036/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec2.1": {
+      "section_title": "Engineering a Light-Independent Chl Biosynthetic Pathway in E. coli",
+      "facts": [
+        "Chl a eluted at 22.3 min matching the Synechocystis PCC 6803 standard (839 +/- 118 molecules per cell; absent in empty-vector control)."
+      ]
+    },
+    "xml:#sec2.2": {
+      "section_title": "Construction of the BChl Biosynthetic Pathway in E. coli",
+      "facts": [
+        "GG-BChl a (15.5 min) and BChl a (18.7 min; 3204 +/- 463 molecules per cell) matched Rba. sphaeroides standards with 365 nm Soret and 770 nm Qy bands."
+      ]
+    },
+    "xml:#sec2.3": {
+      "section_title": "Combination of the (B)Chl and Carotenoid Biosynthetic Pathways in E. coli",
+      "facts": [
+        "Co-synthesizing strains yielded 8887 +/- 1074 BChl a + 6547 +/- 407 neurosporene (29.2 min) and 2773 +/- 154 BChl a + 82795 +/- 5166 beta-carotene (33.2 min) molecules per cell."
+      ]
+    },
+    "xml:#sec4.1": {
+      "section_title": "Bacterial Strains and Plasmids",
+      "facts": [
+        "Defines modified Terrific Broth medium supplemented with 0.8% (v/v) glycerol for E. coli C43(DE3) propagation."
+      ]
+    },
+    "xml:#sec4.2": {
+      "section_title": "In Vivo Assays for Pigment Production in E. coli",
+      "facts": [
+        "Cultures were grown in 10 mL TB medium with antibiotics (+0.5 mM IPTG, 10 mM ALA, 10 mM Mg2+) for 24 h at 30 °C in the dark at 175 rpm prior to pigment harvest."
+      ]
+    },
+    "xml:#sec4.3": {
+      "section_title": "Pigment Extraction and Analysis by HPLC",
+      "facts": [
+        "HEPES-washed pellets were ground in excess 7:2 (v/v) acetone:methanol, chilled 10 min on ice, centrifuged 16,000 x g (5 min, 4 °C), and separated on an Agilent 1260 HPLC-DAD (Luna C18(2), 40 °C, 1 mL/min, 37-min methanol/acetone/water gradient) monitored at 440, 665, and 770 nm against authentic standards."
+      ]
+    }
+  }
+}

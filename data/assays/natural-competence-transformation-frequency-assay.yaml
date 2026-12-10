@@ -1,0 +1,182 @@
+{
+  "id": "AssayMech:natural-competence-transformation-frequency-assay",
+  "name": "Inducible-competence genomic-DNA natural transformation frequency CFU assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify bacterial natural transformation frequency (transformants / total CFU) by inducing competence in 0.5 mL OD600 ~1.0 LB cultures (0.02% L-arabinose at 30 °C vs uninduced controls), incubating horizontally with 2 ug/mL marker-bearing genomic DNA for 5 h, and spot-plating serial dilutions on selective (75 ug/mL kanamycin) versus non-selective LB agar.",
+  "limitations": [
+    "Competence in the cited Vibrio cholerae A1552 assay was triggered via an engineered chitin-independent chromosomal PBAD-tfoX (0.02% L-arabinose) construct rather than native chitin-surface induction, though endogenous DNA-uptake and homologous recombination machinery executed transformation.",
+    "No DNA-free negative control or post-uptake DNase I quenching step was described; numerical detection limit (<d.l.), horizontal shaking rpm, and LB plate incubation duration are omitted from s3h.",
+    "Source-internal minor typo: Table 1 (in s2d) prints 'Delta-csqA-TntfoX' for 'Delta-cqsA-TntfoX'.",
+    "This record defines an operational quantitative natural-transformation assay and assigns no competence phenotype to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3380833/",
+      "title": "The Regulatory Network of Natural Competence and Transformation of Vibrio cholerae",
+      "claim": "Refers to Table 1 for bacterial strains and plasmids and describes E. coli cloning (DH5alpha, PIR1/PIR2) and mating donor (S17-1lambda-pir) strains.",
+      "locator": "xml:#s3a",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3380833/",
+      "title": "The Regulatory Network of Natural Competence and Transformation of Vibrio cholerae",
+      "claim": "V. cholerae cultures were always grown at 30 °C in LB medium with or without 0.02% arabinose.",
+      "locator": "xml:#s3b",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3380833/",
+      "title": "The Regulatory Network of Natural Competence and Transformation of Vibrio cholerae",
+      "claim": "OD600 ~1.0 cultures (0.5 mL) were incubated horizontally for 5 h with 2 ug/mL A1552-LacZ-Kan gDNA, serially diluted, and 5 uL spotted in duplicate on plain LB agar and in triplicate on LB + 75 ug/mL kanamycin plates to calculate transformants/total CFU (>=3 experiments).",
+      "locator": "xml:#s3h",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3380833/",
+      "title": "The Regulatory Network of Natural Competence and Transformation of Vibrio cholerae",
+      "claim": "Contains Table 1 (strain/plasmid list, noting typo 'Delta-csqA-TntfoX') and Table 2 reporting transformation frequencies of 2.1 x 10^-4 (+/- 1.9 x 10^-4) for induced A1552-TntfoX and 7.1 x 10^-4 (+/- 4.7 x 10^-4) for Delta-cpdA vs <d.l. for uninduced and Delta-cyaA controls.",
+      "locator": "xml:#s2d",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3380833/",
+      "title": "The Regulatory Network of Natural Competence and Transformation of Vibrio cholerae",
+      "claim": "Fig. 4A confirms <d.l. transformation in Delta-cqsA, Delta-cqsA Delta-luxS, and Delta-hapR competence controls.",
+      "locator": "xml:#s2e",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3380833/",
+      "title": "The Regulatory Network of Natural Competence and Transformation of Vibrio cholerae",
+      "claim": "Introduces the chromosomal mini-Tn7-araC-PBAD-tfoX competence-induction system (A1552-TntfoX) induced with 0.02% L-arabinose.",
+      "locator": "xml:#s2c",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Grow competence-inducible V. cholerae A1552-TntfoX and mutant strains at 30 °C in LB with 0.02% L-arabinose (plus uninduced -arabinose controls) to OD600 ~1.0, transfer 0.5 mL into 1.5-mL tubes with 2 ug/mL transforming genomic DNA carrying a KanR marker (lacZ::aph), shake horizontally for 5 h at 30 °C, serially dilute, spot 5 uL in duplicate onto plain LB agar (total CFU) and in triplicate onto LB + 75 ug/mL kanamycin (transformants) across >=3 independent experiments, and compute transformation frequency = transformants / total CFU.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3380833/",
+        "title": "The Regulatory Network of Natural Competence and Transformation of Vibrio cholerae",
+        "claim": "OD600 ~1.0 cultures (0.5 mL) were incubated horizontally for 5 h with 2 ug/mL A1552-LacZ-Kan gDNA, serially diluted, and 5 uL spotted in duplicate on plain LB agar and in triplicate on LB + 75 ug/mL kanamycin plates to calculate transformants/total CFU (>=3 experiments).",
+        "locator": "xml:#s3h",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3380833/",
+        "title": "The Regulatory Network of Natural Competence and Transformation of Vibrio cholerae",
+        "claim": "V. cholerae cultures were always grown at 30 °C in LB medium with or without 0.02% arabinose.",
+        "locator": "xml:#s3b",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3380833/",
+        "title": "The Regulatory Network of Natural Competence and Transformation of Vibrio cholerae",
+        "claim": "Refers to Table 1 for bacterial strains and plasmids and describes E. coli cloning (DH5alpha, PIR1/PIR2) and mating donor (S17-1lambda-pir) strains.",
+        "locator": "xml:#s3a",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3380833/",
+        "title": "The Regulatory Network of Natural Competence and Transformation of Vibrio cholerae",
+        "claim": "Introduces the chromosomal mini-Tn7-araC-PBAD-tfoX competence-induction system (A1552-TntfoX) induced with 0.02% L-arabinose.",
+        "locator": "xml:#s2c",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Uptake and chromosomal homologous recombination of exogenous marker-bearing genomic DNA by competent bacteria.",
+    "readout": "Dimensionless transformation frequency (transformants / total CFU; mean +/- SD across >=3 independent experiments in Table 2: induced A1552-TntfoX = 2.1 x 10^-4 +/- 1.9 x 10^-4, Delta-cpdA = 7.1 x 10^-4 +/- 4.7 x 10^-4, uninduced and Delta-cyaA/Delta-cqsA/Delta-hapR = <d.l.).",
+    "interpretation": "Ratio of antibiotic-resistant transformant CFU to total viable CFU above uninduced (-arabinose) and competence-knockout (<d.l.) baselines quantifies natural transformation efficiency.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3380833/",
+        "title": "The Regulatory Network of Natural Competence and Transformation of Vibrio cholerae",
+        "claim": "OD600 ~1.0 cultures (0.5 mL) were incubated horizontally for 5 h with 2 ug/mL A1552-LacZ-Kan gDNA, serially diluted, and 5 uL spotted in duplicate on plain LB agar and in triplicate on LB + 75 ug/mL kanamycin plates to calculate transformants/total CFU (>=3 experiments).",
+        "locator": "xml:#s3h",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3380833/",
+        "title": "The Regulatory Network of Natural Competence and Transformation of Vibrio cholerae",
+        "claim": "Contains Table 1 (strain/plasmid list, noting typo 'Delta-csqA-TntfoX') and Table 2 reporting transformation frequencies of 2.1 x 10^-4 (+/- 1.9 x 10^-4) for induced A1552-TntfoX and 7.1 x 10^-4 (+/- 4.7 x 10^-4) for Delta-cpdA vs <d.l. for uninduced and Delta-cyaA controls.",
+        "locator": "xml:#s2d",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3380833/",
+        "title": "The Regulatory Network of Natural Competence and Transformation of Vibrio cholerae",
+        "claim": "Fig. 4A confirms <d.l. transformation in Delta-cqsA, Delta-cqsA Delta-luxS, and Delta-hapR competence controls.",
+        "locator": "xml:#s2e",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Competence-uninduced (-arabinose) parallel cultures tested for every strain (all <d.l.) alongside competence-pathway loss-of-function mutants (Delta-cyaA, Delta-cqsA, Delta-hapR).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3380833/",
+          "title": "The Regulatory Network of Natural Competence and Transformation of Vibrio cholerae",
+          "claim": "OD600 ~1.0 cultures (0.5 mL) were incubated horizontally for 5 h with 2 ug/mL A1552-LacZ-Kan gDNA, serially diluted, and 5 uL spotted in duplicate on plain LB agar and in triplicate on LB + 75 ug/mL kanamycin plates to calculate transformants/total CFU (>=3 experiments).",
+          "locator": "xml:#s3h",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3380833/",
+          "title": "The Regulatory Network of Natural Competence and Transformation of Vibrio cholerae",
+          "claim": "Contains Table 1 (strain/plasmid list, noting typo 'Delta-csqA-TntfoX') and Table 2 reporting transformation frequencies of 2.1 x 10^-4 (+/- 1.9 x 10^-4) for induced A1552-TntfoX and 7.1 x 10^-4 (+/- 4.7 x 10^-4) for Delta-cpdA vs <d.l. for uninduced and Delta-cyaA controls.",
+          "locator": "xml:#s2d",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3380833/",
+          "title": "The Regulatory Network of Natural Competence and Transformation of Vibrio cholerae",
+          "claim": "Fig. 4A confirms <d.l. transformation in Delta-cqsA, Delta-cqsA Delta-luxS, and Delta-hapR competence controls.",
+          "locator": "xml:#s2e",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO commit 800c9d27913158efdf466edf2cd710dbf1ce893f has no natural genetic competence or transformation phenotype class."
+    },
+    {
+      "scope": "controls",
+      "reason": "No DNA-free spontaneous-kanamycin-resistance control or post-uptake DNase I digestion step was explicitly reported."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact numeric value of the detection limit (<d.l.), horizontal shaking speed (rpm), and LB agar plate incubation duration (while s3b states V. cholerae was always grown at 30 °C, per-step plate temperature is not restated in s3h) are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:39:58Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/natural-competence-transformation-frequency-assay/2026-12-10T133958Z-assay-microbio-curation-d7f253.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:14:20Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/natural-competence-transformation-frequency-assay/2026-12-10T141420Z-assay-microbio-curation-ca8f13.yaml"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "source_id": "barnshaw-2025-pmc12607626",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12607626/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s2-2": {
+      "section_title": "Identification of motile suppressor mutants in a ΔpilU background",
+      "facts": [
+        "Quantified twitching zones as % of WT PAO1 (PilY1 S59G ~21%, G1120D ~73%, PilA G54R ~10%, G124E ~60%) against Delta-pilU and empty-vector controls (noting minor P22A typo for P22L)."
+      ]
+    },
+    "xml:#s2-3": {
+      "section_title": "Complementation of pilU suppressors with wild-type PilA reduces motility",
+      "facts": [
+        "Empty-vector pBADGr control baseline confirmed specificity of inducible PilA twitching phenotypes."
+      ]
+    },
+    "xml:#s2-4": {
+      "section_title": "A34 is a functionally promiscuous, context-dependent position in PilA",
+      "facts": [
+        "Scored 19/19 A34 substitutions motile in pilA vs 15/19 in pilU pilA across n = 6 replicates with WT, pilA, and on-plate A34T controls."
+      ]
+    },
+    "xml:#s2-5": {
+      "section_title": "Twitching in suppressor mutants is PilT dependent",
+      "facts": [
+        "Confirmed abolished twitching in Delta-pilT and catalytically inactive PilT E204A negative controls versus complemented PilT."
+      ]
+    },
+    "xml:#s3": {
+      "section_title": "DISCUSSION",
+      "facts": [
+        "Discussion contains minor figure-panel cross-reference mismatch citing Fig. 2B instead of Fig. 2A for pilU twitching motility."
+      ]
+    },
+    "xml:#s4-1": {
+      "section_title": "Bacterial strains and plasmids",
+      "facts": [
+        "P. aeruginosa PAO1 and mutant/plasmid strains were pre-grown overnight at 37 °C on 1.5% LB agar and induced with 0.02%-0.2% (w/v) L-arabinose / 30 mg/L gentamicin where required."
+      ]
+    },
+    "xml:#s4-5": {
+      "section_title": "Twitching motility assays",
+      "facts": [
+        "Single colonies were stab-inoculated through 1% LB agar in OmniTray cell-culture-treated plates to the agar-plastic interface, incubated 18 h at 37 °C, de-agarized, stained with 1% crystal violet (10-15 min), dH2O-washed, flatbed-scanned, and measured in ImageJ."
+      ]
+    }
+  }
+}

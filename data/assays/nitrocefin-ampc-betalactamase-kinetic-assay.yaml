@@ -1,0 +1,181 @@
+{
+  "id": "AssayMech:nitrocefin-ampc-betalactamase-kinetic-assay",
+  "name": "Cell-free nitrocefin 490 nm recombinant AmpC beta-lactamase inhibition kinetic assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify small-molecule inhibition kinetics (IC50 and Cheng-Prusoff apparent Ki) against recombinant AmpC beta-lactamase (2 nM) in 96-well microplates by monitoring chromogenic nitrocefin (50 uM; [S]/Km = 0.28) hydrolysis in 50 mM sodium cacodylate buffer (pH 6.5, 1% v/v DMSO, 0.01% v/v Triton X-100 per Results) at 490 nm over 55 s.",
+  "limitations": [
+    "This protocol is a cell-free drug-discovery small-molecule inhibitor screen against isolated recombinant AmpC protein (zero microbes or microbial isolates are assayed; 'bacterial' and 'purified' do not appear in the XML) and does not measure whole-cell microbial beta-lactamase expression or antimicrobial resistance.",
+    "Reaction temperature, total microplate well volume, enzyme-inhibitor pre-incubation time, AmpC enzyme purification details, and raw absorbance velocity units (Delta A490/s) are omitted from sec4.13.",
+    "Source-internal discrepancies: (1) 0.01% v/v Triton X-100 anti-aggregation detergent is reported in Results (sec2.4, sec2.7) as present in all assays but omitted from Methods (sec4.13); (2) sec2.7 quotes Cheng-Prusoff apparent Ki values (e.g., 220 nM, 430 nM) without explicitly distinguishing them from Fig. 5C IC50 values (280 nM, 560 nM).",
+    "This record defines an operational cell-free beta-lactamase enzymology assay and assigns no antimicrobial resistance status to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13523501/",
+      "title": "Chemical Distance-Based Acceleration of Large Library Docking with ChemSTEP",
+      "claim": "AmpC protein (2 nM) and nitrocefin (50 uM; Km = 180 uM, [S]/Km = 0.28) were assayed with 30 mM DMSO compound stocks (3-point screen at 40, 100, 300 uM; 8-12-point curves 1 nM-500 uM for 28 hits) in 50 mM Na cacodylate pH 6.5 (1% v/v DMSO) in 96-well plates on a BMG Labtech Clariostar reader at 490 nm for 55 s in triplicate, converting normalized inhibition rates to IC50 and Cheng-Prusoff apparent Ki.",
+      "locator": "xml:#sec4.13",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13523501/",
+      "title": "Chemical Distance-Based Acceleration of Large Library Docking with ChemSTEP",
+      "claim": "Dynamic light scattering (DLS) counter-screening at 31.6 uM in 50 mM potassium phosphate pH 7 / 1% DMSO tested the ten highest-affinity molecules with cLogP > 3.5 for colloidal aggregation.",
+      "locator": "xml:#sec4.14",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13523501/",
+      "title": "Chemical Distance-Based Acceleration of Large Library Docking with ChemSTEP",
+      "claim": "In prospective screening with 0.01% v/v Triton X-100 and positive control Z661501921415 (IC50 220 nM), 106/241 compounds (44%) inhibited AmpC with apparent Ki < 400 uM (Fig. 5C reports IC50 values including 280 nM for Z9464814846).",
+      "locator": "xml:#sec2.4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13523501/",
+      "title": "Chemical Distance-Based Acceleration of Large Library Docking with ChemSTEP",
+      "claim": "All AmpC assays included 0.01% v/v Triton X-100; potent hits exhibited Cheng-Prusoff apparent Ki values down to 220 nM and 430 nM (Z9544921818).",
+      "locator": "xml:#sec2.7",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13523501/",
+      "title": "Chemical Distance-Based Acceleration of Large Library Docking with ChemSTEP",
+      "claim": "Identifies the 220 nM inhibitor as compound '4846 (Z9464814846).",
+      "locator": "xml:#sec2.8",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Dissolve test compounds at 30 mM in DMSO, screen initially at 40, 100, and 300 uM (and 8-12-point curves from 1 nM to 500 uM for 28 hits) with 2 nM AmpC beta-lactamase and 50 uM nitrocefin (Km = 180 uM, [S]/Km = 0.28) in 50 mM sodium cacodylate buffer (pH 6.5, 1% v/v DMSO, 0.01% v/v Triton X-100 per Results) in 96-well microplates, immediately record 490 nm absorbance for 55 s on a BMG Labtech Clariostar reader in triplicate, normalize initial hydrolysis rates to % inhibition against no-inhibitor controls, fit IC50 (Hill slope = 1), and derive apparent Ki via the Cheng-Prusoff equation.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13523501/",
+        "title": "Chemical Distance-Based Acceleration of Large Library Docking with ChemSTEP",
+        "claim": "AmpC protein (2 nM) and nitrocefin (50 uM; Km = 180 uM, [S]/Km = 0.28) were assayed with 30 mM DMSO compound stocks (3-point screen at 40, 100, 300 uM; 8-12-point curves 1 nM-500 uM for 28 hits) in 50 mM Na cacodylate pH 6.5 (1% v/v DMSO) in 96-well plates on a BMG Labtech Clariostar reader at 490 nm for 55 s in triplicate, converting normalized inhibition rates to IC50 and Cheng-Prusoff apparent Ki.",
+        "locator": "xml:#sec4.13",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13523501/",
+        "title": "Chemical Distance-Based Acceleration of Large Library Docking with ChemSTEP",
+        "claim": "Dynamic light scattering (DLS) counter-screening at 31.6 uM in 50 mM potassium phosphate pH 7 / 1% DMSO tested the ten highest-affinity molecules with cLogP > 3.5 for colloidal aggregation.",
+        "locator": "xml:#sec4.14",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13523501/",
+        "title": "Chemical Distance-Based Acceleration of Large Library Docking with ChemSTEP",
+        "claim": "In prospective screening with 0.01% v/v Triton X-100 and positive control Z661501921415 (IC50 220 nM), 106/241 compounds (44%) inhibited AmpC with apparent Ki < 400 uM (Fig. 5C reports IC50 values including 280 nM for Z9464814846).",
+        "locator": "xml:#sec2.4",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Initial enzymatic hydrolysis velocity of chromogenic nitrocefin (50 uM) by 2 nM AmpC beta-lactamase and its dose-dependent small-molecule inhibition.",
+    "readout": "490 nm kinetic absorbance slope normalized as % inhibition vs no-inhibitor control, yielding IC50 and Cheng-Prusoff apparent Ki in uM or nM (active cutoff Ki < 400 uM: 106/241 compounds active; potent hits down to Ki = 220 nM; positive control Z661501921415 IC50 = 220 nM).",
+    "unit": "uM",
+    "interpretation": "Decreased initial 490 nm nitrocefin hydrolysis velocity relative to 1% DMSO no-inhibitor controls indicates beta-lactamase inhibition; detergent (0.01% Triton X-100) and DLS counter-screening are required to exclude colloidal aggregation artifacts.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13523501/",
+        "title": "Chemical Distance-Based Acceleration of Large Library Docking with ChemSTEP",
+        "claim": "AmpC protein (2 nM) and nitrocefin (50 uM; Km = 180 uM, [S]/Km = 0.28) were assayed with 30 mM DMSO compound stocks (3-point screen at 40, 100, 300 uM; 8-12-point curves 1 nM-500 uM for 28 hits) in 50 mM Na cacodylate pH 6.5 (1% v/v DMSO) in 96-well plates on a BMG Labtech Clariostar reader at 490 nm for 55 s in triplicate, converting normalized inhibition rates to IC50 and Cheng-Prusoff apparent Ki.",
+        "locator": "xml:#sec4.13",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13523501/",
+        "title": "Chemical Distance-Based Acceleration of Large Library Docking with ChemSTEP",
+        "claim": "In prospective screening with 0.01% v/v Triton X-100 and positive control Z661501921415 (IC50 220 nM), 106/241 compounds (44%) inhibited AmpC with apparent Ki < 400 uM (Fig. 5C reports IC50 values including 280 nM for Z9464814846).",
+        "locator": "xml:#sec2.4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13523501/",
+        "title": "Chemical Distance-Based Acceleration of Large Library Docking with ChemSTEP",
+        "claim": "All AmpC assays included 0.01% v/v Triton X-100; potent hits exhibited Cheng-Prusoff apparent Ki values down to 220 nM and 430 nM (Z9544921818).",
+        "locator": "xml:#sec2.7",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "No-inhibitor reaction control containing 2 nM AmpC, 50 uM nitrocefin, and 1% (v/v) DMSO vehicle in 50 mM sodium cacodylate buffer (pH 6.5) establishing 100% baseline hydrolysis velocity.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13523501/",
+          "title": "Chemical Distance-Based Acceleration of Large Library Docking with ChemSTEP",
+          "claim": "AmpC protein (2 nM) and nitrocefin (50 uM; Km = 180 uM, [S]/Km = 0.28) were assayed with 30 mM DMSO compound stocks (3-point screen at 40, 100, 300 uM; 8-12-point curves 1 nM-500 uM for 28 hits) in 50 mM Na cacodylate pH 6.5 (1% v/v DMSO) in 96-well plates on a BMG Labtech Clariostar reader at 490 nm for 55 s in triplicate, converting normalized inhibition rates to IC50 and Cheng-Prusoff apparent Ki.",
+          "locator": "xml:#sec4.13",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "Positive control AmpC inhibitor Z661501921415 (IC50 = 220 nM) and 0.01% (v/v) Triton X-100 plus dynamic light scattering (DLS) counter-screening to rule out colloidal aggregation.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13523501/",
+          "title": "Chemical Distance-Based Acceleration of Large Library Docking with ChemSTEP",
+          "claim": "In prospective screening with 0.01% v/v Triton X-100 and positive control Z661501921415 (IC50 220 nM), 106/241 compounds (44%) inhibited AmpC with apparent Ki < 400 uM (Fig. 5C reports IC50 values including 280 nM for Z9464814846).",
+          "locator": "xml:#sec2.4",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13523501/",
+          "title": "Chemical Distance-Based Acceleration of Large Library Docking with ChemSTEP",
+          "claim": "All AmpC assays included 0.01% v/v Triton X-100; potent hits exhibited Cheng-Prusoff apparent Ki values down to 220 nM and 430 nM (Z9544921818).",
+          "locator": "xml:#sec2.7",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13523501/",
+          "title": "Chemical Distance-Based Acceleration of Large Library Docking with ChemSTEP",
+          "claim": "Dynamic light scattering (DLS) counter-screening at 31.6 uM in 50 mM potassium phosphate pH 7 / 1% DMSO tested the ten highest-affinity molecules with cLogP > 3.5 for colloidal aggregation.",
+          "locator": "xml:#sec4.14",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO commit 800c9d27913158efdf466edf2cd710dbf1ce893f models organism-level microbial enzyme activity/hydrolysis rather than cell-free small-molecule inhibitor potency (IC50/Ki) against isolated recombinant AmpC."
+    },
+    {
+      "scope": "controls",
+      "reason": "No enzyme-free / substrate-only blank control was reported to measure spontaneous nitrocefin hydrolysis or direct compound optical absorbance at 490 nm up to 300-500 uM."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Assay temperature, total 96-well reaction volume, enzyme-inhibitor pre-incubation time, AmpC expression/purification source, nitrocefin vendor, and raw kinetic velocity units are omitted; Triton X-100 is omitted from sec4.13 despite being stated in sec2.4 and sec2.7."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:40:12Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/nitrocefin-ampc-betalactamase-kinetic-assay/2026-12-10T134012Z-assay-microbio-curation-a738c3.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:14:30Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/nitrocefin-ampc-betalactamase-kinetic-assay/2026-12-10T141430Z-assay-microbio-curation-4d47d6.yaml"
+    }
+  ]
+}

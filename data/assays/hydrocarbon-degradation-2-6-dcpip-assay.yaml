@@ -1,0 +1,175 @@
+{
+  "id": "AssayMech:hydrocarbon-degradation-2-6-dcpip-assay",
+  "name": "Bushnell-Haas 2,6-DCPIP 609 nm redox-indicator hydrocarbon-degradation screening assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Screen bacteria for hydrocarbon-oxidation potential by incubating washed cells (80 uL, OD600 = 1.0) in 800 uL Bushnell-Haas mineral medium with 50 uL 2,6-DCPIP (37.5 ug/mL) and 5 uL hydrocarbon (diesel, hexane, hexadecane, or xylene) at 37 °C until blue-to-colorless decolorization, measuring supernatant absorbance at 609 nm against a cell-free abiotic control.",
+  "limitations": [
+    "As the authors explicitly caution (S4), 2,6-DCPIP decolorization measures redox electron-transfer enzymatic potential rather than quantitative hydrocarbon removal and requires orthogonal analytical validation (such as GC-MS) to prove substrate depletion.",
+    "No hydrocarbon-free (cells + DCPIP) control was included to exclude endogenous cellular dye reduction from residual reserves, and no positive reference hydrocarbon-degrading strain was reported.",
+    "Supernatant centrifugation settings before 609 nm reading, replicate count, shaking vs static incubation, and vessel sealing against volatile hexane/xylene evaporation are omitted; note Table 1 caption labels all 11 putative Klebsiella isolates 'K. pneumoniae' despite WGS confirmation of only KLMG-HD-125.",
+    "This record defines an operational redox-indicator hydrocarbon-degradation screen and assigns no hydrocarbon-degrading capability to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13040789/",
+      "title": "Hydrocarbon degradation and genomic insights of Klebsiella pneumoniae from oil-contaminated soils in Guimaras Island, Philippines",
+      "claim": "Defines Bushnell-Haas mineral salts medium (per L: 0.2 g MgSO4, 0.02 g CaCl2, 1.0 g KH2PO4, 1.0 g K2HPO4, 1.0 g (NH4)2SO4, 0.05 g FeCl3).",
+      "locator": "xml:#S2.SS1.SSS1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13040789/",
+      "title": "Hydrocarbon degradation and genomic insights of Klebsiella pneumoniae from oil-contaminated soils in Guimaras Island, Philippines",
+      "claim": "Washed cells (OD600 = 1.0; 80 uL) were incubated at 37 °C in 800 uL Bushnell-Haas + 50 uL 2,6-DCPIP (37.5 ug/mL) + 5 uL diesel, hexane, hexadecane, or xylene alongside cell-free negative controls, measuring supernatant A609 on a BIOBASE UV-Vis spectrophotometer.",
+      "locator": "xml:#S2.SS2.SSS1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13040789/",
+      "title": "Hydrocarbon degradation and genomic insights of Klebsiella pneumoniae from oil-contaminated soils in Guimaras Island, Philippines",
+      "claim": "Table 1 reports 66.86%-93.06% DCPIP decolorization across four hydrocarbons over 4-25 days for 11 top isolates.",
+      "locator": "xml:#S3.SS2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13040789/",
+      "title": "Hydrocarbon degradation and genomic insights of Klebsiella pneumoniae from oil-contaminated soils in Guimaras Island, Philippines",
+      "claim": "Discussion explicitly cautions that 2,6-DCPIP reflects enzymatic redox potential rather than quantitative hydrocarbon removal and requires GC-MS validation.",
+      "locator": "xml:#S4",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000007",
+      "term_name": "degrades",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO degrades captures microbial hydrocarbon degradation potential screened via coupled 2,6-DCPIP redox decolorization in Bushnell-Haas mineral medium.",
+          "locator": "/graphs/0/nodes/1462",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000016",
+      "term_name": "oxidizes",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO oxidizes captures enzymatic oxidation of aliphatic/aromatic hydrocarbons transferring electrons to the artificial acceptor 2,6-DCPIP.",
+          "locator": "/graphs/0/nodes/1471",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Subculture 24-h 5-mL nutrient-broth starter (0.3 mL into 30 mL NB, 24 h, 37 °C), wash cells three times with 5 mL 0.9% NaCl (4,000 x g, 15 min) and resuspend in Bushnell-Haas mineral medium to OD600 = 1.0; mix 800 uL Bushnell-Haas medium, 80 uL cell suspension, 50 uL 2,6-DCPIP (37.5 ug/mL), and 5 uL hydrocarbon (diesel, hexane, hexadecane, or xylene) alongside a cell-free abiotic negative control, incubate at 37 °C until blue-to-colorless decolorization (4-25 days), read supernatant absorbance at 609 nm, and compute % decolorization/degradation = (1 - A_sample / A_control) x 100.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13040789/",
+        "title": "Hydrocarbon degradation and genomic insights of Klebsiella pneumoniae from oil-contaminated soils in Guimaras Island, Philippines",
+        "claim": "Washed cells (OD600 = 1.0; 80 uL) were incubated at 37 °C in 800 uL Bushnell-Haas + 50 uL 2,6-DCPIP (37.5 ug/mL) + 5 uL diesel, hexane, hexadecane, or xylene alongside cell-free negative controls, measuring supernatant A609 on a BIOBASE UV-Vis spectrophotometer.",
+        "locator": "xml:#S2.SS2.SSS1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13040789/",
+        "title": "Hydrocarbon degradation and genomic insights of Klebsiella pneumoniae from oil-contaminated soils in Guimaras Island, Philippines",
+        "claim": "Defines Bushnell-Haas mineral salts medium (per L: 0.2 g MgSO4, 0.02 g CaCl2, 1.0 g KH2PO4, 1.0 g K2HPO4, 1.0 g (NH4)2SO4, 0.05 g FeCl3).",
+        "locator": "xml:#S2.SS1.SSS1",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Reduction (decolorization) of oxidized blue 2,6-dichlorophenolindophenol (2,6-DCPIP) coupled to microbial hydrocarbon oxidation in mineral medium.",
+    "readout": "Supernatant absorbance reduction at 609 nm expressed as % degradation = (1 - A_treated / A_control) x 100 plus decolorization time in days (Table 1: top 11 putative Klebsiella isolates ranged 66.86%-93.06% over 4-25 days; highest average 80.66% on hexadecane).",
+    "unit": "%",
+    "interpretation": "Decreased 609 nm absorbance relative to cell-free abiotic controls indicates 2,6-DCPIP redox reduction consistent with hydrocarbon oxidation potential, subject to hydrocarbon-free cellular blanks and GC-MS substrate confirmation.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13040789/",
+        "title": "Hydrocarbon degradation and genomic insights of Klebsiella pneumoniae from oil-contaminated soils in Guimaras Island, Philippines",
+        "claim": "Washed cells (OD600 = 1.0; 80 uL) were incubated at 37 °C in 800 uL Bushnell-Haas + 50 uL 2,6-DCPIP (37.5 ug/mL) + 5 uL diesel, hexane, hexadecane, or xylene alongside cell-free negative controls, measuring supernatant A609 on a BIOBASE UV-Vis spectrophotometer.",
+        "locator": "xml:#S2.SS2.SSS1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13040789/",
+        "title": "Hydrocarbon degradation and genomic insights of Klebsiella pneumoniae from oil-contaminated soils in Guimaras Island, Philippines",
+        "claim": "Table 1 reports 66.86%-93.06% DCPIP decolorization across four hydrocarbons over 4-25 days for 11 top isolates.",
+        "locator": "xml:#S3.SS2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13040789/",
+        "title": "Hydrocarbon degradation and genomic insights of Klebsiella pneumoniae from oil-contaminated soils in Guimaras Island, Philippines",
+        "claim": "Discussion explicitly cautions that 2,6-DCPIP reflects enzymatic redox potential rather than quantitative hydrocarbon removal and requires GC-MS validation.",
+        "locator": "xml:#S4",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Cell-free abiotic negative control (Bushnell-Haas medium + 2,6-DCPIP + hydrocarbon without cell suspension) used as the A_control denominator for 609 nm normalization.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13040789/",
+          "title": "Hydrocarbon degradation and genomic insights of Klebsiella pneumoniae from oil-contaminated soils in Guimaras Island, Philippines",
+          "claim": "Washed cells (OD600 = 1.0; 80 uL) were incubated at 37 °C in 800 uL Bushnell-Haas + 50 uL 2,6-DCPIP (37.5 ug/mL) + 5 uL diesel, hexane, hexadecane, or xylene alongside cell-free negative controls, measuring supernatant A609 on a BIOBASE UV-Vis spectrophotometer.",
+          "locator": "xml:#S2.SS2.SSS1",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No hydrocarbon-free cellular negative control (cells + Bushnell-Haas + 2,6-DCPIP without hydrocarbon) or positive reference hydrocarbon-degrading control strain was reported."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Clarification centrifugation speed/time prior to 609 nm measurement, replicate count, shaking vs static incubation, and airtight sealing for volatile hexane/xylene are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:38:06Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/hydrocarbon-degradation-2-6-dcpip-assay/2026-12-10T133806Z-assay-microbio-curation-ea00f3.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:12:51Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/hydrocarbon-degradation-2-6-dcpip-assay/2026-12-10T141251Z-assay-microbio-curation-2303d6.yaml"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/hydrocarbon-degradation-2-6-dcpip-assay.yaml",
+    "slug": "hydrocarbon-degradation-2-6-dcpip-assay"
+  },
+  "session": {
+    "id": "2026-12-10T133806Z-assay-microbio-curation-ea00f3",
+    "timestamp": "2026-12-10T13:38:06Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "details": "Author Wave 2 operational microbiology characterization assay AssayMech:hydrocarbon-degradation-2-6-dcpip-assay (Bushnell-Haas 2,6-DCPIP 609 nm redox-indicator hydrocarbon-degradation screening assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC13040789/ and pinned METPO metadata."
+    }
+  ]
+}

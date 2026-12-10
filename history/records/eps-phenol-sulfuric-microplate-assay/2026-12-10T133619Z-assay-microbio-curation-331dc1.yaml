@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/eps-phenol-sulfuric-microplate-assay.yaml",
+    "slug": "eps-phenol-sulfuric-microplate-assay"
+  },
+  "session": {
+    "id": "2026-12-10T133619Z-assay-microbio-curation-331dc1",
+    "timestamp": "2026-12-10T13:36:19Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "details": "Author Wave 2 operational microbiology characterization assay AssayMech:eps-phenol-sulfuric-microplate-assay (Ethanol-precipitated exopolysaccharide (EPS) phenol-sulfuric acid 490 nm microplate assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC12502750/ and pinned METPO metadata."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "source_id": "ozel-2026-pmc13808019",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808019/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec2dot3-polymers-18-02821": {
+      "section_title": "2.3. Laccase Immobilization on Magnetic Hybrid Microspheres",
+      "facts": [
+        "Defines the exact volumetric laccase activity formula U mL^-1 = (Delta A420 * Vt * 10^3) / (epsilon420 * l * t * Ve) and specifies the ultrafiltered/diafiltered crude laccase stock (25 U mL^-1, 3.0 mg mL^-1 total protein)."
+      ]
+    },
+    "xml:#sec2dot4-polymers-18-02821": {
+      "section_title": "2.4. Production and Preparation of Crude Laccase from Trametes trogii",
+      "facts": [
+        "Crude laccase from 10-day 25 °C Trametes trogii walnut-shell solid-state fermentation was ultrafiltered/diafiltered (10 kDa MWCO, 0.1 M sodium acetate buffer pH 4.5) and stored at 4 °C until use."
+      ]
+    },
+    "xml:#sec2dot5-polymers-18-02821": {
+      "section_title": "2.5. Laccase Activity and Protein Concentration Determination",
+      "facts": [
+        "Standard 1.0 mL assays combined 100 uL 10 mM ABTS, 890 uL 50 mM sodium acetate buffer (pH 4.5), and 10 uL enzyme preparation at 25 °C for 3 min, monitored at 420 nm (epsilon = 36,000 M^-1 cm^-1) with enzyme-free hybrid microsphere blanks; discloses missing post-immobilization protein mass balance."
+      ]
+    },
+    "xml:#sec2dot6-polymers-18-02821": {
+      "section_title": "2.6. Biochemical Characterization of Free and Immobilized Laccase",
+      "facts": [
+        "pH (3.0-6.0), kinetic (0.001-0.1 mM final ABTS using 100 uL free enzyme or 100 uL suspension containing 1 mg microspheres + 800 uL buffer + 100 uL ABTS), thermal (20-70 °C, 2 h), and 30-day storage stability assays used the 25 °C 3-min ABTS protocol."
+      ]
+    },
+    "xml:#sec2dot8-polymers-18-02821": {
+      "section_title": "2.8. Statistical Analysis and Use of Generative AI",
+      "facts": [
+        "Specifies triplicate experimental measurements (n = 3) for enzymatic activity and stability evaluations."
+      ]
+    },
+    "xml:#sec3dot5-polymers-18-02821": {
+      "section_title": "3.5. Apparent Kinetic Parameters of Free and Immobilized Laccase",
+      "facts": [
+        "Table 2 reports apparent kinetic parameters (free Vmax 1.22 +/- 0.148 U mL^-1, Km 0.017 +/- 0.038 mM; immobilized Vmax 0.825 +/- 0.158 U mL^-1, Km 0.031 +/- 0.067 mM, noting wide Km confidence intervals)."
+      ]
+    },
+    "xml:#sec3dot6-polymers-18-02821": {
+      "section_title": "3.6. pH-Dependent Activity, Storage Stability, Reusability, and Thermal Stability of Free and Immobilized Laccase",
+      "facts": [
+        "Relative residual ABTS activity peaked near pH 5.0 and retained 55.7% (immobilized) vs 24.2% (free) after 30 days at 4 °C, explicitly disclosing that analytical detection and quantification limits (LOD/LOQ) were not independently established."
+      ]
+    },
+    "xml:#sec3dot7-polymers-18-02821": {
+      "section_title": "3.7. Mechanistic Interpretation of Laccase Immobilization and Catalytic Performance",
+      "facts": [
+        "Confirms enzyme-free hybrid microsphere blanks were used to account for support-related background contributions and notes future protein-loading quantification."
+      ]
+    }
+  }
+}

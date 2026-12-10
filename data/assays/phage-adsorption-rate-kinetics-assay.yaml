@@ -1,0 +1,176 @@
+{
+  "id": "AssayMech:phage-adsorption-rate-kinetics-assay",
+  "name": "Chloramphenicol-arrested bacteriophage adsorption rate constant (k) and endpoint kinetics assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify bacteriophage host-binding kinetics by adding lytic phage at MOI 0.1 to exponential bacterial culture in 10 mL LB containing 25 ug/mL chloramphenicol at 37 °C for 20 min, sampling 1 mL every 2 min, centrifuging (12,500 rpm, 2 min) to titrate unadsorbed free phage (Pt) by plaque assay, and fitting -kNt = ln(Pt/P0) (complemented by a 10-min MOI 0.001 endpoint % adsorption assay).",
+  "limitations": [
+    "Demonstrated on a single phage-host system (Bacillus cereus ATCC 14579 WT / gtrB mutant / complement with phage BCP8-2); s2-12 omits exact exponential host cell concentration N (CFU/mL) used to compute k, centrifuge rotor/g-force and temperature for 12,500 rpm, agitation state, and a bacteria-free phage-only control in the kinetic time course (phage-only control is stated only in endpoint s2-10).",
+    "Linear regression of ln(Pt/P0) vs t was restricted to the initial 0-14 min window due to biphasic slowing beyond 14 min.",
+    "Source-internal contradictions: (1) s3-3 reports NB endpoint adsorption of 60.4 +/- 4.19% (WT) and 51.16 +/- 7.8% (complement) whereas s4 Discussion falsely claims '>90% in both TA and NB media'; (2) s2-10 specifies plaque-forming overlay enumeration on JCM 2152 whereas Fig. 2 caption states 'spot assay'.",
+    "This record defines an operational bacteriophage adsorption kinetics assay and assigns no phage-binding rate to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13780331/",
+      "title": "A putative GtrB-like glycosyltransferase modulates cation-dependent BCP8-2 phage infection and cell surface structure in Bacillus cereus",
+      "claim": "Endpoint 10-min adsorption infected OD600 = 0.5 NB or TA broth cultures at MOI 0.001 (37 °C), centrifuged at 15,000 x g (4 °C, 3 min), and computed % adsorption against a centrifuged control reaction supernatant (titrated on B. cereus JCM 2152).",
+      "locator": "xml:#s2-10",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13780331/",
+      "title": "A putative GtrB-like glycosyltransferase modulates cation-dependent BCP8-2 phage infection and cell surface structure in Bacillus cereus",
+      "claim": "Double-layer soft-agar overlay (200 uL host + 100 uL phage dilution + 4 mL TA soft agar on LB agar, 37 °C, 12 h) enumerated PFU/mL.",
+      "locator": "xml:#s2-11",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13780331/",
+      "title": "A putative GtrB-like glycosyltransferase modulates cation-dependent BCP8-2 phage infection and cell surface structure in Bacillus cereus",
+      "claim": "Kinetic adsorption added BCP8-2 (MOI 0.1) to 10 mL exponential LB cultures + 25 ug/mL chloramphenicol at 37 °C for 20 min in triplicate, spinning 1 mL every 2 min (12,500 rpm, 2 min) to titrate free phage Pt and fit -kNt = ln(Pt/P0).",
+      "locator": "xml:#s2-12",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13780331/",
+      "title": "A putative GtrB-like glycosyltransferase modulates cation-dependent BCP8-2 phage infection and cell surface structure in Bacillus cereus",
+      "claim": "Ten-minute endpoint adsorption reached 94.84 +/- 1.9% (TA) and 60.4 +/- 4.19% (NB) for WT vs 4.19-4.64% for gtrB mutant BC2012 and 51.16 +/- 7.8% (NB) for complement BC2013.",
+      "locator": "xml:#s3-3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13780331/",
+      "title": "A putative GtrB-like glycosyltransferase modulates cation-dependent BCP8-2 phage infection and cell surface structure in Bacillus cereus",
+      "claim": "Linear 0-14 min fits yielded k = 1.247 x 10^-9 mL/min (WT), 3.14 x 10^-10 mL/min (BC2012), and 5.31 x 10^-10 mL/min (BC2013).",
+      "locator": "xml:#s3-4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13780331/",
+      "title": "A putative GtrB-like glycosyltransferase modulates cation-dependent BCP8-2 phage infection and cell surface structure in Bacillus cereus",
+      "claim": "Discussion claims '>90% in both TA and NB media', directly contradicting s3-3's reported NB adsorption of 60.4 +/- 4.19% (WT) and 51.16 +/- 7.8% (BC2013).",
+      "locator": "xml:#s4",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "For adsorption kinetics (s2-12), infect 10 mL exponential LB culture containing 25 ug/mL chloramphenicol (halting host division) with phage at MOI 0.1 at 37 °C for 20 min in triplicate, harvest 1 mL every 2 min, centrifuge (12,500 rpm, 2 min), titrate free phage (Pt) in supernatant by double-layer plaque assay, and fit -kNt = ln(Pt/P0) over 0-14 min. For endpoint adsorption (s2-10), infect OD600 = 0.5 NB or TA cultures at MOI 0.001 (10 min, 37 °C), spin (15,000 x g, 4 °C, 3 min), and calculate % adsorption = [1 - (supernatant PFU / phage-only control PFU)] x 100.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13780331/",
+        "title": "A putative GtrB-like glycosyltransferase modulates cation-dependent BCP8-2 phage infection and cell surface structure in Bacillus cereus",
+        "claim": "Kinetic adsorption added BCP8-2 (MOI 0.1) to 10 mL exponential LB cultures + 25 ug/mL chloramphenicol at 37 °C for 20 min in triplicate, spinning 1 mL every 2 min (12,500 rpm, 2 min) to titrate free phage Pt and fit -kNt = ln(Pt/P0).",
+        "locator": "xml:#s2-12",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13780331/",
+        "title": "A putative GtrB-like glycosyltransferase modulates cation-dependent BCP8-2 phage infection and cell surface structure in Bacillus cereus",
+        "claim": "Endpoint 10-min adsorption infected OD600 = 0.5 NB or TA broth cultures at MOI 0.001 (37 °C), centrifuged at 15,000 x g (4 °C, 3 min), and computed % adsorption against a centrifuged control reaction supernatant (titrated on B. cereus JCM 2152).",
+        "locator": "xml:#s2-10",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13780331/",
+        "title": "A putative GtrB-like glycosyltransferase modulates cation-dependent BCP8-2 phage infection and cell surface structure in Bacillus cereus",
+        "claim": "Double-layer soft-agar overlay (200 uL host + 100 uL phage dilution + 4 mL TA soft agar on LB agar, 37 °C, 12 h) enumerated PFU/mL.",
+        "locator": "xml:#s2-11",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Net attachment/adsorption rate of free bacteriophage virions to host bacterial cells measured by free-phage depletion from clarified supernatant (centrifugation depletion does not isolate irreversible from reversible binding).",
+    "readout": "First-order adsorption rate constant k in mL/min (shorthand for mL·cell^-1·min^-1: WT 1.247 x 10^-9, gtrB mutant BC2012 3.14 x 10^-10, complement BC2013 5.31 x 10^-10 mL/min; R^2 = 0.932-0.993) and endpoint 10-min % adsorption (TA broth: WT 94.84 +/- 1.9% vs BC2012 4.19 +/- 3.9%).",
+    "unit": "mL/min",
+    "interpretation": "Exponential decline of unadsorbed free phage titer relative to initial P0 and bacteria-free controls quantifies phage-receptor binding rate k; chloramphenicol arrests bacterial division to hold host density N constant.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13780331/",
+        "title": "A putative GtrB-like glycosyltransferase modulates cation-dependent BCP8-2 phage infection and cell surface structure in Bacillus cereus",
+        "claim": "Kinetic adsorption added BCP8-2 (MOI 0.1) to 10 mL exponential LB cultures + 25 ug/mL chloramphenicol at 37 °C for 20 min in triplicate, spinning 1 mL every 2 min (12,500 rpm, 2 min) to titrate free phage Pt and fit -kNt = ln(Pt/P0).",
+        "locator": "xml:#s2-12",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13780331/",
+        "title": "A putative GtrB-like glycosyltransferase modulates cation-dependent BCP8-2 phage infection and cell surface structure in Bacillus cereus",
+        "claim": "Ten-minute endpoint adsorption reached 94.84 +/- 1.9% (TA) and 60.4 +/- 4.19% (NB) for WT vs 4.19-4.64% for gtrB mutant BC2012 and 51.16 +/- 7.8% (NB) for complement BC2013.",
+        "locator": "xml:#s3-3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13780331/",
+        "title": "A putative GtrB-like glycosyltransferase modulates cation-dependent BCP8-2 phage infection and cell surface structure in Bacillus cereus",
+        "claim": "Linear 0-14 min fits yielded k = 1.247 x 10^-9 mL/min (WT), 3.14 x 10^-10 mL/min (BC2012), and 5.31 x 10^-10 mL/min (BC2013).",
+        "locator": "xml:#s3-4",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Centrifuged control reaction supernatant in the 10-min endpoint adsorption assay (s2-10; verbatim phrasing does not explicitly state 'phage-only/bacteria-free') plus WT and genetically complemented (BC2013) host comparators alongside the gtrB mutant.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13780331/",
+          "title": "A putative GtrB-like glycosyltransferase modulates cation-dependent BCP8-2 phage infection and cell surface structure in Bacillus cereus",
+          "claim": "Endpoint 10-min adsorption infected OD600 = 0.5 NB or TA broth cultures at MOI 0.001 (37 °C), centrifuged at 15,000 x g (4 °C, 3 min), and computed % adsorption against a centrifuged control reaction supernatant (titrated on B. cereus JCM 2152).",
+          "locator": "xml:#s2-10",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13780331/",
+          "title": "A putative GtrB-like glycosyltransferase modulates cation-dependent BCP8-2 phage infection and cell surface structure in Bacillus cereus",
+          "claim": "Ten-minute endpoint adsorption reached 94.84 +/- 1.9% (TA) and 60.4 +/- 4.19% (NB) for WT vs 4.19-4.64% for gtrB mutant BC2012 and 51.16 +/- 7.8% (NB) for complement BC2013.",
+          "locator": "xml:#s3-3",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13780331/",
+          "title": "A putative GtrB-like glycosyltransferase modulates cation-dependent BCP8-2 phage infection and cell surface structure in Bacillus cereus",
+          "claim": "Linear 0-14 min fits yielded k = 1.247 x 10^-9 mL/min (WT), 3.14 x 10^-10 mL/min (BC2012), and 5.31 x 10^-10 mL/min (BC2013).",
+          "locator": "xml:#s3-4",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO commit 800c9d27913158efdf466edf2cd710dbf1ce893f has no bacteriophage adsorption kinetics phenotype class."
+    },
+    {
+      "scope": "controls",
+      "reason": "No bacteria-free phage-only stability control was explicitly reported inside the 20-min kinetic assay (s2-12; only in endpoint s2-10)."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact host bacterial concentration N (CFU/mL), OD600, and plaque-titration indicator host strain in s2-12, centrifuge rotor/g-force/temperature for 12,500 rpm, and shaking vs static incubation during the 20-min kinetics run are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:41:01Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/phage-adsorption-rate-kinetics-assay/2026-12-10T134101Z-assay-microbio-curation-78fc07.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:15:09Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/phage-adsorption-rate-kinetics-assay/2026-12-10T141509Z-assay-microbio-curation-8d53c5.yaml"
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "id": "AssayMech:bile-esculin-azide-agar-assay",
+  "name": "Bile Esculin Azide (BEA) selective-differential agar assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Selectively isolate and enumerate bile-tolerant, azide-tolerant, esculin-hydrolyzing bacteria (notably Enterococcus spp.) on commercial Bile Esculin Azide agar (HiMedia M493I) at 37 °C for 24 h by scoring dark brown-to-black colonies with black halos and counting 25-250 CFU/plate.",
+  "limitations": [
+    "Presumptive black-halo colonies on Bile Esculin Azide agar require downstream phenotypic or molecular confirmation (e.g., 6.5% NaCl tolerance, catalase negativity, sodA-PCR) because other bile-tolerant esculin-hydrolyzing organisms can yield similar colonies.",
+    "The primary study tested Egyptian retail ready-to-eat beef luncheon and sausage homogenates without plating known esculin-positive or esculin-negative bacterial QC strains directly on BEA agar.",
+    "Source-internal contradictions: (1) Sec2.5 reports countable 25-250 CFU/plate from 0.1 mL of 10^-4 (sausage) and 10^-3 (luncheon) dilutions, which is mathematically incompatible with reported counts of 8.9 and 5.1 log10 CFU/g (sausage) and 7.25 log10 CFU/g (luncheon) in Sec3.7; (2) Sec3.1 and Sec3.2 invert sample-level species distributions between E. faecalis and E. faecium.",
+    "This record defines an operational selective-differential plating assay and assigns no esculin-hydrolysis outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13565026/",
+      "title": "Vancomycin-Resistant, Thermotolerant Enterococcus faecalis and Enterococcus faecium in Ready-to-Eat Beef Luncheon and Sausage",
+      "claim": "Enriched homogenates were plated on Bile Esculin Azide agar (HiMedia M493I) at 37 °C for 24 h, scoring small dark brown-to-black colonies surrounded by a distinct black halo as presumptive Enterococcus.",
+      "locator": "xml:#sec2dot2-foods-15-03112",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13565026/",
+      "title": "Vancomycin-Resistant, Thermotolerant Enterococcus faecalis and Enterococcus faecium in Ready-to-Eat Beef Luncheon and Sausage",
+      "claim": "For quantitative survival enumeration, 0.1 mL aliquots of serial dilutions (10^-2 to 10^-8) from untreated and heat-treated RTE meat homogenates were spread onto BEA agar, incubated 24 h at 37 °C, and counted within 25-250 CFU/plate across 3 independent trials.",
+      "locator": "xml:#sec2dot5-foods-15-03112",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13565026/",
+      "title": "Vancomycin-Resistant, Thermotolerant Enterococcus faecalis and Enterococcus faecium in Ready-to-Eat Beef Luncheon and Sausage",
+      "claim": "All 150 RTE meat samples yielded typical black-halo colonies on BEA agar, and all 514 picked presumptive isolates passed biochemical and sodA-PCR confirmation as E. faecalis or E. faecium.",
+      "locator": "xml:#sec3dot1-foods-15-03112",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13565026/",
+      "title": "Vancomycin-Resistant, Thermotolerant Enterococcus faecalis and Enterococcus faecium in Ready-to-Eat Beef Luncheon and Sausage",
+      "claim": "Quantitative BEA counts were reported in log10 CFU/g, showing reductions from 8.9 +/- 0.52 (untreated sausage) to 5.1 +/- 0.25 after 5 min boiling and from 7.25 +/- 0.42 (untreated luncheon) to 6.78 +/- 0.38 after 10 min microwaving.",
+      "locator": "xml:#sec3dot7-foods-15-03112",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000013",
+      "term_name": "hydrolyzes",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO hydrolyzes captures microbial esculin glycoside hydrolysis detected as black-halo colony formation on Bile Esculin Azide agar.",
+          "locator": "/graphs/0/nodes/1468",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "For selective isolation, homogenize 25 g food sample in 225 mL buffered peptone water (37 °C, 24 h), enrich 1 mL in 10 mL MRS broth (37 °C, 24 h), and streak onto Bile Esculin Azide agar (HiMedia M493I; 37 °C, 24 h). For direct enumeration, spread 0.1 mL aliquots of 10^-2 to 10^-8 serial dilutions onto BEA agar, incubate at 37 °C for 24 h, and count plates bearing 25-250 typical dark brown-to-black colonies with black halos.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13565026/",
+        "title": "Vancomycin-Resistant, Thermotolerant Enterococcus faecalis and Enterococcus faecium in Ready-to-Eat Beef Luncheon and Sausage",
+        "claim": "Enriched homogenates were plated on Bile Esculin Azide agar (HiMedia M493I) at 37 °C for 24 h, scoring small dark brown-to-black colonies surrounded by a distinct black halo as presumptive Enterococcus.",
+        "locator": "xml:#sec2dot2-foods-15-03112",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13565026/",
+        "title": "Vancomycin-Resistant, Thermotolerant Enterococcus faecalis and Enterococcus faecium in Ready-to-Eat Beef Luncheon and Sausage",
+        "claim": "For quantitative survival enumeration, 0.1 mL aliquots of serial dilutions (10^-2 to 10^-8) from untreated and heat-treated RTE meat homogenates were spread onto BEA agar, incubated 24 h at 37 °C, and counted within 25-250 CFU/plate across 3 independent trials.",
+        "locator": "xml:#sec2dot5-foods-15-03112",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Selective growth in the presence of bile and sodium azide coupled with esculin hydrolysis producing dark brown-to-black esculetin-ferric complexes around colonies.",
+    "readout": "Qualitative presence of small dark brown-to-black colonies surrounded by a distinct black halo and quantitative viable presumptive Enterococcus counts expressed as log10 CFU/g.",
+    "unit": "log10 CFU/g",
+    "interpretation": "Dark brown-to-black colonies with a black halo indicate presumptive bile-tolerant esculin-hydrolyzing enterococci; quantitative viable counts are derived from plates within the 25-250 CFU countable range and species assignment requires confirmatory testing.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13565026/",
+        "title": "Vancomycin-Resistant, Thermotolerant Enterococcus faecalis and Enterococcus faecium in Ready-to-Eat Beef Luncheon and Sausage",
+        "claim": "Enriched homogenates were plated on Bile Esculin Azide agar (HiMedia M493I) at 37 °C for 24 h, scoring small dark brown-to-black colonies surrounded by a distinct black halo as presumptive Enterococcus.",
+        "locator": "xml:#sec2dot2-foods-15-03112",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13565026/",
+        "title": "Vancomycin-Resistant, Thermotolerant Enterococcus faecalis and Enterococcus faecium in Ready-to-Eat Beef Luncheon and Sausage",
+        "claim": "All 150 RTE meat samples yielded typical black-halo colonies on BEA agar, and all 514 picked presumptive isolates passed biochemical and sodA-PCR confirmation as E. faecalis or E. faecium.",
+        "locator": "xml:#sec3dot1-foods-15-03112",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13565026/",
+        "title": "Vancomycin-Resistant, Thermotolerant Enterococcus faecalis and Enterococcus faecium in Ready-to-Eat Beef Luncheon and Sausage",
+        "claim": "Quantitative BEA counts were reported in log10 CFU/g, showing reductions from 8.9 +/- 0.52 (untreated sausage) to 5.1 +/- 0.25 after 5 min boiling and from 7.25 +/- 0.42 (untreated luncheon) to 6.78 +/- 0.38 after 10 min microwaving.",
+        "locator": "xml:#sec3dot7-foods-15-03112",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Untreated (unheated) ready-to-eat sausage and luncheon homogenate samples enumerated in parallel on BEA agar as baseline comparators for thermal cooking survival trials.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13565026/",
+          "title": "Vancomycin-Resistant, Thermotolerant Enterococcus faecalis and Enterococcus faecium in Ready-to-Eat Beef Luncheon and Sausage",
+          "claim": "For quantitative survival enumeration, 0.1 mL aliquots of serial dilutions (10^-2 to 10^-8) from untreated and heat-treated RTE meat homogenates were spread onto BEA agar, incubated 24 h at 37 °C, and counted within 25-250 CFU/plate across 3 independent trials.",
+          "locator": "xml:#sec2dot5-foods-15-03112",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13565026/",
+          "title": "Vancomycin-Resistant, Thermotolerant Enterococcus faecalis and Enterococcus faecium in Ready-to-Eat Beef Luncheon and Sausage",
+          "claim": "Quantitative BEA counts were reported in log10 CFU/g, showing reductions from 8.9 +/- 0.52 (untreated sausage) to 5.1 +/- 0.25 after 5 min boiling and from 7.25 +/- 0.42 (untreated luncheon) to 6.78 +/- 0.38 after 10 min microwaving.",
+          "locator": "xml:#sec3dot7-foods-15-03112",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No culture-level esculin-positive/negative QC bacterial reference strains or uninoculated BEA sterility blank plates were reported (ATCC Enterococcus and E. coli strains in sec2dot3 were used strictly as PCR genomic DNA controls)."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Incubation atmosphere, exact serial-dilution diluent in sec2dot5, and supplier/conditions for the secondary bile-esculin biochemical retest in sec2dot2 are omitted; dilution math in sec2dot5 conflicts with log10 CFU/g values in sec3dot7."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:34:11Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/bile-esculin-azide-agar-assay/2026-12-10T133411Z-assay-microbio-curation-195039.yaml"
+    }
+  ]
+}

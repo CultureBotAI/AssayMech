@@ -1,0 +1,143 @@
+{
+  "id": "AssayMech:candida-serum-germ-tube-assay",
+  "name": "Fetal bovine serum Candida germ tube microscopy assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Assess rapid yeast germ tube formation by inoculating an isolated 24-h potato-dextrose agar colony into 0.5 mL fetal bovine serum, incubating at 37 °C for 2 h, and examining a 10 uL wet mount by 20x phase-contrast microscopy.",
+  "limitations": [
+    "The primary study evaluated 16 clinical Candida auris isolates against one positive comparator strain (Candida albicans ATCC 14053) without an explicit germ-tube-negative control strain or serum-only blank.",
+    "Morphological criteria distinguishing true non-constricted germ tubes from pseudohyphae, cell-density standardization, PDA pre-culture temperature, and number of microscopic fields/cells counted to obtain the >90% comparator estimate are not specified in the XML.",
+    "Source-internal inconsistency: sec4-4 mentions inoculating C. auris without naming the positive comparator, whereas sec2-2 reports C. albicans ATCC 14053 (>90% germination) and leaves unstated whether all 16 C. auris isolates or a subset were scored.",
+    "This record defines an operational mycological microscopy assay and assigns no germ-tube outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5404565/",
+      "title": "The Emerging Pathogen Candida auris: Growth Phenotype, Virulence Factors, Activity of Antifungals, and Effect of SCY-078, a Novel Glucan Synthesis Inhibitor, on Growth Morphology and Biofilm Formation",
+      "claim": "Sixteen clinical C. auris isolates from Germany, Japan, South Korea, and India plus comparator C. albicans ATCC 14053 were included in phenotypic characterization.",
+      "locator": "xml:#sec4-1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5404565/",
+      "title": "The Emerging Pathogen Candida auris: Growth Phenotype, Virulence Factors, Activity of Antifungals, and Effect of SCY-078, a Novel Glucan Synthesis Inhibitor, on Growth Morphology and Biofilm Formation",
+      "claim": "An isolated colony from a 24-h PDA culture was inoculated into 0.5 mL fetal bovine serum, incubated at 37 °C for 2 h, and a 10 uL wet mount was examined by phase-contrast microscopy at 20x magnification.",
+      "locator": "xml:#sec4-4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5404565/",
+      "title": "The Emerging Pathogen Candida auris: Growth Phenotype, Virulence Factors, Activity of Antifungals, and Effect of SCY-078, a Novel Glucan Synthesis Inhibitor, on Growth Morphology and Biofilm Formation",
+      "claim": "Tested C. auris isolates failed to form germ tubes in fetal bovine serum within 2 h at 37 °C, whereas the C. albicans ATCC 14053 comparator exhibited >90% germination.",
+      "locator": "xml:#sec2-2",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1000666",
+      "term_name": "cell shape",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO cell shape captures the microscopic cellular morphological transition (yeast blastoconidia to filamentous germ tube outgrowth) assessed in this serum germination assay.",
+          "locator": "/graphs/0/nodes/1176",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Pick an isolated yeast colony from a 24-h potato-dextrose agar (PDA) culture, inoculate into 0.5 mL fetal bovine serum, incubate at 37 °C for 2 h, transfer 10 uL onto a glass slide under a coverslip, and examine for germ tubes by phase-contrast microscopy at 20x magnification.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5404565/",
+        "title": "The Emerging Pathogen Candida auris: Growth Phenotype, Virulence Factors, Activity of Antifungals, and Effect of SCY-078, a Novel Glucan Synthesis Inhibitor, on Growth Morphology and Biofilm Formation",
+        "claim": "An isolated colony from a 24-h PDA culture was inoculated into 0.5 mL fetal bovine serum, incubated at 37 °C for 2 h, and a 10 uL wet mount was examined by phase-contrast microscopy at 20x magnification.",
+        "locator": "xml:#sec4-4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5404565/",
+        "title": "The Emerging Pathogen Candida auris: Growth Phenotype, Virulence Factors, Activity of Antifungals, and Effect of SCY-078, a Novel Glucan Synthesis Inhibitor, on Growth Morphology and Biofilm Formation",
+        "claim": "Sixteen clinical C. auris isolates from Germany, Japan, South Korea, and India plus comparator C. albicans ATCC 14053 were included in phenotypic characterization.",
+        "locator": "xml:#sec4-1",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Serum-induced rapid filamentous germ tube emergence from yeast blastoconidia at 37 °C.",
+    "readout": "Microscopic presence or absence of germ tubes (with positive comparator reported as >90% germination within 2 h; per-isolate numeric percentages are not tabulated).",
+    "unit": "%",
+    "interpretation": "Rapid germ tube emergence (>90% in the C. albicans ATCC 14053 comparator within 2 h at 37 °C) indicates germ-tube-positive yeast morphogenesis, whereas absence of germ tubes indicates failure to germinate under the tested serum conditions.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5404565/",
+        "title": "The Emerging Pathogen Candida auris: Growth Phenotype, Virulence Factors, Activity of Antifungals, and Effect of SCY-078, a Novel Glucan Synthesis Inhibitor, on Growth Morphology and Biofilm Formation",
+        "claim": "An isolated colony from a 24-h PDA culture was inoculated into 0.5 mL fetal bovine serum, incubated at 37 °C for 2 h, and a 10 uL wet mount was examined by phase-contrast microscopy at 20x magnification.",
+        "locator": "xml:#sec4-4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5404565/",
+        "title": "The Emerging Pathogen Candida auris: Growth Phenotype, Virulence Factors, Activity of Antifungals, and Effect of SCY-078, a Novel Glucan Synthesis Inhibitor, on Growth Morphology and Biofilm Formation",
+        "claim": "Tested C. auris isolates failed to form germ tubes in fetal bovine serum within 2 h at 37 °C, whereas the C. albicans ATCC 14053 comparator exhibited >90% germination.",
+        "locator": "xml:#sec2-2",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Candida albicans ATCC 14053 included as a germ-tube-positive comparator strain showing >90% germination within 2 h in fetal bovine serum at 37 °C.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5404565/",
+          "title": "The Emerging Pathogen Candida auris: Growth Phenotype, Virulence Factors, Activity of Antifungals, and Effect of SCY-078, a Novel Glucan Synthesis Inhibitor, on Growth Morphology and Biofilm Formation",
+          "claim": "Sixteen clinical C. auris isolates from Germany, Japan, South Korea, and India plus comparator C. albicans ATCC 14053 were included in phenotypic characterization.",
+          "locator": "xml:#sec4-1",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5404565/",
+          "title": "The Emerging Pathogen Candida auris: Growth Phenotype, Virulence Factors, Activity of Antifungals, and Effect of SCY-078, a Novel Glucan Synthesis Inhibitor, on Growth Morphology and Biofilm Formation",
+          "claim": "Tested C. auris isolates failed to form germ tubes in fetal bovine serum within 2 h at 37 °C, whereas the C. albicans ATCC 14053 comparator exhibited >90% germination.",
+          "locator": "xml:#sec2-2",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No germ-tube-negative yeast control strain (e.g., C. glabrata) or uninoculated serum blank was specified."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "PDA pre-culture incubation temperature, inoculum cell density, strict morphological exclusion of constricted pseudohyphae, number of cells counted per slide, and replicate count are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:34:36Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/candida-serum-germ-tube-assay/2026-12-10T133436Z-assay-microbio-curation-d40332.yaml"
+    }
+  ]
+}

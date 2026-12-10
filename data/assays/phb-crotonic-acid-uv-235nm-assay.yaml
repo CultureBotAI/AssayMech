@@ -1,0 +1,168 @@
+{
+  "id": "AssayMech:phb-crotonic-acid-uv-235nm-assay",
+  "name": "Sodium-hypochlorite extraction crotonic acid 235 nm UV polyhydroxybutyrate (PHB) assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify intracellular microbial poly-beta-hydroxybutyrate (PHB) by digesting acetone/ethanol-washed cell pellets in 4% sodium hypochlorite (30 min RT), dissolving granules in hot chloroform, converting filtrate to crotonic acid with 10 mL hot concentrated H2SO4, and reading UV absorbance at 235 nm against a sulfuric acid blank and commercial PHB standard curve.",
+  "limitations": [
+    "Liquid growth medium, culture volume, incubation temperature/duration prior to pelleting, centrifuge g-force, acetone/ethanol/chloroform volumes, heating temperatures/durations, whether chloroform was evaporated before adding hot H2SO4, spectrophotometer model, and standard-curve range are omitted from Sec5.",
+    "Reported unit 'mg/ml' in Table 4 does not clarify whether mass is normalized per mL original culture or per mL H2SO4 assay solution, and no PHB-negative control strain or uninoculated extraction control was reported (Table 4's Control row has an empty PHB cell).",
+    "Source-internal discrepancies: (1) Law & Slepecky (1961) is cited twice with corrupted metadata (once by authors' first names 'John HL, Ralph AS, 1961' and once with wrong year/pages '1969, 82:52-55'); (2) isolate P56 lacked a PhaJ PCR product (referred to as a PHA gene in Sec16; note PhaJ is an mcl-PHA enoyl-CoA hydratase rather than PHB synthase PhaC) despite producing 12.27 +/- 0.69 mg/ml PHB.",
+    "This record defines an operational UV spectrophotometric polymer-quantification assay and assigns no PHB yield to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4327755/",
+      "title": "Genotypic and phenotypic diversity of polyhydroxybutyrate (PHB) producing Pseudomonas putida isolates of Chhattisgarh region and assessment of its phosphate solubilizing ability",
+      "claim": "Washed cell pellets (10,000 rpm, 10 min; acetone/ethanol washes) were digested in 4% NaOCl (30 min RT), re-washed, extracted in hot chloroform, reacted with 10 mL hot concentrated H2SO4, cooled, and read at 235 nm against an H2SO4 blank and commercial Poly[(R)-3-hydroxybutyric acid] standard curve.",
+      "locator": "xml:#Sec5",
+      "source_license": "CC-BY-2.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4327755/",
+      "title": "Genotypic and phenotypic diversity of polyhydroxybutyrate (PHB) producing Pseudomonas putida isolates of Chhattisgarh region and assessment of its phosphate solubilizing ability",
+      "claim": "All quantitative assays were conducted in three completely randomized replicates.",
+      "locator": "xml:#Sec10",
+      "source_license": "CC-BY-2.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4327755/",
+      "title": "Genotypic and phenotypic diversity of polyhydroxybutyrate (PHB) producing Pseudomonas putida isolates of Chhattisgarh region and assessment of its phosphate solubilizing ability",
+      "claim": "Table 4 reports quantitative PHB production across 24 soil P. putida isolates from 6.17 +/- 1.15 mg/ml (P130) to 14.35 +/- 0.45 mg/ml (P2).",
+      "locator": "xml:#Sec13",
+      "source_license": "CC-BY-2.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4327755/",
+      "title": "Genotypic and phenotypic diversity of polyhydroxybutyrate (PHB) producing Pseudomonas putida isolates of Chhattisgarh region and assessment of its phosphate solubilizing ability",
+      "claim": "PCR screening using PhaJ primers (referred to by authors as a polyhydroxyalkanoate gene) yielded no band for isolate P56 despite 12.27 +/- 0.69 mg/ml PHB in Table 4.",
+      "locator": "xml:#Sec16",
+      "source_license": "CC-BY-2.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000210",
+      "term_name": "accumulates",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO accumulates captures intracellular accumulation of poly-beta-hydroxybutyrate (PHB) storage polymer quantified via crotonic acid conversion at 235 nm.",
+          "locator": "/graphs/0/nodes/1530",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000202",
+      "term_name": "produces",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO produces reflects microbial biosynthesis of PHB quantified against an authentic Poly[(R)-3-hydroxybutyric acid] standard curve.",
+          "locator": "/graphs/0/nodes/1522",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Pre-screen isolates on nutrient agar + 1% glucose (30 °C, 24 h) with 0.02% ethanolic Sudan Black B (30 min stain, 96% ethanol wash); for quantitative PHB assay, pellet cells (10,000 rpm, 10 min), wash pellet with acetone and ethanol, digest in equal-volume 4% sodium hypochlorite (30 min RT), re-pellet and wash with acetone and ethanol, dissolve granules in hot chloroform, filter, add 10 mL hot concentrated H2SO4 to convert PHB to crotonic acid, cool, and read absorbance at 235 nm in triplicate against an H2SO4 blank and a Poly[(R)-3-hydroxybutyric acid] standard curve.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4327755/",
+        "title": "Genotypic and phenotypic diversity of polyhydroxybutyrate (PHB) producing Pseudomonas putida isolates of Chhattisgarh region and assessment of its phosphate solubilizing ability",
+        "claim": "Washed cell pellets (10,000 rpm, 10 min; acetone/ethanol washes) were digested in 4% NaOCl (30 min RT), re-washed, extracted in hot chloroform, reacted with 10 mL hot concentrated H2SO4, cooled, and read at 235 nm against an H2SO4 blank and commercial Poly[(R)-3-hydroxybutyric acid] standard curve.",
+        "locator": "xml:#Sec5",
+        "source_license": "CC-BY-2.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4327755/",
+        "title": "Genotypic and phenotypic diversity of polyhydroxybutyrate (PHB) producing Pseudomonas putida isolates of Chhattisgarh region and assessment of its phosphate solubilizing ability",
+        "claim": "All quantitative assays were conducted in three completely randomized replicates.",
+        "locator": "xml:#Sec10",
+        "source_license": "CC-BY-2.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Intracellular poly-beta-hydroxybutyrate (PHB) thermally dehydrated by concentrated sulfuric acid to UV-absorbing crotonic acid.",
+    "readout": "235 nm UV absorbance calibrated against a Poly[(R)-3-hydroxybutyric acid] standard curve in mg/ml (Table 4: 24 Pseudomonas putida soil isolates ranged from 6.17 +/- 1.15 to 14.35 +/- 0.45 mg/ml, mean +/- SD, n = 3).",
+    "unit": "mg/ml",
+    "interpretation": "235 nm absorbance above the concentrated H2SO4 blank quantifies crotonic acid derived from extracted PHB granules; accurate reporting requires evaporating chloroform before H2SO4 digestion and specifying whether mg/ml refers to culture or digestate volume.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4327755/",
+        "title": "Genotypic and phenotypic diversity of polyhydroxybutyrate (PHB) producing Pseudomonas putida isolates of Chhattisgarh region and assessment of its phosphate solubilizing ability",
+        "claim": "Washed cell pellets (10,000 rpm, 10 min; acetone/ethanol washes) were digested in 4% NaOCl (30 min RT), re-washed, extracted in hot chloroform, reacted with 10 mL hot concentrated H2SO4, cooled, and read at 235 nm against an H2SO4 blank and commercial Poly[(R)-3-hydroxybutyric acid] standard curve.",
+        "locator": "xml:#Sec5",
+        "source_license": "CC-BY-2.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4327755/",
+        "title": "Genotypic and phenotypic diversity of polyhydroxybutyrate (PHB) producing Pseudomonas putida isolates of Chhattisgarh region and assessment of its phosphate solubilizing ability",
+        "claim": "Table 4 reports quantitative PHB production across 24 soil P. putida isolates from 6.17 +/- 1.15 mg/ml (P130) to 14.35 +/- 0.45 mg/ml (P2).",
+        "locator": "xml:#Sec13",
+        "source_license": "CC-BY-2.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Concentrated sulfuric acid spectrophotometric blank and commercial Poly[(R)-3-hydroxybutyric acid] (Sigma-Aldrich) standard calibration curve used to quantify crotonic acid absorbance at 235 nm.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4327755/",
+          "title": "Genotypic and phenotypic diversity of polyhydroxybutyrate (PHB) producing Pseudomonas putida isolates of Chhattisgarh region and assessment of its phosphate solubilizing ability",
+          "claim": "Washed cell pellets (10,000 rpm, 10 min; acetone/ethanol washes) were digested in 4% NaOCl (30 min RT), re-washed, extracted in hot chloroform, reacted with 10 mL hot concentrated H2SO4, cooled, and read at 235 nm against an H2SO4 blank and commercial Poly[(R)-3-hydroxybutyric acid] standard curve.",
+          "locator": "xml:#Sec5",
+          "source_license": "CC-BY-2.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No PHB-negative reference strain or uninoculated medium extraction blank was reported for the quantitative PHB assay (Table 4's Control row leaves the PHB column blank)."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Liquid pre-culture medium/volume/time/temp, rotor g-force, post-NaOCl centrifugation speed/duration, solvent volumes, hot-chloroform/H2SO4 heating temperatures and durations, chloroform evaporation step, spectrophotometer model, standard-curve concentration range, and volume basis of 'mg/ml' are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:41:23Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/phb-crotonic-acid-uv-235nm-assay/2026-12-10T134123Z-assay-microbio-curation-4e6fef.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:15:28Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/phb-crotonic-acid-uv-235nm-assay/2026-12-10T141528Z-assay-microbio-curation-46cdfa.yaml"
+    }
+  ]
+}

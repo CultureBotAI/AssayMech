@@ -1,0 +1,196 @@
+{
+  "id": "AssayMech:acc-deaminase-dnph-colorimetric-assay",
+  "name": "Dworkin-Foster ACC sole-nitrogen DNPH 540 nm ACC deaminase colorimetric assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Screen microbial isolates semi-quantitatively for 1-aminocyclopropane-1-carboxylate (ACC) deaminase activity by inoculating onto Foster (DF) minimal medium containing 3.0 mM ACC as sole nitrogen source, reacting cell extracts with acidic 2,4-dinitrophenylhydrazine (DNPH) at 30 °C for 30 min, basifying with NaOH, and reading 540 nm absorbance against ACC-free controls.",
+  "limitations": [
+    "As explicitly noted in sec012, the cited study performed a semi-quantitative relative absorbance screen (- / + / ++) without an alpha-ketobutyrate standard curve, protein normalization (umol/mg/h), or HPLC confirmation.",
+    "No nitrogen-free DF growth control or biomass/growth readout was measured to confirm sole-nitrogen growth utilization (all 13 isolates yielded mycelial extracts even when 7/13 scored '-' at 540 nm), so this assay establishes only semi-quantitative alpha-ketobutyrate DNPH colorimetry.",
+    "Applied to 13 cowpea-root endophytic fungal isolates; DF minimal cultivation temperature/duration, cell-extract preparation protocol, DNPH/acid/NaOH concentrations and volumes, replicate count, and positive reference strain are omitted from XML (raw mean +/- SD absorbances reside only in supplementary S2 Table).",
+    "Source-internal formatting quirks: the quantitative 540 nm ACC deaminase cutoffs (<=0.2177, >0.2177 to 0.30, >0.30) are printed inside the IAA section (sec012) and S2 Table caption (sec028) rather than sec011, and Dworkin-Foster medium is written verbatim as 'Foster (DF) minimal medium'.",
+    "This record defines an operational semi-quantitative enzyme screening assay and assigns no ACC deaminase capability to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13754142/",
+      "title": "Drought alters cowpea root endophytic fungal communities and functional characterization reveals plant growth-promoting potential of cultured endophytes",
+      "claim": "Endophytic fungal isolates were inoculated onto Foster (DF) minimal medium with 3.0 mM ACC as sole nitrogen source (physical medium state unstated); cell extracts were reacted with acidic DNPH at 30 °C for 30 min, basified with NaOH, and read at 540 nm on a BioTek Synergy MTX reader alongside ACC-free negative controls.",
+      "locator": "xml:#sec011",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13754142/",
+      "title": "Drought alters cowpea root endophytic fungal communities and functional characterization reveals plant growth-promoting potential of cultured endophytes",
+      "claim": "Defines the semi-quantitative 540 nm ACC deaminase scoring thresholds relative to the negative control (- <=0.2177, + >0.2177 to 0.30, ++ >0.30) and explicitly notes no quantitative alpha-ketobutyrate/mg-protein or HPLC assay was performed.",
+      "locator": "xml:#sec012",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13754142/",
+      "title": "Drought alters cowpea root endophytic fungal communities and functional characterization reveals plant growth-promoting potential of cultured endophytes",
+      "claim": "Table 4 reports semi-quantitative ACC deaminase scores across 13 cowpea-root fungal isolates (1 ++, 5 +, 7 -) and shows the shared Control row (ACC-free negative control for the ACC deaminase column per sec011) scored '-'.",
+      "locator": "xml:#sec023",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13754142/",
+      "title": "Drought alters cowpea root endophytic fungal communities and functional characterization reveals plant growth-promoting potential of cultured endophytes",
+      "claim": "S2 Table caption confirms the ACC-free baseline absorbance reference (0.2177) and ordinal thresholds.",
+      "locator": "xml:#sec028",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000302",
+      "term_name": "shows activity of",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO shows activity of captures microbial ACC deaminase catalysis converting ACC to alpha-ketobutyrate and ammonia.",
+          "locator": "/graphs/0/nodes/1561",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000007",
+      "term_name": "degrades",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO degrades reflects microbial cleavage/catabolism of the ethylene precursor ACC in DF minimal medium.",
+          "locator": "/graphs/0/nodes/1462",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Inoculate fungal isolates onto Foster (DF) minimal medium (physical state—solid vs liquid—unstated in sec011) containing 3.0 mM ACC as sole nitrogen source, react cell extracts with acidic 2,4-dinitrophenylhydrazine (DNPH) reagent at 30 °C for 30 min alongside ACC-free negative control reactions, terminate with NaOH, and read absorbance at 540 nm on a BioTek Synergy MTX microplate reader, scoring <=0.2177 (-), >0.2177 to 0.30 (+), and >0.30 (++).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13754142/",
+        "title": "Drought alters cowpea root endophytic fungal communities and functional characterization reveals plant growth-promoting potential of cultured endophytes",
+        "claim": "Endophytic fungal isolates were inoculated onto Foster (DF) minimal medium with 3.0 mM ACC as sole nitrogen source (physical medium state unstated); cell extracts were reacted with acidic DNPH at 30 °C for 30 min, basified with NaOH, and read at 540 nm on a BioTek Synergy MTX reader alongside ACC-free negative controls.",
+        "locator": "xml:#sec011",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13754142/",
+        "title": "Drought alters cowpea root endophytic fungal communities and functional characterization reveals plant growth-promoting potential of cultured endophytes",
+        "claim": "Defines the semi-quantitative 540 nm ACC deaminase scoring thresholds relative to the negative control (- <=0.2177, + >0.2177 to 0.30, ++ >0.30) and explicitly notes no quantitative alpha-ketobutyrate/mg-protein or HPLC assay was performed.",
+        "locator": "xml:#sec012",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Formation of alpha-ketobutyrate from 1-aminocyclopropane-1-carboxylate (ACC) cleavage, derivatized as its 2,4-dinitrophenylhydrazone absorbing at 540 nm in alkaline solution.",
+    "readout": "Semi-quantitative ordinal score (- <=0.2177, + >0.2177 to 0.30, ++ >0.30) derived from dimensionless 540 nm microplate absorbance relative to ACC-free controls (Table 4: 1/13 isolates ++, 5/13 +, 7/13 -).",
+    "interpretation": "Alkaline DNPH 540 nm absorbance exceeding the ACC-free negative control threshold indicates presumptive alpha-ketobutyrate formation from ACC deaminase activity; quantitative specific activity requires alpha-ketobutyrate calibration and total protein normalization.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13754142/",
+        "title": "Drought alters cowpea root endophytic fungal communities and functional characterization reveals plant growth-promoting potential of cultured endophytes",
+        "claim": "Endophytic fungal isolates were inoculated onto Foster (DF) minimal medium with 3.0 mM ACC as sole nitrogen source (physical medium state unstated); cell extracts were reacted with acidic DNPH at 30 °C for 30 min, basified with NaOH, and read at 540 nm on a BioTek Synergy MTX reader alongside ACC-free negative controls.",
+        "locator": "xml:#sec011",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13754142/",
+        "title": "Drought alters cowpea root endophytic fungal communities and functional characterization reveals plant growth-promoting potential of cultured endophytes",
+        "claim": "Defines the semi-quantitative 540 nm ACC deaminase scoring thresholds relative to the negative control (- <=0.2177, + >0.2177 to 0.30, ++ >0.30) and explicitly notes no quantitative alpha-ketobutyrate/mg-protein or HPLC assay was performed.",
+        "locator": "xml:#sec012",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13754142/",
+        "title": "Drought alters cowpea root endophytic fungal communities and functional characterization reveals plant growth-promoting potential of cultured endophytes",
+        "claim": "Table 4 reports semi-quantitative ACC deaminase scores across 13 cowpea-root fungal isolates (1 ++, 5 +, 7 -) and shows the shared Control row (ACC-free negative control for the ACC deaminase column per sec011) scored '-'.",
+        "locator": "xml:#sec023",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13754142/",
+        "title": "Drought alters cowpea root endophytic fungal communities and functional characterization reveals plant growth-promoting potential of cultured endophytes",
+        "claim": "S2 Table caption confirms the ACC-free baseline absorbance reference (0.2177) and ordinal thresholds.",
+        "locator": "xml:#sec028",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Parallel negative control reactions lacking ACC substrate, establishing the baseline 540 nm absorbance threshold (<=0.2177, scored '-' in Table 4 and S2 Table).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13754142/",
+          "title": "Drought alters cowpea root endophytic fungal communities and functional characterization reveals plant growth-promoting potential of cultured endophytes",
+          "claim": "Endophytic fungal isolates were inoculated onto Foster (DF) minimal medium with 3.0 mM ACC as sole nitrogen source (physical medium state unstated); cell extracts were reacted with acidic DNPH at 30 °C for 30 min, basified with NaOH, and read at 540 nm on a BioTek Synergy MTX reader alongside ACC-free negative controls.",
+          "locator": "xml:#sec011",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13754142/",
+          "title": "Drought alters cowpea root endophytic fungal communities and functional characterization reveals plant growth-promoting potential of cultured endophytes",
+          "claim": "Table 4 reports semi-quantitative ACC deaminase scores across 13 cowpea-root fungal isolates (1 ++, 5 +, 7 -) and shows the shared Control row (ACC-free negative control for the ACC deaminase column per sec011) scored '-'.",
+          "locator": "xml:#sec023",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13754142/",
+          "title": "Drought alters cowpea root endophytic fungal communities and functional characterization reveals plant growth-promoting potential of cultured endophytes",
+          "claim": "S2 Table caption confirms the ACC-free baseline absorbance reference (0.2177) and ordinal thresholds.",
+          "locator": "xml:#sec028",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No known ACC deaminase-positive reference microbial strain or alpha-ketobutyrate standard curve was reported."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "DF medium incubation temperature/duration/agitation, fungal cell-lysis/extract preparation procedure, DNPH/acid/NaOH concentrations and reaction volumes, replicate count, and raw 540 nm absorbance values (deferred to supplementary S2 Table) are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:31:55Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/acc-deaminase-dnph-colorimetric-assay/2026-12-10T133155Z-assay-microbio-curation-eddaa8.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:09:28Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/acc-deaminase-dnph-colorimetric-assay/2026-12-10T140928Z-assay-microbio-curation-1ebd2c.yaml"
+    }
+  ]
+}

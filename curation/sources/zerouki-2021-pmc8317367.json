@@ -1,0 +1,19 @@
+{
+  "source_id": "zerouki-2021-pmc8317367",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8317367/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#Sec19": {
+      "section_title": "Enzyme screening",
+      "facts": [
+        "Strains were spot-streaked onto basal agar supplemented with 1% (w/v) substrate, incubated 3-7 days at 30 °C, stained with Congo red, and washed after 10 min with 1 M NaCl to reveal clear hydrolysis zones (basal recipe lists '2 g agar' per L, a likely 10x typo)."
+      ]
+    },
+    "xml:#Sec4": {
+      "section_title": "Screening for potential activities",
+      "facts": [
+        "Table 3 reports clear-zone diameters on birchwood xylan agar of 10 mm for Streptomyces sp. Babs14 and 12 mm for Streptomyces sp. Osf17."
+      ]
+    }
+  }
+}

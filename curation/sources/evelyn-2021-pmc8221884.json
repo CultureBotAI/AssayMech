@@ -1,0 +1,61 @@
+{
+  "source_id": "evelyn-2021-pmc8221884",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8221884/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec2.1": {
+      "section_title": "2.1. Heat-Resistant Molds and Bacteria",
+      "facts": [
+        "Identifies the three tested spore-forming strains: Talaromyces flavus InaCC F155, Eupenicillium javanicum InaCC F154, and Bacillus subtilis B1204."
+      ]
+    },
+    "xml:#sec2.2": {
+      "section_title": "2.2. Spore Production",
+      "facts": [
+        "Final bacterial and fungal spore suspensions were stored in sterile distilled water (SDW) at 2 °C prior to thermal trials."
+      ]
+    },
+    "xml:#sec2.3": {
+      "section_title": "2.3. Guava Juice Preparation and Inoculation",
+      "facts": [
+        "Guava juice (11.4 °Brix, native pH 4.1; adjusted to pH 3.5/4.5 +/- 0.015% w/v sodium benzoate) was inoculated (1 mL into 9 mL) to ~10^8-10^9 CFU/mL spores."
+      ]
+    },
+    "xml:#sec2.4": {
+      "section_title": "2.4. Thermal Processing",
+      "facts": [
+        "Thermal-death tubes were heated in a thermostatic water bath at 90-100 °C (B. subtilis, up to 40 min) or 80-90 °C (molds, up to 50 min), sampled every 5 min, immediately ice-cooled, and run twice."
+      ]
+    },
+    "xml:#sec2.5": {
+      "section_title": "2.5. Spore Enumeration",
+      "facts": [
+        "Samples (1 mL) were serially diluted in 0.1% buffered peptone water or 0.85% saline and duplicate spread-plated on nutrient agar (37 °C, 24-48 h) or PDA (3-5 days)."
+      ]
+    },
+    "xml:#sec2.6": {
+      "section_title": "2.6. Data Model Fitting and Statistical Analysis",
+      "facts": [
+        "First-order log-linear regression derived D-values (min) and z-values (°C) from log(Nt/N0) against heating time t."
+      ]
+    },
+    "xml:#sec3.1": {
+      "section_title": "3.1. Heat Sensitivity of Bacterial and Mold Spores in Guava Juice",
+      "facts": [
+        "Table 1 reports native pH 4.1 D-values (min) and z-values (°C) for B. subtilis (D90 15.33 to D100 2.32 min, z = 12.2 °C), T. flavus (z = 7.7 °C), and E. javanicum (z = 8.9 °C) with R^2 = 0.94-0.99."
+      ]
+    },
+    "xml:#sec3.2": {
+      "section_title": "3.2. pH Sensitivity of Bacterial and Mold Spores in Guava Juice",
+      "facts": [
+        "Table 2 compares pH 3.5 vs 4.5 wet-heat spore inactivation."
+      ]
+    },
+    "xml:#sec3.3": {
+      "section_title": "3.3. Sodium Benzoate Sensitivity of Bacterial and Mold Spores in Guava Juice",
+      "facts": [
+        "Table 3 reports accelerated wet-heat inactivation with 0.015% sodium benzoate at pH 3.5 (noting prose mislabels B. subtilis 90-100 °C values as 80-90 °C)."
+      ]
+    }
+  }
+}

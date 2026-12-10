@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/etest-gradient-strip-mic-assay.yaml",
+    "slug": "etest-gradient-strip-mic-assay"
+  },
+  "session": {
+    "id": "2026-12-10T133641Z-assay-microbio-curation-24184c",
+    "timestamp": "2026-12-10T13:36:41Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "details": "Author Wave 2 operational microbiology characterization assay AssayMech:etest-gradient-strip-mic-assay (ETEST antimicrobial gradient-diffusion strip MIC assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC11441990/ and pinned METPO metadata."
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "id": "AssayMech:simulated-gastric-intestinal-acid-bile-survival-assay",
+  "name": "Simulated gastric fluid (pH 2.5 pepsin) and intestinal fluid (3% ox-gall pancreatin) CFU survival assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Measure acute microbial gastrointestinal acid and bile-salt survival separately in PBS adjusted to pH 2.5 with 3 g/L pepsin (SGF) and PBS at pH 7.4 with 3% (w/v) ox-gall and 1 g/L pancreatin (SIF) incubated aerobically at 37 °C for 3 h, followed by serial dilution and anaerobic MRS agar enumeration (37 °C, 48 h) against a PBS pH 7.2 control.",
+  "limitations": [
+    "Assays acute 3-h survival (viable CFU retention) under separate gastric-acid and intestinal-bile challenges—distinct from growth-range pH tolerance and not sequential SGF-to-SIF transit; tested on 3 dairy lactic acid bacteria isolates (SA-5, SA-9, SA-37).",
+    "Source-internal mathematical discrepancies: (1) Sec9 specifies inoculating '1 uL' of '~7 log10 CFU/mL' suspension into 10 mL PBS (~3 log10 CFU/mL), conflicting with Table 5 control counts of 7.4-7.9 log10 CFU/mL (probable typo for 1 mL or final density); (2) Table 5 'Survival rate %' computes 100 x (log10 CFU_treated / log10 CFU_control) without stating this log-ratio formula (a 0.6-0.7 log drop equals ~20%-25% linear CFU survival, not ~90%); (3) FPar1 claims 'over 90%' SGF survival while Table 5 prints SA-9 as 90%.",
+    "Plating aliquot volume in Sec9, PBS molarity, pepsin/pancreatin enzyme activity units and vendors, t = 0 baseline counts, replicate count/SD, and probiotic reference control strains are omitted.",
+    "This record defines an operational acid/bile viability survival assay and assigns no probiotic survival claim to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11003902/",
+      "title": "Detection of oxalyl-CoA decarboxylase (oxc) and formyl-CoA transferase (frc) genes in novel probiotic isolates capable of oxalate degradation in vitro",
+      "claim": "LAB suspensions were exposed for 3 h aerobically at 37 °C in 10 mL PBS pH 7.2 (control), SGF (PBS pH 2.5 + 3 g/L pepsin), or SIF (PBS pH 7.4 + 3% w/v ox-gall + 1 g/L pancreatin), serially diluted 10^-1 to 10^-5 in peptone water, and plated anaerobically on MRS agar (37 °C, 48 h) (noting 1 uL inoculum volume discrepancy).",
+      "locator": "xml:#Sec9",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11003902/",
+      "title": "Detection of oxalyl-CoA decarboxylase (oxc) and formyl-CoA transferase (frc) genes in novel probiotic isolates capable of oxalate degradation in vitro",
+      "claim": "Table 5 reports viable log10 CFU/mL and log-ratio survival % for isolates SA-5 (Control 7.9, SGF 7.2 [91%], SIF 6.1 [77%]), SA-9 (7.4, 6.7 [90%], 6.4 [86%]), and SA-37 (7.7, 7.1 [92%], 6.5 [84%]).",
+      "locator": "xml:#FPar1",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Inoculate LAB isolate suspensions (cell washing not reported in Sec9) (~7 log10 CFU/mL; Sec9 prints '1 uL' into 10 mL, see limitation) into 10 mL PBS pH 7.2 (control), 10 mL simulated gastric fluid (PBS adjusted to pH 2.5 with 1 M HCl + 3 g/L pepsin), or 10 mL simulated intestinal fluid (PBS + 3% w/v ox-gall + 1 g/L pancreatin, pH 7.4 with 0.1 M NaOH), incubate aerobically at 37 °C for 3 h, serially dilute 1 mL aliquots (10^-1 to 10^-5) in sterile peptone water, plate on MRS agar anaerobically at 37 °C for 48 h, and enumerate viable counts (log10 CFU/mL).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11003902/",
+        "title": "Detection of oxalyl-CoA decarboxylase (oxc) and formyl-CoA transferase (frc) genes in novel probiotic isolates capable of oxalate degradation in vitro",
+        "claim": "LAB suspensions were exposed for 3 h aerobically at 37 °C in 10 mL PBS pH 7.2 (control), SGF (PBS pH 2.5 + 3 g/L pepsin), or SIF (PBS pH 7.4 + 3% w/v ox-gall + 1 g/L pancreatin), serially diluted 10^-1 to 10^-5 in peptone water, and plated anaerobically on MRS agar (37 °C, 48 h) (noting 1 uL inoculum volume discrepancy).",
+        "locator": "xml:#Sec9",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Acute viable culturable cell survival (CFU retention) after 3-h exposure to acidic pepsin (pH 2.5) or alkaline bile-salt/pancreatin (3% ox-gall, pH 7.4) buffers.",
+    "readout": "Viable cell count in log10 CFU/mL and log-ratio survival percentage (%) relative to PBS pH 7.2 control (Table 5: Control 7.4-7.9, SGF 6.7-7.2 [90%-92% log-ratio], SIF 6.1-6.5 [77%-86% log-ratio] across isolates SA-5, SA-9, SA-37).",
+    "unit": "log10 CFU/mL",
+    "interpretation": "Retention of viable CFU counts after 3 h in SGF and SIF relative to PBS pH 7.2 controls quantifies acute acid and bile-salt survival; linear CFU survival fractions (Nt/N0) must be distinguished from log10-ratio percentages.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11003902/",
+        "title": "Detection of oxalyl-CoA decarboxylase (oxc) and formyl-CoA transferase (frc) genes in novel probiotic isolates capable of oxalate degradation in vitro",
+        "claim": "LAB suspensions were exposed for 3 h aerobically at 37 °C in 10 mL PBS pH 7.2 (control), SGF (PBS pH 2.5 + 3 g/L pepsin), or SIF (PBS pH 7.4 + 3% w/v ox-gall + 1 g/L pancreatin), serially diluted 10^-1 to 10^-5 in peptone water, and plated anaerobically on MRS agar (37 °C, 48 h) (noting 1 uL inoculum volume discrepancy).",
+        "locator": "xml:#Sec9",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11003902/",
+        "title": "Detection of oxalyl-CoA decarboxylase (oxc) and formyl-CoA transferase (frc) genes in novel probiotic isolates capable of oxalate degradation in vitro",
+        "claim": "Table 5 reports viable log10 CFU/mL and log-ratio survival % for isolates SA-5 (Control 7.9, SGF 7.2 [91%], SIF 6.1 [77%]), SA-9 (7.4, 6.7 [90%], 6.4 [86%]), and SA-37 (7.7, 7.1 [92%], 6.5 [84%]).",
+        "locator": "xml:#FPar1",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Untreated physiological-pH buffer control (tested LAB incubated identically for 3 h at 37 °C in PBS at pH 7.2) establishing baseline viable log10 CFU/mL in Table 5.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11003902/",
+          "title": "Detection of oxalyl-CoA decarboxylase (oxc) and formyl-CoA transferase (frc) genes in novel probiotic isolates capable of oxalate degradation in vitro",
+          "claim": "LAB suspensions were exposed for 3 h aerobically at 37 °C in 10 mL PBS pH 7.2 (control), SGF (PBS pH 2.5 + 3 g/L pepsin), or SIF (PBS pH 7.4 + 3% w/v ox-gall + 1 g/L pancreatin), serially diluted 10^-1 to 10^-5 in peptone water, and plated anaerobically on MRS agar (37 °C, 48 h) (noting 1 uL inoculum volume discrepancy).",
+          "locator": "xml:#Sec9",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11003902/",
+          "title": "Detection of oxalyl-CoA decarboxylase (oxc) and formyl-CoA transferase (frc) genes in novel probiotic isolates capable of oxalate degradation in vitro",
+          "claim": "Table 5 reports viable log10 CFU/mL and log-ratio survival % for isolates SA-5 (Control 7.9, SGF 7.2 [91%], SIF 6.1 [77%]), SA-9 (7.4, 6.7 [90%], 6.4 [86%]), and SA-37 (7.7, 7.1 [92%], 6.5 [84%]).",
+          "locator": "xml:#FPar1",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO commit 800c9d27913158efdf466edf2cd710dbf1ce893f has no acute gastric-acid or bile-salt survival phenotype class (pH growth preference applies to growth, not acute survival)."
+    },
+    {
+      "scope": "controls",
+      "reason": "No uninoculated sterility blank, t = 0 pre-incubation count, or reference probiotic positive/negative control strain was reported."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Inoculum suspension preparation/washing status, MRS plating aliquot volume in Sec9, PBS recipe, pepsin/pancreatin activity units and vendors, replicate count/variance in Table 5, explicit log-ratio survival formula, and resolution of the '1 uL' inoculum dilution error are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:42:18Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/simulated-gastric-intestinal-acid-bile-survival-assay/2026-12-10T134218Z-assay-microbio-curation-84158f.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:16:06Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/simulated-gastric-intestinal-acid-bile-survival-assay/2026-12-10T141606Z-assay-microbio-curation-027170.yaml"
+    }
+  ]
+}

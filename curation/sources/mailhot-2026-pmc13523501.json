@@ -1,0 +1,37 @@
+{
+  "source_id": "mailhot-2026-pmc13523501",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13523501/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec2.4": {
+      "section_title": "Prospective Docking of 360 Million Anions against AmpC β-Lactamase",
+      "facts": [
+        "In prospective screening with 0.01% v/v Triton X-100 and positive control Z661501921415 (IC50 220 nM), 106/241 compounds (44%) inhibited AmpC with apparent Ki < 400 uM (Fig. 5C reports IC50 values including 280 nM for Z9464814846)."
+      ]
+    },
+    "xml:#sec2.7": {
+      "section_title": "13.2B ChemSTEP vs 1.7B Brute Force",
+      "facts": [
+        "All AmpC assays included 0.01% v/v Triton X-100; potent hits exhibited Cheng-Prusoff apparent Ki values down to 220 nM and 430 nM (Z9544921818)."
+      ]
+    },
+    "xml:#sec2.8": {
+      "section_title": "Performance Gains from Stopping Early",
+      "facts": [
+        "Identifies the 220 nM inhibitor as compound '4846 (Z9464814846)."
+      ]
+    },
+    "xml:#sec4.13": {
+      "section_title": "AmpC Enzymology",
+      "facts": [
+        "AmpC protein (2 nM) and nitrocefin (50 uM; Km = 180 uM, [S]/Km = 0.28) were assayed with 30 mM DMSO compound stocks (3-point screen at 40, 100, 300 uM; 8-12-point curves 1 nM-500 uM for 28 hits) in 50 mM Na cacodylate pH 6.5 (1% v/v DMSO) in 96-well plates on a BMG Labtech Clariostar reader at 490 nm for 55 s in triplicate, converting normalized inhibition rates to IC50 and Cheng-Prusoff apparent Ki."
+      ]
+    },
+    "xml:#sec4.14": {
+      "section_title": "Aggregation Testing",
+      "facts": [
+        "Dynamic light scattering (DLS) counter-screening at 31.6 uM in 50 mM potassium phosphate pH 7 / 1% DMSO tested the ten highest-affinity molecules with cLogP > 3.5 for colloidal aggregation."
+      ]
+    }
+  }
+}

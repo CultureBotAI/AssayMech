@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/gravimetric-dry-cell-weight-od600-assay.yaml",
+    "slug": "gravimetric-dry-cell-weight-od600-assay"
+  },
+  "session": {
+    "id": "2026-12-10T141234Z-assay-microbio-curation-af8bf4",
+    "timestamp": "2026-12-10T14:12:34Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "details": "Remediate independent adversarial scientific review findings on Wave 2 record AssayMech:gravimetric-dry-cell-weight-od600-assay: fix METPO chemical-tolerance polarity/scope, align XML section locators and source projections, remove unverified protocol steps or controls, and tighten verbatim XML fidelity."
+    }
+  ]
+}

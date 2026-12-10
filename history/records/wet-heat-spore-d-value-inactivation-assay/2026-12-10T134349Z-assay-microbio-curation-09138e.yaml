@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/wet-heat-spore-d-value-inactivation-assay.yaml",
+    "slug": "wet-heat-spore-d-value-inactivation-assay"
+  },
+  "session": {
+    "id": "2026-12-10T134349Z-assay-microbio-curation-09138e",
+    "timestamp": "2026-12-10T13:43:49Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "details": "Author Wave 2 operational microbiology characterization assay AssayMech:wet-heat-spore-d-value-inactivation-assay (Thermostatic water-bath thermal-death-tube wet-heat spore D-value and z-value inactivation assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC8221884/ and pinned METPO metadata."
+    }
+  ]
+}

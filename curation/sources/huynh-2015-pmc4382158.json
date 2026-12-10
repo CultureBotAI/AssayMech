@@ -1,0 +1,19 @@
+{
+  "source_id": "huynh-2015-pmc4382158",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4382158/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec002": {
+      "section_title": "Patients and Methods",
+      "facts": [
+        "Methane-positive Hungate enrichments (SAB anoxic medium, H2/CO2 80:20 at 2 bar, 37 °C) were serially transferred (0.5 mL through 8 tubes of 5 mL melted agar at 50 °C), spun cold into roll tubes, and processed alongside four non-inoculated control tubes."
+      ]
+    },
+    "xml:#sec003": {
+      "section_title": "Results and Discussion",
+      "facts": [
+        "After 4-month upright incubation under H2/CO2 (2 bar) at 37 °C, colonies developed in 21 specimens (19 M. oralis, 1 M. smithii, 1 Methanobrevibacter sp.) while no methane or colonies occurred in uninoculated control tubes."
+      ]
+    }
+  }
+}

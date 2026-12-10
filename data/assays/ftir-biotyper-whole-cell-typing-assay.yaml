@@ -1,0 +1,185 @@
+{
+  "id": "AssayMech:ftir-biotyper-whole-cell-typing-assay",
+  "name": "Bruker IR Biotyper transmission FTIR whole-cell bacterial strain-typing assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Cluster bacterial isolates by whole-cell biochemical infrared absorbance fingerprints (4000-500 cm^-1, polysaccharide window 1300-800 cm^-1) using 70% ethanol/water colony suspensions dried onto silicon targets, Bruker IR Biotyper transmission FTIR in quadruplicate with IRTS1/IRTS2 QC standards, second-derivative vector normalization, and Euclidean hierarchical clustering.",
+  "limitations": [
+    "Measures transmission FTIR vibrational spectra only (zero Raman spectroscopy) and was validated solely on 64 Spanish clinical carbapenemase-producing Klebsiella pneumoniae isolates (19 STs); custom clustering distance cutoffs (0.165 vs automatic 0.566) are species- and cohort-dependent.",
+    "Exact colony biomass harvested, silicon-spot drying time/temperature, spectral resolution (cm^-1), scans per spot, and Savitzky-Golay smoothing window/polynomial order are omitted; lipid/protein region clustering results were 'data not shown'.",
+    "Source-internal contradictions: (1) s3-2 makes directly opposite claims in consecutive sentences about automatic cutoff 0.566 (both fragmenting and over-clustering); (2) outbreak NDM-14 count is 31 in s2-1 vs 30 in Abstract/s3-2/s3-3-1 (with s3-1 listing 31 total NDM-14 isolates including 1 non-outbreak clone); (3) s2-3 specifies mean replicate averaging vs Fig. 1 caption 'median averaging'; (4) s3-2 lists isolate 20220353 with 'NDM-1, NDM-7, and KPC-7' contradicting s3-1.",
+    "This record defines an operational whole-cell FTIR typing assay and assigns no clonal identity to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13556242/",
+      "title": "FTIR typing of the emerging NDM-14-producing Klebsiella pneumoniae ST147 clone",
+      "claim": "Sixty-four clinical carbapenemase-producing K. pneumoniae isolates (including an NDM-14 outbreak cohort) were collected for FTIR typing and WGS comparison.",
+      "locator": "xml:#s2-1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13556242/",
+      "title": "FTIR typing of the emerging NDM-14-producing Klebsiella pneumoniae ST147 clone",
+      "claim": "TSA colonies (16-20 h, 37 °C) were suspended in 50 uL 70% ethanol + 50 uL deionized water, spotted (15 uL, 4 replicates; >=3 satisfactory required) on silicon targets with IRTS1/IRTS2 QC standards, and measured across 4000-500 cm^-1 on a Bruker IR Biotyper (OPUS v8.32).",
+      "locator": "xml:#s2-2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13556242/",
+      "title": "FTIR typing of the emerging NDM-14-producing Klebsiella pneumoniae ST147 clone",
+      "claim": "Spectra underwent vector normalization, Savitzky-Golay second differentiation, and Euclidean average-linkage HCA across lipid, protein, and polysaccharide (1300-800 cm^-1) windows.",
+      "locator": "xml:#s2-3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13556242/",
+      "title": "FTIR typing of the emerging NDM-14-producing Klebsiella pneumoniae ST147 clone",
+      "claim": "Optimal clustering in the 1300-800 cm^-1 polysaccharide window yielded CCC = 0.976, 7 clusters + 20 singletons at custom cutoff 0.165, and 100% sensitivity (30/30) and 97% specificity (33/34) for outbreak NDM-14 ST147 detection (noting internal text contradictions on automatic cutoff 0.566 and replicate averaging).",
+      "locator": "xml:#s3-2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13556242/",
+      "title": "FTIR typing of the emerging NDM-14-producing Klebsiella pneumoniae ST147 clone",
+      "claim": "WGS characterization resolved 19 sequence types across the 64 clinical K. pneumoniae isolates, including 31 total NDM-14 producers (30 outbreak ST147 plus 1 non-outbreak clone).",
+      "locator": "xml:#s3-1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13556242/",
+      "title": "FTIR typing of the emerging NDM-14-producing Klebsiella pneumoniae ST147 clone",
+      "claim": "Against an 18-SNP WGS genomic reference threshold, FTIR achieved ~98.4% sensitivity, >97.8% specificity, and 98.0% overall accuracy (Fig. 4; Table S3).",
+      "locator": "xml:#s3-3-3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13556242/",
+      "title": "FTIR typing of the emerging NDM-14-producing Klebsiella pneumoniae ST147 clone",
+      "claim": "Against the 18-SNP WGS genomic reference threshold, FTIR achieved a Modified Adjusted Rand Index (MARI) of 92.31.",
+      "locator": "xml:#s3-3-5",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Grow isolates 16-20 h at 37 °C in ambient air on Tryptic Soy Agar (TSA), suspend confluent colonies in 50 uL 70% ethanol, vortex until homogeneous, add 50 uL deionized water, spot 15 uL in quadruplicate onto a silicon target alongside IRTS1 and IRTS2 QC standards, dry completely, acquire transmission FTIR spectra (4000-500 cm^-1, ~1 min/spot; >=3/4 passing replicates) on a Bruker IR Biotyper (OPUS v8.32), apply vector normalization and Savitzky-Golay second derivative over the polysaccharide region (1300-800 cm^-1), and cluster by Euclidean average-linkage HCA.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13556242/",
+        "title": "FTIR typing of the emerging NDM-14-producing Klebsiella pneumoniae ST147 clone",
+        "claim": "TSA colonies (16-20 h, 37 °C) were suspended in 50 uL 70% ethanol + 50 uL deionized water, spotted (15 uL, 4 replicates; >=3 satisfactory required) on silicon targets with IRTS1/IRTS2 QC standards, and measured across 4000-500 cm^-1 on a Bruker IR Biotyper (OPUS v8.32).",
+        "locator": "xml:#s2-2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13556242/",
+        "title": "FTIR typing of the emerging NDM-14-producing Klebsiella pneumoniae ST147 clone",
+        "claim": "Spectra underwent vector normalization, Savitzky-Golay second differentiation, and Euclidean average-linkage HCA across lipid, protein, and polysaccharide (1300-800 cm^-1) windows.",
+        "locator": "xml:#s2-3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13556242/",
+        "title": "FTIR typing of the emerging NDM-14-producing Klebsiella pneumoniae ST147 clone",
+        "claim": "Sixty-four clinical carbapenemase-producing K. pneumoniae isolates (including an NDM-14 outbreak cohort) were collected for FTIR typing and WGS comparison.",
+        "locator": "xml:#s2-1",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Whole-cell bacterial mid-infrared vibrational absorbance fingerprint, specifically capsular/cell-wall polysaccharide stretching bands across 1300-800 cm^-1.",
+    "readout": "Dimensionless pairwise Euclidean FTIR spectral distance (spectral axis in cm^-1; custom cutoff 0.165, CCC = 0.976; outbreak cluster C99 achieved 100% sensitivity [30/30] and 97% specificity [33/34]; ~98.4% sensitivity and 98.0% accuracy vs 18-SNP WGS reference).",
+    "interpretation": "Pairwise Euclidean spectral distances below a validated species-specific cutoff indicate closely related surface-polysaccharide/clonal profiles concordant with outbreak clusters, whereas distances above cutoff indicate distinct strain types.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13556242/",
+        "title": "FTIR typing of the emerging NDM-14-producing Klebsiella pneumoniae ST147 clone",
+        "claim": "Spectra underwent vector normalization, Savitzky-Golay second differentiation, and Euclidean average-linkage HCA across lipid, protein, and polysaccharide (1300-800 cm^-1) windows.",
+        "locator": "xml:#s2-3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13556242/",
+        "title": "FTIR typing of the emerging NDM-14-producing Klebsiella pneumoniae ST147 clone",
+        "claim": "WGS characterization resolved 19 sequence types across the 64 clinical K. pneumoniae isolates, including 31 total NDM-14 producers (30 outbreak ST147 plus 1 non-outbreak clone).",
+        "locator": "xml:#s3-1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13556242/",
+        "title": "FTIR typing of the emerging NDM-14-producing Klebsiella pneumoniae ST147 clone",
+        "claim": "Optimal clustering in the 1300-800 cm^-1 polysaccharide window yielded CCC = 0.976, 7 clusters + 20 singletons at custom cutoff 0.165, and 100% sensitivity (30/30) and 97% specificity (33/34) for outbreak NDM-14 ST147 detection (noting internal text contradictions on automatic cutoff 0.566 and replicate averaging).",
+        "locator": "xml:#s3-2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13556242/",
+        "title": "FTIR typing of the emerging NDM-14-producing Klebsiella pneumoniae ST147 clone",
+        "claim": "Against an 18-SNP WGS genomic reference threshold, FTIR achieved ~98.4% sensitivity, >97.8% specificity, and 98.0% overall accuracy (Fig. 4; Table S3).",
+        "locator": "xml:#s3-3-3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13556242/",
+        "title": "FTIR typing of the emerging NDM-14-producing Klebsiella pneumoniae ST147 clone",
+        "claim": "Against the 18-SNP WGS genomic reference threshold, FTIR achieved a Modified Adjusted Rand Index (MARI) of 92.31.",
+        "locator": "xml:#s3-3-5",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Bruker IR Biotyper quality-control standards IRTS1 and IRTS2 included on every analytical run, paired with quadruplicate technical spots requiring >=3/4 satisfactory spectra per isolate.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13556242/",
+          "title": "FTIR typing of the emerging NDM-14-producing Klebsiella pneumoniae ST147 clone",
+          "claim": "TSA colonies (16-20 h, 37 °C) were suspended in 50 uL 70% ethanol + 50 uL deionized water, spotted (15 uL, 4 replicates; >=3 satisfactory required) on silicon targets with IRTS1/IRTS2 QC standards, and measured across 4000-500 cm^-1 on a Bruker IR Biotyper (OPUS v8.32).",
+          "locator": "xml:#s2-2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13556242/",
+          "title": "FTIR typing of the emerging NDM-14-producing Klebsiella pneumoniae ST147 clone",
+          "claim": "Optimal clustering in the 1300-800 cm^-1 polysaccharide window yielded CCC = 0.976, 7 clusters + 20 singletons at custom cutoff 0.165, and 100% sensitivity (30/30) and 97% specificity (33/34) for outbreak NDM-14 ST147 detection (noting internal text contradictions on automatic cutoff 0.566 and replicate averaging).",
+          "locator": "xml:#s3-2",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO commit 800c9d27913158efdf466edf2cd710dbf1ce893f has no whole-cell infrared vibrational fingerprint phenotype class."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Colony loop biomass, target drying temperature/duration, spectral resolution (cm^-1), co-added scans per spot, and Savitzky-Golay filter window/polynomial order are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:37:28Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/ftir-biotyper-whole-cell-typing-assay/2026-12-10T133728Z-assay-microbio-curation-46bcb3.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:12:26Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/ftir-biotyper-whole-cell-typing-assay/2026-12-10T141226Z-assay-microbio-curation-165b0a.yaml"
+    }
+  ]
+}

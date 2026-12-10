@@ -1,0 +1,229 @@
+{
+  "id": "AssayMech:isothermal-microcalorimetry-tam-growth-assay",
+  "name": "TAM III 48-channel isothermal batch microcalorimetry microbial growth and susceptibility assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Monitor real-time microbial metabolic heat production continuously in sterile sealed ampoules at 37 °C for 48 h in a 48-channel TAM III isothermal microcalorimeter to quantify peak heat flow (uW), cumulative heat (J), lag phase (h), heat-derived growth rate (J/h), and minimum heat-inhibitory antimicrobial concentrations (MHIC/MBFC, ug/mL).",
+  "limitations": [
+    "Heat flow integrates total exothermic metabolic activity non-specifically (without distinguishing cell division from maintenance metabolism or organism identity) and requires post-IMC subculturing to separate fungistatic/bacteriostatic inhibition from true cidal killing (MFC/MBEC).",
+    "Evaluated on 10 Candida spp. and 5 Clade I Candida auris isolates; planktonic ampoule fill volume/headspace, thermal equilibration duration before logging, exact growth-curve fitting formula for J/h, which of the 24, 48, or 72 h biofilm pre-maturation durations from sec2dot3 was used for sec2dot4 antifungal testing (and note CBS14916 AMB biofilm MBFC/MBEC is 'n.a.' in Table 4), and replicate SDs in Tables 2 and 4 are omitted.",
+    "Source-internal contradictions: (1) sec2dot4 specifies Sabouraud dextrose broth for planktonic Candida profiling whereas Figs. 1-2 captions state RPMI 1640; (2) sec3dot1 reports Delta-Tmax = 4.19 h between C. lusitaniae and C. albicans vs Table 2's 10.91 - 9.31 = 1.60 h; (3) sec2dot4 tests biofilm AMB up to 16 ug/mL yet Table 4 reports '>8 ug/mL'; (4) Abstract defines MHIC after 24 h vs sec2dot4 24-48 h, and Pmax for haemulonii-complex species stopped at 46 h.",
+    "This record defines an operational calorimetric growth/susceptibility assay and assigns no thermogenic or susceptibility profile to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6958376/",
+      "title": "Thermogenic Characterization and Antifungal Susceptibility of Candida auris by Microcalorimetry",
+      "claim": "Biofilms were cultivated on porous VitraPor glass beads (2-4 mm) for 24, 48, or 72 h, with C. albicans biofilms prepared under the same conditions as a reference control.",
+      "locator": "xml:#sec2dot3-jof-05-00103",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6958376/",
+      "title": "Thermogenic Characterization and Antifungal Susceptibility of Candida auris by Microcalorimetry",
+      "claim": "Planktonic yeasts (5 x 10^5 CFU/mL) and washed drug-treated glass-bead biofilms (in 3 mL RPMI 1640, with uninoculated bead sterility controls) were monitored in triplicate at 37 °C for 48 h in a 48-channel TAM III isothermal microcalorimeter (noting Sabouraud vs Fig. 1-2 RPMI medium conflict).",
+      "locator": "xml:#sec2dot4-jof-05-00103",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6958376/",
+      "title": "Thermogenic Characterization and Antifungal Susceptibility of Candida auris by Microcalorimetry",
+      "claim": "Defines IMC thermogram parameters: Pmax (uW), TTD (time to exceed 10 uW, h), Tmax (h), lag phase (h), cumulative heat Htot (J), and heat-derived growth rate (J/h).",
+      "locator": "xml:#sec2dot5-jof-05-00103",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6958376/",
+      "title": "Thermogenic Characterization and Antifungal Susceptibility of Candida auris by Microcalorimetry",
+      "claim": "Reports species-specific thermogenic profiles across 10 Candida species (Table 2; noting Delta-Tmax arithmetic discrepancy and 46 h endpoint for haemulonii-complex species).",
+      "locator": "xml:#sec3dot1-jof-05-00103",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6958376/",
+      "title": "Thermogenic Characterization and Antifungal Susceptibility of Candida auris by Microcalorimetry",
+      "claim": "Verifies C. albicans ATCC 90028 reference biofilm formation.",
+      "locator": "xml:#sec3dot3-jof-05-00103",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6958376/",
+      "title": "Thermogenic Characterization and Antifungal Susceptibility of Candida auris by Microcalorimetry",
+      "claim": "Reports planktonic and biofilm C. auris susceptibility against untreated growth controls (Table 4: AMB MHIC 0.5 ug/mL, MBFC 8 to >8 ug/mL; FLC MHIC >128 ug/mL, MBFC >256 ug/mL).",
+      "locator": "xml:#sec3dot4-jof-05-00103",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000064",
+      "term_name": "tolerates",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO tolerates captures planktonic and biofilm antifungal non-inhibition/resistance indicated by persistent metabolic heat flow at elevated drug concentrations.",
+          "locator": "/graphs/0/nodes/1513",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000065",
+      "term_name": "does not tolerate",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO does not tolerate captures antifungal growth/metabolic inhibition (susceptibility) quantified via heat-flow suppression (MHIC/MBFC in ug/mL) in isothermal microcalorimetry.",
+          "locator": "/graphs/0/nodes/1514",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Inoculate sterile microcalorimetry ampoules with 5 x 10^5 CFU/mL planktonic yeast suspension (with or without twofold antifungal dilutions in RPMI 1640) or washed 24-h drug-exposed porous glass-bead biofilms in 3 mL fresh RPMI 1640 (with uninoculated glass-bead sterility controls and drug-free growth controls), seal and monitor heat flow continuously at 37 °C for 48 h in triplicate in a 48-channel TAM III microcalorimeter, extracting Pmax (uW), TTD (>10 uW, h), Tmax (h), lag phase (h), Htot (J), heat-derived growth rate (J/h), and MHIC/MBFC (ug/mL).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6958376/",
+        "title": "Thermogenic Characterization and Antifungal Susceptibility of Candida auris by Microcalorimetry",
+        "claim": "Planktonic yeasts (5 x 10^5 CFU/mL) and washed drug-treated glass-bead biofilms (in 3 mL RPMI 1640, with uninoculated bead sterility controls) were monitored in triplicate at 37 °C for 48 h in a 48-channel TAM III isothermal microcalorimeter (noting Sabouraud vs Fig. 1-2 RPMI medium conflict).",
+        "locator": "xml:#sec2dot4-jof-05-00103",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6958376/",
+        "title": "Thermogenic Characterization and Antifungal Susceptibility of Candida auris by Microcalorimetry",
+        "claim": "Biofilms were cultivated on porous VitraPor glass beads (2-4 mm) for 24, 48, or 72 h, with C. albicans biofilms prepared under the same conditions as a reference control.",
+        "locator": "xml:#sec2dot3-jof-05-00103",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6958376/",
+        "title": "Thermogenic Characterization and Antifungal Susceptibility of Candida auris by Microcalorimetry",
+        "claim": "Defines IMC thermogram parameters: Pmax (uW), TTD (time to exceed 10 uW, h), Tmax (h), lag phase (h), cumulative heat Htot (J), and heat-derived growth rate (J/h).",
+        "locator": "xml:#sec2dot5-jof-05-00103",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Continuous exothermic microbial metabolic heat flow (uW) and cumulative heat production (J) inside sealed isothermal ampoules at 37 °C.",
+    "readout": "Peak heat flow Pmax in uW, total heat Htot in J, lag phase/TTD/Tmax in h, heat-derived growth rate in J/h (Table 2: e.g., C. auris CBS14916 Pmax 65.1 uW, Htot 5.27 J, mu 0.23 J/h; C. albicans ATCC 90028 Pmax 108.1 uW, Htot 5.02 J, mu 0.38 J/h), and MHIC/MBFC in ug/mL (Table 4: AMB MHIC 0.5 ug/mL, MBFC 8 to >8 ug/mL; FLC >128/>256 ug/mL).",
+    "unit": "uW",
+    "interpretation": "Continuous heat-flow thermograms above the 10 uW detection threshold and sterile blank baseline track real-time planktonic and biofilm metabolic kinetics; suppression of heat flow defines MHIC/MBFC while post-calorimetry colony plating verifies cidality (MFC/MBEC).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6958376/",
+        "title": "Thermogenic Characterization and Antifungal Susceptibility of Candida auris by Microcalorimetry",
+        "claim": "Planktonic yeasts (5 x 10^5 CFU/mL) and washed drug-treated glass-bead biofilms (in 3 mL RPMI 1640, with uninoculated bead sterility controls) were monitored in triplicate at 37 °C for 48 h in a 48-channel TAM III isothermal microcalorimeter (noting Sabouraud vs Fig. 1-2 RPMI medium conflict).",
+        "locator": "xml:#sec2dot4-jof-05-00103",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6958376/",
+        "title": "Thermogenic Characterization and Antifungal Susceptibility of Candida auris by Microcalorimetry",
+        "claim": "Defines IMC thermogram parameters: Pmax (uW), TTD (time to exceed 10 uW, h), Tmax (h), lag phase (h), cumulative heat Htot (J), and heat-derived growth rate (J/h).",
+        "locator": "xml:#sec2dot5-jof-05-00103",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6958376/",
+        "title": "Thermogenic Characterization and Antifungal Susceptibility of Candida auris by Microcalorimetry",
+        "claim": "Reports species-specific thermogenic profiles across 10 Candida species (Table 2; noting Delta-Tmax arithmetic discrepancy and 46 h endpoint for haemulonii-complex species).",
+        "locator": "xml:#sec3dot1-jof-05-00103",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6958376/",
+        "title": "Thermogenic Characterization and Antifungal Susceptibility of Candida auris by Microcalorimetry",
+        "claim": "Reports planktonic and biofilm C. auris susceptibility against untreated growth controls (Table 4: AMB MHIC 0.5 ug/mL, MBFC 8 to >8 ug/mL; FLC MHIC >128 ug/mL, MBFC >256 ug/mL).",
+        "locator": "xml:#sec3dot4-jof-05-00103",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Uninoculated porous glass beads in 3 mL RPMI 1640 serving as the biofilm microcalorimetry sterility blank control.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6958376/",
+          "title": "Thermogenic Characterization and Antifungal Susceptibility of Candida auris by Microcalorimetry",
+          "claim": "Planktonic yeasts (5 x 10^5 CFU/mL) and washed drug-treated glass-bead biofilms (in 3 mL RPMI 1640, with uninoculated bead sterility controls) were monitored in triplicate at 37 °C for 48 h in a 48-channel TAM III isothermal microcalorimeter (noting Sabouraud vs Fig. 1-2 RPMI medium conflict).",
+          "locator": "xml:#sec2dot4-jof-05-00103",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "Untreated antifungal-free growth controls (GC) for planktonic and biofilm susceptibility curves and C. albicans ATCC 90028 as biofilm-forming reference control.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6958376/",
+          "title": "Thermogenic Characterization and Antifungal Susceptibility of Candida auris by Microcalorimetry",
+          "claim": "Biofilms were cultivated on porous VitraPor glass beads (2-4 mm) for 24, 48, or 72 h, with C. albicans biofilms prepared under the same conditions as a reference control.",
+          "locator": "xml:#sec2dot3-jof-05-00103",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6958376/",
+          "title": "Thermogenic Characterization and Antifungal Susceptibility of Candida auris by Microcalorimetry",
+          "claim": "Verifies C. albicans ATCC 90028 reference biofilm formation.",
+          "locator": "xml:#sec3dot3-jof-05-00103",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6958376/",
+          "title": "Thermogenic Characterization and Antifungal Susceptibility of Candida auris by Microcalorimetry",
+          "claim": "Reports planktonic and biofilm C. auris susceptibility against untreated growth controls (Table 4: AMB MHIC 0.5 ug/mL, MBFC 8 to >8 ug/mL; FLC MHIC >128 ug/mL, MBFC >256 ug/mL).",
+          "locator": "xml:#sec3dot4-jof-05-00103",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No uninoculated sterile broth ampoule blank was reported for planktonic thermogenic profiling or planktonic antifungal IMC runs."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Planktonic ampoule liquid/headspace volumes, pre-measurement thermal equilibration duration, exact mathematical formula for J/h growth rate, sonication parameters for post-IMC MBEC recovery, and triplicate SD values in Tables 2 and 4 are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:38:53Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/isothermal-microcalorimetry-tam-growth-assay/2026-12-10T133853Z-assay-microbio-curation-2ddd4d.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:13:28Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/isothermal-microcalorimetry-tam-growth-assay/2026-12-10T141328Z-assay-microbio-curation-1bb6aa.yaml"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source_id": "garcia-2026-pmc13040789",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13040789/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#S2.SS1.SSS1": {
+      "section_title": "Revival of consortia from glycerol stock",
+      "facts": [
+        "Defines Bushnell-Haas mineral salts medium (per L: 0.2 g MgSO4, 0.02 g CaCl2, 1.0 g KH2PO4, 1.0 g K2HPO4, 1.0 g (NH4)2SO4, 0.05 g FeCl3)."
+      ]
+    },
+    "xml:#S2.SS2.SSS1": {
+      "section_title": "2,6-DCPIP assay",
+      "facts": [
+        "Washed cells (OD600 = 1.0; 80 uL) were incubated at 37 °C in 800 uL Bushnell-Haas + 50 uL 2,6-DCPIP (37.5 ug/mL) + 5 uL diesel, hexane, hexadecane, or xylene alongside cell-free negative controls, measuring supernatant A609 on a BIOBASE UV-Vis spectrophotometer."
+      ]
+    },
+    "xml:#S3.SS2": {
+      "section_title": "Hydrocarbon degradation efficiencies",
+      "facts": [
+        "Table 1 reports 66.86%-93.06% DCPIP decolorization across four hydrocarbons over 4-25 days for 11 top isolates."
+      ]
+    },
+    "xml:#S4": {
+      "section_title": "Discussion",
+      "facts": [
+        "Discussion explicitly cautions that 2,6-DCPIP reflects enzymatic redox potential rather than quantitative hydrocarbon removal and requires GC-MS validation."
+      ]
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/bacteriocin-cfs-agar-well-diffusion-assay.yaml",
+    "slug": "bacteriocin-cfs-agar-well-diffusion-assay"
+  },
+  "session": {
+    "id": "2026-12-10T133347Z-assay-microbio-curation-38ca64",
+    "timestamp": "2026-12-10T13:33:47Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "details": "Author Wave 2 operational microbiology characterization assay AssayMech:bacteriocin-cfs-agar-well-diffusion-assay (pH-neutralized, heat- and catalase-treated CFS agar well-diffusion bacteriocin screening assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC6852909/ and pinned METPO metadata."
+    }
+  ]
+}

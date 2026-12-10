@@ -1,0 +1,231 @@
+{
+  "id": "AssayMech:abts-spectrophotometric-laccase-assay",
+  "name": "ABTS 420 nm spectrophotometric laccase oxidation assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify microbial laccase phenol-oxidase activity in 1.0 mL reactions containing 1.0 mM ABTS in 50 mM sodium acetate buffer (pH 4.5) at 25 °C for 3 min by measuring oxidized ABTS radical-cation formation at 420 nm (epsilon = 36,000 M^-1 cm^-1) with enzyme-free carrier blanks.",
+  "limitations": [
+    "The primary study evaluated a single ultrafiltered crude fungal extract (Trametes trogii grown on walnut shells) free and immobilized on synthetic magnetic microspheres; authors explicitly disclose missing post-immobilization protein mass balance preventing specific-activity or kcat comparison and unestablished analytical detection limits.",
+    "UV-Vis spectrophotometer model, cuvette path length, and separate enzyme-free buffer + ABTS auto-oxidation or boiled-enzyme controls are not specified.",
+    "Source-internal issues: sec2dot5 states '10 uL of free or immobilized laccase preparation' without giving microsphere concentration (whereas sec2dot6 uses 1 mg microspheres in 100 uL), and apparent Km 95% CIs in Table 2 exceed the point estimates (0.017 +/- 0.038 mM and 0.031 +/- 0.067 mM).",
+    "This record defines an operational spectrophotometric oxidoreductase assay and assigns no laccase activity to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808019/",
+      "title": "Magnetic Polymeric Hybrid Microspheres as Adsorbent Supports for Laccase Immobilization",
+      "claim": "Defines the exact volumetric laccase activity formula U mL^-1 = (Delta A420 * Vt * 10^3) / (epsilon420 * l * t * Ve) and specifies the ultrafiltered/diafiltered crude laccase stock (25 U mL^-1, 3.0 mg mL^-1 total protein).",
+      "locator": "xml:#sec2dot3-polymers-18-02821",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808019/",
+      "title": "Magnetic Polymeric Hybrid Microspheres as Adsorbent Supports for Laccase Immobilization",
+      "claim": "Crude laccase from 10-day 25 °C Trametes trogii walnut-shell solid-state fermentation was ultrafiltered/diafiltered (10 kDa MWCO, 0.1 M sodium acetate buffer pH 4.5) and stored at 4 °C until use.",
+      "locator": "xml:#sec2dot4-polymers-18-02821",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808019/",
+      "title": "Magnetic Polymeric Hybrid Microspheres as Adsorbent Supports for Laccase Immobilization",
+      "claim": "Standard 1.0 mL assays combined 100 uL 10 mM ABTS, 890 uL 50 mM sodium acetate buffer (pH 4.5), and 10 uL enzyme preparation at 25 °C for 3 min, monitored at 420 nm (epsilon = 36,000 M^-1 cm^-1) with enzyme-free hybrid microsphere blanks; discloses missing post-immobilization protein mass balance.",
+      "locator": "xml:#sec2dot5-polymers-18-02821",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808019/",
+      "title": "Magnetic Polymeric Hybrid Microspheres as Adsorbent Supports for Laccase Immobilization",
+      "claim": "pH (3.0-6.0), kinetic (0.001-0.1 mM final ABTS using 100 uL free enzyme or 100 uL suspension containing 1 mg microspheres + 800 uL buffer + 100 uL ABTS), thermal (20-70 °C, 2 h), and 30-day storage stability assays used the 25 °C 3-min ABTS protocol.",
+      "locator": "xml:#sec2dot6-polymers-18-02821",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808019/",
+      "title": "Magnetic Polymeric Hybrid Microspheres as Adsorbent Supports for Laccase Immobilization",
+      "claim": "Table 2 reports apparent kinetic parameters (free Vmax 1.22 +/- 0.148 U mL^-1, Km 0.017 +/- 0.038 mM; immobilized Vmax 0.825 +/- 0.158 U mL^-1, Km 0.031 +/- 0.067 mM, noting wide Km confidence intervals).",
+      "locator": "xml:#sec3dot5-polymers-18-02821",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808019/",
+      "title": "Magnetic Polymeric Hybrid Microspheres as Adsorbent Supports for Laccase Immobilization",
+      "claim": "Relative residual ABTS activity peaked near pH 5.0 and retained 55.7% (immobilized) vs 24.2% (free) after 30 days at 4 °C, explicitly disclosing that analytical detection and quantification limits (LOD/LOQ) were not independently established.",
+      "locator": "xml:#sec3dot6-polymers-18-02821",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808019/",
+      "title": "Magnetic Polymeric Hybrid Microspheres as Adsorbent Supports for Laccase Immobilization",
+      "claim": "Confirms enzyme-free hybrid microsphere blanks were used to account for support-related background contributions and notes future protein-loading quantification.",
+      "locator": "xml:#sec3dot7-polymers-18-02821",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808019/",
+      "title": "Magnetic Polymeric Hybrid Microspheres as Adsorbent Supports for Laccase Immobilization",
+      "claim": "Specifies triplicate experimental measurements (n = 3) for enzymatic activity and stability evaluations.",
+      "locator": "xml:#sec2dot8-polymers-18-02821",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000016",
+      "term_name": "oxidizes",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO oxidizes captures laccase-catalyzed one-electron oxidation of ABTS to the green ABTS radical cation monitored at 420 nm.",
+          "locator": "/graphs/0/nodes/1471",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000302",
+      "term_name": "shows activity of",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO shows activity of captures fungal/microbial laccase enzymatic activity quantified in U mL^-1 using ABTS at pH 4.5.",
+          "locator": "/graphs/0/nodes/1561",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Prepare 1.0 mL standard reactions containing 890 uL 50 mM sodium acetate buffer (pH 4.5), 100 uL 10 mM ABTS (1.0 mM final), and 10 uL ultrafiltered T. trogii crude laccase or immobilized preparation; react at 25 °C for 3 min in triplicate, monitor oxidized ABTS at 420 nm (epsilon = 36,000 M^-1 cm^-1) with enzyme-free hybrid microsphere blanks, and compute activity as U mL^-1 (1 U = 1 umol ABTS min^-1); vary final ABTS across 0.001-0.1 mM for apparent Michaelis-Menten kinetics (kinetic reactions in sec2dot6 use 100 uL free enzyme or 100 uL suspension containing 1 mg microspheres + 800 uL buffer + 100 uL ABTS).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808019/",
+        "title": "Magnetic Polymeric Hybrid Microspheres as Adsorbent Supports for Laccase Immobilization",
+        "claim": "Standard 1.0 mL assays combined 100 uL 10 mM ABTS, 890 uL 50 mM sodium acetate buffer (pH 4.5), and 10 uL enzyme preparation at 25 °C for 3 min, monitored at 420 nm (epsilon = 36,000 M^-1 cm^-1) with enzyme-free hybrid microsphere blanks; discloses missing post-immobilization protein mass balance.",
+        "locator": "xml:#sec2dot5-polymers-18-02821",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808019/",
+        "title": "Magnetic Polymeric Hybrid Microspheres as Adsorbent Supports for Laccase Immobilization",
+        "claim": "Crude laccase from 10-day 25 °C Trametes trogii walnut-shell solid-state fermentation was ultrafiltered/diafiltered (10 kDa MWCO, 0.1 M sodium acetate buffer pH 4.5) and stored at 4 °C until use.",
+        "locator": "xml:#sec2dot4-polymers-18-02821",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808019/",
+        "title": "Magnetic Polymeric Hybrid Microspheres as Adsorbent Supports for Laccase Immobilization",
+        "claim": "pH (3.0-6.0), kinetic (0.001-0.1 mM final ABTS using 100 uL free enzyme or 100 uL suspension containing 1 mg microspheres + 800 uL buffer + 100 uL ABTS), thermal (20-70 °C, 2 h), and 30-day storage stability assays used the 25 °C 3-min ABTS protocol.",
+        "locator": "xml:#sec2dot6-polymers-18-02821",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808019/",
+        "title": "Magnetic Polymeric Hybrid Microspheres as Adsorbent Supports for Laccase Immobilization",
+        "claim": "Specifies triplicate experimental measurements (n = 3) for enzymatic activity and stability evaluations.",
+        "locator": "xml:#sec2dot8-polymers-18-02821",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Laccase-catalyzed oxidation of 2,2'-azino-bis(3-ethylbenzothiazoline-6-sulfonic acid) (ABTS) to the ABTS radical cation at pH 4.5.",
+    "readout": "Absorbance increase at 420 nm converted via epsilon420 = 36,000 M^-1 cm^-1 to volumetric laccase activity in U mL^-1 (crude stock 25 U mL^-1; kinetic apparent Vmax 1.22 +/- 0.148 U mL^-1 free and 0.825 +/- 0.158 U mL^-1 immobilized in Table 2; relative stability in %).",
+    "unit": "U mL-1",
+    "interpretation": "Linear absorbance increase at 420 nm above enzyme-free blank controls quantifies ABTS-oxidizing laccase activity (1 U = 1 umol ABTS oxidized/min); because peroxidases can also oxidize ABTS in the presence of H2O2, H2O2-free conditions distinguish laccase catalysis.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808019/",
+        "title": "Magnetic Polymeric Hybrid Microspheres as Adsorbent Supports for Laccase Immobilization",
+        "claim": "Standard 1.0 mL assays combined 100 uL 10 mM ABTS, 890 uL 50 mM sodium acetate buffer (pH 4.5), and 10 uL enzyme preparation at 25 °C for 3 min, monitored at 420 nm (epsilon = 36,000 M^-1 cm^-1) with enzyme-free hybrid microsphere blanks; discloses missing post-immobilization protein mass balance.",
+        "locator": "xml:#sec2dot5-polymers-18-02821",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808019/",
+        "title": "Magnetic Polymeric Hybrid Microspheres as Adsorbent Supports for Laccase Immobilization",
+        "claim": "Defines the exact volumetric laccase activity formula U mL^-1 = (Delta A420 * Vt * 10^3) / (epsilon420 * l * t * Ve) and specifies the ultrafiltered/diafiltered crude laccase stock (25 U mL^-1, 3.0 mg mL^-1 total protein).",
+        "locator": "xml:#sec2dot3-polymers-18-02821",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808019/",
+        "title": "Magnetic Polymeric Hybrid Microspheres as Adsorbent Supports for Laccase Immobilization",
+        "claim": "Table 2 reports apparent kinetic parameters (free Vmax 1.22 +/- 0.148 U mL^-1, Km 0.017 +/- 0.038 mM; immobilized Vmax 0.825 +/- 0.158 U mL^-1, Km 0.031 +/- 0.067 mM, noting wide Km confidence intervals).",
+        "locator": "xml:#sec3dot5-polymers-18-02821",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808019/",
+        "title": "Magnetic Polymeric Hybrid Microspheres as Adsorbent Supports for Laccase Immobilization",
+        "claim": "Relative residual ABTS activity peaked near pH 5.0 and retained 55.7% (immobilized) vs 24.2% (free) after 30 days at 4 °C, explicitly disclosing that analytical detection and quantification limits (LOD/LOQ) were not independently established.",
+        "locator": "xml:#sec3dot6-polymers-18-02821",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Blank measurements containing enzyme-free P(VBA-co-DVB)/Fe3O4-TiO2 hybrid microspheres included to correct support-related background absorbance at 420 nm.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808019/",
+          "title": "Magnetic Polymeric Hybrid Microspheres as Adsorbent Supports for Laccase Immobilization",
+          "claim": "Standard 1.0 mL assays combined 100 uL 10 mM ABTS, 890 uL 50 mM sodium acetate buffer (pH 4.5), and 10 uL enzyme preparation at 25 °C for 3 min, monitored at 420 nm (epsilon = 36,000 M^-1 cm^-1) with enzyme-free hybrid microsphere blanks; discloses missing post-immobilization protein mass balance.",
+          "locator": "xml:#sec2dot5-polymers-18-02821",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808019/",
+          "title": "Magnetic Polymeric Hybrid Microspheres as Adsorbent Supports for Laccase Immobilization",
+          "claim": "Confirms enzyme-free hybrid microsphere blanks were used to account for support-related background contributions and notes future protein-loading quantification.",
+          "locator": "xml:#sec3dot7-polymers-18-02821",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No separate free-enzyme buffer + ABTS auto-oxidation blank or heat-inactivated crude-extract negative control was explicitly described."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "UV-Vis spectrophotometer make/model, cuvette path length l, immobilized microsphere suspension concentration in sec2dot5, post-immobilization protein mass balance, and analytical detection/quantification limits are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:31:44Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/abts-spectrophotometric-laccase-assay/2026-12-10T133144Z-assay-microbio-curation-2ed43a.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:09:20Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/abts-spectrophotometric-laccase-assay/2026-12-10T140920Z-assay-microbio-curation-120d11.yaml"
+    }
+  ]
+}

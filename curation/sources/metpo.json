@@ -2,6 +2,160 @@
   "source_id": "metpo",
   "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
   "locators": {
+    "/graphs/0/nodes/702": {
+      "id": "https://w3id.org/metpo/1000127",
+      "lbl": "GC content",
+      "type": "CLASS",
+      "meta": {
+        "definition": {
+          "val": "A quality that is describing the percentage of guanine and cytosine nucleotides in genomic DNA, calculated as the ratio of GC base pairs to total base pairs.",
+          "meta": {
+            "basicPropertyValues": [
+              {
+                "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                "val": "https://purl.dsmz.de/schema/GCContent"
+              }
+            ]
+          }
+        },
+        "synonyms": [
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "GC percentage",
+            "meta": {
+              "basicPropertyValues": [
+                {
+                  "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                  "val": "https://metatraits.embl.de/"
+                }
+              ]
+            }
+          }
+        ],
+        "basicPropertyValues": [
+          {
+            "pred": "http://purl.obolibrary.org/obo/IAO_0000117",
+            "val": "Luke Wang"
+          }
+        ]
+      }
+    },
+    "/graphs/0/nodes/1004": {
+      "id": "https://w3id.org/metpo/1000429",
+      "lbl": "GC low",
+      "type": "CLASS",
+      "meta": {
+        "synonyms": [
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "GC_<=42.65",
+            "meta": {
+              "basicPropertyValues": [
+                {
+                  "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                  "val": "https://ordar.otelo.univ-lorraine.fr/files/ORDAR-53/BactoTraits_databaseV2_Jun2022.csv"
+                }
+              ]
+            }
+          }
+        ],
+        "basicPropertyValues": [
+          {
+            "pred": "https://w3id.org/metpo/range_max",
+            "val": "42.65"
+          }
+        ]
+      }
+    },
+    "/graphs/0/nodes/1005": {
+      "id": "https://w3id.org/metpo/1000430",
+      "lbl": "GC mid1",
+      "type": "CLASS",
+      "meta": {
+        "synonyms": [
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "GC_42.65_57.0",
+            "meta": {
+              "basicPropertyValues": [
+                {
+                  "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                  "val": "https://ordar.otelo.univ-lorraine.fr/files/ORDAR-53/BactoTraits_databaseV2_Jun2022.csv"
+                }
+              ]
+            }
+          }
+        ],
+        "basicPropertyValues": [
+          {
+            "pred": "https://w3id.org/metpo/range_max",
+            "val": "57"
+          },
+          {
+            "pred": "https://w3id.org/metpo/range_min",
+            "val": "42.65"
+          }
+        ]
+      }
+    },
+    "/graphs/0/nodes/1006": {
+      "id": "https://w3id.org/metpo/1000431",
+      "lbl": "GC mid2",
+      "type": "CLASS",
+      "meta": {
+        "synonyms": [
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "GC_57.0_66.3",
+            "meta": {
+              "basicPropertyValues": [
+                {
+                  "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                  "val": "https://ordar.otelo.univ-lorraine.fr/files/ORDAR-53/BactoTraits_databaseV2_Jun2022.csv"
+                }
+              ]
+            }
+          }
+        ],
+        "basicPropertyValues": [
+          {
+            "pred": "https://w3id.org/metpo/range_max",
+            "val": "66.3"
+          },
+          {
+            "pred": "https://w3id.org/metpo/range_min",
+            "val": "57"
+          }
+        ]
+      }
+    },
+    "/graphs/0/nodes/1007": {
+      "id": "https://w3id.org/metpo/1000432",
+      "lbl": "GC high",
+      "type": "CLASS",
+      "meta": {
+        "synonyms": [
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "GC_>66.3",
+            "meta": {
+              "basicPropertyValues": [
+                {
+                  "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                  "val": "https://ordar.otelo.univ-lorraine.fr/files/ORDAR-53/BactoTraits_databaseV2_Jun2022.csv"
+                }
+              ]
+            }
+          }
+        ],
+        "basicPropertyValues": [
+          {
+            "pred": "https://w3id.org/metpo/range_min",
+            "val": "66.3"
+          }
+        ]
+      }
+    },
     "/graphs/0/nodes/1105": {
       "id": "https://w3id.org/metpo/1000531",
       "lbl": "pH phenotype with numerical limits",
@@ -204,6 +358,52 @@
                 }
               ]
             }
+          }
+        ]
+      }
+    },
+    "/graphs/0/nodes/1141": {
+      "id": "https://w3id.org/metpo/1000631",
+      "lbl": "trophic type",
+      "type": "CLASS",
+      "meta": {
+        "definition": {
+          "val": "A phenotype that is describing how an organism obtains carbon and energy for growth and metabolism."
+        },
+        "synonyms": [
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "Physiology and metabolism.nutrition type.type",
+            "meta": {
+              "basicPropertyValues": [
+                {
+                  "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                  "val": "https://bacdive.dsmz.de/"
+                }
+              ]
+            }
+          },
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "nutritional type"
+          },
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "pathways",
+            "meta": {
+              "basicPropertyValues": [
+                {
+                  "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                  "val": "https://github.com/jmadin/bacteria_archaea_traits"
+                }
+              ]
+            }
+          }
+        ],
+        "basicPropertyValues": [
+          {
+            "pred": "http://purl.obolibrary.org/obo/IAO_0000117",
+            "val": "Luke Wang"
           }
         ]
       }
@@ -698,6 +898,138 @@
         ]
       }
     },
+    "/graphs/0/nodes/1221": {
+      "id": "https://w3id.org/metpo/1000801",
+      "lbl": "Aerobic respiration",
+      "type": "CLASS",
+      "meta": {
+        "definition": {
+          "val": "A respiration in which molecular oxygen serves as the terminal electron acceptor in the electron transport chain, generating ATP through oxidative phosphorylation with water as the final product.",
+          "meta": {
+            "basicPropertyValues": [
+              {
+                "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                "val": "http://purl.obolibrary.org/obo/GO_0009060"
+              }
+            ]
+          }
+        },
+        "synonyms": [
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "Oxic respiration"
+          },
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "Oxygen respiration"
+          }
+        ],
+        "basicPropertyValues": [
+          {
+            "pred": "http://purl.obolibrary.org/obo/IAO_0000117",
+            "val": "Jed Dongjin Kim-Ozaeta"
+          }
+        ]
+      }
+    },
+    "/graphs/0/nodes/1222": {
+      "id": "https://w3id.org/metpo/1000802",
+      "lbl": "Anaerobic respiration",
+      "type": "CLASS",
+      "meta": {
+        "definition": {
+          "val": "A respiration in which an organism uses electron acceptors other than oxygen for energy production.",
+          "meta": {
+            "basicPropertyValues": [
+              {
+                "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                "val": "http://purl.obolibrary.org/obo/GO_0009061"
+              }
+            ]
+          }
+        },
+        "synonyms": [
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "Anoxic respiration"
+          },
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "Dissimilatory respiration (non-O2)"
+          }
+        ]
+      }
+    },
+    "/graphs/0/nodes/1226": {
+      "id": "https://w3id.org/metpo/1000806",
+      "lbl": "Disproportionation",
+      "type": "CLASS",
+      "meta": {
+        "definition": {
+          "val": "A metabolism in which a single substrate simultaneously undergoes both oxidation and reduction reactions, with part of the substrate serving as the electron donor and another part serving as the electron acceptor."
+        },
+        "basicPropertyValues": [
+          {
+            "pred": "http://purl.obolibrary.org/obo/IAO_0000117",
+            "val": "Jed Dongjin Kim-Ozaeta"
+          }
+        ]
+      }
+    },
+    "/graphs/0/nodes/1264": {
+      "id": "https://w3id.org/metpo/1000844",
+      "lbl": "Methanogenesis",
+      "type": "CLASS",
+      "meta": {
+        "definition": {
+          "val": "A metabolism in which methane is produced as the primary end product through the reduction of carbon-containing compounds, formate, methanol, or acetate, exclusively performed by methanogenic archaea under strictly anaerobic conditions.",
+          "meta": {
+            "basicPropertyValues": [
+              {
+                "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                "val": "http://purl.obolibrary.org/obo/GO_0015948"
+              }
+            ]
+          }
+        },
+        "synonyms": [
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "Biological methanation"
+          },
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "Biomethanation"
+          },
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "Carbonate respiration"
+          },
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "methanogenesis",
+            "meta": {
+              "basicPropertyValues": [
+                {
+                  "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                  "val": "https://github.com/jmadin/bacteria_archaea_traits"
+                }
+              ]
+            }
+          }
+        ],
+        "basicPropertyValues": [
+          {
+            "pred": "http://purl.obolibrary.org/obo/IAO_0000117",
+            "val": "Jed Dongjin Kim-Ozaeta"
+          },
+          {
+            "pred": "http://purl.obolibrary.org/obo/IAO_0000117",
+            "val": "Luke Wang"
+          }
+        ]
+      }
+    },
     "/graphs/0/nodes/1290": {
       "id": "https://w3id.org/metpo/1000870",
       "lbl": "sporulation",
@@ -1030,6 +1362,45 @@
         ]
       }
     },
+    "/graphs/0/nodes/1399": {
+      "id": "https://w3id.org/metpo/1005001",
+      "lbl": "nitrification",
+      "type": "CLASS",
+      "meta": {
+        "definition": {
+          "val": "A biological process in which ammonia is oxidized to nitrite (ammonia oxidation) and nitrite is oxidized to nitrate (nitrite oxidation), in two steps.",
+          "meta": {
+            "basicPropertyValues": [
+              {
+                "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                "val": "http://purl.obolibrary.org/obo/GO_0019329"
+              },
+              {
+                "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                "val": "http://purl.obolibrary.org/obo/GO_0019332"
+              }
+            ]
+          }
+        },
+        "comments": [
+          "MetaTraits maps to OMIT:0027217 (wrong ontology). Correct GO terms are GO:0019329 (ammonia oxidation) and GO:0019332 (nitrite oxidation)."
+        ],
+        "synonyms": [
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "nitrification",
+            "meta": {
+              "basicPropertyValues": [
+                {
+                  "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                  "val": "https://metatraits.embl.de/"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
     "/graphs/0/nodes/1400": {
       "id": "https://w3id.org/metpo/1005010",
       "lbl": "indole test",
@@ -1278,6 +1649,38 @@
         "definition": {
           "val": "A phenotype in which an organism does not lyse red blood cells."
         }
+      }
+    },
+    "/graphs/0/nodes/1420": {
+      "id": "https://w3id.org/metpo/1005038",
+      "lbl": "denitrification",
+      "type": "CLASS",
+      "meta": {
+        "definition": {
+          "val": "A biological process in which nitrate or nitrite is reduced to gaseous nitrogen compounds (NO, N2O, or N2) under anaerobic or microaerobic conditions.",
+          "meta": {
+            "basicPropertyValues": [
+              {
+                "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                "val": "http://purl.obolibrary.org/obo/GO_0019333"
+              }
+            ]
+          }
+        },
+        "synonyms": [
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "denitrification pathway",
+            "meta": {
+              "basicPropertyValues": [
+                {
+                  "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                  "val": "https://metatraits.embl.de/"
+                }
+              ]
+            }
+          }
+        ]
       }
     },
     "/graphs/0/nodes/1421": {
@@ -2039,6 +2442,28 @@
         ]
       }
     },
+    "/graphs/0/nodes/1457": {
+      "id": "https://w3id.org/metpo/2000002",
+      "lbl": "assimilates",
+      "type": "PROPERTY",
+      "propertyType": "OBJECT",
+      "meta": {
+        "synonyms": [
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "assimilation",
+            "meta": {
+              "basicPropertyValues": [
+                {
+                  "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                  "val": "https://bacdive.dsmz.de/"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
     "/graphs/0/nodes/1458": {
       "id": "https://w3id.org/metpo/2000003",
       "lbl": "builds acid from",
@@ -2127,6 +2552,94 @@
         ]
       }
     },
+    "/graphs/0/nodes/1462": {
+      "id": "https://w3id.org/metpo/2000007",
+      "lbl": "degrades",
+      "type": "PROPERTY",
+      "propertyType": "OBJECT",
+      "meta": {
+        "synonyms": [
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "degradation",
+            "meta": {
+              "basicPropertyValues": [
+                {
+                  "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                  "val": "https://bacdive.dsmz.de/"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "/graphs/0/nodes/1463": {
+      "id": "https://w3id.org/metpo/2000008",
+      "lbl": "uses as electron acceptor",
+      "type": "PROPERTY",
+      "propertyType": "OBJECT",
+      "meta": {
+        "synonyms": [
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "electron acceptor",
+            "meta": {
+              "basicPropertyValues": [
+                {
+                  "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                  "val": "https://bacdive.dsmz.de/"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "/graphs/0/nodes/1464": {
+      "id": "https://w3id.org/metpo/2000009",
+      "lbl": "uses as electron donor",
+      "type": "PROPERTY",
+      "propertyType": "OBJECT",
+      "meta": {
+        "synonyms": [
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "electron donor",
+            "meta": {
+              "basicPropertyValues": [
+                {
+                  "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                  "val": "https://bacdive.dsmz.de/"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "/graphs/0/nodes/1465": {
+      "id": "https://w3id.org/metpo/2000010",
+      "lbl": "uses as energy source",
+      "type": "PROPERTY",
+      "propertyType": "OBJECT",
+      "meta": {
+        "synonyms": [
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "energy source",
+            "meta": {
+              "basicPropertyValues": [
+                {
+                  "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                  "val": "https://bacdive.dsmz.de/"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
     "/graphs/0/nodes/1466": {
       "id": "https://w3id.org/metpo/2000011",
       "lbl": "ferments",
@@ -2193,6 +2706,28 @@
         ]
       }
     },
+    "/graphs/0/nodes/1469": {
+      "id": "https://w3id.org/metpo/2000014",
+      "lbl": "uses as nitrogen source",
+      "type": "PROPERTY",
+      "propertyType": "OBJECT",
+      "meta": {
+        "synonyms": [
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "nitrogen source",
+            "meta": {
+              "basicPropertyValues": [
+                {
+                  "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                  "val": "https://bacdive.dsmz.de/"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
     "/graphs/0/nodes/1471": {
       "id": "https://w3id.org/metpo/2000016",
       "lbl": "oxidizes",
@@ -2237,6 +2772,28 @@
         ]
       }
     },
+    "/graphs/0/nodes/1473": {
+      "id": "https://w3id.org/metpo/2000018",
+      "lbl": "requires for growth",
+      "type": "PROPERTY",
+      "propertyType": "OBJECT",
+      "meta": {
+        "synonyms": [
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "required for growth",
+            "meta": {
+              "basicPropertyValues": [
+                {
+                  "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                  "val": "https://bacdive.dsmz.de/"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
     "/graphs/0/nodes/1474": {
       "id": "https://w3id.org/metpo/2000019",
       "lbl": "uses for respiration",
@@ -2247,6 +2804,28 @@
           {
             "pred": "hasRelatedSynonym",
             "val": "respiration",
+            "meta": {
+              "basicPropertyValues": [
+                {
+                  "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                  "val": "https://bacdive.dsmz.de/"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "/graphs/0/nodes/1504": {
+      "id": "https://w3id.org/metpo/2000049",
+      "lbl": "uses for anaerobic growth",
+      "type": "PROPERTY",
+      "propertyType": "OBJECT",
+      "meta": {
+        "synonyms": [
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "anaerobic growth",
             "meta": {
               "basicPropertyValues": [
                 {
@@ -2279,6 +2858,28 @@
         "definition": {
           "val": "A relation between a microbe and a chemical entity indicating that the microbe's growth is inhibited by the chemical at the concentration tested. Negative form of the chemical-tolerance pair; positive form is METPO:2000064 'tolerates'. Equivalent in meaning to 'is susceptible to' and 'is sensitive to'; the canonical label uses the 'does not X' convention so the metatraits pairing logic auto-detects it as the negative member."
         }
+      }
+    },
+    "/graphs/0/nodes/1520": {
+      "id": "https://w3id.org/metpo/2000200",
+      "lbl": "disproportionates",
+      "type": "PROPERTY",
+      "propertyType": "OBJECT",
+      "meta": {
+        "synonyms": [
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "dismutates",
+            "meta": {
+              "basicPropertyValues": [
+                {
+                  "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                  "val": "https://bacdive.dsmz.de/"
+                }
+              ]
+            }
+          }
+        ]
       }
     },
     "/graphs/0/nodes/1522": {
@@ -2342,6 +2943,53 @@
         }
       }
     },
+    "/graphs/0/nodes/1581": {
+      "id": "https://w3id.org/metpo/2000601",
+      "lbl": "denitrifies",
+      "type": "PROPERTY",
+      "propertyType": "OBJECT",
+      "meta": {
+        "synonyms": [
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "denitrification",
+            "meta": {
+              "basicPropertyValues": [
+                {
+                  "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                  "val": "https://metatraits.embl.de/"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "/graphs/0/edges/701": {
+      "sub": "https://w3id.org/metpo/1000127",
+      "pred": "is_a",
+      "obj": "https://w3id.org/metpo/1000188"
+    },
+    "/graphs/0/edges/1010": {
+      "sub": "https://w3id.org/metpo/1000429",
+      "pred": "is_a",
+      "obj": "https://w3id.org/metpo/1000127"
+    },
+    "/graphs/0/edges/1011": {
+      "sub": "https://w3id.org/metpo/1000430",
+      "pred": "is_a",
+      "obj": "https://w3id.org/metpo/1000127"
+    },
+    "/graphs/0/edges/1012": {
+      "sub": "https://w3id.org/metpo/1000431",
+      "pred": "is_a",
+      "obj": "https://w3id.org/metpo/1000127"
+    },
+    "/graphs/0/edges/1013": {
+      "sub": "https://w3id.org/metpo/1000432",
+      "pred": "is_a",
+      "obj": "https://w3id.org/metpo/1000127"
+    },
     "/graphs/0/edges/1111": {
       "sub": "https://w3id.org/metpo/1000531",
       "pred": "is_a",
@@ -2369,6 +3017,11 @@
     },
     "/graphs/0/edges/1145": {
       "sub": "https://w3id.org/metpo/1000629",
+      "pred": "is_a",
+      "obj": "https://w3id.org/metpo/1000059"
+    },
+    "/graphs/0/edges/1146": {
+      "sub": "https://w3id.org/metpo/1000631",
       "pred": "is_a",
       "obj": "https://w3id.org/metpo/1000059"
     },
@@ -2412,6 +3065,26 @@
       "pred": "is_a",
       "obj": "https://w3id.org/metpo/1000701"
     },
+    "/graphs/0/edges/1226": {
+      "sub": "https://w3id.org/metpo/1000801",
+      "pred": "is_a",
+      "obj": "https://w3id.org/metpo/1000800"
+    },
+    "/graphs/0/edges/1227": {
+      "sub": "https://w3id.org/metpo/1000802",
+      "pred": "is_a",
+      "obj": "https://w3id.org/metpo/1000800"
+    },
+    "/graphs/0/edges/1231": {
+      "sub": "https://w3id.org/metpo/1000806",
+      "pred": "is_a",
+      "obj": "https://w3id.org/metpo/1000060"
+    },
+    "/graphs/0/edges/1269": {
+      "sub": "https://w3id.org/metpo/1000844",
+      "pred": "is_a",
+      "obj": "https://w3id.org/metpo/1000060"
+    },
     "/graphs/0/edges/1295": {
       "sub": "https://w3id.org/metpo/1000870",
       "pred": "is_a",
@@ -2446,6 +3119,11 @@
       "sub": "https://w3id.org/metpo/1003021",
       "pred": "is_a",
       "obj": "https://w3id.org/metpo/1000059"
+    },
+    "/graphs/0/edges/1404": {
+      "sub": "https://w3id.org/metpo/1005001",
+      "pred": "is_a",
+      "obj": "https://w3id.org/metpo/1000630"
     },
     "/graphs/0/edges/1405": {
       "sub": "https://w3id.org/metpo/1005010",
@@ -2506,6 +3184,11 @@
       "sub": "https://w3id.org/metpo/1005027",
       "pred": "is_a",
       "obj": "https://w3id.org/metpo/1005025"
+    },
+    "/graphs/0/edges/1432": {
+      "sub": "https://w3id.org/metpo/1005038",
+      "pred": "is_a",
+      "obj": "https://w3id.org/metpo/1000630"
     },
     "/graphs/0/edges/1433": {
       "sub": "https://w3id.org/metpo/1005039",

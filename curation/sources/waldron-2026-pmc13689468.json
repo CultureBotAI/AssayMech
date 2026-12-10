@@ -1,0 +1,37 @@
+{
+  "source_id": "waldron-2026-pmc13689468",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13689468/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s2-2": {
+      "section_title": "Fluorescent microscopic counting is comparable to flow cytometry for quantifying live and dead spirochetes",
+      "facts": [
+        "SYBR Green I was excluded from flow cytometry due to spillover into the PI channel; PI-only standards gave 7.1%, 26.0%, 48.9%, 76.8%, and 96.2% dead (R^2 = 0.9970 vs expected and vs fluorescence microscopy)."
+      ]
+    },
+    "xml:#s2-4": {
+      "section_title": "bbi29 is not involved in B. burgdorferi response to H2O2 or NaCl",
+      "facts": [
+        "PI flow cytometry quantified dose- and time-dependent survival declines under H2O2 (up to 60 mM) and 1 M NaCl (0-90 min), showing no significant difference between WT OY617 and Delta-bbi29 spirochetes (P > 0.05, Fig. 6)."
+      ]
+    },
+    "xml:#s4-1": {
+      "section_title": "Bacterial strains and growth conditions",
+      "facts": [
+        "B. burgdorferi 297 live/dead standard mixtures (0%, 20%, 50%, 80%, 100% dead) were prepared at 5 x 10^8 cells/mL in 1x PBS via 55 °C 30-min water bath or 100 mM H2O2 4-h killing."
+      ]
+    },
+    "xml:#s4-4": {
+      "section_title": "Flow cytometry",
+      "facts": [
+        "Cells (~5 x 10^7) were stained 15 min in the dark with 35 uM PI (plus unstained controls) and 50,000 events analyzed in triplicate on a BD FACSCanto II (488 nm, PI > 10^3 dead gate)."
+      ]
+    },
+    "xml:#s4-6": {
+      "section_title": "ROS and osmotic shock assays",
+      "facts": [
+        "Oxidative (20-60 mM H2O2, 4 h) and osmotic (1 M NaCl, 0-90 min) survival was normalized to untreated/t0 controls."
+      ]
+    }
+  }
+}

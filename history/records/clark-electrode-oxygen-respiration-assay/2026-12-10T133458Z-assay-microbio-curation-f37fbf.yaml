@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/clark-electrode-oxygen-respiration-assay.yaml",
+    "slug": "clark-electrode-oxygen-respiration-assay"
+  },
+  "session": {
+    "id": "2026-12-10T133458Z-assay-microbio-curation-f37fbf",
+    "timestamp": "2026-12-10T13:34:58Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "details": "Author Wave 2 operational microbiology characterization assay AssayMech:clark-electrode-oxygen-respiration-assay (Hansatech Clark-type polarographic oxygraph microbial oxygen-respiration assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC13456599/ and pinned METPO metadata."
+    }
+  ]
+}

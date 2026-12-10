@@ -1,0 +1,155 @@
+{
+  "id": "AssayMech:autoaggregation-spectrophotometric-assay",
+  "name": "Spectrophotometric 2-hour PBS suspension microbial auto-aggregation assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify spontaneous microbial cell-to-cell self-aggregation in sterile PBS (pH 7.2) by vortexing a 5 mL washed cell suspension for 10 s, measuring initial OD600 (OD_i), incubating 2 h at 37 °C, measuring supernatant OD600 (OD_2h), and computing auto-aggregation percentage AC_t (%) = [1 - (OD_2h / OD_i)] x 100.",
+  "limitations": [
+    "Evaluated only 6 broiler-poultry gastrointestinal lactic acid bacteria isolates at a single 2 h timepoint without external high- or low-aggregating reference strains (each isolate's t = 0 OD_i serves as its own internal baseline).",
+    "Upper-supernatant sampling depth/aliquot volume, explicit static-incubation verification, spectrophotometer model, and sterile PBS blanking procedure are omitted from Sec41.",
+    "Source-internal discrepancies: (1) Sec41 prints inoculum density as '10^8 CFU ml/L' (typo contradicting '10^8 CFU/mL' in Sec43); (2) Abstract states P < 0.005 whereas Sec16, Table 4, and Sec49 state P < 0.05; (3) Sec41 references harvesting 'as previously described', but exact 6,000 x g 15-min washing details appear in the subsequent Sec42; (4) Table 4 lists SD = 0 for two triplicate isolates.",
+    "This record defines an operational cell-aggregation sedimentation assay and assigns no auto-aggregation phenotype to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6852909/",
+      "title": "Isolation, characterization, and assessment of lactic acid bacteria toward their selection as poultry probiotics",
+      "claim": "Five milliliters of washed PBS (pH 7.2) cell suspension (printed '10^8 CFU ml/L') was vortexed 10 s, read at 600 nm (OD_i), incubated 2 h at 37 °C, re-read on the supernatant (OD_2h), and scored as AC_t (%) = [1 - (OD_2h / OD_i)] x 100.",
+      "locator": "xml:#Sec41",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6852909/",
+      "title": "Isolation, characterization, and assessment of lactic acid bacteria toward their selection as poultry probiotics",
+      "claim": "Specifies centrifugation at 6,000 x g for 15 min and washing twice in sterile PBS (pH 7.2).",
+      "locator": "xml:#Sec42",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6852909/",
+      "title": "Isolation, characterization, and assessment of lactic acid bacteria toward their selection as poultry probiotics",
+      "claim": "Experiments were performed independently in triplicate (n = 3) with significance evaluated at P < 0.05.",
+      "locator": "xml:#Sec49",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6852909/",
+      "title": "Isolation, characterization, and assessment of lactic acid bacteria toward their selection as poultry probiotics",
+      "claim": "Table 4 reports 2-h auto-aggregation across 6 poultry LAB strains ranging from 32 +/- 5.66% (strain I5) to 56.5 +/- 3.54% (strain I13).",
+      "locator": "xml:#Sec16",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6852909/",
+      "title": "Isolation, characterization, and assessment of lactic acid bacteria toward their selection as poultry probiotics",
+      "claim": "Stock LAB cultures were resuscitated by sub-culturing twice in MRS broth prior to experimental characterization.",
+      "locator": "xml:#Sec25",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Harvest twice-resuscitated MRS broth cultures by centrifugation (6,000 x g, 15 min), wash twice and resuspend in sterile PBS (pH 7.2) to ~10^8 CFU/mL (printed 'CFU ml/L' in Sec41), vortex 5 mL suspension for 10 s, record initial absorbance at 600 nm (OD_i), incubate at 37 °C for 2 h, measure upper-supernatant absorbance at 600 nm (OD_2h) in triplicate, and compute auto-aggregation AC_t (%) = [1 - (OD_2h / OD_i)] x 100.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6852909/",
+        "title": "Isolation, characterization, and assessment of lactic acid bacteria toward their selection as poultry probiotics",
+        "claim": "Five milliliters of washed PBS (pH 7.2) cell suspension (printed '10^8 CFU ml/L') was vortexed 10 s, read at 600 nm (OD_i), incubated 2 h at 37 °C, re-read on the supernatant (OD_2h), and scored as AC_t (%) = [1 - (OD_2h / OD_i)] x 100.",
+        "locator": "xml:#Sec41",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6852909/",
+        "title": "Isolation, characterization, and assessment of lactic acid bacteria toward their selection as poultry probiotics",
+        "claim": "Specifies centrifugation at 6,000 x g for 15 min and washing twice in sterile PBS (pH 7.2).",
+        "locator": "xml:#Sec42",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6852909/",
+        "title": "Isolation, characterization, and assessment of lactic acid bacteria toward their selection as poultry probiotics",
+        "claim": "Experiments were performed independently in triplicate (n = 3) with significance evaluated at P < 0.05.",
+        "locator": "xml:#Sec49",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6852909/",
+        "title": "Isolation, characterization, and assessment of lactic acid bacteria toward their selection as poultry probiotics",
+        "claim": "Stock LAB cultures were resuscitated by sub-culturing twice in MRS broth prior to experimental characterization.",
+        "locator": "xml:#Sec25",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Gravity-driven sedimentation clearance of bacterial cell suspensions resulting from homotypic cell-cell auto-aggregation over 2 h in PBS.",
+    "readout": "Auto-aggregation coefficient AC_t (%) = [1 - (OD_2h / OD_i)] x 100 (Table 4: 32 +/- 5.66% to 56.5 +/- 3.54% across 6 poultry LAB strains, n = 3).",
+    "unit": "%",
+    "interpretation": "Higher percentage decline in upper-phase OD600 over 2 h reflects stronger homotypic cell aggregation and sedimentation; assay results depend sensitively on sampling depth, static undisturbed incubation, and buffer ionic strength.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6852909/",
+        "title": "Isolation, characterization, and assessment of lactic acid bacteria toward their selection as poultry probiotics",
+        "claim": "Five milliliters of washed PBS (pH 7.2) cell suspension (printed '10^8 CFU ml/L') was vortexed 10 s, read at 600 nm (OD_i), incubated 2 h at 37 °C, re-read on the supernatant (OD_2h), and scored as AC_t (%) = [1 - (OD_2h / OD_i)] x 100.",
+        "locator": "xml:#Sec41",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6852909/",
+        "title": "Isolation, characterization, and assessment of lactic acid bacteria toward their selection as poultry probiotics",
+        "claim": "Table 4 reports 2-h auto-aggregation across 6 poultry LAB strains ranging from 32 +/- 5.66% (strain I5) to 56.5 +/- 3.54% (strain I13).",
+        "locator": "xml:#Sec16",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Internal t = 0 initial suspension absorbance (OD_i) measured immediately after 10 s vortexing to normalize each strain's 2-h supernatant OD600.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6852909/",
+          "title": "Isolation, characterization, and assessment of lactic acid bacteria toward their selection as poultry probiotics",
+          "claim": "Five milliliters of washed PBS (pH 7.2) cell suspension (printed '10^8 CFU ml/L') was vortexed 10 s, read at 600 nm (OD_i), incubated 2 h at 37 °C, re-read on the supernatant (OD_2h), and scored as AC_t (%) = [1 - (OD_2h / OD_i)] x 100.",
+          "locator": "xml:#Sec41",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO commit 800c9d27913158efdf466edf2cd710dbf1ce893f has no microbial auto-aggregation phenotype class."
+    },
+    {
+      "scope": "controls",
+      "reason": "No external high-aggregating positive reference strain, non-aggregating negative strain, or sterile PBS spectrophotometer blank was documented."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Static-incubation confirmation, upper-supernatant sampling depth and volume, spectrophotometer model, and resolution of the '10^8 CFU ml/L' typo are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:33:09Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/autoaggregation-spectrophotometric-assay/2026-12-10T133309Z-assay-microbio-curation-4b2cb1.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:10:13Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/autoaggregation-spectrophotometric-assay/2026-12-10T141013Z-assay-microbio-curation-4c68a8.yaml"
+    }
+  ]
+}

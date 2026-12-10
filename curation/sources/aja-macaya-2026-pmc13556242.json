@@ -1,0 +1,49 @@
+{
+  "source_id": "aja-macaya-2026-pmc13556242",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13556242/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s2-1": {
+      "section_title": "Bacterial isolates",
+      "facts": [
+        "Sixty-four clinical carbapenemase-producing K. pneumoniae isolates (including an NDM-14 outbreak cohort) were collected for FTIR typing and WGS comparison."
+      ]
+    },
+    "xml:#s2-2": {
+      "section_title": "FTIR spectrum acquisition",
+      "facts": [
+        "TSA colonies (16-20 h, 37 °C) were suspended in 50 uL 70% ethanol + 50 uL deionized water, spotted (15 uL, 4 replicates; >=3 satisfactory required) on silicon targets with IRTS1/IRTS2 QC standards, and measured across 4000-500 cm^-1 on a Bruker IR Biotyper (OPUS v8.32)."
+      ]
+    },
+    "xml:#s2-3": {
+      "section_title": "FTIR spectrum analysis",
+      "facts": [
+        "Spectra underwent vector normalization, Savitzky-Golay second differentiation, and Euclidean average-linkage HCA across lipid, protein, and polysaccharide (1300-800 cm^-1) windows."
+      ]
+    },
+    "xml:#s3-1": {
+      "section_title": "Description of the isolates",
+      "facts": [
+        "WGS characterization resolved 19 sequence types across the 64 clinical K. pneumoniae isolates, including 31 total NDM-14 producers (30 outbreak ST147 plus 1 non-outbreak clone)."
+      ]
+    },
+    "xml:#s3-2": {
+      "section_title": "FTIR enables rapid outbreak screening of NDM-14-producing K. pneumoniae ST147",
+      "facts": [
+        "Optimal clustering in the 1300-800 cm^-1 polysaccharide window yielded CCC = 0.976, 7 clusters + 20 singletons at custom cutoff 0.165, and 100% sensitivity (30/30) and 97% specificity (33/34) for outbreak NDM-14 ST147 detection (noting internal text contradictions on automatic cutoff 0.566 and replicate averaging)."
+      ]
+    },
+    "xml:#s3-3-3": {
+      "section_title": "Effect of genomic clustering stringency on FTIR performance",
+      "facts": [
+        "Against an 18-SNP WGS genomic reference threshold, FTIR achieved ~98.4% sensitivity, >97.8% specificity, and 98.0% overall accuracy (Fig. 4; Table S3)."
+      ]
+    },
+    "xml:#s3-3-5": {
+      "section_title": "Clustering agreement between FTIR and genomic typing methods using agreement indices",
+      "facts": [
+        "Against the 18-SNP WGS genomic reference threshold, FTIR achieved a Modified Adjusted Rand Index (MARI) of 92.31."
+      ]
+    }
+  }
+}

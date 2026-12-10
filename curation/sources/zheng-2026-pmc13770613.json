@@ -1,0 +1,31 @@
+{
+  "source_id": "zheng-2026-pmc13770613",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13770613/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec0008": {
+      "section_title": "Reaction setup",
+      "facts": [
+        "Reaction setups standardized 8.9 mL diluted yeast suspensions to OD600 = 0.8-1.0 prior to adding 1 mL substrate and 0.1 mL metal stock."
+      ]
+    },
+    "xml:#sec0010": {
+      "section_title": "Metal analysis and removal calculation",
+      "facts": [
+        "Cells across OD600 values (calibration) and 8.9 mL aliquots (8,000 rpm, 4 °C, 10 min) were washed twice with distilled water, dried to constant weight at 60 °C for 72 h, and weighed to establish conversion factor E (g DCW/L per OD600 unit) used in Eq. (3)."
+      ]
+    },
+    "xml:#sec0014": {
+      "section_title": "Statistical analysis",
+      "facts": [
+        "All experiments were performed in biological triplicate (n = 3)."
+      ]
+    },
+    "xml:#sec0020": {
+      "section_title": "Broad-spectrum metal biomineralization capability",
+      "facts": [
+        "DCW-normalized Cd2+ biomineralization capacity reached 1251.64 mg/g biomass (Fig. 5b), reflecting propagation of the gravimetric DCW calibration."
+      ]
+    }
+  }
+}

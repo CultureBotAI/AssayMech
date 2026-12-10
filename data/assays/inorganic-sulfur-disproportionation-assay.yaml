@@ -1,0 +1,182 @@
+{
+  "id": "AssayMech:inorganic-sulfur-disproportionation-assay",
+  "name": "Anaerobic ferrihydrite-scavenged ion-chromatography and ferrozine inorganic sulfur disproportionation assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Demonstrate and stoichiometrically quantify anaerobic microbial disproportionation of thiosulfate (10 mM) or elemental sulfur (1% w/v) in sulfate-free marine MMJS medium (+/- 20 mM ferrihydrite sulfide scavenger) under 80% N2 / 20% CO2 (200 kPa) over 6 days by coupling Dionex IC (thiosulfate/sulfate), methylene blue (sulfide), ferrozine (Fe(II)), and phase-contrast cell counts alongside sterilized uninoculated controls.",
+  "limitations": [
+    "Demonstrated in marine hydrothermal-vent Sulfurovum isolates (MH2-6 and reference S. mangrovi ST1-3T) using 20 mM ferrihydrite as an H2S scavenger (FeS precipitation); consumption of insoluble S0 could not be directly quantified, and sec3dot2 omits explicit quantitative outcomes for ferrihydrite-free incubations and disproportionation time-course data for reference strain ST1-3T (only '+' in Table 1).",
+    "Exact incubation temperature and pH inside the disproportionation paragraph are not restated (enrichment/optimum 32 °C, pH 6.0); MMJS/MMJH abbreviations are not formally defined relative to MMJ.",
+    "Source-internal defects: (1) IonPac column is misprinted as 'IonPac AG19 column (4250 mm)' (missing 'x' for 4 x 250 mm, and AG19 is a guard column); (2) sec2dot2 lists 5 mM tetrathionate as a tested substrate, but sec3dot2 omits tetrathionate results.",
+    "This record defines an operational stoichiometric sulfur-disproportionation assay and assigns no disproportionation phenotype to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13609358/",
+      "title": "Insights into the Versatile Sulfur Metabolism of Sulfurovum sp. MH2-6 Isolated from Deep-Sea Hydrothermal Vent Environments",
+      "claim": "Defines marine MMJ basal salts/vitamins/trace elements, poorly crystalline ferrihydrite synthesis, and 80% N2 / 20% CO2 (200 kPa) anoxic cultivation.",
+      "locator": "xml:#sec2dot1-microorganisms-14-01916",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13609358/",
+      "title": "Insights into the Versatile Sulfur Metabolism of Sulfurovum sp. MH2-6 Isolated from Deep-Sea Hydrothermal Vent Environments",
+      "claim": "Triplicate sulfate-free MMJS incubations tested 10 mM thiosulfate, 1% (w/v) S0, 5 mM sulfite, and 5 mM tetrathionate (+/- 20 mM ferrihydrite) against sterile uninoculated controls, measuring cell counts (phase-contrast), thiosulfate/sulfate (Dionex DX-300 IC), sulfide (methylene blue), and Fe(II) (ferrozine).",
+      "locator": "xml:#sec2dot2-microorganisms-14-01916",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13609358/",
+      "title": "Insights into the Versatile Sulfur Metabolism of Sulfurovum sp. MH2-6 Isolated from Deep-Sea Hydrothermal Vent Environments",
+      "claim": "Confirmed 6-day thiosulfate (~10.57 mM -> 9.89 mM SO4^2-, 4.21 mM Fe(II), 3.81 x 10^7 cells/mL, 1.7 d doubling) and S0 (0.33 mM SO4^2-, 0.64 mM Fe(II), 0.88 x 10^7 cells/mL) disproportionation in MH2-6 with zero change in sterile controls.",
+      "locator": "xml:#sec3dot2-microorganisms-14-01916",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1000806",
+      "term_name": "Disproportionation",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO Disproportionation denotes simultaneous microbial oxidation and reduction of a single intermediate-valence sulfur compound quantified stoichiometrically here.",
+          "locator": "/graphs/0/nodes/1226",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000200",
+      "term_name": "disproportionates",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO disproportionates captures anaerobic bacterial disproportionation of thiosulfate or elemental sulfur into sulfate plus sulfide/FeS.",
+          "locator": "/graphs/0/nodes/1520",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000049",
+      "term_name": "uses for anaerobic growth",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO uses for anaerobic growth reflects anaerobic growth under 80% N2 / 20% CO2 quantified by phase-contrast cell doubling time.",
+          "locator": "/graphs/0/nodes/1504",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Cultivate anaerobically in triplicate in sulfate-free marine MMJS medium supplemented individually with 10 mM thiosulfate, 1% (w/v) elemental sulfur, 5 mM sulfite, or 5 mM tetrathionate (tetrathionate outcomes omitted from sec3dot2) (+/- 20 mM poorly crystalline ferrihydrite as sulfide scavenger) under 80% N2 / 20% CO2 (200 kPa; optimum 32 °C, pH 6.0) for 6 days alongside sterilized uninoculated controls; track cell density by phase-contrast microscopy (Nikon Eclipse 80i), thiosulfate and sulfate by Dionex DX-300 IC (20 mM NaOH, 1 mL/min), dissolved sulfide by methylene blue, and Fe(II) from FeS scavenging by ferrozine assay.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13609358/",
+        "title": "Insights into the Versatile Sulfur Metabolism of Sulfurovum sp. MH2-6 Isolated from Deep-Sea Hydrothermal Vent Environments",
+        "claim": "Triplicate sulfate-free MMJS incubations tested 10 mM thiosulfate, 1% (w/v) S0, 5 mM sulfite, and 5 mM tetrathionate (+/- 20 mM ferrihydrite) against sterile uninoculated controls, measuring cell counts (phase-contrast), thiosulfate/sulfate (Dionex DX-300 IC), sulfide (methylene blue), and Fe(II) (ferrozine).",
+        "locator": "xml:#sec2dot2-microorganisms-14-01916",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13609358/",
+        "title": "Insights into the Versatile Sulfur Metabolism of Sulfurovum sp. MH2-6 Isolated from Deep-Sea Hydrothermal Vent Environments",
+        "claim": "Defines marine MMJ basal salts/vitamins/trace elements, poorly crystalline ferrihydrite synthesis, and 80% N2 / 20% CO2 (200 kPa) anoxic cultivation.",
+        "locator": "xml:#sec2dot1-microorganisms-14-01916",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Simultaneous anaerobic oxidation (to SO4^2-) and reduction (to H2S/FeS, scavenging Fe(III) to Fe(II)) of inorganic intermediate sulfur species coupled to cell proliferation.",
+    "readout": "Stoichiometric substrate/product concentrations in mM (6 d thiosulfate: ~10.57 mM consumed -> 9.89 mM SO4^2- + 4.21 mM Fe(II); 6 d S0: 0.33 mM SO4^2- + 0.64 mM Fe(II) matching 1:2 stoichiometry) plus cell density in cells mL^-1 (3.81 x 10^7 and 0.88 x 10^7 cells mL^-1; doubling time 1.7 days).",
+    "unit": "mM",
+    "interpretation": "Concomitant formation of oxidized sulfate and reduced sulfide (or ferrihydrite-scavenged Fe(II)/FeS) in expected disproportionation stoichiometry coupled to cell growth—with zero change in sterile uninoculated controls—establishes inorganic sulfur disproportionation.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13609358/",
+        "title": "Insights into the Versatile Sulfur Metabolism of Sulfurovum sp. MH2-6 Isolated from Deep-Sea Hydrothermal Vent Environments",
+        "claim": "Triplicate sulfate-free MMJS incubations tested 10 mM thiosulfate, 1% (w/v) S0, 5 mM sulfite, and 5 mM tetrathionate (+/- 20 mM ferrihydrite) against sterile uninoculated controls, measuring cell counts (phase-contrast), thiosulfate/sulfate (Dionex DX-300 IC), sulfide (methylene blue), and Fe(II) (ferrozine).",
+        "locator": "xml:#sec2dot2-microorganisms-14-01916",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13609358/",
+        "title": "Insights into the Versatile Sulfur Metabolism of Sulfurovum sp. MH2-6 Isolated from Deep-Sea Hydrothermal Vent Environments",
+        "claim": "Confirmed 6-day thiosulfate (~10.57 mM -> 9.89 mM SO4^2-, 4.21 mM Fe(II), 3.81 x 10^7 cells/mL, 1.7 d doubling) and S0 (0.33 mM SO4^2-, 0.64 mM Fe(II), 0.88 x 10^7 cells/mL) disproportionation in MH2-6 with zero change in sterile controls.",
+        "locator": "xml:#sec3dot2-microorganisms-14-01916",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Sterilized uninoculated medium negative controls run in triplicate across all disproportionation substrates (confirming zero abiotic sulfate/sulfide drift and clean S0 SEM baseline), alongside ferrihydrite-free incubations and reference strain S. mangrovi ST1-3T specified in sec2dot2 (with ferrihydrite-free results and ST1-3T kinetic curves omitted from sec3dot2).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13609358/",
+          "title": "Insights into the Versatile Sulfur Metabolism of Sulfurovum sp. MH2-6 Isolated from Deep-Sea Hydrothermal Vent Environments",
+          "claim": "Triplicate sulfate-free MMJS incubations tested 10 mM thiosulfate, 1% (w/v) S0, 5 mM sulfite, and 5 mM tetrathionate (+/- 20 mM ferrihydrite) against sterile uninoculated controls, measuring cell counts (phase-contrast), thiosulfate/sulfate (Dionex DX-300 IC), sulfide (methylene blue), and Fe(II) (ferrozine).",
+          "locator": "xml:#sec2dot2-microorganisms-14-01916",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13609358/",
+          "title": "Insights into the Versatile Sulfur Metabolism of Sulfurovum sp. MH2-6 Isolated from Deep-Sea Hydrothermal Vent Environments",
+          "claim": "Confirmed 6-day thiosulfate (~10.57 mM -> 9.89 mM SO4^2-, 4.21 mM Fe(II), 3.81 x 10^7 cells/mL, 1.7 d doubling) and S0 (0.33 mM SO4^2-, 0.64 mM Fe(II), 0.88 x 10^7 cells/mL) disproportionation in MH2-6 with zero change in sterile controls.",
+          "locator": "xml:#sec3dot2-microorganisms-14-01916",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Incubation temperature and pH restated specifically for the disproportionation flasks, formal definitions of MMJS/MMJH vs MMJ, correct analytical IC column identity (vs 'AG19 4250 mm'), and tetrathionate outcomes are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:38:41Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/inorganic-sulfur-disproportionation-assay/2026-12-10T133841Z-assay-microbio-curation-ae506b.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:13:18Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/inorganic-sulfur-disproportionation-assay/2026-12-10T141318Z-assay-microbio-curation-15b4e5.yaml"
+    }
+  ]
+}

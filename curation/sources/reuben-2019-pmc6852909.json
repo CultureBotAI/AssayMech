@@ -1,0 +1,67 @@
+{
+  "source_id": "reuben-2019-pmc6852909",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6852909/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#Sec16": {
+      "section_title": "Auto-aggregation and co-aggregation ability",
+      "facts": [
+        "Table 4 reports 2-h auto-aggregation across 6 poultry LAB strains ranging from 32 +/- 5.66% (strain I5) to 56.5 +/- 3.54% (strain I13)."
+      ]
+    },
+    "xml:#Sec18": {
+      "section_title": "Characterization of LAB antimicrobial substances",
+      "facts": [
+        "Four of 6 strains lost activity upon pH 7 neutralization (organic acids), whereas strains I8 and I13 retained inhibition after neutralization, heat treatment (100 °C, 10 min), and catalase."
+      ]
+    },
+    "xml:#Sec21": {
+      "section_title": "Molecular identification of LAB strains",
+      "facts": [
+        "Contains Table 8 scoring categorical inhibition bins (+ <14, ++ 15-19, +++ >20 mm) across untreated, pH 7, boiled, and catalase-treated CFS."
+      ]
+    },
+    "xml:#Sec25": {
+      "section_title": "Isolation and phenotypic characterization of LAB strains",
+      "facts": [
+        "Stock LAB cultures were resuscitated by sub-culturing twice in MRS broth prior to experimental characterization."
+      ]
+    },
+    "xml:#Sec27": {
+      "section_title": "Agar well diffusion assay",
+      "facts": [
+        "Initial screening added 100 uL overnight MRS CFS (6,000 rpm, 10 min) to wells on MHA spread with 200 uL of 10^7 CFU/mL BHI indicator pathogens and incubated 24 h at 37 °C in triplicate."
+      ]
+    },
+    "xml:#Sec41": {
+      "section_title": "Auto-aggregation assay",
+      "facts": [
+        "Five milliliters of washed PBS (pH 7.2) cell suspension (printed '10^8 CFU ml/L') was vortexed 10 s, read at 600 nm (OD_i), incubated 2 h at 37 °C, re-read on the supernatant (OD_2h), and scored as AC_t (%) = [1 - (OD_2h / OD_i)] x 100."
+      ]
+    },
+    "xml:#Sec42": {
+      "section_title": "Co-aggregation assay",
+      "facts": [
+        "Specifies centrifugation at 6,000 x g for 15 min and washing twice in sterile PBS (pH 7.2)."
+      ]
+    },
+    "xml:#Sec45": {
+      "section_title": "Characterization of LAB antimicrobial substances",
+      "facts": [
+        "CFS from 6 selected LAB strains (6,000 g, 10 min) was treated by boiling (10 min), neutralizing to pH 7 (6 N NaOH), or adding 0.5 mg/mL catalase, filter-sterilized (0.22 um), and tested (100 uL/well) against 6 ATCC indicator pathogens overnight at 37 °C."
+      ]
+    },
+    "xml:#Sec49": {
+      "section_title": "Statistical analysis",
+      "facts": [
+        "Experiments were performed independently in triplicate (n = 3) with significance evaluated at P < 0.05."
+      ]
+    },
+    "xml:#Sec5": {
+      "section_title": "Agar well diffusion method",
+      "facts": [
+        "Table 1 reports quantitative inhibition zone diameters of 11.5 +/- 2.12 to 20.0 +/- 0 mm across 18 active LAB isolates (n = 3)."
+      ]
+    }
+  }
+}

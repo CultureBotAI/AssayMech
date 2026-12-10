@@ -1,0 +1,231 @@
+{
+  "id": "AssayMech:pnpp-acid-phosphatase-colorimetric-assay",
+  "name": "p-Nitrophenyl phosphate (pNPP) 405 nm acid phosphatase colorimetric assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify microbial acid phosphatase (AcPase) activity in filtered crude solid-state fermentation extracts by reacting crude enzyme with 5 mM p-nitrophenyl phosphate (pNPP) in 50 mM sodium acetate buffer (pH 5.0) at 40 °C for 15 min, stopping with 1 mL 0.1 M NaOH, and measuring released p-nitrophenol at 405 nm.",
+  "limitations": [
+    "The cited study evaluated a single fungal strain (Trichoderma harzianum) grown on solid pearl millet fermentation and omitted crude-enzyme and substrate reaction volumes, spectrophotometer model, reagent blanking, and p-nitrophenol calibration/extinction-coefficient details from sec2.6.",
+    "pNPP is a synthetic chromogenic phosphomonoester substrate hydrolyzed by broad-specificity acid phosphatases and does not establish specificity for natural organophosphates.",
+    "Source-internal discrepancies: (1) extraction buffer concentration conflicts between 0.005 M (sec2.7.3 and sec3.2 text) and 0.05 M sodium acetate (sec3.2 heading and Table 2); (2) sec2.6 defines 1 U verbatim as '1 uM p-nitrophenol formed per minute' (concentration/min rather than standard umol/min) while reporting activity in U/mL without reaction volumes.",
+    "This record defines an operational spectrophotometric enzyme assay and assigns no phosphatase activity to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12290674/",
+      "title": "Acid Phosphatase Produced by Trichoderma harzianum in Solid Fermentation Using Millet",
+      "claim": "Crude enzyme was reacted with 5 mM p-nitrophenyl phosphate disodium salt in 50 mM sodium acetate buffer (pH 5.0) at 40 °C for 15 min, stopped with 1 mL 0.1 M NaOH, and measured at 405 nm (defining 1 U verbatim as 1 uM p-NP formed per minute).",
+      "locator": "xml:#sec2.6",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12290674/",
+      "title": "Acid Phosphatase Produced by Trichoderma harzianum in Solid Fermentation Using Millet",
+      "claim": "Uninoculated pearl millet solid-state fermentation controls without T. harzianum cells were maintained at each sampling time point.",
+      "locator": "xml:#sec2.7.2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12290674/",
+      "title": "Acid Phosphatase Produced by Trichoderma harzianum in Solid Fermentation Using Millet",
+      "claim": "Enzymes were extracted from solid fermented medium with 100 mL pH 5.0 sodium acetate buffer (0.005 M in text) or 1% Tween 80, stirred with a glass rod, and filtered to obtain crude extract.",
+      "locator": "xml:#sec2.7.3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12290674/",
+      "title": "Acid Phosphatase Produced by Trichoderma harzianum in Solid Fermentation Using Millet",
+      "claim": "Time-course AcPase activities reached up to 11.00 U/mL (sodium acetate buffer, printed '0.05 M' in sec3.2 heading and Table 2 vs 0.005 M in sec2.7.3) and 18.21 U/mL (1% Tween 80) over 9 days (Table 2; noting Tween 80 may rupture fungal cells and release intracellular/cell-associated enzyme).",
+      "locator": "xml:#sec3.2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12290674/",
+      "title": "Acid Phosphatase Produced by Trichoderma harzianum in Solid Fermentation Using Millet",
+      "claim": "Central composite design fermentation runs produced 12.24 to 36.67 U/mL AcPase activity (Table 3).",
+      "locator": "xml:#sec3.3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12290674/",
+      "title": "Acid Phosphatase Produced by Trichoderma harzianum in Solid Fermentation Using Millet",
+      "claim": "Validation under optimal fermentation conditions yielded 36.09 +/- 0.61 U/mL AcPase activity.",
+      "locator": "xml:#sec3.3.3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12290674/",
+      "title": "Acid Phosphatase Produced by Trichoderma harzianum in Solid Fermentation Using Millet",
+      "claim": "Specifies filtration using 90 mm diameter filter paper with 4-7 um particle retention.",
+      "locator": "xml:#sec2.4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12290674/",
+      "title": "Acid Phosphatase Produced by Trichoderma harzianum in Solid Fermentation Using Millet",
+      "claim": "Specifies that all experiments in the central composite design study were performed in triplicate.",
+      "locator": "xml:#sec2.8",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000013",
+      "term_name": "hydrolyzes",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO hydrolyzes captures enzymatic phosphomonoester hydrolysis of p-nitrophenyl phosphate releasing yellow p-nitrophenol at 405 nm.",
+          "locator": "/graphs/0/nodes/1468",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000302",
+      "term_name": "shows activity of",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO shows activity of captures microbial acid phosphatase activity quantified spectrophotometrically at pH 5.0 and 405 nm.",
+          "locator": "/graphs/0/nodes/1561",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Extract solid-state fermentation biomass (T. harzianum on pearl millet) with 100 mL sodium acetate buffer (pH 5.0; 0.005 M vs 0.05 M conflict) or 1% Tween 80 and filter (4-7 um paper); react crude filtrate with 5 mM p-nitrophenyl phosphate hexahydrate disodium salt in 50 mM sodium acetate buffer (pH 5.0) at 40 °C for 15 min, stop with 1 mL 0.1 M NaOH, and read absorbance at 405 nm in triplicate.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12290674/",
+        "title": "Acid Phosphatase Produced by Trichoderma harzianum in Solid Fermentation Using Millet",
+        "claim": "Crude enzyme was reacted with 5 mM p-nitrophenyl phosphate disodium salt in 50 mM sodium acetate buffer (pH 5.0) at 40 °C for 15 min, stopped with 1 mL 0.1 M NaOH, and measured at 405 nm (defining 1 U verbatim as 1 uM p-NP formed per minute).",
+        "locator": "xml:#sec2.6",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12290674/",
+        "title": "Acid Phosphatase Produced by Trichoderma harzianum in Solid Fermentation Using Millet",
+        "claim": "Uninoculated pearl millet solid-state fermentation controls without T. harzianum cells were maintained at each sampling time point.",
+        "locator": "xml:#sec2.7.2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12290674/",
+        "title": "Acid Phosphatase Produced by Trichoderma harzianum in Solid Fermentation Using Millet",
+        "claim": "Enzymes were extracted from solid fermented medium with 100 mL pH 5.0 sodium acetate buffer (0.005 M in text) or 1% Tween 80, stirred with a glass rod, and filtered to obtain crude extract.",
+        "locator": "xml:#sec2.7.3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12290674/",
+        "title": "Acid Phosphatase Produced by Trichoderma harzianum in Solid Fermentation Using Millet",
+        "claim": "Specifies filtration using 90 mm diameter filter paper with 4-7 um particle retention.",
+        "locator": "xml:#sec2.4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12290674/",
+        "title": "Acid Phosphatase Produced by Trichoderma harzianum in Solid Fermentation Using Millet",
+        "claim": "Specifies that all experiments in the central composite design study were performed in triplicate.",
+        "locator": "xml:#sec2.8",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Acid phosphatase-catalyzed hydrolysis of p-nitrophenyl phosphate (pNPP) at pH 5.0 to p-nitrophenol detected as alkaline p-nitrophenolate at 405 nm.",
+    "readout": "Acid phosphatase (AcPase) activity in U/mL (reported 0.00-11.00 U/mL with sodium acetate extraction and 0.00-18.21 U/mL with 1% Tween 80 in Table 2; 12.24-36.67 U/mL across 17 CCD runs in Table 3; 36.09 +/- 0.61 U/mL optimized validation).",
+    "unit": "U/mL",
+    "interpretation": "Increased 405 nm absorbance after NaOH termination reflects p-nitrophenol liberation by pH 5.0 acid phosphatase activity; rigorous volumetric activity (U/mL) requires explicit reaction volumes, reagent blanks, and standard umol/min calibration.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12290674/",
+        "title": "Acid Phosphatase Produced by Trichoderma harzianum in Solid Fermentation Using Millet",
+        "claim": "Crude enzyme was reacted with 5 mM p-nitrophenyl phosphate disodium salt in 50 mM sodium acetate buffer (pH 5.0) at 40 °C for 15 min, stopped with 1 mL 0.1 M NaOH, and measured at 405 nm (defining 1 U verbatim as 1 uM p-NP formed per minute).",
+        "locator": "xml:#sec2.6",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12290674/",
+        "title": "Acid Phosphatase Produced by Trichoderma harzianum in Solid Fermentation Using Millet",
+        "claim": "Time-course AcPase activities reached up to 11.00 U/mL (sodium acetate buffer, printed '0.05 M' in sec3.2 heading and Table 2 vs 0.005 M in sec2.7.3) and 18.21 U/mL (1% Tween 80) over 9 days (Table 2; noting Tween 80 may rupture fungal cells and release intracellular/cell-associated enzyme).",
+        "locator": "xml:#sec3.2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12290674/",
+        "title": "Acid Phosphatase Produced by Trichoderma harzianum in Solid Fermentation Using Millet",
+        "claim": "Central composite design fermentation runs produced 12.24 to 36.67 U/mL AcPase activity (Table 3).",
+        "locator": "xml:#sec3.3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12290674/",
+        "title": "Acid Phosphatase Produced by Trichoderma harzianum in Solid Fermentation Using Millet",
+        "claim": "Validation under optimal fermentation conditions yielded 36.09 +/- 0.61 U/mL AcPase activity.",
+        "locator": "xml:#sec3.3.3",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Uninoculated solid-state fermentation substrate controls (sterilized pearl millet without T. harzianum cells) processed at each sampling point (numeric control values omitted from Results).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12290674/",
+          "title": "Acid Phosphatase Produced by Trichoderma harzianum in Solid Fermentation Using Millet",
+          "claim": "Uninoculated pearl millet solid-state fermentation controls without T. harzianum cells were maintained at each sampling time point.",
+          "locator": "xml:#sec2.7.2",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No spectrophotometric reagent blank (buffer + pNPP + NaOH without extract), heat-inactivated enzyme control, or p-nitrophenol standard curve is reported in sec2.6, and numeric values of uninoculated FES controls are not published."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Enzyme and pNPP reaction volumes prior to adding 1 mL 0.1 M NaOH, spectrophotometer model, extraction stirring time/temperature, reconciliation of 0.005 M vs 0.05 M extraction buffer, and resolution of the 'uM/min' unit definition flaw are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:41:36Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/pnpp-acid-phosphatase-colorimetric-assay/2026-12-10T134136Z-assay-microbio-curation-83f71b.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:15:37Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/pnpp-acid-phosphatase-colorimetric-assay/2026-12-10T141537Z-assay-microbio-curation-c40064.yaml"
+    }
+  ]
+}

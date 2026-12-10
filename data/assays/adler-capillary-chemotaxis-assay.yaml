@@ -1,0 +1,200 @@
+{
+  "id": "AssayMech:adler-capillary-chemotaxis-assay",
+  "name": "Modified Adler 1-uL capillary bacterial chemotaxis CFU assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify directional bacterial chemotaxis toward soluble chemical attractants by immersing a 1-uL attractant-filled glass capillary into 200 uL of washed chemotaxis-buffer cell suspension (OD600 = 0.002) for 45 min, rinsing, expelling capillary contents, and enumerating attracted cells as CFU per capillary on LB agar.",
+  "limitations": [
+    "Applied to Bacillus subtilis NCIB 3610 wild-type and chemoreceptor/cheA mutants responding to Arabidopsis thaliana root exudates; capillary CFU recovery depends on intact swimming motility, so non-motile mutants cannot be distinguished from non-chemotactic mutants without motility controls.",
+    "Ambient temperature during the 45-min capillary immersion, LB recovery plate incubation temperature, rinse buffer details, and serial dilution scheme are omitted from s3.5.",
+    "Source-internal discrepancies: (1) root exudate harvest time is '1 to 2 weeks' in Results (s1.2) vs '1 week' in Methods (s3.4); (2) s3.5 lists 1 mM alanine and water as controls, whereas Figs. S3-S4 report water, MSN medium, chemotaxis buffer, 1% yeast extract, and a cheA mutant (1 mM alanine data not shown).",
+    "This record defines an operational quantitative chemotaxis assay and assigns no chemotactic response to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5137498/",
+      "title": "Bacillus subtilis Early Colonization of Arabidopsis thaliana Roots Involves Multiple Chemotaxis Receptors",
+      "claim": "B. subtilis NCIB 3610 WT and isogenic chemoreceptor/cheA deletion mutants were maintained in LB and tested against exudates prepared in MSN medium.",
+      "locator": "xml:#s3.1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5137498/",
+      "title": "Bacillus subtilis Early Colonization of Arabidopsis thaliana Roots Involves Multiple Chemotaxis Receptors",
+      "claim": "0.22-um-filtered A. thaliana Col-0 seedling root exudates in MSN medium served as soluble attractants.",
+      "locator": "xml:#s3.4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5137498/",
+      "title": "Bacillus subtilis Early Colonization of Arabidopsis thaliana Roots Involves Multiple Chemotaxis Receptors",
+      "claim": "Cells grown 3 h at 37 °C in 3 mL LB were washed twice in chemotaxis buffer, adjusted to OD600 = 0.002 (200 uL/well), exposed to 1-uL attractant capillaries for 45 min, rinsed, expelled, diluted, and enumerated by CFU counting (naming 1 mM alanine and water controls).",
+      "locator": "xml:#s3.5",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5137498/",
+      "title": "Bacillus subtilis Early Colonization of Arabidopsis thaliana Roots Involves Multiple Chemotaxis Receptors",
+      "claim": "Root exudates attracted WT B. subtilis NCIB 3610 in 3 biological replicates (Fig. 3, LB agar CFU counts), reduced to ~15% in mcpB mcpC and abolished in mcpB mcpC tlpC; separately, mcpB mcpC tlpC chemotaxed toward 1% yeast extract whereas a cheA mutant did not (Fig. S4).",
+      "locator": "xml:#s1.2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5137498/",
+      "title": "Bacillus subtilis Early Colonization of Arabidopsis thaliana Roots Involves Multiple Chemotaxis Receptors",
+      "claim": "Supplemental captions document water, MSN medium, and chemotaxis buffer controls in Fig. S3 (LB agar plating; replicate count omitted) and 1% yeast extract and cheA mutant controls across n = 4 replicates in Fig. S4.",
+      "locator": "xml:#sm1",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1000701",
+      "term_name": "motility",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO motility encompasses directed flagellar swimming chemotaxis quantified by cell accumulation inside attractant-filled capillaries (distinct from motile/non-motile outcome classes).",
+          "locator": "/graphs/0/nodes/1211",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Grow 1-day-old colonies in 3 mL LB (37 °C, 3 h, rolled), wash twice in chemotaxis buffer (10 mM K-phosphate pH 7.0, 0.1 mM EDTA, 0.05% glycerol, 5 mM Na-D,L-lactate, 0.14 mM CaCl2, 0.3 mM (NH4)2SO4), adjust to OD600 = 0.002, dispense 200 uL/well into a 96-well plate, dip a 1-uL capillary filled with test attractant (or positive/negative control) for 45 min, withdraw and rinse, squeeze contents into buffer, dilute, and plate on LB agar overnight to count CFU per capillary (n = 3-4 replicates).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5137498/",
+        "title": "Bacillus subtilis Early Colonization of Arabidopsis thaliana Roots Involves Multiple Chemotaxis Receptors",
+        "claim": "Cells grown 3 h at 37 °C in 3 mL LB were washed twice in chemotaxis buffer, adjusted to OD600 = 0.002 (200 uL/well), exposed to 1-uL attractant capillaries for 45 min, rinsed, expelled, diluted, and enumerated by CFU counting (naming 1 mM alanine and water controls).",
+        "locator": "xml:#s3.5",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5137498/",
+        "title": "Bacillus subtilis Early Colonization of Arabidopsis thaliana Roots Involves Multiple Chemotaxis Receptors",
+        "claim": "B. subtilis NCIB 3610 WT and isogenic chemoreceptor/cheA deletion mutants were maintained in LB and tested against exudates prepared in MSN medium.",
+        "locator": "xml:#s3.1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5137498/",
+        "title": "Bacillus subtilis Early Colonization of Arabidopsis thaliana Roots Involves Multiple Chemotaxis Receptors",
+        "claim": "0.22-um-filtered A. thaliana Col-0 seedling root exudates in MSN medium served as soluble attractants.",
+        "locator": "xml:#s3.4",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Directed chemotactic accumulation of motile bacteria into a 1-uL capillary containing a diffusing attractant gradient over 45 min.",
+    "readout": "Colony-forming units (CFU) recovered per 1-uL capillary after overnight LB agar plating (normalized relative to WT B. subtilis NCIB 3610 in Fig. 3: mcpA ~2x WT, mcpB mcpC ~15% WT, mcpB mcpC tlpC unresponsive to root exudates while retaining response to 1% yeast extract).",
+    "unit": "CFU",
+    "interpretation": "Significantly higher CFU accumulation inside attractant-filled capillaries than inside buffer/vehicle negative control capillaries (and abolished in non-chemotactic cheA controls) demonstrates positive chemotaxis.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5137498/",
+        "title": "Bacillus subtilis Early Colonization of Arabidopsis thaliana Roots Involves Multiple Chemotaxis Receptors",
+        "claim": "Cells grown 3 h at 37 °C in 3 mL LB were washed twice in chemotaxis buffer, adjusted to OD600 = 0.002 (200 uL/well), exposed to 1-uL attractant capillaries for 45 min, rinsed, expelled, diluted, and enumerated by CFU counting (naming 1 mM alanine and water controls).",
+        "locator": "xml:#s3.5",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5137498/",
+        "title": "Bacillus subtilis Early Colonization of Arabidopsis thaliana Roots Involves Multiple Chemotaxis Receptors",
+        "claim": "Root exudates attracted WT B. subtilis NCIB 3610 in 3 biological replicates (Fig. 3, LB agar CFU counts), reduced to ~15% in mcpB mcpC and abolished in mcpB mcpC tlpC; separately, mcpB mcpC tlpC chemotaxed toward 1% yeast extract whereas a cheA mutant did not (Fig. S4).",
+        "locator": "xml:#s1.2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5137498/",
+        "title": "Bacillus subtilis Early Colonization of Arabidopsis thaliana Roots Involves Multiple Chemotaxis Receptors",
+        "claim": "Supplemental captions document water, MSN medium, and chemotaxis buffer controls in Fig. S3 (LB agar plating; replicate count omitted) and 1% yeast extract and cheA mutant controls across n = 4 replicates in Fig. S4.",
+        "locator": "xml:#sm1",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Positive attractant controls (1 mM alanine specified in s3.5; 1% yeast extract shown in Fig. S4) and negative vehicle/buffer controls (water, MSN exudate vehicle, and chemotaxis buffer in s3.5, Figs. S3-S4).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5137498/",
+          "title": "Bacillus subtilis Early Colonization of Arabidopsis thaliana Roots Involves Multiple Chemotaxis Receptors",
+          "claim": "Cells grown 3 h at 37 °C in 3 mL LB were washed twice in chemotaxis buffer, adjusted to OD600 = 0.002 (200 uL/well), exposed to 1-uL attractant capillaries for 45 min, rinsed, expelled, diluted, and enumerated by CFU counting (naming 1 mM alanine and water controls).",
+          "locator": "xml:#s3.5",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5137498/",
+          "title": "Bacillus subtilis Early Colonization of Arabidopsis thaliana Roots Involves Multiple Chemotaxis Receptors",
+          "claim": "Root exudates attracted WT B. subtilis NCIB 3610 in 3 biological replicates (Fig. 3, LB agar CFU counts), reduced to ~15% in mcpB mcpC and abolished in mcpB mcpC tlpC; separately, mcpB mcpC tlpC chemotaxed toward 1% yeast extract whereas a cheA mutant did not (Fig. S4).",
+          "locator": "xml:#s1.2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5137498/",
+          "title": "Bacillus subtilis Early Colonization of Arabidopsis thaliana Roots Involves Multiple Chemotaxis Receptors",
+          "claim": "Supplemental captions document water, MSN medium, and chemotaxis buffer controls in Fig. S3 (LB agar plating; replicate count omitted) and 1% yeast extract and cheA mutant controls across n = 4 replicates in Fig. S4.",
+          "locator": "xml:#sm1",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "Non-chemotactic genetic negative control (B. subtilis cheA deletion mutant) confirming that capillary accumulation requires functional chemotaxis signaling (Fig. S4).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5137498/",
+          "title": "Bacillus subtilis Early Colonization of Arabidopsis thaliana Roots Involves Multiple Chemotaxis Receptors",
+          "claim": "Root exudates attracted WT B. subtilis NCIB 3610 in 3 biological replicates (Fig. 3, LB agar CFU counts), reduced to ~15% in mcpB mcpC and abolished in mcpB mcpC tlpC; separately, mcpB mcpC tlpC chemotaxed toward 1% yeast extract whereas a cheA mutant did not (Fig. S4).",
+          "locator": "xml:#s1.2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5137498/",
+          "title": "Bacillus subtilis Early Colonization of Arabidopsis thaliana Roots Involves Multiple Chemotaxis Receptors",
+          "claim": "Supplemental captions document water, MSN medium, and chemotaxis buffer controls in Fig. S3 (LB agar plating; replicate count omitted) and 1% yeast extract and cheA mutant controls across n = 4 replicates in Fig. S4.",
+          "locator": "xml:#sm1",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Capillary immersion temperature during the 45-min assay, overnight LB plate incubation temperature, capillary exterior rinse solution, and serial dilution factors are omitted from s3.5."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:32:26Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/adler-capillary-chemotaxis-assay/2026-12-10T133226Z-assay-microbio-curation-b2d8a7.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:09:47Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/adler-capillary-chemotaxis-assay/2026-12-10T140947Z-assay-microbio-curation-2633cd.yaml"
+    }
+  ]
+}

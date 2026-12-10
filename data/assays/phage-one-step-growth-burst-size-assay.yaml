@@ -1,0 +1,113 @@
+{
+  "id": "AssayMech:phage-one-step-growth-burst-size-assay",
+  "name": "Bacteriophage one-step growth curve latent-period and burst-size plaque assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Determine lytic bacteriophage latent period (minutes) and burst size (phages per infected cell) by adsorbing phage to host bacteria at MOI 0.1, removing unadsorbed virions by centrifugation (10,000 rpm, 10 min, 4 °C), resuspending infected cells in BHI + 5 mM CaCl2, and titrating PFU/mL by double-layer agar overlay every 5 min for 1 h in duplicate.",
+  "limitations": [
+    "Characterized a single phage-host pair (Myoviridae phage MR-10 on MRSA Staphylococcus aureus ATCC 43300) without an uninfected control, cell-free phage control, or chloroform eclipse-phase control, and without publishing the growth-curve plot or raw PFU/mL time series.",
+    "Exact room temperature (°C), host growth phase and cell density (CFU/mL or OD) at infection, post-centrifugation dilution factor to prevent secondary re-adsorption in the 1 mL resuspension, centrifuge rotor/g-force (10,000 rpm without x g), top/bottom agar recipes, and burst-size calculation formula are omitted from s2b2.",
+    "Source-internal discrepancies: (1) adsorption time (24 min for 99% adsorption) was determined at 37 °C whereas the one-step growth curve ran adsorption and 1-h incubation at room temperature; (2) it is unstated whether the 15-min latent period starts post-resuspension or post-mixing after 24 min adsorption + 10 min spin.",
+    "This record defines an operational phage life-cycle kinetics assay and assigns no latent period or burst size to any phage."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3572146/",
+      "title": "Co-Therapy Using Lytic Bacteriophage and Linezolid: Effective Treatment in Eliminating Methicillin Resistant Staphylococcus aureus (MRSA) from Diabetic Foot Infections",
+      "claim": "Phage titers (PFU/mL) were determined by the standard double-layer agar overlay technique (Adams).",
+      "locator": "xml:#s2b1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3572146/",
+      "title": "Co-Therapy Using Lytic Bacteriophage and Linezolid: Effective Treatment in Eliminating Methicillin Resistant Staphylococcus aureus (MRSA) from Diabetic Foot Infections",
+      "claim": "Phage MR-10 was adsorbed to S. aureus ATCC 43300 at MOI 0.1 (24 min, RT), centrifuged (10,000 rpm, 10 min, 4 °C), resuspended in 1 mL BHI + 5 mM CaCl2, incubated at RT, and sampled in duplicate every 5 min for 1 h for immediate dilution and double-layer PFU/mL titration.",
+      "locator": "xml:#s2b2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3572146/",
+      "title": "Co-Therapy Using Lytic Bacteriophage and Linezolid: Effective Treatment in Eliminating Methicillin Resistant Staphylococcus aureus (MRSA) from Diabetic Foot Infections",
+      "claim": "Phage MR-10 exhibited a 15-minute latent period and a burst size of 57 phages per cell (with 99% adsorption in 24 min, K = 0.972 x 10^-8 mL/min).",
+      "locator": "xml:#s3",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Mix lytic bacteriophage with host culture at MOI 0.1, allow adsorption (24 min at room temperature in the cited protocol), centrifuge at 10,000 rpm for 10 min at 4 °C to remove unadsorbed free phage, resuspend infected cell pellet in 1 mL BHI broth supplemented with 5 mM CaCl2, incubate at room temperature for 1 h, withdraw duplicate samples every 5 min, immediately dilute, and enumerate PFU/mL via double-layer agar overlay to extract latent period (minutes) and burst size (phages per cell).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3572146/",
+        "title": "Co-Therapy Using Lytic Bacteriophage and Linezolid: Effective Treatment in Eliminating Methicillin Resistant Staphylococcus aureus (MRSA) from Diabetic Foot Infections",
+        "claim": "Phage MR-10 was adsorbed to S. aureus ATCC 43300 at MOI 0.1 (24 min, RT), centrifuged (10,000 rpm, 10 min, 4 °C), resuspended in 1 mL BHI + 5 mM CaCl2, incubated at RT, and sampled in duplicate every 5 min for 1 h for immediate dilution and double-layer PFU/mL titration.",
+        "locator": "xml:#s2b2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3572146/",
+        "title": "Co-Therapy Using Lytic Bacteriophage and Linezolid: Effective Treatment in Eliminating Methicillin Resistant Staphylococcus aureus (MRSA) from Diabetic Foot Infections",
+        "claim": "Phage titers (PFU/mL) were determined by the standard double-layer agar overlay technique (Adams).",
+        "locator": "xml:#s2b1",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Single-cycle intracellular bacteriophage replication duration (latent period) and progeny virion yield per lysed host cell (burst size).",
+    "readout": "Latent period in minutes (15 minutes for phage MR-10 on S. aureus ATCC 43300) and burst size in phages per cell (57 phages per cell), derived from 5-min time-course double-layer agar titers (PFU/mL).",
+    "unit": "phages per cell",
+    "interpretation": "The plateau-to-rise transition time defines the latent period and the ratio of post-burst plateau PFU/mL to initial infective centers defines burst size, provided free phage removal and high dilution prevent secondary infection cycles.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3572146/",
+        "title": "Co-Therapy Using Lytic Bacteriophage and Linezolid: Effective Treatment in Eliminating Methicillin Resistant Staphylococcus aureus (MRSA) from Diabetic Foot Infections",
+        "claim": "Phage MR-10 was adsorbed to S. aureus ATCC 43300 at MOI 0.1 (24 min, RT), centrifuged (10,000 rpm, 10 min, 4 °C), resuspended in 1 mL BHI + 5 mM CaCl2, incubated at RT, and sampled in duplicate every 5 min for 1 h for immediate dilution and double-layer PFU/mL titration.",
+        "locator": "xml:#s2b2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3572146/",
+        "title": "Co-Therapy Using Lytic Bacteriophage and Linezolid: Effective Treatment in Eliminating Methicillin Resistant Staphylococcus aureus (MRSA) from Diabetic Foot Infections",
+        "claim": "Phage MR-10 exhibited a 15-minute latent period and a burst size of 57 phages per cell (with 99% adsorption in 24 min, K = 0.972 x 10^-8 mL/min).",
+        "locator": "xml:#s3",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO commit 800c9d27913158efdf466edf2cd710dbf1ce893f has no bacteriophage one-step growth, latent period, or burst size phenotype class."
+    },
+    {
+      "scope": "controls",
+      "reason": "No uninfected host control, cell-free phage stability control, or chloroform-lysis eclipse control was reported for the one-step growth curve."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact room temperature (°C), centrifuge rotor/g-force for 10,000 rpm, host cell density at infection, dilution factor preventing re-adsorption after resuspension in 1 mL BHI + 5 mM CaCl2, burst-size equation, t = 0 reference timepoint, and raw PFU/mL time-course data are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:41:12Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/phage-one-step-growth-burst-size-assay/2026-12-10T134112Z-assay-microbio-curation-7743d8.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:15:18Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/phage-one-step-growth-burst-size-assay/2026-12-10T141518Z-assay-microbio-curation-5c4f73.yaml"
+    }
+  ]
+}

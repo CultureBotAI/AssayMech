@@ -1,0 +1,43 @@
+{
+  "source_id": "asare-2026-pmc13780331",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13780331/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s2-10": {
+      "section_title": "Adsorption assay",
+      "facts": [
+        "Endpoint 10-min adsorption infected OD600 = 0.5 NB or TA broth cultures at MOI 0.001 (37 °C), centrifuged at 15,000 x g (4 °C, 3 min), and computed % adsorption against a centrifuged control reaction supernatant (titrated on B. cereus JCM 2152)."
+      ]
+    },
+    "xml:#s2-11": {
+      "section_title": "Efficiency of plating",
+      "facts": [
+        "Double-layer soft-agar overlay (200 uL host + 100 uL phage dilution + 4 mL TA soft agar on LB agar, 37 °C, 12 h) enumerated PFU/mL."
+      ]
+    },
+    "xml:#s2-12": {
+      "section_title": "Adsorption kinetics",
+      "facts": [
+        "Kinetic adsorption added BCP8-2 (MOI 0.1) to 10 mL exponential LB cultures + 25 ug/mL chloramphenicol at 37 °C for 20 min in triplicate, spinning 1 mL every 2 min (12,500 rpm, 2 min) to titrate free phage Pt and fit -kNt = ln(Pt/P0)."
+      ]
+    },
+    "xml:#s3-3": {
+      "section_title": "gtrB mutation decreases BCP8-2 adsorption and efficiency of plating (EOP)",
+      "facts": [
+        "Ten-minute endpoint adsorption reached 94.84 +/- 1.9% (TA) and 60.4 +/- 4.19% (NB) for WT vs 4.19-4.64% for gtrB mutant BC2012 and 51.16 +/- 7.8% (NB) for complement BC2013."
+      ]
+    },
+    "xml:#s3-4": {
+      "section_title": "gtrB contributes to early-stage infection of BCP8-2",
+      "facts": [
+        "Linear 0-14 min fits yielded k = 1.247 x 10^-9 mL/min (WT), 3.14 x 10^-10 mL/min (BC2012), and 5.31 x 10^-10 mL/min (BC2013)."
+      ]
+    },
+    "xml:#s4": {
+      "section_title": "DISCUSSION",
+      "facts": [
+        "Discussion claims '>90% in both TA and NB media', directly contradicting s3-3's reported NB adsorption of 60.4 +/- 4.19% (WT) and 51.16 +/- 7.8% (BC2013)."
+      ]
+    }
+  }
+}

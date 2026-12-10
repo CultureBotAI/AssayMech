@@ -1,7 +1,59 @@
 {
-  "scope": "Reviewed METPO inventory covering the six named assay-identity classes, their twelve outcome children, newly seeded microbiology phenotype classes with eleven retained context-only outcome children, and seeded operational process/predicate object properties at pinned commit 800c9d27913158efdf466edf2cd710dbf1ce893f.",
+  "scope": "Reviewed METPO inventory covering the six named assay-identity classes, their outcome children, seeded microbiology phenotype/process classes with retained context-only outcome children, and seeded operational process/predicate object properties at pinned commit 800c9d27913158efdf466edf2cd710dbf1ce893f.",
   "source_reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
   "rows": [
+    {
+      "term_id": "METPO:1000127",
+      "term_name": "GC content",
+      "source_locator": "/graphs/0/nodes/702",
+      "source_entity_type": "CLASS",
+      "property_type": null,
+      "curated_role": "MEASURES_PHENOTYPE",
+      "disposition": "SEEDED",
+      "seed_ids": [
+        "AssayMech:dna-gc-content-hplc-nucleoside-assay"
+      ]
+    },
+    {
+      "term_id": "METPO:1000429",
+      "term_name": "GC low",
+      "source_locator": "/graphs/0/nodes/1004",
+      "source_entity_type": "CLASS",
+      "property_type": null,
+      "curated_role": "OUTCOME_CONCEPT",
+      "disposition": "CONTEXT_ONLY",
+      "seed_ids": []
+    },
+    {
+      "term_id": "METPO:1000430",
+      "term_name": "GC mid1",
+      "source_locator": "/graphs/0/nodes/1005",
+      "source_entity_type": "CLASS",
+      "property_type": null,
+      "curated_role": "OUTCOME_CONCEPT",
+      "disposition": "CONTEXT_ONLY",
+      "seed_ids": []
+    },
+    {
+      "term_id": "METPO:1000431",
+      "term_name": "GC mid2",
+      "source_locator": "/graphs/0/nodes/1006",
+      "source_entity_type": "CLASS",
+      "property_type": null,
+      "curated_role": "OUTCOME_CONCEPT",
+      "disposition": "CONTEXT_ONLY",
+      "seed_ids": []
+    },
+    {
+      "term_id": "METPO:1000432",
+      "term_name": "GC high",
+      "source_locator": "/graphs/0/nodes/1007",
+      "source_entity_type": "CLASS",
+      "property_type": null,
+      "curated_role": "OUTCOME_CONCEPT",
+      "disposition": "CONTEXT_ONLY",
+      "seed_ids": []
+    },
     {
       "term_id": "METPO:1000531",
       "term_name": "pH phenotype with numerical limits",
@@ -76,6 +128,18 @@
       ]
     },
     {
+      "term_id": "METPO:1000631",
+      "term_name": "trophic type",
+      "source_locator": "/graphs/0/nodes/1141",
+      "source_entity_type": "CLASS",
+      "property_type": null,
+      "curated_role": "MEASURES_PHENOTYPE",
+      "disposition": "SEEDED",
+      "seed_ids": [
+        "AssayMech:batch-ammonia-oxidation-nitrification-assay"
+      ]
+    },
+    {
       "term_id": "METPO:1000666",
       "term_name": "cell shape",
       "source_locator": "/graphs/0/nodes/1176",
@@ -84,6 +148,7 @@
       "curated_role": "MEASURES_PHENOTYPE",
       "disposition": "SEEDED",
       "seed_ids": [
+        "AssayMech:candida-serum-germ-tube-assay",
         "AssayMech:negative-stain-tem-flagellar-morphology",
         "AssayMech:sem-cell-and-colony-morphometry"
       ]
@@ -140,8 +205,10 @@
       "curated_role": "MEASURES_PHENOTYPE",
       "disposition": "SEEDED",
       "seed_ids": [
+        "AssayMech:adler-capillary-chemotaxis-assay",
         "AssayMech:sim-semisolid-agar-motility-assay",
-        "AssayMech:soft-agar-swarming-motility-assay"
+        "AssayMech:soft-agar-swarming-motility-assay",
+        "AssayMech:subsurface-agar-stab-twitching-motility-assay"
       ]
     },
     {
@@ -163,6 +230,55 @@
       "curated_role": "OUTCOME_CONCEPT",
       "disposition": "CONTEXT_ONLY",
       "seed_ids": []
+    },
+    {
+      "term_id": "METPO:1000801",
+      "term_name": "Aerobic respiration",
+      "source_locator": "/graphs/0/nodes/1221",
+      "source_entity_type": "CLASS",
+      "property_type": null,
+      "curated_role": "MEASURES_PHENOTYPE",
+      "disposition": "SEEDED",
+      "seed_ids": [
+        "AssayMech:clark-electrode-oxygen-respiration-assay"
+      ]
+    },
+    {
+      "term_id": "METPO:1000802",
+      "term_name": "Anaerobic respiration",
+      "source_locator": "/graphs/0/nodes/1222",
+      "source_entity_type": "CLASS",
+      "property_type": null,
+      "curated_role": "MEASURES_PHENOTYPE",
+      "disposition": "SEEDED",
+      "seed_ids": [
+        "AssayMech:acetylene-block-n2o-denitrification-assay",
+        "AssayMech:sulfate-reduction-srb-batch-assay"
+      ]
+    },
+    {
+      "term_id": "METPO:1000806",
+      "term_name": "Disproportionation",
+      "source_locator": "/graphs/0/nodes/1226",
+      "source_entity_type": "CLASS",
+      "property_type": null,
+      "curated_role": "MEASURES_PHENOTYPE",
+      "disposition": "SEEDED",
+      "seed_ids": [
+        "AssayMech:inorganic-sulfur-disproportionation-assay"
+      ]
+    },
+    {
+      "term_id": "METPO:1000844",
+      "term_name": "Methanogenesis",
+      "source_locator": "/graphs/0/nodes/1264",
+      "source_entity_type": "CLASS",
+      "property_type": null,
+      "curated_role": "MEASURES_PHENOTYPE",
+      "disposition": "SEEDED",
+      "seed_ids": [
+        "AssayMech:hydrogenotrophic-methanogenesis-gc-assay"
+      ]
     },
     {
       "term_id": "METPO:1000870",
@@ -241,7 +357,21 @@
       "curated_role": "MEASURES_PHENOTYPE",
       "disposition": "SEEDED",
       "seed_ids": [
-        "AssayMech:agar-colony-morphology-pigmentation-assay"
+        "AssayMech:agar-colony-morphology-pigmentation-assay",
+        "AssayMech:bacteriochlorophyll-carotenoid-hplc-pigment-assay",
+        "AssayMech:pseudomonas-pyocyanin-chloroform-extraction-assay"
+      ]
+    },
+    {
+      "term_id": "METPO:1005001",
+      "term_name": "nitrification",
+      "source_locator": "/graphs/0/nodes/1399",
+      "source_entity_type": "CLASS",
+      "property_type": null,
+      "curated_role": "MEASURES_PHENOTYPE",
+      "disposition": "SEEDED",
+      "seed_ids": [
+        "AssayMech:batch-ammonia-oxidation-nitrification-assay"
       ]
     },
     {
@@ -286,8 +416,8 @@
       "curated_role": "ASSAY_IDENTITY",
       "disposition": "SEEDED",
       "seed_ids": [
-        "AssayMech:methyl-red-test",
-        "AssayMech:methyl-red-broth-assay"
+        "AssayMech:methyl-red-broth-assay",
+        "AssayMech:methyl-red-test"
       ]
     },
     {
@@ -319,8 +449,8 @@
       "curated_role": "ASSAY_IDENTITY",
       "disposition": "SEEDED",
       "seed_ids": [
-        "AssayMech:voges-proskauer-test",
-        "AssayMech:voges-proskauer-barritt-assay"
+        "AssayMech:voges-proskauer-barritt-assay",
+        "AssayMech:voges-proskauer-test"
       ]
     },
     {
@@ -377,6 +507,18 @@
       "seed_ids": []
     },
     {
+      "term_id": "METPO:1005038",
+      "term_name": "denitrification",
+      "source_locator": "/graphs/0/nodes/1420",
+      "source_entity_type": "CLASS",
+      "property_type": null,
+      "curated_role": "MEASURES_PHENOTYPE",
+      "disposition": "SEEDED",
+      "seed_ids": [
+        "AssayMech:acetylene-block-n2o-denitrification-assay"
+      ]
+    },
+    {
       "term_id": "METPO:1005039",
       "term_name": "nitrogen fixation",
       "source_locator": "/graphs/0/nodes/1421",
@@ -409,7 +551,9 @@
       "curated_role": "MEASURES_PHENOTYPE",
       "disposition": "SEEDED",
       "seed_ids": [
-        "AssayMech:agar-colony-morphology-pigmentation-assay"
+        "AssayMech:agar-colony-morphology-pigmentation-assay",
+        "AssayMech:congo-red-rdar-colony-biofilm-assay",
+        "AssayMech:hypermucoviscosity-string-test-assay"
       ]
     },
     {
@@ -445,8 +589,8 @@
       "curated_role": "MEASURES_PHENOTYPE",
       "disposition": "SEEDED",
       "seed_ids": [
-        "AssayMech:water-activity-growth-tolerance-assay",
-        "AssayMech:hyperosmotic-glucose-tolerance-assay"
+        "AssayMech:hyperosmotic-glucose-tolerance-assay",
+        "AssayMech:water-activity-growth-tolerance-assay"
       ]
     },
     {
@@ -482,7 +626,9 @@
       "curated_role": "MEASURES_PHENOTYPE",
       "disposition": "SEEDED",
       "seed_ids": [
-        "AssayMech:crystal-violet-microtiter-biofilm-assay"
+        "AssayMech:congo-red-rdar-colony-biofilm-assay",
+        "AssayMech:crystal-violet-microtiter-biofilm-assay",
+        "AssayMech:mbec-calgary-peg-biofilm-assay"
       ]
     },
     {
@@ -494,8 +640,8 @@
       "curated_role": "ASSAY_IDENTITY",
       "disposition": "SEEDED",
       "seed_ids": [
-        "AssayMech:catalase-test",
-        "AssayMech:catalase-h2o2-slide-assay"
+        "AssayMech:catalase-h2o2-slide-assay",
+        "AssayMech:catalase-test"
       ]
     },
     {
@@ -520,8 +666,8 @@
       "curated_role": "ASSAY_IDENTITY",
       "disposition": "SEEDED",
       "seed_ids": [
-        "AssayMech:urease-test",
-        "AssayMech:christensen-urea-agar-urease-assay"
+        "AssayMech:christensen-urea-agar-urease-assay",
+        "AssayMech:urease-test"
       ]
     },
     {
@@ -629,6 +775,19 @@
       ]
     },
     {
+      "term_id": "METPO:2000002",
+      "term_name": "assimilates",
+      "source_locator": "/graphs/0/nodes/1457",
+      "source_entity_type": "PROPERTY",
+      "property_type": "OBJECT",
+      "curated_role": "TESTS_PREDICATE",
+      "disposition": "SEEDED",
+      "seed_ids": [
+        "AssayMech:auxotrophy-minimal-medium-rescue-assay",
+        "AssayMech:sole-nitrogen-source-minimal-growth-assay"
+      ]
+    },
+    {
       "term_id": "METPO:2000003",
       "term_name": "builds acid from",
       "source_locator": "/graphs/0/nodes/1458",
@@ -652,8 +811,10 @@
       "curated_role": "TESTS_PREDICATE",
       "disposition": "SEEDED",
       "seed_ids": [
-        "AssayMech:simmons-citrate-utilization-assay",
-        "AssayMech:moeller-ornithine-decarboxylase-assay"
+        "AssayMech:arginine-dihydrolase-mineral-oil-assay",
+        "AssayMech:l-asparaginase-phenol-red-plate-assay",
+        "AssayMech:moeller-ornithine-decarboxylase-assay",
+        "AssayMech:simmons-citrate-utilization-assay"
       ]
     },
     {
@@ -665,8 +826,8 @@
       "curated_role": "TESTS_PREDICATE",
       "disposition": "SEEDED",
       "seed_ids": [
-        "AssayMech:triple-sugar-iron-agar-assay",
-        "AssayMech:carbohydrate-fermentation-durham-assay"
+        "AssayMech:carbohydrate-fermentation-durham-assay",
+        "AssayMech:triple-sugar-iron-agar-assay"
       ]
     },
     {
@@ -678,9 +839,65 @@
       "curated_role": "TESTS_PREDICATE",
       "disposition": "SEEDED",
       "seed_ids": [
-        "AssayMech:simmons-citrate-utilization-assay",
         "AssayMech:auxanographic-carbohydrate-assimilation-assay",
-        "AssayMech:biolog-phenotype-microarray-assay"
+        "AssayMech:biolog-phenotype-microarray-assay",
+        "AssayMech:simmons-citrate-utilization-assay"
+      ]
+    },
+    {
+      "term_id": "METPO:2000007",
+      "term_name": "degrades",
+      "source_locator": "/graphs/0/nodes/1462",
+      "source_entity_type": "PROPERTY",
+      "property_type": "OBJECT",
+      "curated_role": "TESTS_PREDICATE",
+      "disposition": "SEEDED",
+      "seed_ids": [
+        "AssayMech:acc-deaminase-dnph-colorimetric-assay",
+        "AssayMech:birchwood-xylan-congo-red-xylanase-assay",
+        "AssayMech:colloidal-chitin-lugols-chitinase-assay",
+        "AssayMech:hydrocarbon-degradation-2-6-dcpip-assay"
+      ]
+    },
+    {
+      "term_id": "METPO:2000008",
+      "term_name": "uses as electron acceptor",
+      "source_locator": "/graphs/0/nodes/1463",
+      "source_entity_type": "PROPERTY",
+      "property_type": "OBJECT",
+      "curated_role": "TESTS_PREDICATE",
+      "disposition": "SEEDED",
+      "seed_ids": [
+        "AssayMech:acetylene-block-n2o-denitrification-assay",
+        "AssayMech:sulfate-reduction-srb-batch-assay"
+      ]
+    },
+    {
+      "term_id": "METPO:2000009",
+      "term_name": "uses as electron donor",
+      "source_locator": "/graphs/0/nodes/1464",
+      "source_entity_type": "PROPERTY",
+      "property_type": "OBJECT",
+      "curated_role": "TESTS_PREDICATE",
+      "disposition": "SEEDED",
+      "seed_ids": [
+        "AssayMech:batch-ammonia-oxidation-nitrification-assay",
+        "AssayMech:chemolithotrophic-sulfur-oxidation-ic-assay",
+        "AssayMech:clark-electrode-oxygen-respiration-assay",
+        "AssayMech:hydrogenotrophic-methanogenesis-gc-assay"
+      ]
+    },
+    {
+      "term_id": "METPO:2000010",
+      "term_name": "uses as energy source",
+      "source_locator": "/graphs/0/nodes/1465",
+      "source_entity_type": "PROPERTY",
+      "property_type": "OBJECT",
+      "curated_role": "TESTS_PREDICATE",
+      "disposition": "SEEDED",
+      "seed_ids": [
+        "AssayMech:batch-ammonia-oxidation-nitrification-assay",
+        "AssayMech:hydrogenotrophic-methanogenesis-gc-assay"
       ]
     },
     {
@@ -692,12 +909,12 @@
       "curated_role": "TESTS_PREDICATE",
       "disposition": "SEEDED",
       "seed_ids": [
-        "AssayMech:triple-sugar-iron-agar-assay",
-        "AssayMech:hugh-leifson-of-assay",
+        "AssayMech:api-miniaturized-biochemical-panel-assay",
         "AssayMech:carbohydrate-fermentation-durham-assay",
+        "AssayMech:hugh-leifson-of-assay",
         "AssayMech:macconkey-lactose-differential-agar-assay",
         "AssayMech:mannitol-salt-agar-assay",
-        "AssayMech:api-miniaturized-biochemical-panel-assay"
+        "AssayMech:triple-sugar-iron-agar-assay"
       ]
     },
     {
@@ -709,7 +926,8 @@
       "curated_role": "TESTS_PREDICATE",
       "disposition": "SEEDED",
       "seed_ids": [
-        "AssayMech:auxanographic-carbohydrate-assimilation-assay"
+        "AssayMech:auxanographic-carbohydrate-assimilation-assay",
+        "AssayMech:sole-nitrogen-source-minimal-growth-assay"
       ]
     },
     {
@@ -721,18 +939,39 @@
       "curated_role": "TESTS_PREDICATE",
       "disposition": "SEEDED",
       "seed_ids": [
+        "AssayMech:bile-esculin-azide-agar-assay",
+        "AssayMech:birchwood-xylan-congo-red-xylanase-assay",
         "AssayMech:christensen-urea-agar-urease-assay",
         "AssayMech:cmc-congo-red-cellulase-assay",
+        "AssayMech:colloidal-chitin-lugols-chitinase-assay",
         "AssayMech:dnase-agar-hydrolysis-assay",
+        "AssayMech:egg-yolk-mcclung-toabe-lecithinase-assay",
         "AssayMech:esculin-hydrolysis-spot-assay",
         "AssayMech:gelatin-liquefaction-hydrolysis-assay",
         "AssayMech:hippurate-hydrolysis-ninhydrin-assay",
+        "AssayMech:l-asparaginase-phenol-red-plate-assay",
+        "AssayMech:mcim-ecim-carbapenemase-inactivation-assay",
         "AssayMech:onpg-beta-galactosidase-assay",
         "AssayMech:pectinase-iodine-plate-assay",
+        "AssayMech:pnpp-acid-phosphatase-colorimetric-assay",
         "AssayMech:polygalacturonase-dns-reducing-sugar-assay",
         "AssayMech:skim-milk-casein-hydrolysis-assay",
+        "AssayMech:sodium-phytate-cobalt-chloride-phytase-assay",
         "AssayMech:starch-hydrolysis-iodine-assay",
-        "AssayMech:tributyrin-lipase-hydrolysis-assay"
+        "AssayMech:tributyrin-lipase-hydrolysis-assay",
+        "AssayMech:tween-80-calcium-opacity-lipase-assay"
+      ]
+    },
+    {
+      "term_id": "METPO:2000014",
+      "term_name": "uses as nitrogen source",
+      "source_locator": "/graphs/0/nodes/1469",
+      "source_entity_type": "PROPERTY",
+      "property_type": "OBJECT",
+      "curated_role": "TESTS_PREDICATE",
+      "disposition": "SEEDED",
+      "seed_ids": [
+        "AssayMech:sole-nitrogen-source-minimal-growth-assay"
       ]
     },
     {
@@ -744,7 +983,12 @@
       "curated_role": "TESTS_PREDICATE",
       "disposition": "SEEDED",
       "seed_ids": [
-        "AssayMech:hugh-leifson-of-assay"
+        "AssayMech:abts-spectrophotometric-laccase-assay",
+        "AssayMech:aerobic-methanotrophy-headspace-gc-assay",
+        "AssayMech:batch-ammonia-oxidation-nitrification-assay",
+        "AssayMech:chemolithotrophic-sulfur-oxidation-ic-assay",
+        "AssayMech:hugh-leifson-of-assay",
+        "AssayMech:hydrocarbon-degradation-2-6-dcpip-assay"
       ]
     },
     {
@@ -756,10 +1000,24 @@
       "curated_role": "TESTS_PREDICATE",
       "disposition": "SEEDED",
       "seed_ids": [
+        "AssayMech:acetylene-reduction-nitrogenase-assay",
         "AssayMech:ax17-extracted-feii-ferrozine",
         "AssayMech:nitrate-reduction-broth-assay",
         "AssayMech:resazurin-microplate-viability-assay",
-        "AssayMech:acetylene-reduction-nitrogenase-assay"
+        "AssayMech:sulfate-reduction-srb-batch-assay",
+        "AssayMech:tellurite-enzymatic-reduction-500nm-assay"
+      ]
+    },
+    {
+      "term_id": "METPO:2000018",
+      "term_name": "requires for growth",
+      "source_locator": "/graphs/0/nodes/1473",
+      "source_entity_type": "PROPERTY",
+      "property_type": "OBJECT",
+      "curated_role": "TESTS_PREDICATE",
+      "disposition": "SEEDED",
+      "seed_ids": [
+        "AssayMech:auxotrophy-minimal-medium-rescue-assay"
       ]
     },
     {
@@ -771,7 +1029,21 @@
       "curated_role": "TESTS_PREDICATE",
       "disposition": "SEEDED",
       "seed_ids": [
-        "AssayMech:biolog-phenotype-microarray-assay"
+        "AssayMech:biolog-phenotype-microarray-assay",
+        "AssayMech:clark-electrode-oxygen-respiration-assay"
+      ]
+    },
+    {
+      "term_id": "METPO:2000049",
+      "term_name": "uses for anaerobic growth",
+      "source_locator": "/graphs/0/nodes/1504",
+      "source_entity_type": "PROPERTY",
+      "property_type": "OBJECT",
+      "curated_role": "TESTS_PREDICATE",
+      "disposition": "SEEDED",
+      "seed_ids": [
+        "AssayMech:hungate-roll-tube-anaerobic-isolation-assay",
+        "AssayMech:inorganic-sulfur-disproportionation-assay"
       ]
     },
     {
@@ -783,13 +1055,20 @@
       "curated_role": "TESTS_PREDICATE",
       "disposition": "SEEDED",
       "seed_ids": [
-        "AssayMech:resazurin-microplate-viability-assay",
-        "AssayMech:kirby-bauer-disk-diffusion-assay",
-        "AssayMech:broth-microdilution-mic-assay",
         "AssayMech:antimicrobial-time-kill-kinetic-assay",
+        "AssayMech:broth-microdilution-mic-assay",
         "AssayMech:checkerboard-antimicrobial-interaction-assay",
+        "AssayMech:esbl-combination-disk-confirmation-assay",
+        "AssayMech:etest-gradient-strip-mic-assay",
+        "AssayMech:ethanol-stress-tolerance-assay",
         "AssayMech:heavy-metal-mic-tolerance-assay",
-        "AssayMech:ethanol-stress-tolerance-assay"
+        "AssayMech:isothermal-microcalorimetry-tam-growth-assay",
+        "AssayMech:kirby-bauer-disk-diffusion-assay",
+        "AssayMech:mbec-calgary-peg-biofilm-assay",
+        "AssayMech:novobiocin-disk-susceptibility-assay",
+        "AssayMech:o129-vibriostatic-disk-susceptibility-assay",
+        "AssayMech:optochin-disk-susceptibility-assay",
+        "AssayMech:resazurin-microplate-viability-assay"
       ]
     },
     {
@@ -804,10 +1083,29 @@
         "AssayMech:antimicrobial-time-kill-kinetic-assay",
         "AssayMech:broth-microdilution-mic-assay",
         "AssayMech:checkerboard-antimicrobial-interaction-assay",
+        "AssayMech:esbl-combination-disk-confirmation-assay",
+        "AssayMech:etest-gradient-strip-mic-assay",
         "AssayMech:ethanol-stress-tolerance-assay",
         "AssayMech:heavy-metal-mic-tolerance-assay",
+        "AssayMech:isothermal-microcalorimetry-tam-growth-assay",
         "AssayMech:kirby-bauer-disk-diffusion-assay",
+        "AssayMech:mbec-calgary-peg-biofilm-assay",
+        "AssayMech:novobiocin-disk-susceptibility-assay",
+        "AssayMech:o129-vibriostatic-disk-susceptibility-assay",
+        "AssayMech:optochin-disk-susceptibility-assay",
         "AssayMech:resazurin-microplate-viability-assay"
+      ]
+    },
+    {
+      "term_id": "METPO:2000200",
+      "term_name": "disproportionates",
+      "source_locator": "/graphs/0/nodes/1520",
+      "source_entity_type": "PROPERTY",
+      "property_type": "OBJECT",
+      "curated_role": "TESTS_PREDICATE",
+      "disposition": "SEEDED",
+      "seed_ids": [
+        "AssayMech:inorganic-sulfur-disproportionation-assay"
       ]
     },
     {
@@ -819,17 +1117,27 @@
       "curated_role": "TESTS_PREDICATE",
       "disposition": "SEEDED",
       "seed_ids": [
-        "AssayMech:kovacs-reagent-indole-assay",
-        "AssayMech:voges-proskauer-barritt-assay",
-        "AssayMech:triple-sugar-iron-agar-assay",
-        "AssayMech:nessler-ammonia-production-assay",
-        "AssayMech:lead-acetate-h2s-production-assay",
-        "AssayMech:picric-acid-hcn-production-assay",
+        "AssayMech:ahl-chromobacterium-cv026-biosensor-assay",
+        "AssayMech:bacteriochlorophyll-carotenoid-hplc-pigment-assay",
+        "AssayMech:bacteriocin-cfs-agar-well-diffusion-assay",
+        "AssayMech:chemolithotrophic-sulfur-oxidation-ic-assay",
         "AssayMech:chrome-azurol-s-siderophore-assay",
-        "AssayMech:salkowski-colorimetric-iaa-assay",
-        "AssayMech:oil-spreading-biosurfactant-assay",
+        "AssayMech:congo-red-rdar-colony-biofilm-assay",
         "AssayMech:drop-collapse-biosurfactant-assay",
-        "AssayMech:emulsification-index-e24-biosurfactant-assay"
+        "AssayMech:emulsification-index-e24-biosurfactant-assay",
+        "AssayMech:eps-phenol-sulfuric-microplate-assay",
+        "AssayMech:hydrogenotrophic-methanogenesis-gc-assay",
+        "AssayMech:kovacs-reagent-indole-assay",
+        "AssayMech:lead-acetate-h2s-production-assay",
+        "AssayMech:nessler-ammonia-production-assay",
+        "AssayMech:oil-spreading-biosurfactant-assay",
+        "AssayMech:phb-crotonic-acid-uv-235nm-assay",
+        "AssayMech:picric-acid-hcn-production-assay",
+        "AssayMech:pseudomonas-pyocyanin-chloroform-extraction-assay",
+        "AssayMech:salkowski-colorimetric-iaa-assay",
+        "AssayMech:sulfate-reduction-srb-batch-assay",
+        "AssayMech:triple-sugar-iron-agar-assay",
+        "AssayMech:voges-proskauer-barritt-assay"
       ]
     },
     {
@@ -842,6 +1150,7 @@
       "disposition": "SEEDED",
       "seed_ids": [
         "AssayMech:fusarium-intracellular-bi-tem-eds",
+        "AssayMech:phb-crotonic-acid-uv-235nm-assay",
         "AssayMech:sudan-black-b-phb-granule-stain"
       ]
     },
@@ -854,18 +1163,31 @@
       "curated_role": "TESTS_PREDICATE",
       "disposition": "SEEDED",
       "seed_ids": [
+        "AssayMech:abts-spectrophotometric-laccase-assay",
+        "AssayMech:acc-deaminase-dnph-colorimetric-assay",
         "AssayMech:api-miniaturized-biochemical-panel-assay",
+        "AssayMech:arginine-dihydrolase-mineral-oil-assay",
+        "AssayMech:birchwood-xylan-congo-red-xylanase-assay",
         "AssayMech:cmc-congo-red-cellulase-assay",
+        "AssayMech:colloidal-chitin-lugols-chitinase-assay",
         "AssayMech:dnase-agar-hydrolysis-assay",
+        "AssayMech:egg-yolk-mcclung-toabe-lecithinase-assay",
+        "AssayMech:esbl-combination-disk-confirmation-assay",
         "AssayMech:gelatin-liquefaction-hydrolysis-assay",
         "AssayMech:hippurate-hydrolysis-ninhydrin-assay",
+        "AssayMech:l-asparaginase-phenol-red-plate-assay",
+        "AssayMech:mcim-ecim-carbapenemase-inactivation-assay",
         "AssayMech:moeller-ornithine-decarboxylase-assay",
         "AssayMech:onpg-beta-galactosidase-assay",
         "AssayMech:pectinase-iodine-plate-assay",
+        "AssayMech:pnpp-acid-phosphatase-colorimetric-assay",
         "AssayMech:polygalacturonase-dns-reducing-sugar-assay",
         "AssayMech:skim-milk-casein-hydrolysis-assay",
+        "AssayMech:sodium-phytate-cobalt-chloride-phytase-assay",
         "AssayMech:starch-hydrolysis-iodine-assay",
-        "AssayMech:tributyrin-lipase-hydrolysis-assay"
+        "AssayMech:tellurite-enzymatic-reduction-500nm-assay",
+        "AssayMech:tributyrin-lipase-hydrolysis-assay",
+        "AssayMech:tween-80-calcium-opacity-lipase-assay"
       ]
     },
     {
@@ -877,11 +1199,23 @@
       "curated_role": "TESTS_PREDICATE",
       "disposition": "SEEDED",
       "seed_ids": [
+        "AssayMech:fluid-thioglycollate-aerobic-anaerobic-growth-assay",
         "AssayMech:macconkey-lactose-differential-agar-assay",
-        "AssayMech:optical-density-od600-growth-assay",
-        "AssayMech:viable-plate-count-cfu-assay",
         "AssayMech:most-probable-number-microplate-assay",
-        "AssayMech:fluid-thioglycollate-aerobic-anaerobic-growth-assay"
+        "AssayMech:optical-density-od600-growth-assay",
+        "AssayMech:viable-plate-count-cfu-assay"
+      ]
+    },
+    {
+      "term_id": "METPO:2000601",
+      "term_name": "denitrifies",
+      "source_locator": "/graphs/0/nodes/1581",
+      "source_entity_type": "PROPERTY",
+      "property_type": "OBJECT",
+      "curated_role": "TESTS_PREDICATE",
+      "disposition": "SEEDED",
+      "seed_ids": [
+        "AssayMech:acetylene-block-n2o-denitrification-assay"
       ]
     }
   ]

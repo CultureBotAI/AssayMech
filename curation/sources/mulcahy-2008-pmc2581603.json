@@ -1,0 +1,43 @@
+{
+  "source_id": "mulcahy-2008-pmc2581603",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2581603/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s2e": {
+      "section_title": "Expression of the CAP resistance operon PA3552–PA3559 is induced in biofilms in response to extracellular DNA",
+      "facts": [
+        "Reports biofilm inhibition at >=0.5% exogenous DNA, contrasting with s4g's statement that 0.75% DNA was non-toxic in 2 mM Mg2+."
+      ]
+    },
+    "xml:#s2g": {
+      "section_title": "DNA induces resistance to CAPs and aminoglycosides",
+      "facts": [
+        "Tables 1-2 report median planktonic MIC and biofilm MBEC values for polymyxin B, colistin, gentamicin, and tobramycin in PAO1 and PA3553::lux with and without 0.75% DNA (omitting explicit table units and exhibiting fold-change prose mismatches)."
+      ]
+    },
+    "xml:#s4a": {
+      "section_title": "Bacterial strains",
+      "facts": [
+        "Defines the P. aeruginosa PAO1 parent strain and PA3553::lux (arnC) mutant used across biofilm assays."
+      ]
+    },
+    "xml:#s4c": {
+      "section_title": "Cultivation and imaging of peg adhered biofilms",
+      "facts": [
+        "P. aeruginosa PAO1 biofilms were cultivated on NUNC-TSP pegs prior to washing and confocal fluorescence staining."
+      ]
+    },
+    "xml:#s4f": {
+      "section_title": "Real-time gene expression in planktonic and biofilm cultures",
+      "facts": [
+        "Biofilms were cultivated in 96-well format on polystyrene pegs (Nunc-TSP) in BM2 defined medium (20 mM succinate, 200 uL/well) with crystal violet biofilm quantification."
+      ]
+    },
+    "xml:#s4g": {
+      "section_title": "Antimicrobial susceptibility testing in biofilms",
+      "facts": [
+        "Calgary Biofilm Device peg-lid biofilms seeded at 1.5 x 10^6 CFU/well for 24 h at 37 °C were rinsed 2x in 0.9% NaCl, challenged 24 h in two-fold antibiotic dilutions (reading planktonic MIC by OD600), rinsed 2x, treated with 25 ug/mL DNase I (30 min), sonicated 10 min, and serially plated for MBEC (4 replicates)."
+      ]
+    }
+  }
+}

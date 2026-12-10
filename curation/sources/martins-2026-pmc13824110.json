@@ -1,0 +1,31 @@
+{
+  "source_id": "martins-2026-pmc13824110",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13824110/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#Sec10": {
+      "section_title": "Results",
+      "facts": [
+        "Of 70 surveillance isolates, 46 carbapenem-non-susceptible P. aeruginosa isolates underwent phenotypic and PCR testing; Table 2 reports 11/46 (24%) mCIM+ (8 mCIM+/eCIM+, 3 mCIM+/eCIM-), three PCR-positive mCIM-/eCIM- isolates, and PCR-negative mCIM+/eCIM- isolate 91B."
+      ]
+    },
+    "xml:#Sec11": {
+      "section_title": "Discussion",
+      "facts": [
+        "Discussion notes that eCIM performance in P. aeruginosa is less established than in Enterobacterales, highlighting false-negative eCIM in blaNDM+blaKPC co-producer 23A and three PCR-positive mCIM-/eCIM- strains."
+      ]
+    },
+    "xml:#Sec3": {
+      "section_title": "Bacterial strains",
+      "facts": [
+        "Seventy clinical/surveillance P. aeruginosa isolates were collected, and E. coli ATCC 25922 was designated as the indicator strain for phenotypic metallo-beta-lactamase detection."
+      ]
+    },
+    "xml:#Sec7": {
+      "section_title": "Phenotypic investigation of carbapenemases",
+      "facts": [
+        "Colonies from TSA were vortexed 10-15 s in 2 mL TSB with a 10 ug meropenem disk (plus parallel 20 uL 0.5 M EDTA = 5 mM final for eCIM) for 4 h at 35 +/- 2 °C, then transferred onto 0.5 McFarland E. coli ATCC 25922 MHA lawns for 24 h at 35 +/- 2 °C (explicitly noting eCIM is not officially recommended for P. aeruginosa)."
+      ]
+    }
+  }
+}

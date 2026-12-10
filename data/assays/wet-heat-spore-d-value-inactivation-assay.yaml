@@ -1,0 +1,225 @@
+{
+  "id": "AssayMech:wet-heat-spore-d-value-inactivation-assay",
+  "name": "Thermostatic water-bath thermal-death-tube wet-heat spore D-value and z-value inactivation assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Determine wet-heat decimal reduction times (D-values, min) and thermal resistance constants (z-values, °C) for bacterial endospores and fungal ascospores by immersing inoculated thermal-death tubes (~10^8-10^9 CFU/mL in matrix) in a preheated water bath (80-100 °C), ice-cooling at 5-min intervals, enumerating survivors by spread plating, and fitting first-order log-linear inactivation models.",
+  "limitations": [
+    "Evaluated wet-heat inactivation of 1 bacterial endospore strain (Bacillus subtilis B1204, 90-100 °C) and 2 heat-resistant mold ascospore strains (Talaromyces flavus, Eupenicillium javanicum, 80-90 °C) in acidic commercial guava juice (pH 3.5-4.5 +/- 0.015% sodium benzoate) across n = 2 independent experiments.",
+    "Thermal come-up time measurement/correction, thermal-death-tube dimensions and fill volume, pre-heating vegetative-cell inactivation, mold recovery plate incubation temperature, and an uninoculated guava-juice sterility blank are omitted.",
+    "Source-internal major temperature-label contradictions: (1) sec3.3 prose attributes B. subtilis benzoate D-values (10.9, 5.2, 1.4 min) to '80, 85, and 90 °C' contradicting Table 3 and sec2.4 (90, 95, and 100 °C); (2) Abstract labels mold D90°C values (1.98 and 1.34 min) as 'D100°C'; (3) Table 3 caption omits B. subtilis despite listing its rows, sec2.6 omits the minus sign when defining DT as reciprocal slope and states ANOVA 'at 80-90°C' (omitting 95-100 °C), and sec3.1 mislabels B. subtilis endospores as 'ascospores' and cites '80-90°C' for Figures 1-3 (Fig. 3 is 90-100 °C).",
+    "This record defines an operational wet-heat spore thermal-inactivation assay and assigns no D-value or z-value to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8221884/",
+      "title": "Bacteria and Mold Spore Heat Resistance in Guava Juice and Its Control by pH and Sodium Benzoate",
+      "claim": "Guava juice (11.4 °Brix, native pH 4.1; adjusted to pH 3.5/4.5 +/- 0.015% w/v sodium benzoate) was inoculated (1 mL into 9 mL) to ~10^8-10^9 CFU/mL spores.",
+      "locator": "xml:#sec2.3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8221884/",
+      "title": "Bacteria and Mold Spore Heat Resistance in Guava Juice and Its Control by pH and Sodium Benzoate",
+      "claim": "Thermal-death tubes were heated in a thermostatic water bath at 90-100 °C (B. subtilis, up to 40 min) or 80-90 °C (molds, up to 50 min), sampled every 5 min, immediately ice-cooled, and run twice.",
+      "locator": "xml:#sec2.4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8221884/",
+      "title": "Bacteria and Mold Spore Heat Resistance in Guava Juice and Its Control by pH and Sodium Benzoate",
+      "claim": "Samples (1 mL) were serially diluted in 0.1% buffered peptone water or 0.85% saline and duplicate spread-plated on nutrient agar (37 °C, 24-48 h) or PDA (3-5 days).",
+      "locator": "xml:#sec2.5",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8221884/",
+      "title": "Bacteria and Mold Spore Heat Resistance in Guava Juice and Its Control by pH and Sodium Benzoate",
+      "claim": "First-order log-linear regression derived D-values (min) and z-values (°C) from log(Nt/N0) against heating time t.",
+      "locator": "xml:#sec2.6",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8221884/",
+      "title": "Bacteria and Mold Spore Heat Resistance in Guava Juice and Its Control by pH and Sodium Benzoate",
+      "claim": "Table 1 reports native pH 4.1 D-values (min) and z-values (°C) for B. subtilis (D90 15.33 to D100 2.32 min, z = 12.2 °C), T. flavus (z = 7.7 °C), and E. javanicum (z = 8.9 °C) with R^2 = 0.94-0.99.",
+      "locator": "xml:#sec3.1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8221884/",
+      "title": "Bacteria and Mold Spore Heat Resistance in Guava Juice and Its Control by pH and Sodium Benzoate",
+      "claim": "Table 2 compares pH 3.5 vs 4.5 wet-heat spore inactivation.",
+      "locator": "xml:#sec3.2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8221884/",
+      "title": "Bacteria and Mold Spore Heat Resistance in Guava Juice and Its Control by pH and Sodium Benzoate",
+      "claim": "Table 3 reports accelerated wet-heat inactivation with 0.015% sodium benzoate at pH 3.5 (noting prose mislabels B. subtilis 90-100 °C values as 80-90 °C).",
+      "locator": "xml:#sec3.3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8221884/",
+      "title": "Bacteria and Mold Spore Heat Resistance in Guava Juice and Its Control by pH and Sodium Benzoate",
+      "claim": "Identifies the three tested spore-forming strains: Talaromyces flavus InaCC F155, Eupenicillium javanicum InaCC F154, and Bacillus subtilis B1204.",
+      "locator": "xml:#sec2.1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8221884/",
+      "title": "Bacteria and Mold Spore Heat Resistance in Guava Juice and Its Control by pH and Sodium Benzoate",
+      "claim": "Final bacterial and fungal spore suspensions were stored in sterile distilled water (SDW) at 2 °C prior to thermal trials.",
+      "locator": "xml:#sec2.2",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Inoculate ~1.0 mL spore suspension (stored in sterile distilled water at 2 °C; no washing step reported in sec2.2/sec2.3) into 9.0 mL matrix (~10^8-10^9 CFU/mL; guava juice native pH 4.1 or adjusted to pH 3.5/4.5 +/- 0.015% w/v sodium benzoate), immerse thermal-death tubes in a preheated thermostatic water bath (90, 95, 100 °C up to 40 min for B. subtilis; 80, 85, 90 °C up to 50 min for molds) sampling every 5 min with immediate ice-bath cooling (n = 2 independent runs), serially dilute 1 mL in 0.1% buffered peptone water (bacteria) or 0.85% saline (molds), spread-plate in duplicate on nutrient agar (37 °C, 24-48 h) or PDA (3-5 d), and fit log(Nt/N0) = -t/DT and log(DT/DTref) = (Tref - T)/zT.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8221884/",
+        "title": "Bacteria and Mold Spore Heat Resistance in Guava Juice and Its Control by pH and Sodium Benzoate",
+        "claim": "Thermal-death tubes were heated in a thermostatic water bath at 90-100 °C (B. subtilis, up to 40 min) or 80-90 °C (molds, up to 50 min), sampled every 5 min, immediately ice-cooled, and run twice.",
+        "locator": "xml:#sec2.4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8221884/",
+        "title": "Bacteria and Mold Spore Heat Resistance in Guava Juice and Its Control by pH and Sodium Benzoate",
+        "claim": "Samples (1 mL) were serially diluted in 0.1% buffered peptone water or 0.85% saline and duplicate spread-plated on nutrient agar (37 °C, 24-48 h) or PDA (3-5 days).",
+        "locator": "xml:#sec2.5",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8221884/",
+        "title": "Bacteria and Mold Spore Heat Resistance in Guava Juice and Its Control by pH and Sodium Benzoate",
+        "claim": "First-order log-linear regression derived D-values (min) and z-values (°C) from log(Nt/N0) against heating time t.",
+        "locator": "xml:#sec2.6",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8221884/",
+        "title": "Bacteria and Mold Spore Heat Resistance in Guava Juice and Its Control by pH and Sodium Benzoate",
+        "claim": "Guava juice (11.4 °Brix, native pH 4.1; adjusted to pH 3.5/4.5 +/- 0.015% w/v sodium benzoate) was inoculated (1 mL into 9 mL) to ~10^8-10^9 CFU/mL spores.",
+        "locator": "xml:#sec2.3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8221884/",
+        "title": "Bacteria and Mold Spore Heat Resistance in Guava Juice and Its Control by pH and Sodium Benzoate",
+        "claim": "Final bacterial and fungal spore suspensions were stored in sterile distilled water (SDW) at 2 °C prior to thermal trials.",
+        "locator": "xml:#sec2.2",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "First-order wet-heat thermal inactivation kinetics of bacterial endospores and fungal ascospores quantified via viable survivor CFU/mL over isothermal exposure time.",
+    "readout": "Decimal reduction time D-value in min (Table 1 native pH 4.1: B. subtilis D90 = 15.33 +/- 1.7, D95 = 8.25 +/- 0.9, D100 = 2.32 +/- 0.7 min; T. flavus D80 = 59.52 +/- 1.24 to D90 = 2.96 +/- 0.06 min; E. javanicum D80 = 21.32 +/- 0.90 to D90 = 1.58 +/- 0.04 min; Table 1 R^2 = 0.94-0.99, Tables 1-3 overall R^2 = 0.93-0.99) and z-value in °C (12.2 +/- 0.07, 7.7 +/- 0.10, 8.9 +/- 0.01 °C).",
+    "unit": "min",
+    "interpretation": "D-value (time in min at temperature T for a 1-log10 [90%] spore reduction) and z-value (°C shift required to change D tenfold) quantify wet-heat spore thermal resistance within the tested matrix pH and preservative regime.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8221884/",
+        "title": "Bacteria and Mold Spore Heat Resistance in Guava Juice and Its Control by pH and Sodium Benzoate",
+        "claim": "First-order log-linear regression derived D-values (min) and z-values (°C) from log(Nt/N0) against heating time t.",
+        "locator": "xml:#sec2.6",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8221884/",
+        "title": "Bacteria and Mold Spore Heat Resistance in Guava Juice and Its Control by pH and Sodium Benzoate",
+        "claim": "Table 1 reports native pH 4.1 D-values (min) and z-values (°C) for B. subtilis (D90 15.33 to D100 2.32 min, z = 12.2 °C), T. flavus (z = 7.7 °C), and E. javanicum (z = 8.9 °C) with R^2 = 0.94-0.99.",
+        "locator": "xml:#sec3.1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8221884/",
+        "title": "Bacteria and Mold Spore Heat Resistance in Guava Juice and Its Control by pH and Sodium Benzoate",
+        "claim": "Table 2 compares pH 3.5 vs 4.5 wet-heat spore inactivation.",
+        "locator": "xml:#sec3.2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8221884/",
+        "title": "Bacteria and Mold Spore Heat Resistance in Guava Juice and Its Control by pH and Sodium Benzoate",
+        "claim": "Table 3 reports accelerated wet-heat inactivation with 0.015% sodium benzoate at pH 3.5 (noting prose mislabels B. subtilis 90-100 °C values as 80-90 °C).",
+        "locator": "xml:#sec3.3",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Unheated t = 0 inoculated guava juice baseline (N0) normalizing survivor counts Nt, plus native pH 4.1 versus adjusted pH 3.5/4.5 and preservative-free versus 0.015% sodium benzoate matrix comparators.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8221884/",
+          "title": "Bacteria and Mold Spore Heat Resistance in Guava Juice and Its Control by pH and Sodium Benzoate",
+          "claim": "Samples (1 mL) were serially diluted in 0.1% buffered peptone water or 0.85% saline and duplicate spread-plated on nutrient agar (37 °C, 24-48 h) or PDA (3-5 days).",
+          "locator": "xml:#sec2.5",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8221884/",
+          "title": "Bacteria and Mold Spore Heat Resistance in Guava Juice and Its Control by pH and Sodium Benzoate",
+          "claim": "First-order log-linear regression derived D-values (min) and z-values (°C) from log(Nt/N0) against heating time t.",
+          "locator": "xml:#sec2.6",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8221884/",
+          "title": "Bacteria and Mold Spore Heat Resistance in Guava Juice and Its Control by pH and Sodium Benzoate",
+          "claim": "Table 1 reports native pH 4.1 D-values (min) and z-values (°C) for B. subtilis (D90 15.33 to D100 2.32 min, z = 12.2 °C), T. flavus (z = 7.7 °C), and E. javanicum (z = 8.9 °C) with R^2 = 0.94-0.99.",
+          "locator": "xml:#sec3.1",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8221884/",
+          "title": "Bacteria and Mold Spore Heat Resistance in Guava Juice and Its Control by pH and Sodium Benzoate",
+          "claim": "Table 2 compares pH 3.5 vs 4.5 wet-heat spore inactivation.",
+          "locator": "xml:#sec3.2",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO commit 800c9d27913158efdf466edf2cd710dbf1ce893f has no spore wet-heat thermal-resistance or D-value inactivation phenotype class (temperature preference applies to growth, not acute lethal thermal inactivation)."
+    },
+    {
+      "scope": "controls",
+      "reason": "No uninoculated commercial guava juice sterility/background-flora control was reported."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Thermal come-up time correction, tube dimensions/sample volume per thermal-death tube, pre-heating vegetative-cell kill check, and mold PDA recovery plate incubation temperature are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:43:49Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/wet-heat-spore-d-value-inactivation-assay/2026-12-10T134349Z-assay-microbio-curation-09138e.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:17:18Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/wet-heat-spore-d-value-inactivation-assay/2026-12-10T141718Z-assay-microbio-curation-b61b71.yaml"
+    }
+  ]
+}

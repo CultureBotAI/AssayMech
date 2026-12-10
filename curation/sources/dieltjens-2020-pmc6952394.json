@@ -1,0 +1,31 @@
+{
+  "source_id": "dieltjens-2020-pmc6952394",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6952394/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#Sec11": {
+      "section_title": "Rdar colony biofilm assay",
+      "facts": [
+        "Three microliters of overnight cultures were spotted onto Congo red agar in triplicate biological repeats, incubated statically at 25 °C for 48 h, and photographed with a Canon EOS 450D."
+      ]
+    },
+    "xml:#Sec3": {
+      "section_title": "Salmonella EPS is a public good",
+      "facts": [
+        "Fig. 1f resolves rdar (WT ATCC 14028 and Delta-csgA+Delta-bcsA co-spot), pdar (Delta-csgA), bdar (Delta-bcsA), and saw (Delta-csgD and Delta-bcsA Delta-csgA) morphotypes (noting non-standard 'dark and rough' expansion)."
+      ]
+    },
+    "xml:#Sec5": {
+      "section_title": "The EPS inhibitor selects against resistant strains",
+      "facts": [
+        "Natural Salmonella isolates SGSC2227 and SGSC3068 were similarly phenotyped on Congo red agar (Supplementary Fig. 11)."
+      ]
+    },
+    "xml:#Sec7": {
+      "section_title": "Bacterial strains, plasmids, and growth conditions",
+      "facts": [
+        "Salt-free Congo red agar comprised 10 g/L tryptone, 5 g/L yeast extract, 15 g/L agar, 40 ug/mL Congo red, and 20 ug/mL Coomassie brilliant blue; overnight LB starter cultures were grown at 37 °C and 200 rpm."
+      ]
+    }
+  }
+}

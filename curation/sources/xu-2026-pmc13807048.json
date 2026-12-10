@@ -1,0 +1,25 @@
+{
+  "source_id": "xu-2026-pmc13807048",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13807048/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec2dot1-pathogens-15-01180": {
+      "section_title": "2.1. Strains and Culture Media",
+      "facts": [
+        "Test strain Aeromonas salmonicida AS09, biosensor C. violaceum CV026, and negative control E. coli DH5alpha were propagated in LB medium."
+      ]
+    },
+    "xml:#sec2dot5-pathogens-15-01180": {
+      "section_title": "2.5. Detection of AHL Signaling Molecules",
+      "facts": [
+        "Test strain, E. coli DH5alpha negative control, and C. violaceum CV026 were streaked in parallel on LB agar and incubated at 28 °C for 24 h; companion confirmatory LCMS-IT-TOF analyzed acidified ethyl-acetate extracts against authentic C4-HSL standard."
+      ]
+    },
+    "xml:#sec3dot4-pathogens-15-01180": {
+      "section_title": "3.4. AHL Signaling Molecule Production and Biofilm Formation of Strain AS09",
+      "facts": [
+        "CV026 colonies adjacent to AS09 turned purple whereas colonies adjacent to E. coli DH5alpha remained colorless (Fig. 8a), and LC-MS confirmed C4-HSL (1.18 min, [M+H]+ m/z 172.0991)."
+      ]
+    }
+  }
+}

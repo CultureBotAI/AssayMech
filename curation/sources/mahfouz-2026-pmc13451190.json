@@ -1,0 +1,43 @@
+{
+  "source_id": "mahfouz-2026-pmc13451190",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13451190/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#Sec20": {
+      "section_title": "Bacterial strains, identification, and chemicals",
+      "facts": [
+        "Ten clinical P. aeruginosa isolates (P1-P10) were tested with DMSO solvent controls incorporated across experimental procedures."
+      ]
+    },
+    "xml:#Sec21": {
+      "section_title": "The effect of vardenafil, valsartan, and olmesartan on P. aeruginosa growth",
+      "facts": [
+        "Specifies preparing 50 mg/mL stock solutions of vardenafil, valsartan, and olmesartan in DMSO (implying >1% v/v DMSO at 0.78 mg/mL)."
+      ]
+    },
+    "xml:#Sec25": {
+      "section_title": "Lipase inhibition assay by Tween 80 opacity test",
+      "facts": [
+        "Two-microliter aliquots of 0.5 McFarland MHB cultures were spotted onto agar containing 10 g/L Bacto Peptone, 5 g/L NaCl, 0.1 g/L CaCl2, 15 g/L agar, and 1% (v/v) Tween 80, incubated at 37 °C for 72 h, and scored by opaque halo diameter."
+      ]
+    },
+    "xml:#Sec28": {
+      "section_title": "Effect of different sub-MIC concentrations of vardenafil on virulence factor production",
+      "facts": [
+        "Reports sub-MIC testing up to 3.125 mg/mL (implying 6.25% v/v DMSO from 50 mg/mL stocks, contradicting Sec3's <=1% DMSO statement)."
+      ]
+    },
+    "xml:#Sec3": {
+      "section_title": "The effect of vardenafil, valsartan, and olmesartan on P. aeruginosa growth",
+      "facts": [
+        "States final DMSO concentration did not exceed 1% (v/v) and showed no significant effect versus untreated controls, alongside sub-inhibitory 1/8 MIC ranges (0.39-0.78 and 0.2-0.39 mg/mL)."
+      ]
+    },
+    "xml:#Sec7": {
+      "section_title": "Lipase activity was decreased after treatment with vardenafil, valsartan, and olmesartan",
+      "facts": [
+        "At 1/8 MIC, vardenafil, valsartan, and olmesartan significantly reduced Tween 80 opacity halos by 27.88%-68.48%, 20.43%-54.1%, and 18.5%-58.77%, respectively, compared with untreated and DMSO controls."
+      ]
+    }
+  }
+}

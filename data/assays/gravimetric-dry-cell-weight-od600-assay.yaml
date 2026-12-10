@@ -1,0 +1,127 @@
+{
+  "id": "AssayMech:gravimetric-dry-cell-weight-od600-assay",
+  "name": "Oven-dried gravimetric dry cell weight (DCW) and OD600 biomass calibration assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify microbial dry biomass (routine 8.9 mL aliquots harvested at 8,000 rpm, 4 °C, 10 min) and derive an empirical OD600-to-DCW conversion factor E (g DCW/L per OD600 unit) across multiple OD600 suspensions by washing pellets twice in distilled water, drying to constant mass at 60 °C for 72 h, and weighing.",
+  "limitations": [
+    "Demonstrated in shake-flask cultures of the yeast Yarrowia lipolytica (Po1h and engineered Po1h-3phoX); OD600-to-DCW conversion factors vary strongly with organism morphology, cell size, growth phase, and spectrophotometer geometry.",
+    "Neither standalone raw DCW values (g/L or mg) nor the empirical numerical conversion factor E or calibration R^2 were printed in Results (only propagated into biomass-normalized metal removal capacity Q in mg/g biomass, e.g., 1251.64 mg Cd2+/g).",
+    "No pre-weighed empty tare-tube control, desiccator cooling step, analytical balance readability, or centrifuge rotor radius (x g) is specified; source-internal dimensional note: Eq. (3) is mass-balance/dilution-consistent (factor 8.9/10) only if OD600 reflects the final 10 mL reaction mixture rather than the pre-amendment 8.9 mL suspension.",
+    "This record defines an operational gravimetric biomass quantification assay and assigns no biomass yield to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13770613/",
+      "title": "Engineered Yarrowia lipolytica for sustainable heavy metal bioremediation via enhanced alkaline phosphatase-driven biomineralization",
+      "claim": "Reaction setups standardized 8.9 mL diluted yeast suspensions to OD600 = 0.8-1.0 prior to adding 1 mL substrate and 0.1 mL metal stock.",
+      "locator": "xml:#sec0008",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13770613/",
+      "title": "Engineered Yarrowia lipolytica for sustainable heavy metal bioremediation via enhanced alkaline phosphatase-driven biomineralization",
+      "claim": "Cells across OD600 values (calibration) and 8.9 mL aliquots (8,000 rpm, 4 °C, 10 min) were washed twice with distilled water, dried to constant weight at 60 °C for 72 h, and weighed to establish conversion factor E (g DCW/L per OD600 unit) used in Eq. (3).",
+      "locator": "xml:#sec0010",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13770613/",
+      "title": "Engineered Yarrowia lipolytica for sustainable heavy metal bioremediation via enhanced alkaline phosphatase-driven biomineralization",
+      "claim": "All experiments were performed in biological triplicate (n = 3).",
+      "locator": "xml:#sec0014",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13770613/",
+      "title": "Engineered Yarrowia lipolytica for sustainable heavy metal bioremediation via enhanced alkaline phosphatase-driven biomineralization",
+      "claim": "DCW-normalized Cd2+ biomineralization capacity reached 1251.64 mg/g biomass (Fig. 5b), reflecting propagation of the gravimetric DCW calibration.",
+      "locator": "xml:#sec0020",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "For OD600-DCW calibration, harvest cultures spanning multiple OD600 values by centrifugation, wash twice with distilled water, dry to constant weight at 60 °C for 72 h, and weigh to establish conversion factor E (g DCW/L per OD600 unit). For routine measurement, centrifuge 8.9 mL diluted culture (OD600 = 0.8-1.0) at 8,000 rpm and 4 °C for 10 min, wash twice with distilled water, dry at 60 °C for 72 h to constant weight, and weigh across biological triplicates.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13770613/",
+        "title": "Engineered Yarrowia lipolytica for sustainable heavy metal bioremediation via enhanced alkaline phosphatase-driven biomineralization",
+        "claim": "Cells across OD600 values (calibration) and 8.9 mL aliquots (8,000 rpm, 4 °C, 10 min) were washed twice with distilled water, dried to constant weight at 60 °C for 72 h, and weighed to establish conversion factor E (g DCW/L per OD600 unit) used in Eq. (3).",
+        "locator": "xml:#sec0010",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13770613/",
+        "title": "Engineered Yarrowia lipolytica for sustainable heavy metal bioremediation via enhanced alkaline phosphatase-driven biomineralization",
+        "claim": "Reaction setups standardized 8.9 mL diluted yeast suspensions to OD600 = 0.8-1.0 prior to adding 1 mL substrate and 0.1 mL metal stock.",
+        "locator": "xml:#sec0008",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13770613/",
+        "title": "Engineered Yarrowia lipolytica for sustainable heavy metal bioremediation via enhanced alkaline phosphatase-driven biomineralization",
+        "claim": "All experiments were performed in biological triplicate (n = 3).",
+        "locator": "xml:#sec0014",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Total oven-dried microbial cellular dry mass (dry cell weight, DCW) and its empirical linear proportionality to optical density at 600 nm.",
+    "readout": "Gravimetric dry cell weight and empirical OD600-to-DCW conversion factor E in g DCW/L per OD600 unit (propagated via Eq. 3 into mg/g biomass in sec0020; raw E and g/L values not tabulated separately).",
+    "unit": "g DCW/L per OD600 unit",
+    "interpretation": "Constant-weight drying of water-washed pellets removes interstitial salts and water to measure true dry biomass, yielding an organism- and instrument-specific OD600-to-DCW calibration factor; dry mass does not distinguish viable from dead cells.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13770613/",
+        "title": "Engineered Yarrowia lipolytica for sustainable heavy metal bioremediation via enhanced alkaline phosphatase-driven biomineralization",
+        "claim": "Cells across OD600 values (calibration) and 8.9 mL aliquots (8,000 rpm, 4 °C, 10 min) were washed twice with distilled water, dried to constant weight at 60 °C for 72 h, and weighed to establish conversion factor E (g DCW/L per OD600 unit) used in Eq. (3).",
+        "locator": "xml:#sec0010",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13770613/",
+        "title": "Engineered Yarrowia lipolytica for sustainable heavy metal bioremediation via enhanced alkaline phosphatase-driven biomineralization",
+        "claim": "DCW-normalized Cd2+ biomineralization capacity reached 1251.64 mg/g biomass (Fig. 5b), reflecting propagation of the gravimetric DCW calibration.",
+        "locator": "xml:#sec0020",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO commit 800c9d27913158efdf466edf2cd710dbf1ce893f has no gravimetric dry cell weight or biomass calibration phenotype class."
+    },
+    {
+      "scope": "controls",
+      "reason": "No pre-weighed empty tare-tube blank control, salt-wash carryover check, or moisture re-absorption desiccation control was described for the gravimetric procedure."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Centrifuge rotor radius / x g for 8,000 rpm, analytical balance precision, constant-weight verification criterion, and standalone numeric DCW (g/L) and conversion factor E values are omitted from Results."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:37:42Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/gravimetric-dry-cell-weight-od600-assay/2026-12-10T133742Z-assay-microbio-curation-446d29.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:12:34Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/gravimetric-dry-cell-weight-od600-assay/2026-12-10T141234Z-assay-microbio-curation-af8bf4.yaml"
+    }
+  ]
+}

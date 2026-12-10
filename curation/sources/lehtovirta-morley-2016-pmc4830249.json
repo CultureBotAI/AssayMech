@@ -1,0 +1,55 @@
+{
+  "source_id": "lehtovirta-morley-2016-pmc4830249",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec2-1": {
+      "section_title": "Culture enrichment and isolation",
+      "facts": [
+        "Defines 0.22-um-filtered FWM salts/trace elements (50 mL in 100-mL Duran bottles, 2% v/v inoculum), axenicity controls, and 96-well Griess (NO2-) and indophenol (NH4+) microassays read on a Tecan Infinite F50."
+      ]
+    },
+    "xml:#sec2-3": {
+      "section_title": "Physiological characterisation",
+      "facts": [
+        "Triplicate static dark FWM batch cultures tested NH4Cl (0-100 mM), NaNO2 (0-50 mM), 1 mM urea, pH 5-9 (MES/HEPES), and 15-60 °C."
+      ]
+    },
+    "xml:#sec2-4": {
+      "section_title": "Cell counts and microscopy",
+      "facts": [
+        "DAPI epifluorescence cell fixation, staining, and microscopy (alongside SEM) quantified archaeal cell abundance."
+      ]
+    },
+    "xml:#sec2-5": {
+      "section_title": "Abundance of amoA genes",
+      "facts": [
+        "Quantified archaeal amoA gene abundance via quantitative PCR (qPCR) alongside DAPI counts."
+      ]
+    },
+    "xml:#sec2-8": {
+      "section_title": "Statistical analysis",
+      "facts": [
+        "Derived specific growth rates (mu_max), per-cell nitrite production activity, and cell yields via Excel Solver kinetic modeling."
+      ]
+    },
+    "xml:#sec3-1": {
+      "section_title": "Strain isolation",
+      "facts": [
+        "Confirmed axenic purity of Candidatus Nitrosocosmicus franklandus C13."
+      ]
+    },
+    "xml:#sec3-2": {
+      "section_title": "Physiological characteristics",
+      "facts": [
+        "Table 3 reports kinetic parameters over up to 21 days at 40 °C, pH 7.5, 2 mM NH4Cl (triplicate mean +/- SE): mu_max 0.0237 +/- 0.0001 h^-1 (nitrite), specific activity 2.02 +/- 0.19 fmol NO2- cell^-1 h^-1 (cell-based; 0.58 +/- 0.17 amoA-based), and cell yield 7.60 x 10^3 cells uM^-1 NH3 (noting p > 0.05 typo and 20 mM NO2- vs sec4 contradiction)."
+      ]
+    },
+    "xml:#sec4": {
+      "section_title": "DISCUSSION",
+      "facts": [
+        "Discussion claims growth up to 20 mM nitrite, contradicting sec3-2's report of complete inhibition at 20 mM NO2-."
+      ]
+    }
+  }
+}

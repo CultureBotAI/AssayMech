@@ -1,0 +1,126 @@
+{
+  "id": "AssayMech:respiratory-quinone-hplc-chemotaxonomy-assay",
+  "name": "Reversed-phase HPLC-DAD (275 nm) respiratory quinone chemotaxonomy assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Identify major microbial respiratory lipoquinones (menaquinones and ubiquinones) by extracting biomass with 1 mL 7:2 (v/v) acetone:methanol, clarifying by 3-min centrifugation, and separating on a heated C18 HPLC column with methanol / 10:3 methanol:heptane mobile phases and 275 nm UV-Vis diode-array detection against authentic standards.",
+  "limitations": [
+    "The primary study reported only qualitative major respiratory quinone identities (MK-8 and MK-9 for Gemmatimonas groenlandica TET16T) without publishing relative peak percentages or main-text chromatograms (deferred to Supplementary Fig. 4).",
+    "Column oven temperature (°C), solvent gradient timetable, flow rate, injection volume, starting cell biomass mass/age for quinone extraction, and exact centrifuge g-force ('top speed') are omitted from S7.SS3.",
+    "Source-internal minor errors: S7.SS3 misspells acetone as 'aceton:methanol' and duplicates KNO3 (5 mM) in an unrelated nitrogen-source list.",
+    "This record defines an operational chemotaxonomic HPLC assay and assigns no quinone profile to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7844134/",
+      "title": "Gemmatimonas groenlandica sp. nov. Is an Aerobic Anoxygenic Phototroph in the Phylum Gemmatimonadetes",
+      "claim": "Respiratory quinones were extracted in 1 mL 7:2 (v/v) acetone:methanol (spelled 'aceton:methanol'), centrifuged 3 min, and analyzed on a Shimadzu Prominence-i LC-2030C HPLC-DAD (275 nm) with a heated Luna 3 um C18(2) (150 x 4.6 mm) column and methanol / 10:3 methanol:heptane solvents against M. luteus menaquinone and ubiquinone-10 standards.",
+      "locator": "xml:#S7.SS3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7844134/",
+      "title": "Gemmatimonas groenlandica sp. nov. Is an Aerobic Anoxygenic Phototroph in the Phylum Gemmatimonadetes",
+      "claim": "Table 1 reports MK-8 and MK-9 as the major respiratory quinones of G. groenlandica TET16T (noting only major compositions are reported).",
+      "locator": "xml:#S4.SS2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7844134/",
+      "title": "Gemmatimonas groenlandica sp. nov. Is an Aerobic Anoxygenic Phototroph in the Phylum Gemmatimonadetes",
+      "claim": "Taxonomic summary confirms major respiratory quinones of strain TET16T are MK-8 and MK-9.",
+      "locator": "xml:#S6",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Extract respiratory quinones from cultured bacterial biomass with 1 mL of 7:2 (v/v) acetone:methanol, centrifuge 3 min at top speed in an Eppendorf desktop microcentrifuge to remove debris, and analyze supernatant on a Shimadzu Prominence-i LC-2030C HPLC with UV-Vis DAD (275 nm) and a heated Phenomenex Luna 3 um C18(2) 100A (150 x 4.6 mm) column using binary solvents A (100% methanol) and B (10:3 v/v methanol:heptane), identifying quinones by retention time and absorption spectra against Micrococcus luteus menaquinones and commercial ubiquinone-10 standards.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7844134/",
+        "title": "Gemmatimonas groenlandica sp. nov. Is an Aerobic Anoxygenic Phototroph in the Phylum Gemmatimonadetes",
+        "claim": "Respiratory quinones were extracted in 1 mL 7:2 (v/v) acetone:methanol (spelled 'aceton:methanol'), centrifuged 3 min, and analyzed on a Shimadzu Prominence-i LC-2030C HPLC-DAD (275 nm) with a heated Luna 3 um C18(2) (150 x 4.6 mm) column and methanol / 10:3 methanol:heptane solvents against M. luteus menaquinone and ubiquinone-10 standards.",
+        "locator": "xml:#S7.SS3",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Cellular respiratory lipoquinones (menaquinones and ubiquinones) extracted in 7:2 acetone:methanol.",
+    "readout": "Qualitative identity of major respiratory quinone species matched by HPLC retention time and 275 nm UV-Vis DAD absorption spectrum against authentic standards (Table 1 & S6: MK-8 and MK-9 for G. groenlandica TET16T).",
+    "interpretation": "Retention time and characteristic UV-Vis diode-array absorption spectra at 275 nm matched to natural menaquinone and ubiquinone standards identify major respiratory quinone classes for microbial polyphasic taxonomy.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7844134/",
+        "title": "Gemmatimonas groenlandica sp. nov. Is an Aerobic Anoxygenic Phototroph in the Phylum Gemmatimonadetes",
+        "claim": "Respiratory quinones were extracted in 1 mL 7:2 (v/v) acetone:methanol (spelled 'aceton:methanol'), centrifuged 3 min, and analyzed on a Shimadzu Prominence-i LC-2030C HPLC-DAD (275 nm) with a heated Luna 3 um C18(2) (150 x 4.6 mm) column and methanol / 10:3 methanol:heptane solvents against M. luteus menaquinone and ubiquinone-10 standards.",
+        "locator": "xml:#S7.SS3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7844134/",
+        "title": "Gemmatimonas groenlandica sp. nov. Is an Aerobic Anoxygenic Phototroph in the Phylum Gemmatimonadetes",
+        "claim": "Table 1 reports MK-8 and MK-9 as the major respiratory quinones of G. groenlandica TET16T (noting only major compositions are reported).",
+        "locator": "xml:#S4.SS2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7844134/",
+        "title": "Gemmatimonas groenlandica sp. nov. Is an Aerobic Anoxygenic Phototroph in the Phylum Gemmatimonadetes",
+        "claim": "Taxonomic summary confirms major respiratory quinones of strain TET16T are MK-8 and MK-9.",
+        "locator": "xml:#S6",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Reference quinone control standards consisting of natural menaquinones extracted from Micrococcus luteus and purchased ubiquinone-10 analyzed in parallel for retention-time and spectral matching.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7844134/",
+          "title": "Gemmatimonas groenlandica sp. nov. Is an Aerobic Anoxygenic Phototroph in the Phylum Gemmatimonadetes",
+          "claim": "Respiratory quinones were extracted in 1 mL 7:2 (v/v) acetone:methanol (spelled 'aceton:methanol'), centrifuged 3 min, and analyzed on a Shimadzu Prominence-i LC-2030C HPLC-DAD (275 nm) with a heated Luna 3 um C18(2) (150 x 4.6 mm) column and methanol / 10:3 methanol:heptane solvents against M. luteus menaquinone and ubiquinone-10 standards.",
+          "locator": "xml:#S7.SS3",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO commit 800c9d27913158efdf466edf2cd710dbf1ce893f has no respiratory quinone chemotaxonomy phenotype class."
+    },
+    {
+      "scope": "controls",
+      "reason": "No 7:2 acetone:methanol solvent-extraction blank injection was reported to check carryover or 275 nm background peaks, and provenance/strain accession for the Micrococcus luteus menaquinone extract and commercial ubiquinone-10 vendor/purity are omitted."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Column temperature (°C), binary gradient program, flow rate, injection volume, starting biomass weight/culture age for quinone extraction, centrifuge rcf, and quantitative relative quinone percentages are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:42:07Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/respiratory-quinone-hplc-chemotaxonomy-assay/2026-12-10T134207Z-assay-microbio-curation-afafae.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:15:56Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/respiratory-quinone-hplc-chemotaxonomy-assay/2026-12-10T141556Z-assay-microbio-curation-5588af.yaml"
+    }
+  ]
+}

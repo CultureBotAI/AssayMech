@@ -1,0 +1,49 @@
+{
+  "source_id": "orizola-2020-pmc7260758",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7260758/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#Sec11": {
+      "section_title": "Crude extract preparation",
+      "facts": [
+        "Cells harvested at OD600 = 0.6 (+/- 1/8 MIC K2TeO3 pretreatment) were sonicated on ice in 50 mM Tris-HCl (pH 7-9) + 0.1 mM PMSF and clarified at 14,000 x g (10 min, 4 °C) for soluble crude extracts."
+      ]
+    },
+    "xml:#Sec12": {
+      "section_title": "Determination of protein concentration",
+      "facts": [
+        "Crude-extract total protein concentration was quantified via the Bradford assay at 595 nm."
+      ]
+    },
+    "xml:#Sec13": {
+      "section_title": "Determination of enzyme activity",
+      "facts": [
+        "Triplicate 200 uL reactions (20 uL extract, 50 mM Tris-HCl pH 7-9, 1 mM NADH/NADPH, 1 mM beta-mercaptoethanol, 1 mM K2TeO3) were monitored at 37 °C and 500 nm on a Tecan INFINITE M200 Pro with extract-free abiotic controls (1 U = 0.001 Delta A500/min)."
+      ]
+    },
+    "xml:#Sec14": {
+      "section_title": "In vitro synthesis and characterization of NS",
+      "facts": [
+        "In vitro tellurite nanostructure synthesis (200 ug/mL extract protein + 1 mM K2TeO3) likewise included extract-free abiotic controls ruling out non-enzymatic Te(IV) reduction."
+      ]
+    },
+    "xml:#Sec4": {
+      "section_title": "Metal(loid)-reducing activity",
+      "facts": [
+        "MF03 and MF08 displayed enzymatic Te(IV) reduction (enhanced by 1/8 MIC K2TeO3 pretreatment) while MF06 was inactive; 1% SDS and 90 °C (10 min) denatured-extract negative controls were conducted with data 'not shown' (no explicit quantitative abolition reported in text)."
+      ]
+    },
+    "xml:#Sec5": {
+      "section_title": "Generation and characterization of nanostructures",
+      "facts": [
+        "TEM morphology and SEM-EDS chemical composition confirmed tellurium-containing nanostructures generated in vitro from crude extracts + 1 mM K2TeO3 (e.g., 25.5% Te aerobically for MF03; EDS confirms elemental Te presence rather than Te^0 oxidation state)."
+      ]
+    },
+    "xml:#Sec9": {
+      "section_title": "Bacterial strains and culture conditions",
+      "facts": [
+        "Exiguobacterium MF03, MF06, and MF08 were cultured in LB at 37 °C (150 rpm) aerobically or anaerobically (Coy chamber, 100% N2)."
+      ]
+    }
+  }
+}

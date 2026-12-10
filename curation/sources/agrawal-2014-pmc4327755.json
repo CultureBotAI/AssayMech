@@ -1,0 +1,31 @@
+{
+  "source_id": "agrawal-2014-pmc4327755",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4327755/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#Sec10": {
+      "section_title": "Statistical analysis",
+      "facts": [
+        "All quantitative assays were conducted in three completely randomized replicates."
+      ]
+    },
+    "xml:#Sec13": {
+      "section_title": "Screening of polyhydroxybutyrate (PHB) producers and its quantification",
+      "facts": [
+        "Table 4 reports quantitative PHB production across 24 soil P. putida isolates from 6.17 +/- 1.15 mg/ml (P130) to 14.35 +/- 0.45 mg/ml (P2)."
+      ]
+    },
+    "xml:#Sec16": {
+      "section_title": "In vitro detection of antibiotic-producing P. putida isolates using gene-specific primers",
+      "facts": [
+        "PCR screening using PhaJ primers (referred to by authors as a polyhydroxyalkanoate gene) yielded no band for isolate P56 despite 12.27 +/- 0.69 mg/ml PHB in Table 4."
+      ]
+    },
+    "xml:#Sec5": {
+      "section_title": "Screening for polyhydroxybutyrate (PHB) production and its quantitative estimation",
+      "facts": [
+        "Washed cell pellets (10,000 rpm, 10 min; acetone/ethanol washes) were digested in 4% NaOCl (30 min RT), re-washed, extracted in hot chloroform, reacted with 10 mL hot concentrated H2SO4, cooled, and read at 235 nm against an H2SO4 blank and commercial Poly[(R)-3-hydroxybutyric acid] standard curve."
+      ]
+    }
+  }
+}

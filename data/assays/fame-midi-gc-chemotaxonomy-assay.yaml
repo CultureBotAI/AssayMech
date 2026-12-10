@@ -1,0 +1,120 @@
+{
+  "id": "AssayMech:fame-midi-gc-chemotaxonomy-assay",
+  "name": "MIDI Sherlock cellular fatty acid methyl ester (FAME) GC chemotaxonomy assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Determine microbial whole-cell fatty acid chemotaxonomic profiles (% relative abundance) by harvesting late-log cells (removing Fe(III) oxyhydroxides via 0.33 M oxalic acid at 37 °C for 1 h when Fe-encrusted) and analyzing fatty acid methyl esters via gas chromatography on the MIDI Sherlock Microbial Identification System.",
+  "limitations": [
+    "The primary study characterized a single obligately lithoautotrophic marine Fe(II)-oxidizing bacterium (Mariprofundus ferrooxydans PV-1); the 0.33 M oxalic acid pretreatment is specific to Fe(III)-encrusted cultures.",
+    "Saponification, methylation, organic solvent extraction reagents, GC column/temperature ramp, detector settings, and MIDI calibration mix controls are not detailed inline (deferred to Pikuta et al. 2003 and the MIDI Sherlock v4.0 Operating Manual).",
+    "Source-internal discrepancies: (1) s2b states MIDI identified ~45% of lipid-extract fatty acids yet Table 1's eight listed fatty acids (>=2%) sum to 93.0%, indicating normalization to identified peaks rather than total extract; (2) s4a ASW recipe lists both '6.78 g MgCl2 7H2O' (typo for MgSO4·7H2O) and '5.38 g MgCl2·6H2O'.",
+    "This record defines an operational chemotaxonomic profiling assay and assigns no fatty acid profile to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1930151/",
+      "title": "A Novel Lineage of Proteobacteria Involved in Formation of Marine Fe-Oxidizing Microbial Mat Communities",
+      "claim": "Mariprofundus ferrooxydans PV-1 was cultivated in 100 mL artificial seawater basal medium in Fe(II)/O2 gradient plates (50-300 uM Fe(II), <15% of ambient O2) until late log phase (noting MgCl2·7H2O recipe typo).",
+      "locator": "xml:#s4a",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1930151/",
+      "title": "A Novel Lineage of Proteobacteria Involved in Formation of Marine Fe-Oxidizing Microbial Mat Communities",
+      "claim": "Harvested pellets were washed with 0.33 M oxalic acid (1 h, 37 °C) to remove Fe(III) oxyhydroxides, washed 3x in deionized water, and analyzed for FAMEs via GC using MIDI Sherlock v4.0 (citing Pikuta et al. 2003).",
+      "locator": "xml:#s4d",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1930151/",
+      "title": "A Novel Lineage of Proteobacteria Involved in Formation of Marine Fe-Oxidizing Microbial Mat Communities",
+      "claim": "Table 1 reports duplicate-run relative percentages (%) of major identified fatty acids (>=2%), noting MIDI identified ~45% of total lipid-extract fatty acids while Table 1 sums to 93.0%.",
+      "locator": "xml:#s2b",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1930151/",
+      "title": "A Novel Lineage of Proteobacteria Involved in Formation of Marine Fe-Oxidizing Microbial Mat Communities",
+      "claim": "Taxonomic description reports an optimal growth temperature of 30 °C for M. ferrooxydans PV-1.",
+      "locator": "xml:#s3d",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Cultivate cells to late log phase (e.g., 100 mL ASW Fe(II)/O2 gradient plates for Fe-oxidizers), harvest by centrifugation, treat Fe(III)-encrusted pellets with 0.33 M oxalic acid for 1 h at 37 °C followed by three deionized-water washes, and perform FAME extraction and gas chromatography identification using the MIDI Sherlock Microbial Identification System v4.0 (citing Pikuta et al. 2003) in duplicate runs.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1930151/",
+        "title": "A Novel Lineage of Proteobacteria Involved in Formation of Marine Fe-Oxidizing Microbial Mat Communities",
+        "claim": "Harvested pellets were washed with 0.33 M oxalic acid (1 h, 37 °C) to remove Fe(III) oxyhydroxides, washed 3x in deionized water, and analyzed for FAMEs via GC using MIDI Sherlock v4.0 (citing Pikuta et al. 2003).",
+        "locator": "xml:#s4d",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1930151/",
+        "title": "A Novel Lineage of Proteobacteria Involved in Formation of Marine Fe-Oxidizing Microbial Mat Communities",
+        "claim": "Mariprofundus ferrooxydans PV-1 was cultivated in 100 mL artificial seawater basal medium in Fe(II)/O2 gradient plates (50-300 uM Fe(II), <15% of ambient O2) until late log phase (noting MgCl2·7H2O recipe typo).",
+        "locator": "xml:#s4a",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Whole-cell cellular fatty acid composition converted to fatty acid methyl esters (FAMEs) for bacterial chemotaxonomy.",
+    "readout": "Relative percentage (%) of identified cellular fatty acids (>=2% cutoff; duplicate run means +/- SE in Table 1, e.g., 11:0 iso 3OH 27.5 +/- 0.5%, Summed Feature 3 24.5 +/- 1.5%, 17:0 iso 3OH 13.5 +/- 0.5%, 16:0 11.5 +/- 2.5%).",
+    "unit": "%",
+    "interpretation": "Relative abundances of major cellular fatty acid species provide chemotaxonomic markers for bacterial classification; profiles vary with growth medium, temperature, and growth phase and depend on library coverage of unusual fatty acids.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1930151/",
+        "title": "A Novel Lineage of Proteobacteria Involved in Formation of Marine Fe-Oxidizing Microbial Mat Communities",
+        "claim": "Harvested pellets were washed with 0.33 M oxalic acid (1 h, 37 °C) to remove Fe(III) oxyhydroxides, washed 3x in deionized water, and analyzed for FAMEs via GC using MIDI Sherlock v4.0 (citing Pikuta et al. 2003).",
+        "locator": "xml:#s4d",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1930151/",
+        "title": "A Novel Lineage of Proteobacteria Involved in Formation of Marine Fe-Oxidizing Microbial Mat Communities",
+        "claim": "Table 1 reports duplicate-run relative percentages (%) of major identified fatty acids (>=2%), noting MIDI identified ~45% of total lipid-extract fatty acids while Table 1 sums to 93.0%.",
+        "locator": "xml:#s2b",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO commit 800c9d27913158efdf466edf2cd710dbf1ce893f has no cellular fatty acid composition or FAME chemotaxonomy phenotype class."
+    },
+    {
+      "scope": "controls",
+      "reason": "No MIDI calibration standard mix, solvent blank, or reference bacterial control strain was reported in s4d."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Inline saponification/methylation/extraction reagents, gas chromatography column/detector/oven parameters, harvest centrifugation speeds, and explicit gradient-plate incubation temperature during harvest (optimum 30 °C in s3d) are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:36:52Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/fame-midi-gc-chemotaxonomy-assay/2026-12-10T133652Z-assay-microbio-curation-af12f1.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:12:00Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/fame-midi-gc-chemotaxonomy-assay/2026-12-10T141200Z-assay-microbio-curation-bd3842.yaml"
+    }
+  ]
+}

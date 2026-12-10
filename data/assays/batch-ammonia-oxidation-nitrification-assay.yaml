@@ -1,0 +1,292 @@
+{
+  "id": "AssayMech:batch-ammonia-oxidation-nitrification-assay",
+  "name": "Batch freshwater-medium Griess/indophenol ammonia-oxidation (nitrification) kinetic assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Measure chemolithoautotrophic first-step nitrification (ammonia oxidation to nitrite) in static dark triplicate 50 mL batch cultures of filter-sterilized freshwater mineral medium (FWM) amended with NH4Cl (or 1 mM urea) by tracking NH4+ depletion (indophenol) and stoichiometric NO2- accumulation (Griess) in 96-well microplates paired with DAPI cell counts and amoA qPCR.",
+  "limitations": [
+    "Assays first-step nitrification (ammonia oxidation NH3/NH4+ -> NO2-) in a single pure soil ammonia-oxidizing archaeon (Candidatus Nitrosocosmicus franklandus C13) and does not measure nitrite oxidation to nitrate (NO2- -> NO3-).",
+    "Colorimetric Griess and indophenol reagent recipes and absorbance filter wavelengths on the Tecan Infinite F50 reader are externalized to Lehtovirta-Morley et al. (2014), and no uninoculated abiotic control or nitrification-inhibitor control was reported.",
+    "Source-internal contradictions: (1) sec3-2 reports complete inhibition at 20 mM NO2- whereas sec4 Discussion claims growth up to 20 mM NO2-; (2) sec3-2 prints 'statistically significant (t-test, p > 0.05)'; (3) multiple 'um' typos for 'uM' and Fig. 3a/3b panel swap in sec3-2.",
+    "This record defines an operational batch ammonia-oxidation assay and assigns no nitrification kinetic parameter to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+      "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+      "claim": "Defines 0.22-um-filtered FWM salts/trace elements (50 mL in 100-mL Duran bottles, 2% v/v inoculum), axenicity controls, and 96-well Griess (NO2-) and indophenol (NH4+) microassays read on a Tecan Infinite F50.",
+      "locator": "xml:#sec2-1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+      "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+      "claim": "Triplicate static dark FWM batch cultures tested NH4Cl (0-100 mM), NaNO2 (0-50 mM), 1 mM urea, pH 5-9 (MES/HEPES), and 15-60 °C.",
+      "locator": "xml:#sec2-3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+      "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+      "claim": "DAPI epifluorescence cell fixation, staining, and microscopy (alongside SEM) quantified archaeal cell abundance.",
+      "locator": "xml:#sec2-4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+      "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+      "claim": "Confirmed axenic purity of Candidatus Nitrosocosmicus franklandus C13.",
+      "locator": "xml:#sec3-1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+      "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+      "claim": "Table 3 reports kinetic parameters over up to 21 days at 40 °C, pH 7.5, 2 mM NH4Cl (triplicate mean +/- SE): mu_max 0.0237 +/- 0.0001 h^-1 (nitrite), specific activity 2.02 +/- 0.19 fmol NO2- cell^-1 h^-1 (cell-based; 0.58 +/- 0.17 amoA-based), and cell yield 7.60 x 10^3 cells uM^-1 NH3 (noting p > 0.05 typo and 20 mM NO2- vs sec4 contradiction).",
+      "locator": "xml:#sec3-2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+      "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+      "claim": "Quantified archaeal amoA gene abundance via quantitative PCR (qPCR) alongside DAPI counts.",
+      "locator": "xml:#sec2-5",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+      "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+      "claim": "Derived specific growth rates (mu_max), per-cell nitrite production activity, and cell yields via Excel Solver kinetic modeling.",
+      "locator": "xml:#sec2-8",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+      "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+      "claim": "Discussion claims growth up to 20 mM nitrite, contradicting sec3-2's report of complete inhibition at 20 mM NO2-.",
+      "locator": "xml:#sec4",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1005001",
+      "term_name": "nitrification",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO nitrification denotes the biological process of oxidizing ammonia to nitrite (first-step nitrification) quantified kinetically in batch FWM cultures.",
+          "locator": "/graphs/0/nodes/1399",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:1000631",
+      "term_name": "trophic type",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO trophic type encompasses chemolithoautotrophic ammonia-oxidizing metabolism assayed in inorganic bicarbonate-buffered FWM (distinct from outcome child chemolithoautotrophic).",
+          "locator": "/graphs/0/nodes/1141",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000016",
+      "term_name": "oxidizes",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO oxidizes captures stoichiometric oxidation of NH3/NH4+ to NO2- tracked by indophenol and Griess microassays.",
+          "locator": "/graphs/0/nodes/1471",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000009",
+      "term_name": "uses as electron donor",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO uses as electron donor captures ammonia serving as sole inorganic electron donor in FWM.",
+          "locator": "/graphs/0/nodes/1464",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000010",
+      "term_name": "uses as energy source",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO uses as energy source captures chemolithotrophic energy generation from ammonia oxidation.",
+          "locator": "/graphs/0/nodes/1465",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Inoculate (2% v/v) 50 mL filter-sterilized (0.22 um) freshwater mineral medium (FWM: NaCl, MgCl2, CaCl2, KH2PO4, KCl, NaHCO3, trace elements, Fe-NaEDTA; buffered with 5 mM MES or 10 mM HEPES pH 7.5) containing graded NH4Cl (0-100 mM; kinetic assay 2 mM NH4Cl) or 1 mM urea in 100-mL Duran bottles, incubate statically in the dark in triplicate (optimum 40 °C, up to 21 days), and quantify NO2- (Griess) and NH4+ (indophenol) in 96-well plates on a Tecan Infinite F50 alongside DAPI cell counts and amoA qPCR to derive mu_max (h^-1), specific cell activity (fmol NO2- cell^-1 h^-1), and cell yield.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+        "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+        "claim": "Triplicate static dark FWM batch cultures tested NH4Cl (0-100 mM), NaNO2 (0-50 mM), 1 mM urea, pH 5-9 (MES/HEPES), and 15-60 °C.",
+        "locator": "xml:#sec2-3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+        "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+        "claim": "Defines 0.22-um-filtered FWM salts/trace elements (50 mL in 100-mL Duran bottles, 2% v/v inoculum), axenicity controls, and 96-well Griess (NO2-) and indophenol (NH4+) microassays read on a Tecan Infinite F50.",
+        "locator": "xml:#sec2-1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+        "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+        "claim": "DAPI epifluorescence cell fixation, staining, and microscopy (alongside SEM) quantified archaeal cell abundance.",
+        "locator": "xml:#sec2-4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+        "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+        "claim": "Quantified archaeal amoA gene abundance via quantitative PCR (qPCR) alongside DAPI counts.",
+        "locator": "xml:#sec2-5",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+        "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+        "claim": "Derived specific growth rates (mu_max), per-cell nitrite production activity, and cell yields via Excel Solver kinetic modeling.",
+        "locator": "xml:#sec2-8",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Stoichiometric microbial oxidation of ammonia/ammonium (or urea-derived ammonia) to nitrite (NO2-) coupled to chemolithoautotrophic population growth.",
+    "readout": "Specific nitrite-accumulation/growth rate mu_max (triplicate mean +/- SE in Table 3: 0.0237 +/- 0.0001 h^-1 by nitrite, 0.0248 +/- 0.0011 h^-1 by DAPI cells), specific cell activity in fmol NO2- cell^-1 h^-1 (2.02 +/- 0.19 SE cell-based; 0.58 +/- 0.17 SE amoA-based), and cell yield (7.60 x 10^3 cells uM^-1 NH3).",
+    "unit": "fmol NO2- cell-1 h-1",
+    "interpretation": "Coupled NH4+ depletion, stoichiometric NO2- production, and exponential cell/amoA increase in inorganic FWM quantify active chemolithoautotrophic ammonia oxidation; DAPI vs amoA qPCR can diverge by ~10x due to cell aggregation or extracellular DNA.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+        "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+        "claim": "Defines 0.22-um-filtered FWM salts/trace elements (50 mL in 100-mL Duran bottles, 2% v/v inoculum), axenicity controls, and 96-well Griess (NO2-) and indophenol (NH4+) microassays read on a Tecan Infinite F50.",
+        "locator": "xml:#sec2-1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+        "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+        "claim": "Triplicate static dark FWM batch cultures tested NH4Cl (0-100 mM), NaNO2 (0-50 mM), 1 mM urea, pH 5-9 (MES/HEPES), and 15-60 °C.",
+        "locator": "xml:#sec2-3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+        "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+        "claim": "Table 3 reports kinetic parameters over up to 21 days at 40 °C, pH 7.5, 2 mM NH4Cl (triplicate mean +/- SE): mu_max 0.0237 +/- 0.0001 h^-1 (nitrite), specific activity 2.02 +/- 0.19 fmol NO2- cell^-1 h^-1 (cell-based; 0.58 +/- 0.17 amoA-based), and cell yield 7.60 x 10^3 cells uM^-1 NH3 (noting p > 0.05 typo and 20 mM NO2- vs sec4 contradiction).",
+        "locator": "xml:#sec3-2",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Zero-amendment baseline cultures (0 mM NH4Cl and 0 mM NaNO2) plus axenicity verification via diluted TSA/NA/LB plating, 16S/18S PCR, and DOPE-FISH.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+          "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+          "claim": "Triplicate static dark FWM batch cultures tested NH4Cl (0-100 mM), NaNO2 (0-50 mM), 1 mM urea, pH 5-9 (MES/HEPES), and 15-60 °C.",
+          "locator": "xml:#sec2-3",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+          "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+          "claim": "Defines 0.22-um-filtered FWM salts/trace elements (50 mL in 100-mL Duran bottles, 2% v/v inoculum), axenicity controls, and 96-well Griess (NO2-) and indophenol (NH4+) microassays read on a Tecan Infinite F50.",
+          "locator": "xml:#sec2-1",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+          "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+          "claim": "Confirmed axenic purity of Candidatus Nitrosocosmicus franklandus C13.",
+          "locator": "xml:#sec3-1",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No uninoculated abiotic FWM bottle control or selective nitrification-inhibitor control (e.g., allylthiourea/PTIO) was reported for batch incubations."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Inline Griess and indophenol colorimetric reagent concentrations, reaction volumes, and Tecan Infinite F50 absorbance wavelengths are delegated to Lehtovirta-Morley et al. (2014)."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:33:58Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/batch-ammonia-oxidation-nitrification-assay/2026-12-10T133358Z-assay-microbio-curation-f94260.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:10:45Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/batch-ammonia-oxidation-nitrification-assay/2026-12-10T141045Z-assay-microbio-curation-2ed916.yaml"
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "id": "AssayMech:tween-80-calcium-opacity-lipase-assay",
+  "name": "Tween 80 calcium-chloride agar opacity lipase/esterase assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Measure microbial extracellular lipase/esterase activity and anti-virulence inhibition by spotting 2 uL of 0.5 McFarland culture onto 1% (v/v) Tween 80 / CaCl2 peptone agar, incubating at 37 °C for 72 h, and quantifying opaque precipitation halos relative to untreated and DMSO controls.",
+  "limitations": [
+    "The primary study applied the assay exclusively to 10 virulent clinical Pseudomonas aeruginosa isolates in a drug-repurposing anti-virulence inhibition screen and reported relative % reduction rather than raw halo diameters in mm.",
+    "Hydrolysis of Tween 80 (polyoxyethylene sorbitan monooleate) detects esterase and lipase activities broadly and does not distinguish true long-chain triacylglycerol lipases from carboxylesterases without orthogonal substrates.",
+    "Source-internal contradiction: Sec21 uses 50 mg/mL DMSO drug stocks with sub-inhibitory vardenafil up to 0.78 mg/mL (1.56% v/v DMSO) and up to 3.12 mg/mL in Sec28 (6.25% DMSO), contradicting Sec3's statement that final DMSO never exceeded 1% (v/v).",
+    "This record defines an operational agar-opacity enzymatic assay and assigns no lipolytic outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13451190/",
+      "title": "Disarming Pseudomonas aeruginosa: repurposing vardenafil, valsartan, and olmesartan as anti-virulence and antibiofilm agents",
+      "claim": "Ten clinical P. aeruginosa isolates (P1-P10) were tested with DMSO solvent controls incorporated across experimental procedures.",
+      "locator": "xml:#Sec20",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13451190/",
+      "title": "Disarming Pseudomonas aeruginosa: repurposing vardenafil, valsartan, and olmesartan as anti-virulence and antibiofilm agents",
+      "claim": "Two-microliter aliquots of 0.5 McFarland MHB cultures were spotted onto agar containing 10 g/L Bacto Peptone, 5 g/L NaCl, 0.1 g/L CaCl2, 15 g/L agar, and 1% (v/v) Tween 80, incubated at 37 °C for 72 h, and scored by opaque halo diameter.",
+      "locator": "xml:#Sec25",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13451190/",
+      "title": "Disarming Pseudomonas aeruginosa: repurposing vardenafil, valsartan, and olmesartan as anti-virulence and antibiofilm agents",
+      "claim": "States final DMSO concentration did not exceed 1% (v/v) and showed no significant effect versus untreated controls, alongside sub-inhibitory 1/8 MIC ranges (0.39-0.78 and 0.2-0.39 mg/mL).",
+      "locator": "xml:#Sec3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13451190/",
+      "title": "Disarming Pseudomonas aeruginosa: repurposing vardenafil, valsartan, and olmesartan as anti-virulence and antibiofilm agents",
+      "claim": "At 1/8 MIC, vardenafil, valsartan, and olmesartan significantly reduced Tween 80 opacity halos by 27.88%-68.48%, 20.43%-54.1%, and 18.5%-58.77%, respectively, compared with untreated and DMSO controls.",
+      "locator": "xml:#Sec7",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13451190/",
+      "title": "Disarming Pseudomonas aeruginosa: repurposing vardenafil, valsartan, and olmesartan as anti-virulence and antibiofilm agents",
+      "claim": "Specifies preparing 50 mg/mL stock solutions of vardenafil, valsartan, and olmesartan in DMSO (implying >1% v/v DMSO at 0.78 mg/mL).",
+      "locator": "xml:#Sec21",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13451190/",
+      "title": "Disarming Pseudomonas aeruginosa: repurposing vardenafil, valsartan, and olmesartan as anti-virulence and antibiofilm agents",
+      "claim": "Reports sub-MIC testing up to 3.125 mg/mL (implying 6.25% v/v DMSO from 50 mg/mL stocks, contradicting Sec3's <=1% DMSO statement).",
+      "locator": "xml:#Sec28",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000013",
+      "term_name": "hydrolyzes",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO hydrolyzes captures microbial cleavage of Tween 80 ester bonds releasing oleic acid that precipitates with Ca2+ in solid agar.",
+          "locator": "/graphs/0/nodes/1468",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000302",
+      "term_name": "shows activity of",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO shows activity of captures extracellular bacterial lipase/esterase activity quantified via calcium-oleate halo formation.",
+          "locator": "/graphs/0/nodes/1561",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Adjust overnight Mueller-Hinton broth cultures to 0.5 McFarland, spot-inoculate 2 uL onto Tween 80 agar (per L: 10 g Bacto Peptone, 5 g NaCl, 0.1 g CaCl2, 15 g agar, 1% v/v Tween 80) prepared with or without test inhibitors or DMSO vehicle, incubate at 37 °C for 72 h, and measure opaque precipitation halo diameters relative to untreated controls.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13451190/",
+        "title": "Disarming Pseudomonas aeruginosa: repurposing vardenafil, valsartan, and olmesartan as anti-virulence and antibiofilm agents",
+        "claim": "Two-microliter aliquots of 0.5 McFarland MHB cultures were spotted onto agar containing 10 g/L Bacto Peptone, 5 g/L NaCl, 0.1 g/L CaCl2, 15 g/L agar, and 1% (v/v) Tween 80, incubated at 37 °C for 72 h, and scored by opaque halo diameter.",
+        "locator": "xml:#Sec25",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13451190/",
+        "title": "Disarming Pseudomonas aeruginosa: repurposing vardenafil, valsartan, and olmesartan as anti-virulence and antibiofilm agents",
+        "claim": "Ten clinical P. aeruginosa isolates (P1-P10) were tested with DMSO solvent controls incorporated across experimental procedures.",
+        "locator": "xml:#Sec20",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Extracellular enzymatic cleavage of Tween 80 releasing free fatty acids that form insoluble opaque calcium-salt halos in CaCl2-amended agar.",
+    "readout": "Diameter of the opaque precipitation halo surrounding the inoculation site, reported in the cited study as percentage reduction (%) relative to untreated controls (e.g., 27.88%-68.48% with 1/8 MIC vardenafil).",
+    "unit": "%",
+    "interpretation": "Formation of an opaque halo indicates Tween 80 esterase/lipase hydrolysis; comparative reduction in halo diameter relative to untreated and solvent-matched DMSO controls reflects inhibition of extracellular lipolytic activity provided growth is not inhibited.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13451190/",
+        "title": "Disarming Pseudomonas aeruginosa: repurposing vardenafil, valsartan, and olmesartan as anti-virulence and antibiofilm agents",
+        "claim": "Two-microliter aliquots of 0.5 McFarland MHB cultures were spotted onto agar containing 10 g/L Bacto Peptone, 5 g/L NaCl, 0.1 g/L CaCl2, 15 g/L agar, and 1% (v/v) Tween 80, incubated at 37 °C for 72 h, and scored by opaque halo diameter.",
+        "locator": "xml:#Sec25",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13451190/",
+        "title": "Disarming Pseudomonas aeruginosa: repurposing vardenafil, valsartan, and olmesartan as anti-virulence and antibiofilm agents",
+        "claim": "At 1/8 MIC, vardenafil, valsartan, and olmesartan significantly reduced Tween 80 opacity halos by 27.88%-68.48%, 20.43%-54.1%, and 18.5%-58.77%, respectively, compared with untreated and DMSO controls.",
+        "locator": "xml:#Sec7",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13451190/",
+        "title": "Disarming Pseudomonas aeruginosa: repurposing vardenafil, valsartan, and olmesartan as anti-virulence and antibiofilm agents",
+        "claim": "States final DMSO concentration did not exceed 1% (v/v) and showed no significant effect versus untreated controls, alongside sub-inhibitory 1/8 MIC ranges (0.39-0.78 and 0.2-0.39 mg/mL).",
+        "locator": "xml:#Sec3",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Untreated (drug-free) P. aeruginosa cultures on Tween 80 agar serving as 100% baseline lipolytic activity comparators.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13451190/",
+          "title": "Disarming Pseudomonas aeruginosa: repurposing vardenafil, valsartan, and olmesartan as anti-virulence and antibiofilm agents",
+          "claim": "Two-microliter aliquots of 0.5 McFarland MHB cultures were spotted onto agar containing 10 g/L Bacto Peptone, 5 g/L NaCl, 0.1 g/L CaCl2, 15 g/L agar, and 1% (v/v) Tween 80, incubated at 37 °C for 72 h, and scored by opaque halo diameter.",
+          "locator": "xml:#Sec25",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13451190/",
+          "title": "Disarming Pseudomonas aeruginosa: repurposing vardenafil, valsartan, and olmesartan as anti-virulence and antibiofilm agents",
+          "claim": "At 1/8 MIC, vardenafil, valsartan, and olmesartan significantly reduced Tween 80 opacity halos by 27.88%-68.48%, 20.43%-54.1%, and 18.5%-58.77%, respectively, compared with untreated and DMSO controls.",
+          "locator": "xml:#Sec7",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "DMSO solvent vehicle control plates verified not to differ significantly from untreated cultures at <=1% (v/v) DMSO.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13451190/",
+          "title": "Disarming Pseudomonas aeruginosa: repurposing vardenafil, valsartan, and olmesartan as anti-virulence and antibiofilm agents",
+          "claim": "Ten clinical P. aeruginosa isolates (P1-P10) were tested with DMSO solvent controls incorporated across experimental procedures.",
+          "locator": "xml:#Sec20",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13451190/",
+          "title": "Disarming Pseudomonas aeruginosa: repurposing vardenafil, valsartan, and olmesartan as anti-virulence and antibiofilm agents",
+          "claim": "States final DMSO concentration did not exceed 1% (v/v) and showed no significant effect versus untreated controls, alongside sub-inhibitory 1/8 MIC ranges (0.39-0.78 and 0.2-0.39 mg/mL).",
+          "locator": "xml:#Sec3",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13451190/",
+          "title": "Disarming Pseudomonas aeruginosa: repurposing vardenafil, valsartan, and olmesartan as anti-virulence and antibiofilm agents",
+          "claim": "At 1/8 MIC, vardenafil, valsartan, and olmesartan significantly reduced Tween 80 opacity halos by 27.88%-68.48%, 20.43%-54.1%, and 18.5%-58.77%, respectively, compared with untreated and DMSO controls.",
+          "locator": "xml:#Sec7",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No uninoculated Tween 80 agar sterility blank, lipase-negative strain control, or positive reference lipase inhibitor control was included."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Tween 80 agar assay replicate count (Sec3's triplicate statement applies specifically to growth-impact experiments), raw opaque halo diameters and length unit (mm), medium pH, Tween 80 sterilization procedure, agar thickness, and whether colony diameter was subtracted from halo diameter are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:43:39Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/tween-80-calcium-opacity-lipase-assay/2026-12-10T134339Z-assay-microbio-curation-169019.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:17:08Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/tween-80-calcium-opacity-lipase-assay/2026-12-10T141708Z-assay-microbio-curation-64f70a.yaml"
+    }
+  ]
+}

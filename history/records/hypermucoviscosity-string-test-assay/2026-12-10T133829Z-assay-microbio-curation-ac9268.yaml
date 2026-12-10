@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/hypermucoviscosity-string-test-assay.yaml",
+    "slug": "hypermucoviscosity-string-test-assay"
+  },
+  "session": {
+    "id": "2026-12-10T133829Z-assay-microbio-curation-ac9268",
+    "timestamp": "2026-12-10T13:38:29Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "details": "Author Wave 2 operational microbiology characterization assay AssayMech:hypermucoviscosity-string-test-assay (Colony loop-stretch hypermucoviscosity string test assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC13689481/ and pinned METPO metadata."
+    }
+  ]
+}

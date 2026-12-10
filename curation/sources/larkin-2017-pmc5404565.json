@@ -1,0 +1,25 @@
+{
+  "source_id": "larkin-2017-pmc5404565",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5404565/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec2-2": {
+      "section_title": "Virulence factors.",
+      "facts": [
+        "Tested C. auris isolates failed to form germ tubes in fetal bovine serum within 2 h at 37 °C, whereas the C. albicans ATCC 14053 comparator exhibited >90% germination."
+      ]
+    },
+    "xml:#sec4-1": {
+      "section_title": "Isolates tested.",
+      "facts": [
+        "Sixteen clinical C. auris isolates from Germany, Japan, South Korea, and India plus comparator C. albicans ATCC 14053 were included in phenotypic characterization."
+      ]
+    },
+    "xml:#sec4-4": {
+      "section_title": "(i) Ability to germinate.",
+      "facts": [
+        "An isolated colony from a 24-h PDA culture was inoculated into 0.5 mL fetal bovine serum, incubated at 37 °C for 2 h, and a 10 uL wet mount was examined by phase-contrast microscopy at 20x magnification."
+      ]
+    }
+  }
+}

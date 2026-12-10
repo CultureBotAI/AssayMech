@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/novobiocin-disk-susceptibility-assay.yaml",
+    "slug": "novobiocin-disk-susceptibility-assay"
+  },
+  "session": {
+    "id": "2026-12-10T134025Z-assay-microbio-curation-b4d1ac",
+    "timestamp": "2026-12-10T13:40:25Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "details": "Author Wave 2 operational microbiology characterization assay AssayMech:novobiocin-disk-susceptibility-assay (5 ug novobiocin disk diffusion susceptibility assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC3679023/ and pinned METPO metadata."
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "id": "AssayMech:optochin-disk-susceptibility-assay",
+  "name": "Optochin disk susceptibility blood-agar identification assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Identify presumptive Streptococcus pneumoniae by applying an Oxoid optochin disk onto a streaked 7% sheep blood agar plate (supplemented with 5 ug/mL gentamicin), incubating 18-24 h at 35-37 °C in ~5% CO2, and scoring inhibition zones >=14 mm as susceptible (reflexing <14 mm or indeterminate colonies to bile solubility).",
+  "limitations": [
+    "Optochin susceptibility was tested in ~5% CO2 using a >=14 mm breakpoint without reporting optochin disk mass or disk diameter in Sec6 (relying on bile-solubility confirmation backup for <14 mm or indeterminate zones).",
+    "No Streptococcus pneumoniae positive or viridans Streptococcus negative QC control strains were documented for the optochin test, and per-isolate zone diameters (mm) or counts of <14 mm bile-solubility-reflexed isolates were not published.",
+    "Source-internal discrepancy: Table 3 (Sec16) reports 64 confirmed S. pneumoniae isolates among included children (37 urine-bioassay positive + 27 negative), whereas Table 4 / Fig. 3 (Sec17) report only 62 isolates (37 + 25) without accounting for the 2 missing isolates.",
+    "This record defines an operational taxonomic susceptibility disk assay and assigns no optochin susceptibility outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12516879/",
+      "title": "Urine bioassay optimisation to assess the association between antimicrobial exposure, pneumococcal carriage and antimicrobial resistance among hospitalised children in Malawi",
+      "claim": "Pediatric nasopharyngeal swabs collected in 1.5 mL STGG medium and stored at -80 °C supplied clinical specimens for pneumococcal culture.",
+      "locator": "xml:#Sec5",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12516879/",
+      "title": "Urine bioassay optimisation to assess the association between antimicrobial exposure, pneumococcal carriage and antimicrobial resistance among hospitalised children in Malawi",
+      "claim": "Thirty-microliter aliquots were three-quadrant streaked onto 7% sheep blood agar with 5 ug/mL gentamicin, fitted with an Oxoid optochin disk, and incubated 18-24 h at 35-37 °C in ~5% CO2 (re-incubated 18-24 h if negative); colonies with typical morphology and zone >=14 mm were confirmed on fresh SBG-agar with a second optochin disk, reflexing <14 mm or indeterminate zones to bile solubility.",
+      "locator": "xml:#Sec6",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12516879/",
+      "title": "Urine bioassay optimisation to assess the association between antimicrobial exposure, pneumococcal carriage and antimicrobial resistance among hospitalised children in Malawi",
+      "claim": "Confirmed S. pneumoniae carriage was identified in 64/102 (63%) included children without pre-sampling hospital antibiotics and 78/270 (29%; 2 missing) excluded children (Table 3).",
+      "locator": "xml:#Sec16",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12516879/",
+      "title": "Urine bioassay optimisation to assess the association between antimicrobial exposure, pneumococcal carriage and antimicrobial resistance among hospitalised children in Malawi",
+      "claim": "Sixty-two pneumococcal isolates from included children underwent antimicrobial susceptibility testing (Table 4), reflecting an unexplained two-isolate discrepancy relative to Table 3's 64 isolates.",
+      "locator": "xml:#Sec17",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000064",
+      "term_name": "tolerates",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO tolerates captures optochin resistance (<14 mm inhibition zone) indicating non-inhibition of streptococcal growth on blood agar.",
+          "locator": "/graphs/0/nodes/1513",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000065",
+      "term_name": "does not tolerate",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO does not tolerate captures microbial susceptibility to optochin assessed operationally via growth-inhibition zone diameter >=14 mm.",
+          "locator": "/graphs/0/nodes/1514",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Thaw frozen nasopharyngeal STGG swab suspension completely on ice, vortex for 10 s, streak 30 uL in three quadrants onto 7% sheep blood agar supplemented with 5 ug/mL gentamicin (SBG-agar), place an Oxoid optochin disk onto the streaked agar, and incubate 18-24 h at 35-37 °C in ~5% CO2 (extending another 18-24 h if negative); score typical morphology with zone >=14 mm as S. pneumoniae (reflexing <14 mm or indeterminate zones to bile solubility), and upon confirmation subculture on fresh SBG-agar with an optochin disk.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12516879/",
+        "title": "Urine bioassay optimisation to assess the association between antimicrobial exposure, pneumococcal carriage and antimicrobial resistance among hospitalised children in Malawi",
+        "claim": "Thirty-microliter aliquots were three-quadrant streaked onto 7% sheep blood agar with 5 ug/mL gentamicin, fitted with an Oxoid optochin disk, and incubated 18-24 h at 35-37 °C in ~5% CO2 (re-incubated 18-24 h if negative); colonies with typical morphology and zone >=14 mm were confirmed on fresh SBG-agar with a second optochin disk, reflexing <14 mm or indeterminate zones to bile solubility.",
+        "locator": "xml:#Sec6",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12516879/",
+        "title": "Urine bioassay optimisation to assess the association between antimicrobial exposure, pneumococcal carriage and antimicrobial resistance among hospitalised children in Malawi",
+        "claim": "Pediatric nasopharyngeal swabs collected in 1.5 mL STGG medium and stored at -80 °C supplied clinical specimens for pneumococcal culture.",
+        "locator": "xml:#Sec5",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Bacterial growth inhibition around an Oxoid optochin disk on 7% sheep blood gentamicin agar.",
+    "readout": "Inhibition zone diameter in mm around the optochin disk (>=14 mm interpreted as susceptible S. pneumoniae; <14 mm or indeterminate reflexed to bile solubility; cohort carriage reported as 64/102 [63%] included and 78/270 [29%] excluded children).",
+    "unit": "mm",
+    "interpretation": "An inhibition zone >=14 mm around a standard optochin disk coupled with characteristic pneumococcal colony morphology supports S. pneumoniae identification; smaller or indeterminate zones require confirmatory bile solubility or molecular testing.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12516879/",
+        "title": "Urine bioassay optimisation to assess the association between antimicrobial exposure, pneumococcal carriage and antimicrobial resistance among hospitalised children in Malawi",
+        "claim": "Thirty-microliter aliquots were three-quadrant streaked onto 7% sheep blood agar with 5 ug/mL gentamicin, fitted with an Oxoid optochin disk, and incubated 18-24 h at 35-37 °C in ~5% CO2 (re-incubated 18-24 h if negative); colonies with typical morphology and zone >=14 mm were confirmed on fresh SBG-agar with a second optochin disk, reflexing <14 mm or indeterminate zones to bile solubility.",
+        "locator": "xml:#Sec6",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12516879/",
+        "title": "Urine bioassay optimisation to assess the association between antimicrobial exposure, pneumococcal carriage and antimicrobial resistance among hospitalised children in Malawi",
+        "claim": "Confirmed S. pneumoniae carriage was identified in 64/102 (63%) included children without pre-sampling hospital antibiotics and 78/270 (29%; 2 missing) excluded children (Table 3).",
+        "locator": "xml:#Sec16",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12516879/",
+        "title": "Urine bioassay optimisation to assess the association between antimicrobial exposure, pneumococcal carriage and antimicrobial resistance among hospitalised children in Malawi",
+        "claim": "Sixty-two pneumococcal isolates from included children underwent antimicrobial susceptibility testing (Table 4), reflecting an unexplained two-isolate discrepancy relative to Table 3's 64 isolates.",
+        "locator": "xml:#Sec17",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No optochin-susceptible S. pneumoniae or optochin-resistant viridans streptococcal QC control strains were documented in Sec6 (ATCC QC strains in Sec8 belonged exclusively to the urine antimicrobial bioassay)."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Optochin disk potency (e.g., 5 ug), disk diameter (6 mm), zone-measurement instrument, bile-solubility confirmation protocol, and individual isolate zone diameters in mm are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:40:49Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/optochin-disk-susceptibility-assay/2026-12-10T134049Z-assay-microbio-curation-52bbfc.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:14:58Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/optochin-disk-susceptibility-assay/2026-12-10T141458Z-assay-microbio-curation-bc43bd.yaml"
+    }
+  ]
+}

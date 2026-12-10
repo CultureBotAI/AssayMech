@@ -1,0 +1,207 @@
+{
+  "id": "AssayMech:sole-nitrogen-source-minimal-growth-assay",
+  "name": "Defined minimal-medium OD600 sole-nitrogen-source utilization growth-rate assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify bacterial growth kinetics (specific growth rate in h^-1) on defined sole nitrogen sources by subculturing overnight minimal-medium seed cultures (without cell washing) to initial OD600 = 0.02 in nitrogen-free W2 phosphate-buffered glucose minimal medium supplemented with 0.2% (w/v) L-serine or L-glutamine (vs M9 NH4Cl baseline) at 30 °C in biological triplicate and monitoring hourly OD600.",
+  "limitations": [
+    "Source-internal experimental confounder: the ammonium baseline used M9 minimal salts (Na2HPO4/KH2PO4, 0.5 g/L NaCl, 0.1 mM CaCl2, 2 mM MgSO4) whereas alternative amino-acid nitrogen sources used W2 minimal salts (K2HPO4/KH2PO4, 0.241 mM MgSO4, no NaCl), confounding base salt composition with nitrogen source.",
+    "No cell-washing step between overnight seed and working culture (risking nitrogen carryover) and no nitrogen-free (no-N) negative control medium were included to rule out carryover or atmospheric nitrogen contamination; trace-element final dilution ratio, spectrophotometer model, working-flask incubation rpm/temp restatement, lag-phase values, and WT numeric growth rates (plotted only in Fig. 2A) are omitted.",
+    "Tested in a single species (Pseudomonas putida KT2440 WT vs Delta-rpoN); note minor formula typos in Sec4 ('NaMoO4·2H2O', 'CaCl2·H2O', and 'CuCl2·6H2O').",
+    "This record defines an operational sole-nitrogen-source growth assay and assigns no nitrogen-assimilation outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13846085/",
+      "title": "System-level reconstruction of RpoD, RpoS, and RpoN regulatory networks in Pseudomonas putida KT2440",
+      "claim": "Describes construction of P. putida KT2440 wild-type and chromosomal Delta-rpoN (and Delta-rpoS) knockout strains for growth-rate measurement.",
+      "locator": "xml:#Sec3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13846085/",
+      "title": "System-level reconstruction of RpoD, RpoS, and RpoN regulatory networks in Pseudomonas putida KT2440",
+      "claim": "Overnight 30 °C (200 rpm) cultures were subcultured to OD600 = 0.02 in triplicate Erlenmeyer flasks (1/5 volume) of M9 (1 g/L NH4Cl) or W2 minimal medium (+0.2% w/v glucose + 0.2% w/v L-serine or L-glutamine), measuring hourly OD600 (5 h for Delta-rpoN/L-serine) and fitting growth rates in GrowthRates 2.0.",
+      "locator": "xml:#Sec4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13846085/",
+      "title": "System-level reconstruction of RpoD, RpoS, and RpoN regulatory networks in Pseudomonas putida KT2440",
+      "claim": "Deletion of rpoN reduced specific growth rates to 0.352 h^-1 on L-glutamine and 0.115 h^-1 on L-serine while leaving ammonium growth largely unchanged.",
+      "locator": "xml:#Sec14",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13846085/",
+      "title": "System-level reconstruction of RpoD, RpoS, and RpoN regulatory networks in Pseudomonas putida KT2440",
+      "claim": "Fig. 2A plots comparative specific growth rates across NH4Cl, L-glutamine, and L-serine for WT and Delta-rpoN.",
+      "locator": "xml:#Sec15",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000014",
+      "term_name": "uses as nitrogen source",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO uses as nitrogen source captures microbial utilization of single defined nitrogen substrates (NH4Cl, L-glutamine, L-serine) supporting exponential growth.",
+          "locator": "/graphs/0/nodes/1469",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000002",
+      "term_name": "assimilates",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO assimilates captures nitrogen assimilation into biomass quantified via specific growth rate (h^-1).",
+          "locator": "/graphs/0/nodes/1457",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000012",
+      "term_name": "uses for growth",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO uses for growth captures growth-supporting utilization of sole nitrogen sources in glucose minimal medium.",
+          "locator": "/graphs/0/nodes/1467",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Grow isolated LB colonies overnight at 30 °C (200 rpm) in 5 mL M9 minimal medium (1 g/L NH4Cl, 0.2% w/v glucose) or nitrogen-free W2 minimal medium (10.5 g/L K2HPO4, 4.5 g/L KH2PO4, 0.241 mM MgSO4, trace elements, 0.2% w/v glucose) supplemented with 0.2% (w/v) L-serine or L-glutamine as sole nitrogen source; subculture to OD600 = 0.02 in flasks filled to 1/5 volume in biological triplicate, measure OD600 every 1 h (5 h for slow-growing Delta-rpoN on L-serine), and compute specific growth rates (h^-1) in GrowthRates 2.0.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13846085/",
+        "title": "System-level reconstruction of RpoD, RpoS, and RpoN regulatory networks in Pseudomonas putida KT2440",
+        "claim": "Overnight 30 °C (200 rpm) cultures were subcultured to OD600 = 0.02 in triplicate Erlenmeyer flasks (1/5 volume) of M9 (1 g/L NH4Cl) or W2 minimal medium (+0.2% w/v glucose + 0.2% w/v L-serine or L-glutamine), measuring hourly OD600 (5 h for Delta-rpoN/L-serine) and fitting growth rates in GrowthRates 2.0.",
+        "locator": "xml:#Sec4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13846085/",
+        "title": "System-level reconstruction of RpoD, RpoS, and RpoN regulatory networks in Pseudomonas putida KT2440",
+        "claim": "Describes construction of P. putida KT2440 wild-type and chromosomal Delta-rpoN (and Delta-rpoS) knockout strains for growth-rate measurement.",
+        "locator": "xml:#Sec3",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Exponential microbial biomass proliferation supported by a single defined nitrogen source in glucose minimal medium.",
+    "readout": "Specific growth rate in h^-1 calculated via GrowthRates 2.0 across biological triplicates (Fig. 2A / Sec14: Delta-rpoN P. putida KT2440 reduced to 0.352 h^-1 on L-glutamine and 0.115 h^-1 on L-serine vs unaffected ammonium baseline).",
+    "unit": "h-1",
+    "interpretation": "Exponential OD600 growth rates above a nitrogen-free background establish utilization and assimilation of the supplied sole nitrogen source; uniform base minimal salts and nitrogen-free controls are required for strict cross-substrate comparison.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13846085/",
+        "title": "System-level reconstruction of RpoD, RpoS, and RpoN regulatory networks in Pseudomonas putida KT2440",
+        "claim": "Overnight 30 °C (200 rpm) cultures were subcultured to OD600 = 0.02 in triplicate Erlenmeyer flasks (1/5 volume) of M9 (1 g/L NH4Cl) or W2 minimal medium (+0.2% w/v glucose + 0.2% w/v L-serine or L-glutamine), measuring hourly OD600 (5 h for Delta-rpoN/L-serine) and fitting growth rates in GrowthRates 2.0.",
+        "locator": "xml:#Sec4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13846085/",
+        "title": "System-level reconstruction of RpoD, RpoS, and RpoN regulatory networks in Pseudomonas putida KT2440",
+        "claim": "Deletion of rpoN reduced specific growth rates to 0.352 h^-1 on L-glutamine and 0.115 h^-1 on L-serine while leaving ammonium growth largely unchanged.",
+        "locator": "xml:#Sec14",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13846085/",
+        "title": "System-level reconstruction of RpoD, RpoS, and RpoN regulatory networks in Pseudomonas putida KT2440",
+        "claim": "Fig. 2A plots comparative specific growth rates across NH4Cl, L-glutamine, and L-serine for WT and Delta-rpoN.",
+        "locator": "xml:#Sec15",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Wild-type P. putida KT2440 comparator strain and nitrogen-replete ammonium baseline (M9 + 1 g/L NH4Cl) run alongside alternative sole nitrogen sources and Delta-rpoN.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13846085/",
+          "title": "System-level reconstruction of RpoD, RpoS, and RpoN regulatory networks in Pseudomonas putida KT2440",
+          "claim": "Describes construction of P. putida KT2440 wild-type and chromosomal Delta-rpoN (and Delta-rpoS) knockout strains for growth-rate measurement.",
+          "locator": "xml:#Sec3",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13846085/",
+          "title": "System-level reconstruction of RpoD, RpoS, and RpoN regulatory networks in Pseudomonas putida KT2440",
+          "claim": "Overnight 30 °C (200 rpm) cultures were subcultured to OD600 = 0.02 in triplicate Erlenmeyer flasks (1/5 volume) of M9 (1 g/L NH4Cl) or W2 minimal medium (+0.2% w/v glucose + 0.2% w/v L-serine or L-glutamine), measuring hourly OD600 (5 h for Delta-rpoN/L-serine) and fitting growth rates in GrowthRates 2.0.",
+          "locator": "xml:#Sec4",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13846085/",
+          "title": "System-level reconstruction of RpoD, RpoS, and RpoN regulatory networks in Pseudomonas putida KT2440",
+          "claim": "Fig. 2A plots comparative specific growth rates across NH4Cl, L-glutamine, and L-serine for WT and Delta-rpoN.",
+          "locator": "xml:#Sec15",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No nitrogen-free (0% N) negative control medium and no uninoculated sterile medium OD600 blank flask were reported."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Trace-element final dilution factor per liter, spectrophotometer model, working-flask shaking rpm/temperature restatement, numerical WT growth rates, and calculated lag-phase values are omitted from XML prose."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:42:42Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/sole-nitrogen-source-minimal-growth-assay/2026-12-10T134242Z-assay-microbio-curation-a83891.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:16:23Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/sole-nitrogen-source-minimal-growth-assay/2026-12-10T141623Z-assay-microbio-curation-2f74a5.yaml"
+    }
+  ]
+}

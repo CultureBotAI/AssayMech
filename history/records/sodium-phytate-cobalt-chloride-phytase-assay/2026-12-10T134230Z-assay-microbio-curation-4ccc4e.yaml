@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/sodium-phytate-cobalt-chloride-phytase-assay.yaml",
+    "slug": "sodium-phytate-cobalt-chloride-phytase-assay"
+  },
+  "session": {
+    "id": "2026-12-10T134230Z-assay-microbio-curation-4ccc4e",
+    "timestamp": "2026-12-10T13:42:30Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "details": "Author Wave 2 operational microbiology characterization assay AssayMech:sodium-phytate-cobalt-chloride-phytase-assay (Modified Chalmers sodium-phytate cobalt-chloride counterstain phytase plate assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC6848837/ and pinned METPO metadata."
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "id": "AssayMech:l-asparaginase-phenol-red-plate-assay",
+  "name": "Phenol-red Czapek-Dox L-asparaginase agar plate screening assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Screen microbial isolates qualitatively for L-asparaginase activity by spotting 5 uL spore suspension onto pH 6.0 Czapek-Dox plates supplemented with 0.1% yeast extract, 1% (w/v) L-asparagine monohydrate, and 0.005% (w/v) phenol red alongside an L-asparagine-free negative control plate, incubating 3 days and scoring pink alkalinization.",
+  "limitations": [
+    "The authors explicitly caution that phenol-red plate color change is a preliminary qualitative screen requiring enzymatic/purification confirmation because the substrate-free Asn (-) negative control plate also developed partial reddish/pink coloration.",
+    "Applied to a single marine-derived fungal isolate (Trichoderma simmonsii GH-Sj1); solidifying agar concentration, plate spore inoculum concentration, replicate plate count, and a positive-control reference strain are omitted.",
+    "Source-internal discrepancies: (1) Sec20 specifies 25 °C for 3 days whereas Fig. 4 caption states 28 °C for 3 days; (2) Sec20 names liquid Czapek-Dox broth without specifying agar yet inoculates solid phenol red plates; (3) Sec20 contains a substrate typo ('L-asparaginase' instead of 'L-asparagine') and describes pH 6.0 baseline as orange versus yellow <=pH 6.4 in Sec10.",
+    "This record defines an operational qualitative enzyme-screening plate assay and assigns no L-asparaginase activity claim to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8600724/",
+      "title": "Telomere-to-telomere genome assembly of asparaginase-producing Trichoderma simmonsii",
+      "claim": "Five-microliter spore suspensions from 7-day 25 °C PDA cultures were center-spotted onto pH 6.0 Czapek-Dox plates with 0.1% yeast extract, 1% (w/v) L-asparagine monohydrate, and 0.005% (w/v) phenol red alongside an L-asparagine-free negative control plate and incubated at 25 °C for 3 days.",
+      "locator": "xml:#Sec20",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8600724/",
+      "title": "Telomere-to-telomere genome assembly of asparaginase-producing Trichoderma simmonsii",
+      "claim": "Trichoderma simmonsii GH-Sj1 produced a pink phenol-red color shift (indicating pH > 8.2 via NH3 release) on Asn (+) plates (Fig. 4 caption states 28 °C for 3 days, conflicting with Sec20 25 °C), though partial reddish/pink coloration also appeared on Asn (-) control plates (Fig. 4A).",
+      "locator": "xml:#Sec10",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8600724/",
+      "title": "Telomere-to-telomere genome assembly of asparaginase-producing Trichoderma simmonsii",
+      "claim": "Discussion notes that positive phenol-red plate results require additional analyses (such as enzyme purification) to confirm L-asparaginase production.",
+      "locator": "xml:#Sec13",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000013",
+      "term_name": "hydrolyzes",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO hydrolyzes captures microbial deamidation/hydrolysis of L-asparagine to L-aspartate and ammonia screened on phenol-red plates.",
+          "locator": "/graphs/0/nodes/1468",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000004",
+      "term_name": "builds base from",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO builds base from captures medium alkalinization (>pH 8.2, pink phenol-red transition) produced by ammonia release during L-asparagine hydrolysis.",
+          "locator": "/graphs/0/nodes/1459",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000302",
+      "term_name": "shows activity of",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO shows activity of captures putative L-asparaginase enzymatic activity screened qualitatively on solid indicator plates.",
+          "locator": "/graphs/0/nodes/1561",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Spot 5 uL sterile-water spore suspension (from a 7-day 25 °C PDA culture) onto the center of pH 6.0 solid Czapek-Dox plates containing 0.1% (w/v) yeast extract, 1% (w/v) L-asparagine monohydrate, and 0.005% (w/v) phenol red, paired with an identical substrate-free Asn (-) control plate; incubate for 3 days (25 °C in Sec20; 28 °C in Fig. 4) and visually inspect for orange/yellow-to-pink pH-indicator conversion.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8600724/",
+        "title": "Telomere-to-telomere genome assembly of asparaginase-producing Trichoderma simmonsii",
+        "claim": "Five-microliter spore suspensions from 7-day 25 °C PDA cultures were center-spotted onto pH 6.0 Czapek-Dox plates with 0.1% yeast extract, 1% (w/v) L-asparagine monohydrate, and 0.005% (w/v) phenol red alongside an L-asparagine-free negative control plate and incubated at 25 °C for 3 days.",
+        "locator": "xml:#Sec20",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Medium alkalinization (pH > 8.2) driven by ammonia liberation from L-asparagine hydrolysis.",
+    "readout": "Qualitative visual color transition of phenol-red indicator plates from orange/yellow (pH 6.0) to pink relative to the L-asparagine-free Asn (-) control plate (Fig. 4A).",
+    "interpretation": "Stronger pink coloration on the L-asparagine-containing plate than on the substrate-free Asn (-) control suggests presumptive L-asparaginase activity; because non-specific alkalinization can tint substrate-free plates, definitive enzymatic confirmation requires quantitative ammonia/Nessler or purified-enzyme assays.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8600724/",
+        "title": "Telomere-to-telomere genome assembly of asparaginase-producing Trichoderma simmonsii",
+        "claim": "Five-microliter spore suspensions from 7-day 25 °C PDA cultures were center-spotted onto pH 6.0 Czapek-Dox plates with 0.1% yeast extract, 1% (w/v) L-asparagine monohydrate, and 0.005% (w/v) phenol red alongside an L-asparagine-free negative control plate and incubated at 25 °C for 3 days.",
+        "locator": "xml:#Sec20",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8600724/",
+        "title": "Telomere-to-telomere genome assembly of asparaginase-producing Trichoderma simmonsii",
+        "claim": "Trichoderma simmonsii GH-Sj1 produced a pink phenol-red color shift (indicating pH > 8.2 via NH3 release) on Asn (+) plates (Fig. 4 caption states 28 °C for 3 days, conflicting with Sec20 25 °C), though partial reddish/pink coloration also appeared on Asn (-) control plates (Fig. 4A).",
+        "locator": "xml:#Sec10",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8600724/",
+        "title": "Telomere-to-telomere genome assembly of asparaginase-producing Trichoderma simmonsii",
+        "claim": "Discussion notes that positive phenol-red plate results require additional analyses (such as enzyme purification) to confirm L-asparaginase production.",
+        "locator": "xml:#Sec13",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Substrate-free negative control plate (Asn (-)) prepared identically to the test Czapek-Dox phenol-red plate but omitting L-asparagine monohydrate.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8600724/",
+          "title": "Telomere-to-telomere genome assembly of asparaginase-producing Trichoderma simmonsii",
+          "claim": "Five-microliter spore suspensions from 7-day 25 °C PDA cultures were center-spotted onto pH 6.0 Czapek-Dox plates with 0.1% yeast extract, 1% (w/v) L-asparagine monohydrate, and 0.005% (w/v) phenol red alongside an L-asparagine-free negative control plate and incubated at 25 °C for 3 days.",
+          "locator": "xml:#Sec20",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8600724/",
+          "title": "Telomere-to-telomere genome assembly of asparaginase-producing Trichoderma simmonsii",
+          "claim": "Trichoderma simmonsii GH-Sj1 produced a pink phenol-red color shift (indicating pH > 8.2 via NH3 release) on Asn (+) plates (Fig. 4 caption states 28 °C for 3 days, conflicting with Sec20 25 °C), though partial reddish/pink coloration also appeared on Asn (-) control plates (Fig. 4A).",
+          "locator": "xml:#Sec10",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No known L-asparaginase-positive reference strain or uninoculated sterile indicator plate control was included."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Solidifying agar type and concentration, spore density in the 5 uL plate inoculum, plate replicate count, and resolution of the 25 °C (Sec20) versus 28 °C (Fig. 4) incubation temperature conflict are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:39:06Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/l-asparaginase-phenol-red-plate-assay/2026-12-10T133906Z-assay-microbio-curation-f2625a.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:13:37Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/l-asparaginase-phenol-red-plate-assay/2026-12-10T141337Z-assay-microbio-curation-7b6605.yaml"
+    }
+  ]
+}

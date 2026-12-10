@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/flow-cytometry-pi-viability-assay.yaml",
+    "slug": "flow-cytometry-pi-viability-assay"
+  },
+  "session": {
+    "id": "2026-12-10T133716Z-assay-microbio-curation-d90c5c",
+    "timestamp": "2026-12-10T13:37:16Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "details": "Author Wave 2 operational microbiology characterization assay AssayMech:flow-cytometry-pi-viability-assay (Propidium iodide (35 uM) single-dye flow cytometry microbial membrane-integrity viability assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC13689468/ and pinned METPO metadata."
+    }
+  ]
+}

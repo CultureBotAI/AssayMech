@@ -1,0 +1,25 @@
+{
+  "source_id": "butarelli-2026-pmc12911358",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12911358/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s2-2": {
+      "section_title": "Cultivation of methanotrophic consortia",
+      "facts": [
+        "Deep-sea sediment enrichments were cultivated at 20 °C in copper-amended (1.4 mg/L CuCl2·2H2O) NMS medium supplemented with 10 mL/L deep-sea sediment extract under 1:1 CH4:air (aerobic) or CH4:argon (anaerobic), with a 2020 COVID-19 5 °C holding period within a 9-month total cultivation."
+      ]
+    },
+    "xml:#s2-3": {
+      "section_title": "Methane oxidation rate estimation",
+      "facts": [
+        "In sealed serum bottles with 60 mL total headspace gas (30 mL 99.5% CH4 [50% v/v] + 30 mL filtered air), headspace CH4 was monitored on an Agilent GC6850 FID (0.1 mL loop; 0.2 um-filtered room air column flushes and 0.2 um-filtered argon dilution) calibrated daily with serial CH4 dilutions until complete depletion (~1 week; noting a ~60x Henry's-law dissolved-CH4 calculation error in text)."
+      ]
+    },
+    "xml:#s3-1": {
+      "section_title": "Comparing aerobic and anaerobic cultures of methanotrophs",
+      "facts": [
+        "Fig. 2B plots headspace CH4 depletion (nmol·L^-1) over 24-168 h for aerobic enrichments 685B1A and 686B3A (noting s3-1 mis-cites Fig. 2B twice for beta-diversity [Fig. 2C] and taxonomic dominance [Fig. 2A])."
+      ]
+    }
+  }
+}
