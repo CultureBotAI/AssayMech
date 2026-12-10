@@ -1,0 +1,43 @@
+{
+  "source_id": "salpadoru-2025-pmc12632274",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12632274/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s2-1": {
+      "section_title": "Bacterial strains, plasmids, and media",
+      "facts": [
+        "Defines room temperature (RT) as 25 °C and recipes BMM (and BMM8 with 0.08 mM MgSO4) with 0.15 mM NaH2PO4 + 0.34 mM K2HPO4 (summing to 0.49 mM total Pi), while defining high-Pi BMMH8 as 580 uM K2HPO4."
+      ]
+    },
+    "xml:#s2-18": {
+      "section_title": "Phosphate starvation growth studies",
+      "facts": [
+        "States high Pi in BMMH8 is 0.58 mM K2HPO4 and asserts 'The high Pi level (0.58 mM) equals that in BMM'."
+      ]
+    },
+    "xml:#s2-23": {
+      "section_title": "Quantification of polyphosphate (polyP) granule formation",
+      "facts": [
+        "Validates Hoechst 33342 (NucBlue Live ReadyProbes Reagent) against DNA and 0.1-100 ug/mL polyP standards (R^2 = 0.93 at 415/550 nm vs 0.35 at 361/497 nm); mid-log BMM8 (+/- 5 mM CaCl2, stated as 580 uM Pi) cells pelleted (2,348 x g, 10 min), given one PBS wash, normalized to OD600 0.5, stained (500 uL cells + 100 uL NucBlue, 30 min RT), and read (200 uL, black 96-well plate, Biotek Synergy-Mx) at 415/550 nm Ex/Em normalized to OD600."
+      ]
+    },
+    "xml:#s2-24": {
+      "section_title": "Statistical analysis and rigor",
+      "facts": [
+        "All quantitative assays used three independent biological replicates (n = 3), repeated at least two to three times, analyzed by one-way and two-way ANOVA (P < 0.05)."
+      ]
+    },
+    "xml:#s3-5": {
+      "section_title": "PcrP provides a Ca2+-dependent growth advantage and PMB resistance during Pi starvation",
+      "facts": [
+        "Fig. 3C caption reports polyP quantification in WT, ΔpcrP, and ΔpcrP::pcrP grown in 0.58 mM Pi BMM8 +/- 5 mM Ca2+ using Hoechst 33342 (30 min RT, n = 3) with fluorescence measured at 415/520 nm (ex./em.)."
+      ]
+    },
+    "xml:#s3-6": {
+      "section_title": "PcrP does not impact Pi uptake but plays a role in polyP production",
+      "facts": [
+        "WT PAO1 grown in BMM8 (stated as 580 uM Pi) exhibited a 25-fold Ca2+-dependent increase in polyP at 5 mM Ca2+, reduced 48% in ΔpcrP and restored to WT levels by complementation."
+      ]
+    }
+  }
+}

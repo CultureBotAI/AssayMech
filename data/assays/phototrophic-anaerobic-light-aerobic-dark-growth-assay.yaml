@@ -1,0 +1,277 @@
+{
+  "id": "AssayMech:phototrophic-anaerobic-light-aerobic-dark-growth-assay",
+  "name": "Phototrophic anaerobic-light versus aerobic-dark growth and starvation-survival assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Compare anaerobic illuminated photoheterotrophic growth and post-carbon-depletion longevity against aerobic dark chemoheterotrophic growth on defined photosynthetic medium (PM) amended with 20 mM sodium acetate at 30 °C, tracking OD660 growth plateaus, viable CFU recovery on acetate-amended CA agar, and UHPLC-MS/MS intracellular ppGpp, GTP, and ATP concentrations.",
+  "limitations": [
+    "The two experimental cultivation arms co-vary atmosphere and illumination (anaerobic in constant light in rubber-stoppered Balch-type tubes versus aerobic in the dark in stirred Erlenmeyer flasks); neither an anaerobic-dark control nor an aerobic-light control was performed to isolate light requirement independently of oxygen.",
+    "No carbon-free basal PM control was included to rule out trace-carbon background growth, and the cited study evaluated only Rhodopseudomonas palustris CGA009 wild type and two rshrp deletion mutants.",
+    "Source-internal inconsistencies verbatim in the XML: the rshrp locus tag is printed as RPA2963 in s1 (and Fig. 2 caption) versus RPA2693 in s4-1; the C-terminal deletion mutant is labeled ΔRshrp406-760 in s1 Fig. 2 caption versus Δrshrp407-760 in s2-2 and s4-1; s4-2 prints membrane filter diameter as 'd = 0.47 mm' (decimal error for 47 mm); and s2-3 prose inverts Fig. 4 panels A and B relative to the Fig. 4 caption (prose cites Fig. 4A for viable cell density and Fig. 4B for ppGpp, whereas the caption assigns ppGpp to panel A and viable cell densities to panel B).",
+    "This record defines an operational phototrophic versus aerobic-dark growth and survival assay and assigns no phototrophic or trophic outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13343836/",
+      "title": "Sustained ppGpp production underpins months-long survival of a bacterium in growth arrest",
+      "claim": "Introduces R. palustris CGA009 anaerobic-light cyclic photophosphorylation vs aerobic oxidative phosphorylation on acetate and prints rshrp as RPA2963 (and Fig. 2 caption as ΔRshrp406-760).",
+      "locator": "xml:#s1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13343836/",
+      "title": "Sustained ppGpp production underpins months-long survival of a bacterium in growth arrest",
+      "claim": "Routine growth arrest established in minimal salts medium with 20 mM acetate anaerobically in light, defining Day 0 (D0) when OD660 stopped increasing and sampling at D0, D1, D6, D20, and D60.",
+      "locator": "xml:#s2-1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13343836/",
+      "title": "Sustained ppGpp production underpins months-long survival of a bacterium in growth arrest",
+      "claim": "Compared WT, Δrshrp64-192 (ppGpp°), and Δrshrp407-760 viability and UPLC MS/MS intracellular ppGpp (uM), GTP (uM), and ATP (mM) during anaerobic-light growth and 20-day growth arrest.",
+      "locator": "xml:#s2-2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13343836/",
+      "title": "Sustained ppGpp production underpins months-long survival of a bacterium in growth arrest",
+      "claim": "Adding 10 mM sodium acetate at Day 6 of anaerobic-light growth arrest (3 replicate vials per timepoint vs 3 unamended control vials per timepoint, destructive sampling) resumed CFU growth and caused a 10-fold drop in intracellular ppGpp by Days 7 and 10.",
+      "locator": "xml:#s2-3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13343836/",
+      "title": "Sustained ppGpp production underpins months-long survival of a bacterium in growth arrest",
+      "claim": "WT anaerobic-light cultures reached OD660 ~0.8 (log 0.3-0.4) and maintained 100-200 uM ppGpp/GTP, 2-4 mM ATP, and viability for 60 days (Fig. 5A), whereas aerobic-dark cultures reached OD660 ~0.4 (log 0.1-0.2, Fig. 5B).",
+      "locator": "xml:#s2-4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13343836/",
+      "title": "Sustained ppGpp production underpins months-long survival of a bacterium in growth arrest",
+      "claim": "Aerobically dark-grown WT R. palustris on 20 mM acetate transiently elevated ppGpp to 80 uM at stationary phase before ppGpp fell below detection by Day 10 alongside ATP depletion and loss of cell viability.",
+      "locator": "xml:#s2-5",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13343836/",
+      "title": "Sustained ppGpp production underpins months-long survival of a bacterium in growth arrest",
+      "claim": "Anaerobic cultures grew at 30 °C under constant illumination in rubber-stoppered Balch-type glass tubes in PM + 20 mM sodium acetate; aerobic cultures grew in Erlenmeyer flasks in PM + 20 mM sodium acetate at 30 °C in the dark at 200 RPM; viability was plated on CA agar + 20 mM sodium acetate; prints rshrp as RPA2693 and mutant as Δrshrp407-760.",
+      "locator": "xml:#s4-1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13343836/",
+      "title": "Sustained ppGpp production underpins months-long survival of a bacterium in growth arrest",
+      "claim": "Nucleotides (ATP, GTP, ppGpp) were extracted from cells vacuum-filtered onto 0.2 um cellulose acetate filters (printed verbatim 'd = 0.47 mm') with ice-cold 1 M acetic acid, lyophilized 6 h, and quantified by ACQUITY Premier UPLC / Waters XEVO TQ-S UHPLC-MS/MS normalized to plated CFU and cell size.",
+      "locator": "xml:#s4-2",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000051",
+      "term_name": "uses for anaerobic growth with light",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO uses for anaerobic growth with light captures anaerobic photoheterotrophic growth of bacteria in rubber-stoppered Balch tubes on defined PM medium with 20 mM sodium acetate under constant illumination (OD660 plateau ~0.8 and renewed CFU growth upon 10 mM acetate re-addition).",
+          "locator": "/graphs/0/nodes/1506",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000043",
+      "term_name": "uses for aerobic growth",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO uses for aerobic growth captures aerobic chemoheterotrophic growth on defined PM medium with 20 mM sodium acetate in dark stirred Erlenmeyer flasks (200 RPM, 30 °C, OD660 plateau ~0.4). Note that acetate re-amendment attribution (s2-3) was demonstrated only in the anaerobic light arm (METPO:2000051) and not in the aerobic dark arm.",
+          "locator": "/graphs/0/nodes/1498",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Cultivate anaerobic phototrophic arms at 30 °C under constant illumination in rubber-stoppered Balch-type glass tubes containing defined photosynthetic medium (PM) amended with 20 mM sodium acetate; assign Day 0 (D0) of growth arrest when OD660 ceases increasing and maintain at 30 °C in constant light up to 60 days (s4-1, s2-1, s2-4). Cultivate aerobic heterotrophic arms in Erlenmeyer flasks containing PM with 20 mM sodium acetate at 30 °C in the dark stirred at 200 RPM up to 20 days post-arrest (s4-1, s2-4, s2-5). Quantify viability by plating serial dilutions on CA agar amended with 20 mM sodium acetate (s4-1), and quantify intracellular ppGpp, GTP, and ATP by cold 1 M acetic acid filter extraction and UHPLC-MS/MS normalized to CFU and cell size (s4-2).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13343836/",
+        "title": "Sustained ppGpp production underpins months-long survival of a bacterium in growth arrest",
+        "claim": "Anaerobic cultures grew at 30 °C under constant illumination in rubber-stoppered Balch-type glass tubes in PM + 20 mM sodium acetate; aerobic cultures grew in Erlenmeyer flasks in PM + 20 mM sodium acetate at 30 °C in the dark at 200 RPM; viability was plated on CA agar + 20 mM sodium acetate; prints rshrp as RPA2693 and mutant as Δrshrp407-760.",
+        "locator": "xml:#s4-1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13343836/",
+        "title": "Sustained ppGpp production underpins months-long survival of a bacterium in growth arrest",
+        "claim": "Routine growth arrest established in minimal salts medium with 20 mM acetate anaerobically in light, defining Day 0 (D0) when OD660 stopped increasing and sampling at D0, D1, D6, D20, and D60.",
+        "locator": "xml:#s2-1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13343836/",
+        "title": "Sustained ppGpp production underpins months-long survival of a bacterium in growth arrest",
+        "claim": "Nucleotides (ATP, GTP, ppGpp) were extracted from cells vacuum-filtered onto 0.2 um cellulose acetate filters (printed verbatim 'd = 0.47 mm') with ice-cold 1 M acetic acid, lyophilized 6 h, and quantified by ACQUITY Premier UPLC / Waters XEVO TQ-S UHPLC-MS/MS normalized to plated CFU and cell size.",
+        "locator": "xml:#s4-2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13343836/",
+        "title": "Sustained ppGpp production underpins months-long survival of a bacterium in growth arrest",
+        "claim": "WT anaerobic-light cultures reached OD660 ~0.8 (log 0.3-0.4) and maintained 100-200 uM ppGpp/GTP, 2-4 mM ATP, and viability for 60 days (Fig. 5A), whereas aerobic-dark cultures reached OD660 ~0.4 (log 0.1-0.2, Fig. 5B).",
+        "locator": "xml:#s2-4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13343836/",
+        "title": "Sustained ppGpp production underpins months-long survival of a bacterium in growth arrest",
+        "claim": "Aerobically dark-grown WT R. palustris on 20 mM acetate transiently elevated ppGpp to 80 uM at stationary phase before ppGpp fell below detection by Day 10 alongside ATP depletion and loss of cell viability.",
+        "locator": "xml:#s2-5",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Optical biomass accumulation, carbon-depletion viable persistence, and intracellular nucleotide energy/stringent-response pools under anaerobic-light versus aerobic-dark growth on 20 mM sodium acetate.",
+    "readout": "Culture turbidity at 660 nm (OD660; anaerobic-light log 0.3-0.4 to plateau ~0.8 vs aerobic-dark log 0.1-0.2 to plateau ~0.4), viable cell counts (CFU on CA + 20 mM acetate agar), and UHPLC-MS/MS intracellular ppGpp/GTP (uM) and ATP (mM).",
+    "interpretation": "Sustained OD660 increase on 20 mM acetate demonstrates substrate-supported anaerobic illuminated growth (confirmed by CFU regrowth after 10 mM acetate re-amendment at D6) or aerobic dark growth; prolonged viability with stable 2-4 mM ATP and 100-200 uM ppGpp over 60 days distinguishes illuminated anoxic photophosphorylation maintenance from aerobic-dark ATP/ppGpp collapse and viability loss after Day 10.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13343836/",
+        "title": "Sustained ppGpp production underpins months-long survival of a bacterium in growth arrest",
+        "claim": "Routine growth arrest established in minimal salts medium with 20 mM acetate anaerobically in light, defining Day 0 (D0) when OD660 stopped increasing and sampling at D0, D1, D6, D20, and D60.",
+        "locator": "xml:#s2-1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13343836/",
+        "title": "Sustained ppGpp production underpins months-long survival of a bacterium in growth arrest",
+        "claim": "Compared WT, Δrshrp64-192 (ppGpp°), and Δrshrp407-760 viability and UPLC MS/MS intracellular ppGpp (uM), GTP (uM), and ATP (mM) during anaerobic-light growth and 20-day growth arrest.",
+        "locator": "xml:#s2-2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13343836/",
+        "title": "Sustained ppGpp production underpins months-long survival of a bacterium in growth arrest",
+        "claim": "Adding 10 mM sodium acetate at Day 6 of anaerobic-light growth arrest (3 replicate vials per timepoint vs 3 unamended control vials per timepoint, destructive sampling) resumed CFU growth and caused a 10-fold drop in intracellular ppGpp by Days 7 and 10.",
+        "locator": "xml:#s2-3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13343836/",
+        "title": "Sustained ppGpp production underpins months-long survival of a bacterium in growth arrest",
+        "claim": "WT anaerobic-light cultures reached OD660 ~0.8 (log 0.3-0.4) and maintained 100-200 uM ppGpp/GTP, 2-4 mM ATP, and viability for 60 days (Fig. 5A), whereas aerobic-dark cultures reached OD660 ~0.4 (log 0.1-0.2, Fig. 5B).",
+        "locator": "xml:#s2-4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13343836/",
+        "title": "Sustained ppGpp production underpins months-long survival of a bacterium in growth arrest",
+        "claim": "Aerobically dark-grown WT R. palustris on 20 mM acetate transiently elevated ppGpp to 80 uM at stationary phase before ppGpp fell below detection by Day 10 alongside ATP depletion and loss of cell viability.",
+        "locator": "xml:#s2-5",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13343836/",
+        "title": "Sustained ppGpp production underpins months-long survival of a bacterium in growth arrest",
+        "claim": "Nucleotides (ATP, GTP, ppGpp) were extracted from cells vacuum-filtered onto 0.2 um cellulose acetate filters (printed verbatim 'd = 0.47 mm') with ice-cold 1 M acetic acid, lyophilized 6 h, and quantified by ACQUITY Premier UPLC / Waters XEVO TQ-S UHPLC-MS/MS normalized to plated CFU and cell size.",
+        "locator": "xml:#s4-2",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Unamended anaerobic-light growth-arrested vials (3 replicate vials per timepoint) maintained alongside 10 mM sodium-acetate re-amended vials (3 replicate vials per timepoint) at Day 6 to confirm carbon limitation and acetate-driven regrowth.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13343836/",
+          "title": "Sustained ppGpp production underpins months-long survival of a bacterium in growth arrest",
+          "claim": "Adding 10 mM sodium acetate at Day 6 of anaerobic-light growth arrest (3 replicate vials per timepoint vs 3 unamended control vials per timepoint, destructive sampling) resumed CFU growth and caused a 10-fold drop in intracellular ppGpp by Days 7 and 10.",
+          "locator": "xml:#s2-3",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "Wild-type R. palustris CGA009 assayed alongside Δrshrp64-192 (ppGpp°) and Δrshrp407-760 mutants (s2-2, s4-1), and aerobic-dark PM + 20 mM acetate cultures compared against anaerobic-light PM + 20 mM acetate cultures (s2-4, s2-5, s4-1).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13343836/",
+          "title": "Sustained ppGpp production underpins months-long survival of a bacterium in growth arrest",
+          "claim": "Compared WT, Δrshrp64-192 (ppGpp°), and Δrshrp407-760 viability and UPLC MS/MS intracellular ppGpp (uM), GTP (uM), and ATP (mM) during anaerobic-light growth and 20-day growth arrest.",
+          "locator": "xml:#s2-2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13343836/",
+          "title": "Sustained ppGpp production underpins months-long survival of a bacterium in growth arrest",
+          "claim": "WT anaerobic-light cultures reached OD660 ~0.8 (log 0.3-0.4) and maintained 100-200 uM ppGpp/GTP, 2-4 mM ATP, and viability for 60 days (Fig. 5A), whereas aerobic-dark cultures reached OD660 ~0.4 (log 0.1-0.2, Fig. 5B).",
+          "locator": "xml:#s2-4",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13343836/",
+          "title": "Sustained ppGpp production underpins months-long survival of a bacterium in growth arrest",
+          "claim": "Aerobically dark-grown WT R. palustris on 20 mM acetate transiently elevated ppGpp to 80 uM at stationary phase before ppGpp fell below detection by Day 10 alongside ATP depletion and loss of cell viability.",
+          "locator": "xml:#s2-5",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13343836/",
+          "title": "Sustained ppGpp production underpins months-long survival of a bacterium in growth arrest",
+          "claim": "Anaerobic cultures grew at 30 °C under constant illumination in rubber-stoppered Balch-type glass tubes in PM + 20 mM sodium acetate; aerobic cultures grew in Erlenmeyer flasks in PM + 20 mM sodium acetate at 30 °C in the dark at 200 RPM; viability was plated on CA agar + 20 mM sodium acetate; prints rshrp as RPA2693 and mutant as Δrshrp407-760.",
+          "locator": "xml:#s4-1",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No anaerobic-dark control arm, no aerobic-light control arm, no carbon-free (acetate-omitted) basal PM control, and no uninoculated medium sterility blank were reported."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Light source identity, emission spectrum, and irradiance/photon flux density, Balch-tube headspace gas composition and purging protocol, culture fill volumes, starting inoculum OD660, basal PM and CA agar formulations (delegated to cited references), CFU plating volume/incubation duration, and replicate count for the 60-day/20-day Fig. 5 time courses are omitted; s4-2 prints filter diameter 'd = 0.47 mm' instead of 47 mm."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T16:02:36Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/phototrophic-anaerobic-light-aerobic-dark-growth-assay/2026-12-10T160236Z-assay-microbio-curation-59fcd1.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:40:47Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "history_file": "history/records/phototrophic-anaerobic-light-aerobic-dark-growth-assay/2026-12-10T164047Z-assay-microbio-curation-6257b6.yaml"
+    }
+  ]
+}

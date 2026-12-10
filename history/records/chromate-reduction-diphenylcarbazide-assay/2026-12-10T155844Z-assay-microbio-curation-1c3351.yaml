@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/chromate-reduction-diphenylcarbazide-assay.yaml",
+    "slug": "chromate-reduction-diphenylcarbazide-assay"
+  },
+  "session": {
+    "id": "2026-12-10T155844Z-assay-microbio-curation-1c3351",
+    "timestamp": "2026-12-10T15:58:44Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "details": "Author Wave 3 operational microbiology characterization assay AssayMech:chromate-reduction-diphenylcarbazide-assay (1,5-Diphenylcarbazide (DPC) colorimetric hexavalent chromium [Cr(VI)] reduction assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC6556361/ and pinned METPO metadata."
+    }
+  ]
+}

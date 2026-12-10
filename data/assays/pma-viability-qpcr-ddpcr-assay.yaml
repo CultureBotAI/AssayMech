@@ -1,0 +1,333 @@
+{
+  "id": "AssayMech:pma-viability-qpcr-ddpcr-assay",
+  "name": "Propidium monoazide (PMA) viability qPCR and triplex droplet digital PCR assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Selectively quantify viable (membrane-intact) bacterial cells by treating 300 uL suspensions with 20 uM propidium monoazide (15 min dark incubation, 20 min 650 W halogen photoactivation on ice) prior to genomic DNA extraction and parallel TaqMan qPCR (Ct < 35) and Naica triplex droplet digital PCR (FAM/VIC/Cy5 targeting Vibrio cholerae rfb O1, rfb O139, and ctxA).",
+  "limitations": [
+    "PMA selectivity depends on membrane impermeability of viable cells and dye penetration into damaged cells, so optimal PMA concentration and photoactivation time are species- and matrix-dependent (e.g., environmental seawater turbidity and salinity can alter crosslinking efficiency, sec20), and ddPCR saturates above ~10^7 CFU/mL (or 3.0 ng/uL DNA) requiring template dilution.",
+    "Source-internal contradictions verbatim in the XML: (1) heat-killing duration is 95 °C for 15 min in sec3 versus 95 °C for 10 min in sec8; (2) photoactivation uses a 'halogen lamp (650 W)' in sec8 and sec16 versus 'a 650 nm halogen lamp' in sec20; (3) the 16 positive simulated seawater samples are described as 12 single-target + 4 triple-target in sec11 versus 'double-target or triple-target' in sec19; and (4) sec1 misnames PMA as 'propidium iodide (PMA)' while sec6/sec7 print 'PerfeCTa qPCR ThoughMix'.",
+    "Assay validation used heat-killed suspensions rather than naturally induced viable-but-non-culturable (VBNC) or chemically stressed cells, and did not evaluate DNA extraction recovery losses across seawater matrices.",
+    "This record defines an operational PMA viability PCR/ddPCR assay and assigns no viability or pathogen-presence outcome to any organism or sample."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+      "title": "Absolute quantification of viable Vibrio cholerae in seawater samples using multiplex droplet digital PCR combined with propidium monoazide",
+      "claim": "Introduces viability PCR combining PMA with qPCR/ddPCR to exclude dead-cell DNA (misprinting 'propidium iodide (PMA)' once in background text).",
+      "locator": "xml:#sec1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+      "title": "Absolute quantification of viable Vibrio cholerae in seawater samples using multiplex droplet digital PCR combined with propidium monoazide",
+      "claim": "Overnight LB cultures (37 °C, 180 rpm) were pelleted (6,000 x g, 3 min), washed twice with PBS, adjusted to 0.5 McFarland (~1.5 x 10^8 CFU/mL), and split into viable versus heat-killed (95 °C, 15 min) aliquots verified by absence of colonies after plating 500 uL in triplicate on nutrient agar (37 °C, 48 h).",
+      "locator": "xml:#sec3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+      "title": "Absolute quantification of viable Vibrio cholerae in seawater samples using multiplex droplet digital PCR combined with propidium monoazide",
+      "claim": "Genomic DNA from 300 uL bacterial suspensions was extracted with a Qiagen bacterial genomic DNA kit and eluted in 70 uL TE buffer.",
+      "locator": "xml:#sec4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+      "title": "Absolute quantification of viable Vibrio cholerae in seawater samples using multiplex droplet digital PCR combined with propidium monoazide",
+      "claim": "Singleplex TaqMan qPCR (20 uL, PerfeCTa qPCR ThoughMix [sic], 0.4 uM primers, 0.2 uM probe, 2 uL DNA) ran on CFX 96 (95 °C 5 min; 40 cycles 95 °C 15 s, 58 °C 45 s; positive Ct < 35; 3 independent replicates).",
+      "locator": "xml:#sec6",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+      "title": "Absolute quantification of viable Vibrio cholerae in seawater samples using multiplex droplet digital PCR combined with propidium monoazide",
+      "claim": "Singleplex and triplex ddPCR (25 uL, PerfeCTa qPCR ThoughMix [sic], 1.0 uM primers, 0.25 uM rfb O1/O139 probes, 0.4 uM ctxA probe, 2 uL DNA) ran on the Stilla Naica Sapphire Chip system (FAM/VIC/Cy5; 94 °C 5 min; 45 cycles 94 °C 15 s, 58 °C 45 s; 3 independent replicates).",
+      "locator": "xml:#sec7",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+      "title": "Absolute quantification of viable Vibrio cholerae in seawater samples using multiplex droplet digital PCR combined with propidium monoazide",
+      "claim": "PMA optimization tested 0-40 uM PMA (from 1.0 mM working stock of 20 mM Biotium PMA) on 300 uL live and heat-killed (95 °C, 10 min) suspensions (1.53 x 10^2 and 1.53 x 10^5 CFU/mL) with 15 min dark incubation and 0-30 min exposure to a 650 W halogen lamp on ice (3 independent replicates).",
+      "locator": "xml:#sec8",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+      "title": "Absolute quantification of viable Vibrio cholerae in seawater samples using multiplex droplet digital PCR combined with propidium monoazide",
+      "claim": "Sensitivity and specificity testing used V. cholerae O1/O139 dilutions (1.53 x 10^1 to 1.53 x 10^6 CFU/mL), ctxA DNA dilutions (0.1 fg/uL to 10.0 pg/uL), 30 DNase-free water blanks for LOB (NCCLS EP17-A), low-level samples for LOD, and 17 non-target bacterial DNA controls (0.1 ng/uL).",
+      "locator": "xml:#sec9",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+      "title": "Absolute quantification of viable Vibrio cholerae in seawater samples using multiplex droplet digital PCR combined with propidium monoazide",
+      "claim": "Live and heat-killed V. cholerae suspensions (constant 1.53 x 10^5 CFU/mL total) were mixed at 0, 5, 10, 25, 50, and 100% live proportions (300 uL after 5 min at 37 °C), PMA-treated, and assayed by ddPCR and qPCR in three independent replicates.",
+      "locator": "xml:#sec10",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+      "title": "Absolute quantification of viable Vibrio cholerae in seawater samples using multiplex droplet digital PCR combined with propidium monoazide",
+      "claim": "Spiked artificial seawater (40 g/L sea salt, 0.22 um filtered; 1.53 x 10^2 to 1.53 x 10^6 CFU/mL) and 25 simulated seawater samples (16 positive described as 12 single-target and 4 three-target, plus 9 negative) were tested by PMA-triplex ddPCR and single-target qPCR in three independent replicates.",
+      "locator": "xml:#sec11",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+      "title": "Absolute quantification of viable Vibrio cholerae in seawater samples using multiplex droplet digital PCR combined with propidium monoazide",
+      "claim": "Table 2 reports linear dynamic ranges for qPCR (30 fg/uL to 3.0 ng/uL, R^2 = 0.995-0.998) and ddPCR (3.0 fg/uL to 300 pg/uL, R^2 = 0.991-0.999, copies/uL), with ddPCR droplet saturation (>ULOD) at 3.0 ng/uL DNA.",
+      "locator": "xml:#sec14",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+      "title": "Absolute quantification of viable Vibrio cholerae in seawater samples using multiplex droplet digital PCR combined with propidium monoazide",
+      "claim": "Optimal PMA conditions were 20 uM PMA (plateauing dead-cell ΔCt while keeping live-cell ΔCt at 0-0.69 vs >1.0 above 20 uM) and 20 min exposure to a 650 W halogen lamp (Fig. 2).",
+      "locator": "xml:#sec16",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+      "title": "Absolute quantification of viable Vibrio cholerae in seawater samples using multiplex droplet digital PCR combined with propidium monoazide",
+      "claim": "In pure culture, PMA-triplex ddPCR achieved LODs of 127.91 CFU/mL (O1), 120.23 CFU/mL (O139), and 1.5 copies/reaction (ctxA) with zero positive droplets in negative controls and non-target strains, versus ~10^3 CFU/mL for PMA-qPCR (Fig. 3).",
+      "locator": "xml:#sec17",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+      "title": "Absolute quantification of viable Vibrio cholerae in seawater samples using multiplex droplet digital PCR combined with propidium monoazide",
+      "claim": "Across 0-100% viable-cell mixtures, PMA-triplex ddPCR counts did not differ significantly from plate counting whereas untreated qPCR remained invariant to live-cell proportion (Fig. 3J,K).",
+      "locator": "xml:#sec18",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+      "title": "Absolute quantification of viable Vibrio cholerae in seawater samples using multiplex droplet digital PCR combined with propidium monoazide",
+      "claim": "In spiked artificial seawater, PMA-triplex ddPCR LODs were 150.66 CFU/mL (O1), 147.57 CFU/mL (O139), and 2 copies/reaction (ctxA), achieving 100% sensitivity (16/16, here called double-target or triple-target) and 100% specificity (9/9) vs 50.0% (8/16) sensitivity for single-target qPCR.",
+      "locator": "xml:#sec19",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+      "title": "Absolute quantification of viable Vibrio cholerae in seawater samples using multiplex droplet digital PCR combined with propidium monoazide",
+      "claim": "Discussion notes seawater salinity/turbidity effects, droplet saturation above 10^7 CFU/mL requiring dilution, and prints '650 nm halogen lamp' for the 20 min photoactivation step.",
+      "locator": "xml:#sec20",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Prepare washed PBS suspensions (0.5 McFarland, ~1.5 x 10^8 CFU/mL) or spiked artificial seawater (40 g/L sea salt, 0.22 um filtered; sec3, sec11), treat 300 uL aliquots with 20 uM PMA (Biotium, from 1.0 mM working stock), incubate 15 min in the dark, and photoactivate on ice for 20 min under a 650 W halogen lamp (sec8, sec16). Extract genomic DNA with a Qiagen bacterial genomic DNA kit eluted in 70 uL TE buffer (sec4). Amplify rfb O1 (FAM), rfb O139 (VIC), and ctxA (Cy5) in three independent replicates by singleplex TaqMan qPCR (CFX 96, 20 uL, 95 °C 5 min then 40 cycles 95 °C 15 s / 58 °C 45 s, positive Ct < 35; sec6) or triplex Crystal ddPCR (Naica Sapphire Chip, Geode/Prism 3, 25 uL, 94 °C 5 min then 45 cycles 94 °C 15 s / 58 °C 45 s; sec7).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+        "title": "Absolute quantification of viable Vibrio cholerae in seawater samples using multiplex droplet digital PCR combined with propidium monoazide",
+        "claim": "PMA optimization tested 0-40 uM PMA (from 1.0 mM working stock of 20 mM Biotium PMA) on 300 uL live and heat-killed (95 °C, 10 min) suspensions (1.53 x 10^2 and 1.53 x 10^5 CFU/mL) with 15 min dark incubation and 0-30 min exposure to a 650 W halogen lamp on ice (3 independent replicates).",
+        "locator": "xml:#sec8",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+        "title": "Absolute quantification of viable Vibrio cholerae in seawater samples using multiplex droplet digital PCR combined with propidium monoazide",
+        "claim": "Overnight LB cultures (37 °C, 180 rpm) were pelleted (6,000 x g, 3 min), washed twice with PBS, adjusted to 0.5 McFarland (~1.5 x 10^8 CFU/mL), and split into viable versus heat-killed (95 °C, 15 min) aliquots verified by absence of colonies after plating 500 uL in triplicate on nutrient agar (37 °C, 48 h).",
+        "locator": "xml:#sec3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+        "title": "Absolute quantification of viable Vibrio cholerae in seawater samples using multiplex droplet digital PCR combined with propidium monoazide",
+        "claim": "Genomic DNA from 300 uL bacterial suspensions was extracted with a Qiagen bacterial genomic DNA kit and eluted in 70 uL TE buffer.",
+        "locator": "xml:#sec4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+        "title": "Absolute quantification of viable Vibrio cholerae in seawater samples using multiplex droplet digital PCR combined with propidium monoazide",
+        "claim": "Singleplex TaqMan qPCR (20 uL, PerfeCTa qPCR ThoughMix [sic], 0.4 uM primers, 0.2 uM probe, 2 uL DNA) ran on CFX 96 (95 °C 5 min; 40 cycles 95 °C 15 s, 58 °C 45 s; positive Ct < 35; 3 independent replicates).",
+        "locator": "xml:#sec6",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+        "title": "Absolute quantification of viable Vibrio cholerae in seawater samples using multiplex droplet digital PCR combined with propidium monoazide",
+        "claim": "Singleplex and triplex ddPCR (25 uL, PerfeCTa qPCR ThoughMix [sic], 1.0 uM primers, 0.25 uM rfb O1/O139 probes, 0.4 uM ctxA probe, 2 uL DNA) ran on the Stilla Naica Sapphire Chip system (FAM/VIC/Cy5; 94 °C 5 min; 45 cycles 94 °C 15 s, 58 °C 45 s; 3 independent replicates).",
+        "locator": "xml:#sec7",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+        "title": "Absolute quantification of viable Vibrio cholerae in seawater samples using multiplex droplet digital PCR combined with propidium monoazide",
+        "claim": "Spiked artificial seawater (40 g/L sea salt, 0.22 um filtered; 1.53 x 10^2 to 1.53 x 10^6 CFU/mL) and 25 simulated seawater samples (16 positive described as 12 single-target and 4 three-target, plus 9 negative) were tested by PMA-triplex ddPCR and single-target qPCR in three independent replicates.",
+        "locator": "xml:#sec11",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+        "title": "Absolute quantification of viable Vibrio cholerae in seawater samples using multiplex droplet digital PCR combined with propidium monoazide",
+        "claim": "Optimal PMA conditions were 20 uM PMA (plateauing dead-cell ΔCt while keeping live-cell ΔCt at 0-0.69 vs >1.0 above 20 uM) and 20 min exposure to a 650 W halogen lamp (Fig. 2).",
+        "locator": "xml:#sec16",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Amplifiable target DNA copies (rfb O1, rfb O139, ctxA) from membrane-intact viable V. cholerae cells after covalent PMA photo-crosslinking of dead-cell DNA.",
+    "readout": "Absolute viable-cell concentration derived from single-copy chromosomal target ddPCR droplet counts (CFU/mL — unit 'CFU/mL' scopes specifically to the single-copy O1/O139 ddPCR conversion endpoint; secondary endpoints are copies/uL or copies/reaction for ctxA and Ct/ΔCt for qPCR) and paired PMA-qPCR Ct and ΔCt values (Ct_PMA - Ct_untreated; three independent replicates).",
+    "unit": "CFU/mL",
+    "interpretation": "At 20 uM PMA and 20 min 650 W halogen light exposure, heat-killed cell amplification is maximally suppressed while live-cell qPCR ΔCt stays within 0-0.69; PMA-triplex ddPCR viable counts match plate counts across 0-100% live mixtures (LOD 127.91 and 120.23 CFU/mL in pure culture and 150.66 and 147.57 CFU/mL in artificial seawater for O1 and O139, vs ~10^3 CFU/mL for PMA-qPCR), whereas untreated qPCR reflects total dead plus live DNA.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+        "title": "Absolute quantification of viable Vibrio cholerae in seawater samples using multiplex droplet digital PCR combined with propidium monoazide",
+        "claim": "Table 2 reports linear dynamic ranges for qPCR (30 fg/uL to 3.0 ng/uL, R^2 = 0.995-0.998) and ddPCR (3.0 fg/uL to 300 pg/uL, R^2 = 0.991-0.999, copies/uL), with ddPCR droplet saturation (>ULOD) at 3.0 ng/uL DNA.",
+        "locator": "xml:#sec14",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+        "title": "Absolute quantification of viable Vibrio cholerae in seawater samples using multiplex droplet digital PCR combined with propidium monoazide",
+        "claim": "Optimal PMA conditions were 20 uM PMA (plateauing dead-cell ΔCt while keeping live-cell ΔCt at 0-0.69 vs >1.0 above 20 uM) and 20 min exposure to a 650 W halogen lamp (Fig. 2).",
+        "locator": "xml:#sec16",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+        "title": "Absolute quantification of viable Vibrio cholerae in seawater samples using multiplex droplet digital PCR combined with propidium monoazide",
+        "claim": "In pure culture, PMA-triplex ddPCR achieved LODs of 127.91 CFU/mL (O1), 120.23 CFU/mL (O139), and 1.5 copies/reaction (ctxA) with zero positive droplets in negative controls and non-target strains, versus ~10^3 CFU/mL for PMA-qPCR (Fig. 3).",
+        "locator": "xml:#sec17",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+        "title": "Absolute quantification of viable Vibrio cholerae in seawater samples using multiplex droplet digital PCR combined with propidium monoazide",
+        "claim": "Across 0-100% viable-cell mixtures, PMA-triplex ddPCR counts did not differ significantly from plate counting whereas untreated qPCR remained invariant to live-cell proportion (Fig. 3J,K).",
+        "locator": "xml:#sec18",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+        "title": "Absolute quantification of viable Vibrio cholerae in seawater samples using multiplex droplet digital PCR combined with propidium monoazide",
+        "claim": "In spiked artificial seawater, PMA-triplex ddPCR LODs were 150.66 CFU/mL (O1), 147.57 CFU/mL (O139), and 2 copies/reaction (ctxA), achieving 100% sensitivity (16/16, here called double-target or triple-target) and 100% specificity (9/9) vs 50.0% (8/16) sensitivity for single-target qPCR.",
+        "locator": "xml:#sec19",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Matched untreated (0 uM PMA / NT) live and heat-killed cell suspensions used to calculate ΔCt during PMA dose (0-40 uM) and exposure-time (0-30 min) optimization, with complete heat-killing confirmed by absence of colonies after plating 500 uL in triplicate on nutrient agar (37 °C, 48 h).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+          "title": "Absolute quantification of viable Vibrio cholerae in seawater samples using multiplex droplet digital PCR combined with propidium monoazide",
+          "claim": "Overnight LB cultures (37 °C, 180 rpm) were pelleted (6,000 x g, 3 min), washed twice with PBS, adjusted to 0.5 McFarland (~1.5 x 10^8 CFU/mL), and split into viable versus heat-killed (95 °C, 15 min) aliquots verified by absence of colonies after plating 500 uL in triplicate on nutrient agar (37 °C, 48 h).",
+          "locator": "xml:#sec3",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+          "title": "Absolute quantification of viable Vibrio cholerae in seawater samples using multiplex droplet digital PCR combined with propidium monoazide",
+          "claim": "PMA optimization tested 0-40 uM PMA (from 1.0 mM working stock of 20 mM Biotium PMA) on 300 uL live and heat-killed (95 °C, 10 min) suspensions (1.53 x 10^2 and 1.53 x 10^5 CFU/mL) with 15 min dark incubation and 0-30 min exposure to a 650 W halogen lamp on ice (3 independent replicates).",
+          "locator": "xml:#sec8",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+          "title": "Absolute quantification of viable Vibrio cholerae in seawater samples using multiplex droplet digital PCR combined with propidium monoazide",
+          "claim": "Optimal PMA conditions were 20 uM PMA (plateauing dead-cell ΔCt while keeping live-cell ΔCt at 0-0.69 vs >1.0 above 20 uM) and 20 min exposure to a 650 W halogen lamp (Fig. 2).",
+          "locator": "xml:#sec16",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "Defined live/heat-killed cell proportion mixtures (0, 5, 10, 25, 50, and 100% live at constant 1.53 x 10^5 CFU/mL) benchmarked against parallel plate counting and untreated qPCR.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+          "title": "Absolute quantification of viable Vibrio cholerae in seawater samples using multiplex droplet digital PCR combined with propidium monoazide",
+          "claim": "Live and heat-killed V. cholerae suspensions (constant 1.53 x 10^5 CFU/mL total) were mixed at 0, 5, 10, 25, 50, and 100% live proportions (300 uL after 5 min at 37 °C), PMA-treated, and assayed by ddPCR and qPCR in three independent replicates.",
+          "locator": "xml:#sec10",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+          "title": "Absolute quantification of viable Vibrio cholerae in seawater samples using multiplex droplet digital PCR combined with propidium monoazide",
+          "claim": "Across 0-100% viable-cell mixtures, PMA-triplex ddPCR counts did not differ significantly from plate counting whereas untreated qPCR remained invariant to live-cell proportion (Fig. 3J,K).",
+          "locator": "xml:#sec18",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "Thirty DNase-free water blanks (NCCLS EP17-A limit of blank), negative-control (NC) wells, 17 non-target bacterial specificity controls (6 non-O1/O139 V. cholerae + 11 other pathogens at 0.1 ng/uL DNA), and 9 unspiked negative simulated artificial seawater samples.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+          "title": "Absolute quantification of viable Vibrio cholerae in seawater samples using multiplex droplet digital PCR combined with propidium monoazide",
+          "claim": "Sensitivity and specificity testing used V. cholerae O1/O139 dilutions (1.53 x 10^1 to 1.53 x 10^6 CFU/mL), ctxA DNA dilutions (0.1 fg/uL to 10.0 pg/uL), 30 DNase-free water blanks for LOB (NCCLS EP17-A), low-level samples for LOD, and 17 non-target bacterial DNA controls (0.1 ng/uL).",
+          "locator": "xml:#sec9",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+          "title": "Absolute quantification of viable Vibrio cholerae in seawater samples using multiplex droplet digital PCR combined with propidium monoazide",
+          "claim": "Spiked artificial seawater (40 g/L sea salt, 0.22 um filtered; 1.53 x 10^2 to 1.53 x 10^6 CFU/mL) and 25 simulated seawater samples (16 positive described as 12 single-target and 4 three-target, plus 9 negative) were tested by PMA-triplex ddPCR and single-target qPCR in three independent replicates.",
+          "locator": "xml:#sec11",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+          "title": "Absolute quantification of viable Vibrio cholerae in seawater samples using multiplex droplet digital PCR combined with propidium monoazide",
+          "claim": "In pure culture, PMA-triplex ddPCR achieved LODs of 127.91 CFU/mL (O1), 120.23 CFU/mL (O139), and 1.5 copies/reaction (ctxA) with zero positive droplets in negative controls and non-target strains, versus ~10^3 CFU/mL for PMA-qPCR (Fig. 3).",
+          "locator": "xml:#sec17",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+          "title": "Absolute quantification of viable Vibrio cholerae in seawater samples using multiplex droplet digital PCR combined with propidium monoazide",
+          "claim": "In spiked artificial seawater, PMA-triplex ddPCR LODs were 150.66 CFU/mL (O1), 147.57 CFU/mL (O139), and 2 copies/reaction (ctxA), achieving 100% sensitivity (16/16, here called double-target or triple-target) and 100% specificity (9/9) vs 50.0% (8/16) sensitivity for single-target qPCR.",
+          "locator": "xml:#sec19",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No free extracellular DNA spike control (+/- PMA), no dark-only 20 uM PMA toxicity control on live cells without light exposure, and no internal amplification control (IAC) to monitor environmental PCR inhibition were reported."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Lamp-to-sample distance during 650 W halogen exposure, PMA-removal washing step prior to DNA extraction, tube material/opacity during photolysis, and explicit copy-number-to-CFU/mL conversion factor are omitted; reconcile heat-kill time (15 min in sec3 vs 10 min in sec8), 650 W vs '650 nm' lamp wording (sec8/sec16 vs sec20), and single- vs double-target seawater spike description (sec11 vs sec19)."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO contains no active phenotype class or object property for PMA membrane-integrity viability PCR/ddPCR enumeration."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T16:02:44Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/pma-viability-qpcr-ddpcr-assay/2026-12-10T160244Z-assay-microbio-curation-461ac3.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:40:54Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "history_file": "history/records/pma-viability-qpcr-ddpcr-assay/2026-12-10T164054Z-assay-microbio-curation-323fd8.yaml"
+    }
+  ]
+}

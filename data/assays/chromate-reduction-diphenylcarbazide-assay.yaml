@@ -1,0 +1,262 @@
+{
+  "id": "AssayMech:chromate-reduction-diphenylcarbazide-assay",
+  "name": "1,5-Diphenylcarbazide (DPC) colorimetric hexavalent chromium [Cr(VI)] reduction assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify aerobic microbial hexavalent chromium [Cr(VI), K2Cr2O7] reduction in centrifuged culture supernatants by colorimetric reaction with 1,5-diphenylcarbazide (0.025 g per 100 mL analytical-grade acetone) measured spectrophotometrically at 540 nm, paired with resuspended-pellet OD600 growth monitoring and uninoculated chromate media controls across 50-160 ppm K2Cr2O7.",
+  "limitations": [
+    "sec2.4 states mixing 400 uL culture supernatant with '400 uL and 200 uL of the colorimetric reagent' in a 1 mL cuvette, omitting the identity and concentration of the unnamed 400 uL reagent (typically acid/buffer needed for the DPC-Cr(VI) complex), reaction incubation time, and calibration/percent-reduction calculation formula.",
+    "Supernatant Cr(VI) depletion at 540 nm does not directly measure Cr(III) formation or distinguish enzymatic bioreduction from cell-surface biosorption or abiotic complexation without killed-cell biosorption controls or direct Cr(III) speciation.",
+    "Source-internal contradictions: (1) sec2.3 states bacteria were incubated for 48 h yet immediately states DPC reduction was measured at 24, 48, 72, 96, 120, and 124 h; (2) sec2.9 samples every 2 h for 0-24 h and every 6 h to 96 h, whereas sec3.8 states growth was measured every 6 h from the initial point; (3) sec2.5 defines a Box-Behnken design (3, 6.5, 10 g/L NB), whereas the referenced Table 1 float swaps pH and media concentration rows and Table 6 calls it a Central composite design (and lists 6.5 vs 5.5 g/L NB for Run 15); (4) sec3.6 contradicts itself on pH direction within two sentences (claiming reduction increased with increasing pH then stating low pH is favorable) and corrupts Eq. (3); (5) sec3.7 prints ANN R^2 as 0.991 (below RSM 0.9974, contradicting Table 11's 0.9991) and claims RSM RPD exceeds ANN RPD (contradicting Table 11: 1.9984% vs 2.5700%); (6) reported optimum Cr(VI) reduction differs across sec3.3 (95.49% at 75 ppm), sec3.5 (75.13% RSM at 100 ppm; 96.26% ANN-predicted in Table 10 without tabulated experimental validation), and sec4 (94.75%).",
+    "This record defines an operational spectrophotometric chromate-reduction assay and assigns no Cr(VI)-reduction or metal-tolerance outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6556361/",
+      "title": "Artificial Neural Networks (ANNs) and Response Surface Methodology (RSM) Approach for Modelling the Optimization of Chromium (VI) Reduction by Newly Isolated Acinetobacter radioresistens Strain NS-MIE from Agricultural Soil",
+      "claim": "Soil isolates were enriched in nutrient broth (170 rpm, 28 °C, 48 h), plated on nutrient agar with 20, 50, and 100 ppm K2Cr2O7 (28 °C, 48 h), purified on 50 ppm plates, and screened by inoculating 0.1 mL overnight culture into 10 mL medium with 50 ppm (then top 7 at 100 ppm) K2Cr2O7 at 170 rpm and 28 °C, centrifuging 1 mL at 10,000 x g for 10 min prior to DPC assay.",
+      "locator": "xml:#sec2.1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6556361/",
+      "title": "Artificial Neural Networks (ANNs) and Response Surface Methodology (RSM) Approach for Modelling the Optimization of Chromium (VI) Reduction by Newly Isolated Acinetobacter radioresistens Strain NS-MIE from Agricultural Soil",
+      "claim": "Media screening tested autoclaved (121 °C, 15 psi, 20 min) nutrient broth, Luria Bertani, and minimal salts media with 50 ppm K2Cr2O7 at 170 rpm and 28 °C (text states incubated for 48 h yet measured at 24, 48, 72, 96, 120, and 124 h).",
+      "locator": "xml:#sec2.3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6556361/",
+      "title": "Artificial Neural Networks (ANNs) and Response Surface Methodology (RSM) Approach for Modelling the Optimization of Chromium (VI) Reduction by Newly Isolated Acinetobacter radioresistens Strain NS-MIE from Agricultural Soil",
+      "claim": "Colorimetric reagent was prepared by dissolving 0.025 g 1,5-diphenylcarbazide (Sigma, USA) in 100 mL analytical-grade acetone; 400 uL culture supernatant was mixed with '400 uL and 200 uL of the colorimetric reagent' in a 1 mL cuvette (omitting the unnamed 400 uL reagent identity) and analyzed spectrophotometrically at 540 nm.",
+      "locator": "xml:#sec2.4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6556361/",
+      "title": "Artificial Neural Networks (ANNs) and Response Surface Methodology (RSM) Approach for Modelling the Optimization of Chromium (VI) Reduction by Newly Isolated Acinetobacter radioresistens Strain NS-MIE from Agricultural Soil",
+      "claim": "A 17-run Box-Behnken RSM optimization was conducted in triplicate across 3, 6.5, and 10 g/L nutrient broth, 50, 75, and 100 ppm Cr(VI), and Tris/potassium-phosphate-buffered initial pHs (24 h, 28 °C, 170 rpm, 10,000 x g 10 min; Tables 1 and 2 referenced).",
+      "locator": "xml:#sec2.5",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6556361/",
+      "title": "Artificial Neural Networks (ANNs) and Response Surface Methodology (RSM) Approach for Modelling the Optimization of Chromium (VI) Reduction by Newly Isolated Acinetobacter radioresistens Strain NS-MIE from Agricultural Soil",
+      "claim": "In the concentration-response assay, 0.1 mL overnight culture was inoculated into 10 mL medium with 50, 60, 70, 80, 90, 100, 110, 120, and 160 ppm K2Cr2O7 in universal bottles (170 rpm, 28 °C) alongside matching uninoculated media negative controls; 1 mL aliquots sampled every 2 h (0-24 h) and every 6 h (to 96 h) were centrifuged at 10,000 x g, reading supernatant at 540 nm and distilled-water-diluted pellets at 600 nm.",
+      "locator": "xml:#sec2.9",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6556361/",
+      "title": "Artificial Neural Networks (ANNs) and Response Surface Methodology (RSM) Approach for Modelling the Optimization of Chromium (VI) Reduction by Newly Isolated Acinetobacter radioresistens Strain NS-MIE from Agricultural Soil",
+      "claim": "The top chromate-reducing isolate (SS1) was identified by 16S rRNA sequencing as Gram-negative aerobic Acinetobacter radioresistens strain NS-MIE (MK334657); 17.5% of 40 isolates reduced >70% of 50 ppm K2Cr2O7 in 48 h, and among 7 colonies screened at 100 ppm, SS1, SS6, and SS21 reduced >90% after 72 h (Table 3 referenced).",
+      "locator": "xml:#sec3.1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6556361/",
+      "title": "Artificial Neural Networks (ANNs) and Response Surface Methodology (RSM) Approach for Modelling the Optimization of Chromium (VI) Reduction by Newly Isolated Acinetobacter radioresistens Strain NS-MIE from Agricultural Soil",
+      "claim": "Within 48 h, A. radioresistens NS-MIE reduced 94.21% of hexavalent chromium in nutrient broth and 83.41% in Luria Bertani (Table 4 referenced), leading to selection of nutrient broth.",
+      "locator": "xml:#sec3.2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6556361/",
+      "title": "Artificial Neural Networks (ANNs) and Response Surface Methodology (RSM) Approach for Modelling the Optimization of Chromium (VI) Reduction by Newly Isolated Acinetobacter radioresistens Strain NS-MIE from Agricultural Soil",
+      "claim": "RSM regression (R^2 = 0.9974, adjusted R^2 = 0.9888; Tables 5 and 6 referenced) reported up to 95.49% chromate reduction at 75 ppm Cr(VI), 10 g/L nutrient broth, and pH 6.",
+      "locator": "xml:#sec3.3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6556361/",
+      "title": "Artificial Neural Networks (ANNs) and Response Surface Methodology (RSM) Approach for Modelling the Optimization of Chromium (VI) Reduction by Newly Isolated Acinetobacter radioresistens Strain NS-MIE from Agricultural Soil",
+      "claim": "Numerical RSM optimization (desirability 0.886) reported 75.13% maximum chromate reduction at 10 g/L nutrient broth, pH 6, and 100 ppm Cr(VI), alongside three ANN algorithms (Table 10 referenced).",
+      "locator": "xml:#sec3.5",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6556361/",
+      "title": "Artificial Neural Networks (ANNs) and Response Surface Methodology (RSM) Approach for Modelling the Optimization of Chromium (VI) Reduction by Newly Isolated Acinetobacter radioresistens Strain NS-MIE from Agricultural Soil",
+      "claim": "Response surface interpretation states chromate reduction increased with increasing NB concentration and pH value, yet immediately states low pH is favorable and reduction declines with increasing pH (with corrupted Eq. 3 printed as 'HCrO4= + 7H+ + 3e 4 Cr3+ + 4H2O').",
+      "locator": "xml:#sec3.6",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6556361/",
+      "title": "Artificial Neural Networks (ANNs) and Response Surface Methodology (RSM) Approach for Modelling the Optimization of Chromium (VI) Reduction by Newly Isolated Acinetobacter radioresistens Strain NS-MIE from Agricultural Soil",
+      "claim": "Comparative error analysis prints R^2 as 0.9974 (RSM) and 0.991 (ANN) while claiming ANN gave better fitting and lower RPD than RSM (referencing Table 11).",
+      "locator": "xml:#sec3.7",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6556361/",
+      "title": "Artificial Neural Networks (ANNs) and Response Surface Methodology (RSM) Approach for Modelling the Optimization of Chromium (VI) Reduction by Newly Isolated Acinetobacter radioresistens Strain NS-MIE from Agricultural Soil",
+      "claim": "Across 50-160 ppm Cr(VI), NS-MIE reduced 90%-99% of 50-60 ppm in 24 h, 95% and 85% of 70-80 ppm (printed 'within the next 48 h'), and 90-100 ppm completely (printed 'in the next 78 h'), but failed to reduce >=110 ppm completely (stagnating at 39% for 160 ppm after 48 h); growth (stated as measured every 6 h from the initial point) decreased as Cr(VI) rose, reaching stationary phase at 78 h in 160 ppm.",
+      "locator": "xml:#sec3.8",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6556361/",
+      "title": "Artificial Neural Networks (ANNs) and Response Surface Methodology (RSM) Approach for Modelling the Optimization of Chromium (VI) Reduction by Newly Isolated Acinetobacter radioresistens Strain NS-MIE from Agricultural Soil",
+      "claim": "Conclusions report tolerance in nutrient broth up to 160 ppm K2Cr2O7 and Cr(VI) reduction up to 94.75% under optimum conditions.",
+      "locator": "xml:#sec4",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000017",
+      "term_name": "reduces",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO reduces captures aerobic microbial reduction of soluble hexavalent chromium [Cr(VI), K2Cr2O7] monitored as supernatant Cr(VI) depletion via the 540 nm 1,5-diphenylcarbazide colorimetric assay.",
+          "locator": "/graphs/0/nodes/1472",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Isolate and aerobically pre-grow bacteria (1% overnight culture; Acinetobacter radioresistens strain NS-MIE) and inoculate 0.1 mL into 10 mL broth (nutrient broth, Luria Bertani, or minimal salts media; autoclaved 121 °C, 15 psi, 20 min) supplemented with K2Cr2O7 (50 or 100 ppm in screening, sec2.1 and sec2.3; 50-100 ppm across 3-10 g/L NB and Tris/potassium-phosphate-buffered pH in triplicate 24-h RSM Box-Behnken runs, sec2.5; or 50, 60, 70, 80, 90, 100, 110, 120, and 160 ppm K2Cr2O7 in 10 mL universal bottles alongside uninoculated chromate media controls, sec2.9), incubating aerobically at 28 °C and 170 rpm. Withdraw 1 mL aseptically (every 2 h for 0-24 h then every 6 h to 96 h in sec2.9), centrifuge at 10,000 x g (10 min in sec2.1/sec2.5), and assay supernatant Cr(VI) using 1,5-diphenylcarbazide (0.025 g in 100 mL analytical-grade acetone) by combining 400 uL supernatant with 400 uL [unnamed reagent] and 200 uL colorimetric reagent in a 1 mL cuvette and reading absorbance at 540 nm (sec2.4); resuspend the cell pellet in distilled water to monitor growth at 600 nm (sec2.9).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6556361/",
+        "title": "Artificial Neural Networks (ANNs) and Response Surface Methodology (RSM) Approach for Modelling the Optimization of Chromium (VI) Reduction by Newly Isolated Acinetobacter radioresistens Strain NS-MIE from Agricultural Soil",
+        "claim": "Colorimetric reagent was prepared by dissolving 0.025 g 1,5-diphenylcarbazide (Sigma, USA) in 100 mL analytical-grade acetone; 400 uL culture supernatant was mixed with '400 uL and 200 uL of the colorimetric reagent' in a 1 mL cuvette (omitting the unnamed 400 uL reagent identity) and analyzed spectrophotometrically at 540 nm.",
+        "locator": "xml:#sec2.4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6556361/",
+        "title": "Artificial Neural Networks (ANNs) and Response Surface Methodology (RSM) Approach for Modelling the Optimization of Chromium (VI) Reduction by Newly Isolated Acinetobacter radioresistens Strain NS-MIE from Agricultural Soil",
+        "claim": "Soil isolates were enriched in nutrient broth (170 rpm, 28 °C, 48 h), plated on nutrient agar with 20, 50, and 100 ppm K2Cr2O7 (28 °C, 48 h), purified on 50 ppm plates, and screened by inoculating 0.1 mL overnight culture into 10 mL medium with 50 ppm (then top 7 at 100 ppm) K2Cr2O7 at 170 rpm and 28 °C, centrifuging 1 mL at 10,000 x g for 10 min prior to DPC assay.",
+        "locator": "xml:#sec2.1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6556361/",
+        "title": "Artificial Neural Networks (ANNs) and Response Surface Methodology (RSM) Approach for Modelling the Optimization of Chromium (VI) Reduction by Newly Isolated Acinetobacter radioresistens Strain NS-MIE from Agricultural Soil",
+        "claim": "Media screening tested autoclaved (121 °C, 15 psi, 20 min) nutrient broth, Luria Bertani, and minimal salts media with 50 ppm K2Cr2O7 at 170 rpm and 28 °C (text states incubated for 48 h yet measured at 24, 48, 72, 96, 120, and 124 h).",
+        "locator": "xml:#sec2.3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6556361/",
+        "title": "Artificial Neural Networks (ANNs) and Response Surface Methodology (RSM) Approach for Modelling the Optimization of Chromium (VI) Reduction by Newly Isolated Acinetobacter radioresistens Strain NS-MIE from Agricultural Soil",
+        "claim": "A 17-run Box-Behnken RSM optimization was conducted in triplicate across 3, 6.5, and 10 g/L nutrient broth, 50, 75, and 100 ppm Cr(VI), and Tris/potassium-phosphate-buffered initial pHs (24 h, 28 °C, 170 rpm, 10,000 x g 10 min; Tables 1 and 2 referenced).",
+        "locator": "xml:#sec2.5",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6556361/",
+        "title": "Artificial Neural Networks (ANNs) and Response Surface Methodology (RSM) Approach for Modelling the Optimization of Chromium (VI) Reduction by Newly Isolated Acinetobacter radioresistens Strain NS-MIE from Agricultural Soil",
+        "claim": "In the concentration-response assay, 0.1 mL overnight culture was inoculated into 10 mL medium with 50, 60, 70, 80, 90, 100, 110, 120, and 160 ppm K2Cr2O7 in universal bottles (170 rpm, 28 °C) alongside matching uninoculated media negative controls; 1 mL aliquots sampled every 2 h (0-24 h) and every 6 h (to 96 h) were centrifuged at 10,000 x g, reading supernatant at 540 nm and distilled-water-diluted pellets at 600 nm.",
+        "locator": "xml:#sec2.9",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6556361/",
+        "title": "Artificial Neural Networks (ANNs) and Response Surface Methodology (RSM) Approach for Modelling the Optimization of Chromium (VI) Reduction by Newly Isolated Acinetobacter radioresistens Strain NS-MIE from Agricultural Soil",
+        "claim": "The top chromate-reducing isolate (SS1) was identified by 16S rRNA sequencing as Gram-negative aerobic Acinetobacter radioresistens strain NS-MIE (MK334657); 17.5% of 40 isolates reduced >70% of 50 ppm K2Cr2O7 in 48 h, and among 7 colonies screened at 100 ppm, SS1, SS6, and SS21 reduced >90% after 72 h (Table 3 referenced).",
+        "locator": "xml:#sec3.1",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Residual dissolved hexavalent chromium [Cr(VI)] in centrifuged aerobic culture supernatants via 1,5-diphenylcarbazide complexation at 540 nm (with paired resuspended-pellet OD600 growth tracking).",
+    "readout": "Quantitative percentage Cr(VI) reduction (%) derived from 540 nm spectrophotometric absorbance of DPC-reacted supernatants (e.g., 94.21% in NB vs 83.41% in LB at 50 ppm/48 h; 90%-99% at 50-60 ppm in 24 h; complete reduction of 90-100 ppm in 78 h; stagnant 39% at 160 ppm after 48 h), paired with pellet OD600 growth curves.",
+    "unit": "%",
+    "interpretation": "Decrease in 540 nm DPC absorbance relative to initial Cr(VI) and uninoculated chromate controls indicates biological removal/reduction of dissolved Cr(VI) from the supernatant; stagnation above 110 ppm paired with slowed pellet OD600 growth reflects high-concentration Cr(VI) inhibition, while confirming enzymatic reduction to Cr(III) rather than biosorption requires direct Cr(III) speciation and killed-cell controls.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6556361/",
+        "title": "Artificial Neural Networks (ANNs) and Response Surface Methodology (RSM) Approach for Modelling the Optimization of Chromium (VI) Reduction by Newly Isolated Acinetobacter radioresistens Strain NS-MIE from Agricultural Soil",
+        "claim": "Colorimetric reagent was prepared by dissolving 0.025 g 1,5-diphenylcarbazide (Sigma, USA) in 100 mL analytical-grade acetone; 400 uL culture supernatant was mixed with '400 uL and 200 uL of the colorimetric reagent' in a 1 mL cuvette (omitting the unnamed 400 uL reagent identity) and analyzed spectrophotometrically at 540 nm.",
+        "locator": "xml:#sec2.4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6556361/",
+        "title": "Artificial Neural Networks (ANNs) and Response Surface Methodology (RSM) Approach for Modelling the Optimization of Chromium (VI) Reduction by Newly Isolated Acinetobacter radioresistens Strain NS-MIE from Agricultural Soil",
+        "claim": "In the concentration-response assay, 0.1 mL overnight culture was inoculated into 10 mL medium with 50, 60, 70, 80, 90, 100, 110, 120, and 160 ppm K2Cr2O7 in universal bottles (170 rpm, 28 °C) alongside matching uninoculated media negative controls; 1 mL aliquots sampled every 2 h (0-24 h) and every 6 h (to 96 h) were centrifuged at 10,000 x g, reading supernatant at 540 nm and distilled-water-diluted pellets at 600 nm.",
+        "locator": "xml:#sec2.9",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6556361/",
+        "title": "Artificial Neural Networks (ANNs) and Response Surface Methodology (RSM) Approach for Modelling the Optimization of Chromium (VI) Reduction by Newly Isolated Acinetobacter radioresistens Strain NS-MIE from Agricultural Soil",
+        "claim": "The top chromate-reducing isolate (SS1) was identified by 16S rRNA sequencing as Gram-negative aerobic Acinetobacter radioresistens strain NS-MIE (MK334657); 17.5% of 40 isolates reduced >70% of 50 ppm K2Cr2O7 in 48 h, and among 7 colonies screened at 100 ppm, SS1, SS6, and SS21 reduced >90% after 72 h (Table 3 referenced).",
+        "locator": "xml:#sec3.1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6556361/",
+        "title": "Artificial Neural Networks (ANNs) and Response Surface Methodology (RSM) Approach for Modelling the Optimization of Chromium (VI) Reduction by Newly Isolated Acinetobacter radioresistens Strain NS-MIE from Agricultural Soil",
+        "claim": "Within 48 h, A. radioresistens NS-MIE reduced 94.21% of hexavalent chromium in nutrient broth and 83.41% in Luria Bertani (Table 4 referenced), leading to selection of nutrient broth.",
+        "locator": "xml:#sec3.2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6556361/",
+        "title": "Artificial Neural Networks (ANNs) and Response Surface Methodology (RSM) Approach for Modelling the Optimization of Chromium (VI) Reduction by Newly Isolated Acinetobacter radioresistens Strain NS-MIE from Agricultural Soil",
+        "claim": "Across 50-160 ppm Cr(VI), NS-MIE reduced 90%-99% of 50-60 ppm in 24 h, 95% and 85% of 70-80 ppm (printed 'within the next 48 h'), and 90-100 ppm completely (printed 'in the next 78 h'), but failed to reduce >=110 ppm completely (stagnating at 39% for 160 ppm after 48 h); growth (stated as measured every 6 h from the initial point) decreased as Cr(VI) rose, reaching stationary phase at 78 h in 160 ppm.",
+        "locator": "xml:#sec3.8",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Uninoculated cell-free media controls supplemented with matching initial K2Cr2O7 concentrations (50-160 ppm) incubated in parallel in the concentration-response assay to control for abiotic Cr(VI) reduction.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6556361/",
+          "title": "Artificial Neural Networks (ANNs) and Response Surface Methodology (RSM) Approach for Modelling the Optimization of Chromium (VI) Reduction by Newly Isolated Acinetobacter radioresistens Strain NS-MIE from Agricultural Soil",
+          "claim": "In the concentration-response assay, 0.1 mL overnight culture was inoculated into 10 mL medium with 50, 60, 70, 80, 90, 100, 110, 120, and 160 ppm K2Cr2O7 in universal bottles (170 rpm, 28 °C) alongside matching uninoculated media negative controls; 1 mL aliquots sampled every 2 h (0-24 h) and every 6 h (to 96 h) were centrifuged at 10,000 x g, reading supernatant at 540 nm and distilled-water-diluted pellets at 600 nm.",
+          "locator": "xml:#sec2.9",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No heat-killed/autoclaved cell biosorption control, no 0 ppm Cr(VI) growth baseline in sec2.9, no known Cr(VI)-reducing positive reference strain, and no uninoculated abiotic control explicitly specified for the screening (sec2.1, sec2.3) or RSM optimization (sec2.5) runs were reported."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "sec2.4 omits the identity and concentration of the 400 uL reagent mixed alongside 400 uL supernatant and 200 uL DPC acetone solution, color-development incubation duration, spectrophotometer model, Cr(VI) standard calibration curve range, and percent-reduction formula; sec2.9 omits centrifugation duration, distilled-water pellet resuspension volume for OD600, and replicate count (triplicate is stated only for RSM in sec2.5)."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T15:58:44Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/chromate-reduction-diphenylcarbazide-assay/2026-12-10T155844Z-assay-microbio-curation-1c3351.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:38:22Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "history_file": "history/records/chromate-reduction-diphenylcarbazide-assay/2026-12-10T163822Z-assay-microbio-curation-f45498.yaml"
+    }
+  ]
+}

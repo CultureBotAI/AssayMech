@@ -1,0 +1,341 @@
+{
+  "id": "AssayMech:dual-boncat-click-translational-activity-assay",
+  "name": "Bio-orthogonal non-canonical amino acid tagging (dual-BONCAT) click-chemistry translational activity assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Detect single-cell microbial anabolic protein synthesis across sequential experimental intervals by incubating pure cultures (Escherichia coli K-12 MG1655 in methionine-free M9 medium) or environmental sediment slurries with two methionine-analog non-canonical amino acids — L-homopropargylglycine (HPG) and L-azidohomoalanine (AHA) — followed by 3% paraformaldehyde fixation, sequential Cu(I)-catalyzed HPG-Azide-Cy3 and strain-promoted AHA-DBCO-Cy5 click-chemistry conjugation, DAPI DNA counterstaining, confocal laser scanning fluorescence microscopy (63x immersion) with FIJI single-cell intensity quantification, and optional suspension-format FACS sorting.",
+  "limitations": [
+    "Dual-labeled cells incorporating both ncAA#1 and ncAA#2 cannot be unambiguously assigned between cells active across both T1-T2 and T2-TF versus cells active solely during T2-TF because ncAA#1 is not removed at T2 and remains bioavailable in the second phase (s2-4); additionally, AHA is sensitive to chemical reduction under alkaline sulfidic conditions such as salt marsh sediments, making nominal AHA additions an upper bound on bioavailable concentration (s2-3, s3-1).",
+    "Cell extraction from salt marsh sediment with sterile 1x PBS and 1% Tween20 stock reduced median E. coli fluorescence intensity by 18% (Cy3) and 54% (Cy5) (P < 0.001, s2-3, s3-2), simultaneous addition of both ncAAs lowered median signal relative to mono-BONCAT dual-stained controls (s2-2, s2-3), and in the FACS-16S application the night-active ncAA#2-only fraction when HPG was added first fell below FACS detection limits (s2-5).",
+    "Source-internal methodological discrepancies: (1) the suspension-format FACS click protocol (s3-6-1) ran AHA-DBCO-Cy5 (1 uM) before HPG-Azide-Cy3 (25 uM), omitted the 1:1 DMSO:PBS wash, and performed the Azide-Cy3 reaction at room temperature (30 min), contrasting with the recommended slide microscopy protocol in s3-3, s3-3-1, and s3-3-2 (HPG-Azide-Cy3 first at 46 °C for 30 min, 25 uM DBCO-Cy5, and 1:1 DMSO:PBS wash); (2) s3-1 states E. coli mono-BONCAT tested 0-100 uM dyes and sediment incubations ran at room temperature, whereas s2-2 states 0.1-100 uM dyes and s2-3 states approximately 25 °C throughout.",
+    "This record defines an operational single-cell translational-activity probing assay and assigns no metabolic or anabolic activity outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+      "title": "Dual-BONCAT reveals distinct subpopulations of anabolically active cells",
+      "claim": "Dual-BONCAT paired the strain-promoted AHA-DBCO click reaction with the Cu(I)-catalyzed HPG-Azide cycloaddition to avoid dye-dye cross-reactions in E. coli cultures and Little Sippewissett Salt Marsh surface sediment.",
+      "locator": "xml:#s2-1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+      "title": "Dual-BONCAT reveals distinct subpopulations of anabolically active cells",
+      "claim": "In E. coli mono-BONCAT (0-50 uM HPG, 0-500 uM AHA, 0.1-100 uM Azide-Cy3 and DBCO-Cy5), ncAA >=5 uM and dye 25 or 100 uM yielded median signals 12-64x ncAA-free controls; in dual-BONCAT (5 uM each ncAA, 25 uM each dye, ncAA#2 added at 8 h), running HPG-Azide-Cy3 first gave 32% brighter median Cy3 and 151% brighter median Cy5 (P < 0.001) with 93.5%-99.8% HPG (N=1,566) and 88.2%-99.6% AHA (N=1,771) detection above controls and <=1.6% false-positive overlap, while simultaneous ncAA addition decreased median Cy3 by 36% and Cy5 by 21% (P < 0.001).",
+      "locator": "xml:#s2-2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+      "title": "Dual-BONCAT reveals distinct subpopulations of anabolically active cells",
+      "claim": "In salt marsh sediment dual-BONCAT (12 h sunlit day then 12 h dark night at ~25 °C; 25 uM dyes), 5/5 uM HPG/AHA was largely indistinguishable from background whereas 50/50 uM and 50/500 uM HPG/AHA yielded statistically distinguishable single-cell subpopulations (P < 0.001 except 50/50 simultaneous Cy5 P = 0.052); sediment cell extraction lowered E. coli median intensity by 18% (Cy3) and 54% (Cy5) (P < 0.001).",
+      "locator": "xml:#s2-3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+      "title": "Dual-BONCAT reveals distinct subpopulations of anabolically active cells",
+      "claim": "Because ncAA#1 is not removed at T2, dual-labeled cells (ncAA#1 and #2) may have been active across both T1-T2 and T2-TF or solely during T2-TF; HPG and AHA substitute approximately 1 in 500 and 1 in 390 methionine residues, respectively.",
+      "locator": "xml:#s2-4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+      "title": "Dual-BONCAT reveals distinct subpopulations of anabolically active cells",
+      "claim": "Dual-BONCAT-FACS sorted 2.1 x 10^4 to 7.2 x 10^5 cells per active day/night subpopulation from 0-3 cm salt marsh sediment for 16S rRNA amplicon sequencing, except the Condition 1 (HPG first) ncAA#2 night-active fraction which fell below FACS detection limit.",
+      "locator": "xml:#s2-5",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+      "title": "Dual-BONCAT reveals distinct subpopulations of anabolically active cells",
+      "claim": "E. coli K-12 MG1655 in methionine-free M9 (100 uL early stationary phase in 9.9 mL M9, 37 °C, 24 h; ncAA#2 at 8 h; mono-BONCAT tested 0-100 uM dyes; dual-BONCAT used 5 uM ncAAs and 25 uM dyes) and 0-3 cm salt marsh sediment slurries (5 mL sediment + 5 mL marsh water in 15 mL Falcon tubes, 12 h window light / 12 h dark at room temperature; 0-50 uM HPG, 0-500 uM AHA) were run alongside no-ncAA, single-ncAA, and simultaneous dual-ncAA controls, then fixed (0.5 mL sample + 1.5 mL 0.22 um-filtered 3% PFA in 1x PBS, 1 h RT, 8,000 x g 5 min), washed twice in 1 mL 1x PBS, and stored in 1 mL 1:1 PBS:ethanol at 4 °C.",
+      "locator": "xml:#s3-1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+      "title": "Dual-BONCAT reveals distinct subpopulations of anabolically active cells",
+      "claim": "Fixed sediment (~250 uL after 5,000 x g 3 min) underwent two PBS + 1% Tween20-stock extractions (1,450 uL sterile 1x PBS + 34.7 uL sterile 1% Tween20 stock, vortex 5 min, 500 x g 55 min; then 870 uL sterile 1x PBS + 20.8 uL sterile 1% Tween20 stock, vortex 5 min, 500 x g 35 min), with pooled supernatants pelleted at 16,000 x g for 6 min and resuspended in 250 uL 1:1 PBS:ethanol.",
+      "locator": "xml:#s3-2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+      "title": "Dual-BONCAT reveals distinct subpopulations of anabolically active cells",
+      "claim": "Ten microliters of fixed cells were dried onto Tekdon 8-82 Teflon/poly-L-lysine slide wells and dehydrated sequentially with 10 uL of 50%, 80%, and 96% ethanol (>=3 min each), with HPG-Azide recommended first to retain brighter Cy5 fluorescence.",
+      "locator": "xml:#s3-3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+      "title": "Dual-BONCAT reveals distinct subpopulations of anabolically active cells",
+      "claim": "For HPG-Azide-Cy3 click staining, Premix 1 (prepared from fresh 100 mM stock solutions of Na-ascorbate and aminoguanidine-HCl in 1x PBS, plus 1x PBS) and Premix 2 (from 20 mM CuSO4, 50 mM THPTA, and 1 mM Cy3 picolyl azide stock dye preincubated 3 min RT dark; 25 uM final) were combined; 20 uL per well was incubated 30 min at 46 °C dark in a humid 50 mL Falcon chamber, rinsed three times with 20 uL 1x PBS, dehydrated in 10 uL 50% ethanol/PBS (3 min), and air-dried.",
+      "locator": "xml:#s3-3-1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+      "title": "Dual-BONCAT reveals distinct subpopulations of anabolically active cells",
+      "claim": "For AHA-DBCO-Cy5 click staining, wells received 20 uL fresh 100 mM 2-chloroacetamide in 1x PBS (1 h, 46 °C humid chamber), then 20 uL 25 uM DBCO-Cy5 dye mix (30 min, 46 °C dark), 20 uL 1:1 DMSO:PBS (20 min, RT), three 20 uL 1x PBS rinses, and 10 uL 50% ethanol/PBS dehydration (3 min).",
+      "locator": "xml:#s3-3-2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+      "title": "Dual-BONCAT reveals distinct subpopulations of anabolically active cells",
+      "claim": "Cells were counterstained with 6 uL of a 1:1 mixture of 5 ng/uL DAPI and VectaShield Antifade Mounting Medium under a glass coverslip.",
+      "locator": "xml:#s3-3-3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+      "title": "Dual-BONCAT reveals distinct subpopulations of anabolically active cells",
+      "claim": "Three fields of view per sample (DAPI, Cy5, Cy3) were imaged on a Leica Stellaris 5 confocal microscope (white light laser, 63x immersion objective, LAS-X) using constant settings except DAPI detector gain (adjusted from 8% due to sediment overexposure).",
+      "locator": "xml:#s3-4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+      "title": "Dual-BONCAT reveals distinct subpopulations of anabolically active cells",
+      "claim": "Images were analyzed in FIJI/ImageJ 2.14.0/1.54f using MultiStackReg v1.46.5 rigid-body alignment (~0.25 um DAPI offset) and Moments thresholding (0.1-2 um^2 DAPI ROIs for E. coli; Cy3/Cy5-channel ROIs [0.1-4 um^2, circularity 0.2-1, Watershed 0.5] filtered by mean DAPI fluorescence intensity >5 for sediment), reporting raw mean cell-specific intensities without DAPI normalization and scoring positives above maximum mean intensities of ncAA-free or opposite mono-labeled controls with Mann-Whitney U tests.",
+      "locator": "xml:#s3-5",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+      "title": "Dual-BONCAT reveals distinct subpopulations of anabolically active cells",
+      "claim": "For FACS suspension staining, triplicate tubes of fixed cells in 1:1 PBS:ethanol were dehydrated in 80% and 96% ethanol, treated with 500 uL 100 mM 2-chloroacetamide (1 h, 46 °C dark), stained FIRST with 1 uM DBCO-Cy5 (30 min, 46 °C dark; washed 3x PBS and 1x 50% ethanol/PBS without DMSO:PBS wash), then stained with 500 uL 25 uM Azide-Cy3 mix (30 min, room temperature dark; washed 3x PBS and 1x 50% ethanol/PBS), and stored in 1:1 PBS:ethanol at -20 °C.",
+      "locator": "xml:#s3-6-1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+      "title": "Dual-BONCAT reveals distinct subpopulations of anabolically active cells",
+      "claim": "A BD Influx flow cytometer (70 um nozzle, 30 PSI sheath / 31 PSI sample, 40 um strainer, <5,000 events/s, 1.0 drop purity mode; Cy3 561 nm ex / 585/29 nm em, Cy5 640 nm ex / 692/40 nm em) isolated gated subpopulations calibrated with ncAA-free dyed negative controls, Cy3 and Cy5 mono-labeled bleed-through controls, and dual-labeled positive controls.",
+      "locator": "xml:#s3-6-2",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Incubate methionine-free M9 cultures of E. coli K-12 MG1655 (100 uL early stationary phase in 9.9 mL M9, 37 °C, 24 h total; 5 uM ncAA#1 at 0 h and 5 uM ncAA#2 at 8 h) or Little Sippewissett Salt Marsh sediment slurries (5 mL 0-3 cm sediment + 5 mL marsh water in 15 mL Falcon tubes; 50 uM HPG and 50 or 500 uM AHA added sequentially at 0 h sunlit day and 12 h dark night for 24 h total), fix 0.5 mL aliquots in 1.5 mL 0.22 um-filtered 3% paraformaldehyde in 1x PBS for 1 h at room temperature, centrifuge (8,000 x g, 5 min), wash twice with 1 mL 1x PBS, and store in 1 mL 1:1 PBS:ethanol at 4 °C (s3-1; extract sediment cells twice with sterile 1x PBS + sterile 1% Tween20 stock (1,450 uL PBS + 34.7 uL 1% Tween20 stock, then 870 uL PBS + 20.8 uL 1% Tween20 stock) via 500 x g centrifugation and 16,000 x g pelleting in s3-2). Spot 10 uL fixed cells onto Tekdon 8-82 poly-L-lysine slide wells, dehydrate sequentially in 50%, 80%, and 96% ethanol (10 uL, >=3 min each, s3-3), perform Cu(I)-catalyzed HPG-Azide-Cy3 conjugation first (20 uL mix prepared from 100 mM Na-ascorbate/aminoguanidine-HCl stocks, 20 mM CuSO4 stock, 50 mM THPTA stock, and 1 mM Cy3 picolyl azide stock (25 uM final dye); 30 min at 46 °C dark humid chamber; rinse 3x with 20 uL 1x PBS and dehydrate in 50% ethanol/PBS, s3-3-1), follow with strain-promoted AHA-DBCO-Cy5 conjugation (20 uL fresh 100 mM 2-chloroacetamide 1 h at 46 °C, 20 uL 25 uM DBCO-Cy5 30 min at 46 °C dark, 20 uL 1:1 DMSO:PBS 20 min RT, rinse 3x with 20 uL 1x PBS and 50% ethanol/PBS, s3-3-2), counterstain with 6 uL 1:1 5 ng/uL DAPI:VectaShield (s3-3-3), image three fields of view on a Leica Stellaris 5 confocal microscope (63x immersion, s3-4), and extract raw mean single-cell fluorescence intensities in FIJI/ImageJ after MultiStackReg alignment and Moments thresholding (s3-5; optional suspension staining in triplicate tubes and BD Influx FACS sorting in s3-6-1 and s3-6-2).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+        "title": "Dual-BONCAT reveals distinct subpopulations of anabolically active cells",
+        "claim": "E. coli K-12 MG1655 in methionine-free M9 (100 uL early stationary phase in 9.9 mL M9, 37 °C, 24 h; ncAA#2 at 8 h; mono-BONCAT tested 0-100 uM dyes; dual-BONCAT used 5 uM ncAAs and 25 uM dyes) and 0-3 cm salt marsh sediment slurries (5 mL sediment + 5 mL marsh water in 15 mL Falcon tubes, 12 h window light / 12 h dark at room temperature; 0-50 uM HPG, 0-500 uM AHA) were run alongside no-ncAA, single-ncAA, and simultaneous dual-ncAA controls, then fixed (0.5 mL sample + 1.5 mL 0.22 um-filtered 3% PFA in 1x PBS, 1 h RT, 8,000 x g 5 min), washed twice in 1 mL 1x PBS, and stored in 1 mL 1:1 PBS:ethanol at 4 °C.",
+        "locator": "xml:#s3-1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+        "title": "Dual-BONCAT reveals distinct subpopulations of anabolically active cells",
+        "claim": "Fixed sediment (~250 uL after 5,000 x g 3 min) underwent two PBS + 1% Tween20-stock extractions (1,450 uL sterile 1x PBS + 34.7 uL sterile 1% Tween20 stock, vortex 5 min, 500 x g 55 min; then 870 uL sterile 1x PBS + 20.8 uL sterile 1% Tween20 stock, vortex 5 min, 500 x g 35 min), with pooled supernatants pelleted at 16,000 x g for 6 min and resuspended in 250 uL 1:1 PBS:ethanol.",
+        "locator": "xml:#s3-2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+        "title": "Dual-BONCAT reveals distinct subpopulations of anabolically active cells",
+        "claim": "Ten microliters of fixed cells were dried onto Tekdon 8-82 Teflon/poly-L-lysine slide wells and dehydrated sequentially with 10 uL of 50%, 80%, and 96% ethanol (>=3 min each), with HPG-Azide recommended first to retain brighter Cy5 fluorescence.",
+        "locator": "xml:#s3-3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+        "title": "Dual-BONCAT reveals distinct subpopulations of anabolically active cells",
+        "claim": "For HPG-Azide-Cy3 click staining, Premix 1 (prepared from fresh 100 mM stock solutions of Na-ascorbate and aminoguanidine-HCl in 1x PBS, plus 1x PBS) and Premix 2 (from 20 mM CuSO4, 50 mM THPTA, and 1 mM Cy3 picolyl azide stock dye preincubated 3 min RT dark; 25 uM final) were combined; 20 uL per well was incubated 30 min at 46 °C dark in a humid 50 mL Falcon chamber, rinsed three times with 20 uL 1x PBS, dehydrated in 10 uL 50% ethanol/PBS (3 min), and air-dried.",
+        "locator": "xml:#s3-3-1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+        "title": "Dual-BONCAT reveals distinct subpopulations of anabolically active cells",
+        "claim": "For AHA-DBCO-Cy5 click staining, wells received 20 uL fresh 100 mM 2-chloroacetamide in 1x PBS (1 h, 46 °C humid chamber), then 20 uL 25 uM DBCO-Cy5 dye mix (30 min, 46 °C dark), 20 uL 1:1 DMSO:PBS (20 min, RT), three 20 uL 1x PBS rinses, and 10 uL 50% ethanol/PBS dehydration (3 min).",
+        "locator": "xml:#s3-3-2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+        "title": "Dual-BONCAT reveals distinct subpopulations of anabolically active cells",
+        "claim": "Cells were counterstained with 6 uL of a 1:1 mixture of 5 ng/uL DAPI and VectaShield Antifade Mounting Medium under a glass coverslip.",
+        "locator": "xml:#s3-3-3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+        "title": "Dual-BONCAT reveals distinct subpopulations of anabolically active cells",
+        "claim": "Three fields of view per sample (DAPI, Cy5, Cy3) were imaged on a Leica Stellaris 5 confocal microscope (white light laser, 63x immersion objective, LAS-X) using constant settings except DAPI detector gain (adjusted from 8% due to sediment overexposure).",
+        "locator": "xml:#s3-4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+        "title": "Dual-BONCAT reveals distinct subpopulations of anabolically active cells",
+        "claim": "Images were analyzed in FIJI/ImageJ 2.14.0/1.54f using MultiStackReg v1.46.5 rigid-body alignment (~0.25 um DAPI offset) and Moments thresholding (0.1-2 um^2 DAPI ROIs for E. coli; Cy3/Cy5-channel ROIs [0.1-4 um^2, circularity 0.2-1, Watershed 0.5] filtered by mean DAPI fluorescence intensity >5 for sediment), reporting raw mean cell-specific intensities without DAPI normalization and scoring positives above maximum mean intensities of ncAA-free or opposite mono-labeled controls with Mann-Whitney U tests.",
+        "locator": "xml:#s3-5",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+        "title": "Dual-BONCAT reveals distinct subpopulations of anabolically active cells",
+        "claim": "For FACS suspension staining, triplicate tubes of fixed cells in 1:1 PBS:ethanol were dehydrated in 80% and 96% ethanol, treated with 500 uL 100 mM 2-chloroacetamide (1 h, 46 °C dark), stained FIRST with 1 uM DBCO-Cy5 (30 min, 46 °C dark; washed 3x PBS and 1x 50% ethanol/PBS without DMSO:PBS wash), then stained with 500 uL 25 uM Azide-Cy3 mix (30 min, room temperature dark; washed 3x PBS and 1x 50% ethanol/PBS), and stored in 1:1 PBS:ethanol at -20 °C.",
+        "locator": "xml:#s3-6-1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+        "title": "Dual-BONCAT reveals distinct subpopulations of anabolically active cells",
+        "claim": "A BD Influx flow cytometer (70 um nozzle, 30 PSI sheath / 31 PSI sample, 40 um strainer, <5,000 events/s, 1.0 drop purity mode; Cy3 561 nm ex / 585/29 nm em, Cy5 640 nm ex / 692/40 nm em) isolated gated subpopulations calibrated with ncAA-free dyed negative controls, Cy3 and Cy5 mono-labeled bleed-through controls, and dual-labeled positive controls.",
+        "locator": "xml:#s3-6-2",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Single-cell incorporation of methionine-analog non-canonical amino acids (HPG and AHA) into newly synthesized proteins during defined experimental time intervals.",
+    "readout": "Quantitative single-cell raw mean fluorescence intensities in Cy3 (HPG) and Cy5 (AHA) channels (arbitrary fluorescence units without stated physical unit) for DAPI-confirmed cells (percentage of cells exceeding ncAA-free and cross-reaction control thresholds, e.g., 93.5%-99.8% HPG-Azide-Cy3 and 88.2%-99.6% AHA-DBCO-Cy5 in E. coli dual-BONCAT with HPG-Azide first), categorical single-cell subpopulation classification (ncAA#1-only, dual-labeled, ncAA#2-only, unlabeled), and optional FACS sorted cell counts (2.1 x 10^4 to 7.2 x 10^5 cells per sorted fraction).",
+    "interpretation": "Single-cell Cy3 or Cy5 fluorescence above the maximum mean intensity of ncAA-free dyed and opposite mono-labeled controls indicates active protein translation during ncAA exposure, separating phase-specific active subpopulations (ncAA#1-only active between T1 and T2; ncAA#2-only active between T2 and TF; dual-labeled active across both intervals or during T2-TF while residual ncAA#1 persists; unlabeled quiescent/dead biomass).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+        "title": "Dual-BONCAT reveals distinct subpopulations of anabolically active cells",
+        "claim": "In E. coli mono-BONCAT (0-50 uM HPG, 0-500 uM AHA, 0.1-100 uM Azide-Cy3 and DBCO-Cy5), ncAA >=5 uM and dye 25 or 100 uM yielded median signals 12-64x ncAA-free controls; in dual-BONCAT (5 uM each ncAA, 25 uM each dye, ncAA#2 added at 8 h), running HPG-Azide-Cy3 first gave 32% brighter median Cy3 and 151% brighter median Cy5 (P < 0.001) with 93.5%-99.8% HPG (N=1,566) and 88.2%-99.6% AHA (N=1,771) detection above controls and <=1.6% false-positive overlap, while simultaneous ncAA addition decreased median Cy3 by 36% and Cy5 by 21% (P < 0.001).",
+        "locator": "xml:#s2-2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+        "title": "Dual-BONCAT reveals distinct subpopulations of anabolically active cells",
+        "claim": "In salt marsh sediment dual-BONCAT (12 h sunlit day then 12 h dark night at ~25 °C; 25 uM dyes), 5/5 uM HPG/AHA was largely indistinguishable from background whereas 50/50 uM and 50/500 uM HPG/AHA yielded statistically distinguishable single-cell subpopulations (P < 0.001 except 50/50 simultaneous Cy5 P = 0.052); sediment cell extraction lowered E. coli median intensity by 18% (Cy3) and 54% (Cy5) (P < 0.001).",
+        "locator": "xml:#s2-3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+        "title": "Dual-BONCAT reveals distinct subpopulations of anabolically active cells",
+        "claim": "Because ncAA#1 is not removed at T2, dual-labeled cells (ncAA#1 and #2) may have been active across both T1-T2 and T2-TF or solely during T2-TF; HPG and AHA substitute approximately 1 in 500 and 1 in 390 methionine residues, respectively.",
+        "locator": "xml:#s2-4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+        "title": "Dual-BONCAT reveals distinct subpopulations of anabolically active cells",
+        "claim": "Dual-BONCAT-FACS sorted 2.1 x 10^4 to 7.2 x 10^5 cells per active day/night subpopulation from 0-3 cm salt marsh sediment for 16S rRNA amplicon sequencing, except the Condition 1 (HPG first) ncAA#2 night-active fraction which fell below FACS detection limit.",
+        "locator": "xml:#s2-5",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+        "title": "Dual-BONCAT reveals distinct subpopulations of anabolically active cells",
+        "claim": "Images were analyzed in FIJI/ImageJ 2.14.0/1.54f using MultiStackReg v1.46.5 rigid-body alignment (~0.25 um DAPI offset) and Moments thresholding (0.1-2 um^2 DAPI ROIs for E. coli; Cy3/Cy5-channel ROIs [0.1-4 um^2, circularity 0.2-1, Watershed 0.5] filtered by mean DAPI fluorescence intensity >5 for sediment), reporting raw mean cell-specific intensities without DAPI normalization and scoring positives above maximum mean intensities of ncAA-free or opposite mono-labeled controls with Mann-Whitney U tests.",
+        "locator": "xml:#s3-5",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "ncAA-free dyed negative controls (no HPG or AHA added, stained with Azide-Cy3, DBCO-Cy5, or both dyes) and cross-reaction controls (AHA stained with Azide-Cy3; HPG stained with DBCO-Cy5) used to establish non-specific dye-binding thresholds in microscopy and background gates in FACS.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+          "title": "Dual-BONCAT reveals distinct subpopulations of anabolically active cells",
+          "claim": "In E. coli mono-BONCAT (0-50 uM HPG, 0-500 uM AHA, 0.1-100 uM Azide-Cy3 and DBCO-Cy5), ncAA >=5 uM and dye 25 or 100 uM yielded median signals 12-64x ncAA-free controls; in dual-BONCAT (5 uM each ncAA, 25 uM each dye, ncAA#2 added at 8 h), running HPG-Azide-Cy3 first gave 32% brighter median Cy3 and 151% brighter median Cy5 (P < 0.001) with 93.5%-99.8% HPG (N=1,566) and 88.2%-99.6% AHA (N=1,771) detection above controls and <=1.6% false-positive overlap, while simultaneous ncAA addition decreased median Cy3 by 36% and Cy5 by 21% (P < 0.001).",
+          "locator": "xml:#s2-2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+          "title": "Dual-BONCAT reveals distinct subpopulations of anabolically active cells",
+          "claim": "E. coli K-12 MG1655 in methionine-free M9 (100 uL early stationary phase in 9.9 mL M9, 37 °C, 24 h; ncAA#2 at 8 h; mono-BONCAT tested 0-100 uM dyes; dual-BONCAT used 5 uM ncAAs and 25 uM dyes) and 0-3 cm salt marsh sediment slurries (5 mL sediment + 5 mL marsh water in 15 mL Falcon tubes, 12 h window light / 12 h dark at room temperature; 0-50 uM HPG, 0-500 uM AHA) were run alongside no-ncAA, single-ncAA, and simultaneous dual-ncAA controls, then fixed (0.5 mL sample + 1.5 mL 0.22 um-filtered 3% PFA in 1x PBS, 1 h RT, 8,000 x g 5 min), washed twice in 1 mL 1x PBS, and stored in 1 mL 1:1 PBS:ethanol at 4 °C.",
+          "locator": "xml:#s3-1",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+          "title": "Dual-BONCAT reveals distinct subpopulations of anabolically active cells",
+          "claim": "Images were analyzed in FIJI/ImageJ 2.14.0/1.54f using MultiStackReg v1.46.5 rigid-body alignment (~0.25 um DAPI offset) and Moments thresholding (0.1-2 um^2 DAPI ROIs for E. coli; Cy3/Cy5-channel ROIs [0.1-4 um^2, circularity 0.2-1, Watershed 0.5] filtered by mean DAPI fluorescence intensity >5 for sediment), reporting raw mean cell-specific intensities without DAPI normalization and scoring positives above maximum mean intensities of ncAA-free or opposite mono-labeled controls with Mann-Whitney U tests.",
+          "locator": "xml:#s3-5",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+          "title": "Dual-BONCAT reveals distinct subpopulations of anabolically active cells",
+          "claim": "A BD Influx flow cytometer (70 um nozzle, 30 PSI sheath / 31 PSI sample, 40 um strainer, <5,000 events/s, 1.0 drop purity mode; Cy3 561 nm ex / 585/29 nm em, Cy5 640 nm ex / 692/40 nm em) isolated gated subpopulations calibrated with ncAA-free dyed negative controls, Cy3 and Cy5 mono-labeled bleed-through controls, and dual-labeled positive controls.",
+          "locator": "xml:#s3-6-2",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "Mono-BONCAT single-ncAA positive controls (HPG-only with Azide-Cy3; AHA-only with DBCO-Cy5) and simultaneous dual-ncAA positive controls (both HPG and AHA added at T1 for the full incubation) used to assess dye bleed-through, click-order signal shifts, and positive FACS gates.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+          "title": "Dual-BONCAT reveals distinct subpopulations of anabolically active cells",
+          "claim": "In E. coli mono-BONCAT (0-50 uM HPG, 0-500 uM AHA, 0.1-100 uM Azide-Cy3 and DBCO-Cy5), ncAA >=5 uM and dye 25 or 100 uM yielded median signals 12-64x ncAA-free controls; in dual-BONCAT (5 uM each ncAA, 25 uM each dye, ncAA#2 added at 8 h), running HPG-Azide-Cy3 first gave 32% brighter median Cy3 and 151% brighter median Cy5 (P < 0.001) with 93.5%-99.8% HPG (N=1,566) and 88.2%-99.6% AHA (N=1,771) detection above controls and <=1.6% false-positive overlap, while simultaneous ncAA addition decreased median Cy3 by 36% and Cy5 by 21% (P < 0.001).",
+          "locator": "xml:#s2-2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+          "title": "Dual-BONCAT reveals distinct subpopulations of anabolically active cells",
+          "claim": "E. coli K-12 MG1655 in methionine-free M9 (100 uL early stationary phase in 9.9 mL M9, 37 °C, 24 h; ncAA#2 at 8 h; mono-BONCAT tested 0-100 uM dyes; dual-BONCAT used 5 uM ncAAs and 25 uM dyes) and 0-3 cm salt marsh sediment slurries (5 mL sediment + 5 mL marsh water in 15 mL Falcon tubes, 12 h window light / 12 h dark at room temperature; 0-50 uM HPG, 0-500 uM AHA) were run alongside no-ncAA, single-ncAA, and simultaneous dual-ncAA controls, then fixed (0.5 mL sample + 1.5 mL 0.22 um-filtered 3% PFA in 1x PBS, 1 h RT, 8,000 x g 5 min), washed twice in 1 mL 1x PBS, and stored in 1 mL 1:1 PBS:ethanol at 4 °C.",
+          "locator": "xml:#s3-1",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+          "title": "Dual-BONCAT reveals distinct subpopulations of anabolically active cells",
+          "claim": "A BD Influx flow cytometer (70 um nozzle, 30 PSI sheath / 31 PSI sample, 40 um strainer, <5,000 events/s, 1.0 drop purity mode; Cy3 561 nm ex / 585/29 nm em, Cy5 640 nm ex / 692/40 nm em) isolated gated subpopulations calibrated with ncAA-free dyed negative controls, Cy3 and Cy5 mono-labeled bleed-through controls, and dual-labeled positive controls.",
+          "locator": "xml:#s3-6-2",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact working concentrations of Na-ascorbate, aminoguanidine-HCl, CuSO4, and THPTA in the combined HPG-Azide dye mix (Table S4), confocal laser excitation/emission windows and detector gains (Table S5; except 8% DAPI gain), FIJI plugin settings (Tables S6-S7), biological replicate count for E. coli/sediment microscopy incubations, and exact E. coli shaking speed during M9 incubations are omitted from the main XML."
+    },
+    {
+      "scope": "controls",
+      "reason": "No killed-cell (pre-fixed prior to ncAA addition) or translation-inhibitor (e.g., chloramphenicol) control was included in the main XML to rule out abiotic ncAA sorption independent of de novo protein synthesis."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO contains no active phenotype class or object property for single-cell translational activity or bio-orthogonal non-canonical amino acid (HPG/AHA) click-chemistry incorporation."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T15:59:36Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/dual-boncat-click-translational-activity-assay/2026-12-10T155936Z-assay-microbio-curation-0484a4.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:38:57Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "history_file": "history/records/dual-boncat-click-translational-activity-assay/2026-12-10T163857Z-assay-microbio-curation-10d66f.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:54:53Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Resolve Wave 3 re-review residual sub-field locator and wording notes",
+      "history_file": "history/records/dual-boncat-click-translational-activity-assay/2026-12-10T165453Z-assay-microbio-curation-8cf62e.yaml"
+    }
+  ]
+}

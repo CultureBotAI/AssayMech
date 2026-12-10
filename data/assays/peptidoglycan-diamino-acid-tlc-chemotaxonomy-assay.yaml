@@ -1,0 +1,105 @@
+{
+  "id": "AssayMech:peptidoglycan-diamino-acid-tlc-chemotaxonomy-assay",
+  "name": "Cell-wall peptidoglycan acid-hydrolysis TLC diamino-acid chemotaxonomy assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Determine bacterial cell-wall peptidoglycan structural type and diagnostic diamino acid by extracting peptidoglycan, hydrolyzing with 6 M HCl at 100 °C for 18 h, and resolving hydrolysates by thin-layer chromatography (TLC), alongside Hasegawa diaminopimelic acid (DAP) isomer analysis.",
+  "limitations": [
+    "Although Sec4 states that the cell-wall diaminopimelic acid (DAP) isomer was analyzed by Hasegawa et al. (1983) alongside 6 M HCl (100 °C, 18 h) peptidoglycan hydrolysis and TLC (Komagata and Suzuki 1987), Sec6 and Sec7 report only B1α peptidoglycan with 2,4-diaminobutyric acid (DAB) for strain CHu50b-6-2T and leave the Hasegawa DAP diagnostic outcome unstated.",
+    "Source-internal typographical discrepancies: Sec6 prints 'pepdidoglycan' in prose, Table 3 footnote prints 'DAB, 4-diaminobutyric acid' (omitting '2,') whereas Sec7 specifies '2, 4-diaminobutyric acid', and Table 3 lists 'unknow peptidoglycan structure' for Lysinibacter.",
+    "Biomass harvest conditions for peptidoglycan extraction, TLC stationary phase, mobile-phase solvent system, visualization spray reagent, and authentic diamino-acid standards are omitted inline and delegated to cited references.",
+    "This record defines an operational chemotaxonomic assay and assigns no peptidoglycan or diamino-acid outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7033078/",
+      "title": "Lacisediminihabitans profunda gen. nov., sp. nov., a member of the family Microbacteriaceae isolated from freshwater sediment",
+      "claim": "Cell-wall DAP isomer analysis followed Hasegawa et al. (1983), and cell-wall peptidoglycan was extracted and identified by TLC after hydrolysis with 6 M HCl at 100 °C for 18 h (Komagata and Suzuki 1987).",
+      "locator": "xml:#Sec4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7033078/",
+      "title": "Lacisediminihabitans profunda gen. nov., sp. nov., a member of the family Microbacteriaceae isolated from freshwater sediment",
+      "claim": "Strain CHu50b-6-2T exhibited B1α-type peptidoglycan (printed verbatim as 'pepdidoglycan') and DAB as diagnostic diamino acid in Table 3 (footnote printed 'DAB, 4-diaminobutyric acid'), with comparative genus peptidoglycan types taken from literature and no Hasegawa DAP diagnostic outcome reported.",
+      "locator": "xml:#Sec6",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7033078/",
+      "title": "Lacisediminihabitans profunda gen. nov., sp. nov., a member of the family Microbacteriaceae isolated from freshwater sediment",
+      "claim": "Genus description of Lacisediminihabitans reports B1α cell-wall peptidoglycan containing 2,4-diaminobutyric acid as the diagnostic diamino acid.",
+      "locator": "xml:#Sec7",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Extract cell-wall peptidoglycan from bacterial biomass, hydrolyze with 6 M HCl at 100 °C for 18 h, and resolve and identify the peptidoglycan structural type and diagnostic diamino acid by thin-layer chromatography (Komagata and Suzuki 1987); analyze cell-wall diaminopimelic acid (DAP) isomer composition in parallel according to Hasegawa et al. (1983).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7033078/",
+        "title": "Lacisediminihabitans profunda gen. nov., sp. nov., a member of the family Microbacteriaceae isolated from freshwater sediment",
+        "claim": "Cell-wall DAP isomer analysis followed Hasegawa et al. (1983), and cell-wall peptidoglycan was extracted and identified by TLC after hydrolysis with 6 M HCl at 100 °C for 18 h (Komagata and Suzuki 1987).",
+        "locator": "xml:#Sec4",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Cell-wall peptidoglycan structural type and diagnostic diamino acid recovered after 6 M HCl acid hydrolysis and TLC resolution.",
+    "readout": "Qualitative TLC identification of cell-wall peptidoglycan type (e.g., B1α) and diagnostic diamino acid (e.g., 2,4-diaminobutyric acid [DAB]).",
+    "interpretation": "Assignment of a diagnostic diamino acid and peptidoglycan structural type (such as B1α containing 2,4-diaminobutyric acid in strain CHu50b-6-2T) differentiates genera within Microbacteriaceae; absence or presence of LL- or meso-DAP cannot be assumed when the Hasegawa DAP assay outcome is not reported.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7033078/",
+        "title": "Lacisediminihabitans profunda gen. nov., sp. nov., a member of the family Microbacteriaceae isolated from freshwater sediment",
+        "claim": "Cell-wall DAP isomer analysis followed Hasegawa et al. (1983), and cell-wall peptidoglycan was extracted and identified by TLC after hydrolysis with 6 M HCl at 100 °C for 18 h (Komagata and Suzuki 1987).",
+        "locator": "xml:#Sec4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7033078/",
+        "title": "Lacisediminihabitans profunda gen. nov., sp. nov., a member of the family Microbacteriaceae isolated from freshwater sediment",
+        "claim": "Strain CHu50b-6-2T exhibited B1α-type peptidoglycan (printed verbatim as 'pepdidoglycan') and DAB as diagnostic diamino acid in Table 3 (footnote printed 'DAB, 4-diaminobutyric acid'), with comparative genus peptidoglycan types taken from literature and no Hasegawa DAP diagnostic outcome reported.",
+        "locator": "xml:#Sec6",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7033078/",
+        "title": "Lacisediminihabitans profunda gen. nov., sp. nov., a member of the family Microbacteriaceae isolated from freshwater sediment",
+        "claim": "Genus description of Lacisediminihabitans reports B1α cell-wall peptidoglycan containing 2,4-diaminobutyric acid as the diagnostic diamino acid.",
+        "locator": "xml:#Sec7",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No authentic diamino-acid TLC reference standards (e.g., DAB, meso-DAP, LL-DAP, lysine, ornithine), acid-hydrolysis solvent blanks, or experimental peptidoglycan control strains were reported in Sec4 or Sec6 (peptidoglycan values for comparative genera in Sec6 Table 3 are cited from prior literature)."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Growth medium, culture age, and harvest mass for peptidoglycan extraction (48 h R2A growth in Sec4 is stated specifically for fatty acid profiling), TLC plate type, mobile-phase solvent composition, ninhydrin or colorimetric staining protocol, replicate count, and the Hasegawa et al. (1983) DAP diagnostic result are omitted."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO contains no active phenotype class or object property for cell-wall peptidoglycan structural type or diagnostic diamino-acid (DAB/DAP) chemotaxonomy."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T16:02:10Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/peptidoglycan-diamino-acid-tlc-chemotaxonomy-assay/2026-12-10T160210Z-assay-microbio-curation-0ab970.yaml"
+    }
+  ]
+}

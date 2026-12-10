@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/h2-co2-autotrophic-acetogenesis-serum-bottle-hplc-assay.yaml",
+    "slug": "h2-co2-autotrophic-acetogenesis-serum-bottle-hplc-assay"
+  },
+  "session": {
+    "id": "2026-12-10T160032Z-assay-microbio-curation-75ff6c",
+    "timestamp": "2026-12-10T16:00:32Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "details": "Author Wave 3 operational microbiology characterization assay AssayMech:h2-co2-autotrophic-acetogenesis-serum-bottle-hplc-assay (Pressurized H2/CO2 and CO/CO2 anaerobic serum-bottle acetogenesis HPLC-RID assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC12852162/ and pinned METPO metadata."
+    }
+  ]
+}

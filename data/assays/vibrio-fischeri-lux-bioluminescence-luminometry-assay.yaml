@@ -1,0 +1,236 @@
+{
+  "id": "AssayMech:vibrio-fischeri-lux-bioluminescence-luminometry-assay",
+  "name": "Vibrio fischeri lux-operon endogenous bioluminescence luminometry and microplate assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify endogenous bacterial luxICDABEG-operon bioluminescence in Vibrio fischeri cultured aerobically in seawater tryptone (SWT) broth at 28 °C using a Turner Designs TD-20/20 luminometer (5 mL culture in 30 mL scintillation vials paired with cuvette OD600) or SpectraMax iD5 multimodal plate reader (reported as RLU/OD600), alongside optional in vivo Euprymna scolopes juvenile light-organ luminometry (15 s recording in 5 mL sterile artificial seawater, LU per animal).",
+  "limitations": [
+    "Endogenous V. fischeri bioluminescence depends on cell-density-driven 3-oxo-C6-HSL quorum sensing, oxygen, pH, nutrient status, and polar transcription across the luxICDABEG operon (Sec5, Sec9), and in vitro culture kinetics do not predict in vivo light-organ repression timing due to stark growth-rate differences inside squid crypts (Sec9).",
+    "Raw numeric RLU, RLU/OD600, and LU values are plotted graphically (Figs. 3, 4A, 6) rather than tabulated, with Table 1 summarizing only approximate fold-change maximum repression (~20-fold in vitro and ~29-fold in vivo for sgRNA(LC1); ~14-fold for MMsgRNA(LC1)).",
+    "Source-internal protocol and reporting contradictions verbatim in XML: (1) Sec7 Fig. 6 caption states 'triplicate 200 mL aliquots assayed for luminescence in a 96-well multimodal plate-reader' (volumetric typo for 200 uL); (2) Sec6 Fig. 4B states squid light-organ homogenates were plated on SWT agar plates whereas Sec24 states LBS agar plates; (3) Sec6 Fig. 4A titles the panel 'multiplex ES114 strains' despite plotting single-sgRNA ES114:JMP1189/psgRNA(LC1) and WT ES114; (4) Sec5 Fig. 3 plots 'median specific luminosities' with 'standard deviation' error bars and t-tests on 'means'; (5) Sec25 lists both a TD-20/20 luminometer and a SpectraMax iD5 plate reader without specifying which instrument generated Sec5 Fig. 3; and (6) Sec9 Discussion mis-cites 'Fig. 5' for the squid colonization experiment (shown in Fig. 4) and mentions a '55 h' CFU/LO drop whereas Fig. 4B samples serial 24-h time points.",
+    "This record defines an operational bacterial bioluminescence luminometry assay and assigns no bioluminescence or symbiosis outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12085384/",
+      "title": "Generation and validation of a versatile inducible multiplex CRISPRi system to examine bacterial regulation in the Euprymna-Vibrio fischeri symbiosis",
+      "claim": "Targeting luxC (VF_A0923) in V. fischeri ES114:JMP1189/psgRNA(LC1) with 2 mM IPTG repressed in vitro specific luminosity (RLU/OD600 at OD600 = 2.0) by ~20-fold (Table 1; ~29-fold in vivo; ~14-fold for MMsgRNA(LC1)), and subculturing without IPTG restored luminescence to uninduced control levels (Fig. 3 caption mixes 'median specific luminosities', 'standard deviation', and t-tests on 'means' across 3 biological replicates).",
+      "locator": "xml:#Sec5",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12085384/",
+      "title": "Generation and validation of a versatile inducible multiplex CRISPRi system to examine bacterial regulation in the Euprymna-Vibrio fischeri symbiosis",
+      "claim": "Juvenile E. scolopes hatchlings (n = 5 animals/treatment) colonized with WT ES114 or ES114:JMP1189/psgRNA(LC1) (+/- 2 mM IPTG pre-induction or 3 mM IPTG at 24 h) showed repressed luminescence by 48-96 h and declining symbiont CFU/LO (Fig. 4A mislabels strains as 'multiplex'; Fig. 4B specifies SWT agar plates at serial 24-h time points).",
+      "locator": "xml:#Sec6",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12085384/",
+      "title": "Generation and validation of a versatile inducible multiplex CRISPRi system to examine bacterial regulation in the Euprymna-Vibrio fischeri symbiosis",
+      "claim": "Multiplex ES114:JMP1189/pMMsgRNA(RR1, LC1, FA1) subcultured in SWT with 0-2 mM IPTG to OD600 = 2.0 showed titratable repression of specific luminescence (RLU/OD600 normalized to ES114) in a 96-well multimodal plate reader (Fig. 6 caption prints verbatim 'triplicate 200 mL aliquots').",
+      "locator": "xml:#Sec7",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12085384/",
+      "title": "Generation and validation of a versatile inducible multiplex CRISPRi system to examine bacterial regulation in the Euprymna-Vibrio fischeri symbiosis",
+      "claim": "Notes polar repression of luxCDABEG via luxC, explains why culture repression rates do not predict in vivo light-organ kinetics, cites 'Fig. 5' for the squid colonization experiment, and reports a CFU/LO drop at '55 h' post-inoculation.",
+      "locator": "xml:#Sec9",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12085384/",
+      "title": "Generation and validation of a versatile inducible multiplex CRISPRi system to examine bacterial regulation in the Euprymna-Vibrio fischeri symbiosis",
+      "claim": "V. fischeri ES114 was grown aerobically at 28 °C in SWT (5 g tryptone, 3 g yeast extract, 700 mL ASW per L sterile water; ASW = 30 g Instant Ocean + 10 g Marine Mix per L ddi H2O) for all bioluminescence and squid colonization assays, with chloramphenicol (1-3 ug/mL) and kanamycin (100 ug/mL) as appropriate.",
+      "locator": "xml:#Sec12",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12085384/",
+      "title": "Generation and validation of a versatile inducible multiplex CRISPRi system to examine bacterial regulation in the Euprymna-Vibrio fischeri symbiosis",
+      "claim": "Colonized squid hatchlings in 5 mL sterile ASW in 30-mL glass scintillation vials were read for 15 s in a Turner Designs TD20/20 luminometer (triplicate LU readings averaged per animal), rinsed 3x in 5 mL sterile ASW, homogenized in 0.5 mL sterile ASW, and 100 uL serial dilutions plated in triplicate on LBS agar at 28 °C for 24 h to determine CFU/LO.",
+      "locator": "xml:#Sec24",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12085384/",
+      "title": "Generation and validation of a versatile inducible multiplex CRISPRi system to examine bacterial regulation in the Euprymna-Vibrio fischeri symbiosis",
+      "claim": "In vitro SWT cultures were grown with shaking at 28 °C (+/- CRISPRi induction); 1 mL aliquots were read for OD600 in 1-mL cuvettes (VWR UV-3100PC) and 5 mL aliquots in 30-mL glass scintillation vials were read for RLU in a Turner Designs TD-20/20 luminometer, alongside a SpectraMax iD5 multimodal plate reader for OD600 and bioluminescence.",
+      "locator": "xml:#Sec25",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Culture Vibrio fischeri ES114 and CRISPRi strains aerobically with shaking at 28 °C in seawater tryptone (SWT) broth (5 g tryptone, 3 g yeast extract, 700 mL artificial seawater per L sterile water; ASW = 30 g Instant Ocean + 10 g Marine Mix per L ddi H2O) with or without IPTG inducer (0-2 mM in vitro; Sec5, Sec7, Sec12, Sec25). For tube luminometry, collect 1 mL aliquots at regular intervals to measure OD600 in 1-mL cuvettes (VWR UV-3100PC spectrophotometer) and 5 mL aliquots in 30-mL glass scintillation vials to record luminescence (RLU) in a Turner Designs TD-20/20 luminometer (Sec25). Alternatively, grow IPTG-titrated SWT subcultures to OD600 = 2.0 and measure OD600 and bioluminescence in triplicate aliquots in a 96-well SpectraMax iD5 multimodal plate reader (printed verbatim as '200 mL' in Sec7 Fig. 6, typo for 200 uL), calculating specific luminescence as RLU/OD600 (Sec5, Sec7, Sec25). For in vivo host assays, place colonized Euprymna scolopes hatchlings (exposed to 2 mM IPTG pre-induction or 3 mM IPTG added at 24 h post-infection) in 5 mL sterile ASW in 30-mL scintillation vials, average triplicate 15-s Turner Designs TD20/20 readings (LU/animal), rinse 3x in 5 mL sterile ASW, homogenize in 0.5 mL sterile ASW, and plate 100 uL serial dilutions in triplicate for 24 h at 28 °C (CFU/LO; Sec6, Sec24).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12085384/",
+        "title": "Generation and validation of a versatile inducible multiplex CRISPRi system to examine bacterial regulation in the Euprymna-Vibrio fischeri symbiosis",
+        "claim": "V. fischeri ES114 was grown aerobically at 28 °C in SWT (5 g tryptone, 3 g yeast extract, 700 mL ASW per L sterile water; ASW = 30 g Instant Ocean + 10 g Marine Mix per L ddi H2O) for all bioluminescence and squid colonization assays, with chloramphenicol (1-3 ug/mL) and kanamycin (100 ug/mL) as appropriate.",
+        "locator": "xml:#Sec12",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12085384/",
+        "title": "Generation and validation of a versatile inducible multiplex CRISPRi system to examine bacterial regulation in the Euprymna-Vibrio fischeri symbiosis",
+        "claim": "In vitro SWT cultures were grown with shaking at 28 °C (+/- CRISPRi induction); 1 mL aliquots were read for OD600 in 1-mL cuvettes (VWR UV-3100PC) and 5 mL aliquots in 30-mL glass scintillation vials were read for RLU in a Turner Designs TD-20/20 luminometer, alongside a SpectraMax iD5 multimodal plate reader for OD600 and bioluminescence.",
+        "locator": "xml:#Sec25",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12085384/",
+        "title": "Generation and validation of a versatile inducible multiplex CRISPRi system to examine bacterial regulation in the Euprymna-Vibrio fischeri symbiosis",
+        "claim": "Colonized squid hatchlings in 5 mL sterile ASW in 30-mL glass scintillation vials were read for 15 s in a Turner Designs TD20/20 luminometer (triplicate LU readings averaged per animal), rinsed 3x in 5 mL sterile ASW, homogenized in 0.5 mL sterile ASW, and 100 uL serial dilutions plated in triplicate on LBS agar at 28 °C for 24 h to determine CFU/LO.",
+        "locator": "xml:#Sec24",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12085384/",
+        "title": "Generation and validation of a versatile inducible multiplex CRISPRi system to examine bacterial regulation in the Euprymna-Vibrio fischeri symbiosis",
+        "claim": "Targeting luxC (VF_A0923) in V. fischeri ES114:JMP1189/psgRNA(LC1) with 2 mM IPTG repressed in vitro specific luminosity (RLU/OD600 at OD600 = 2.0) by ~20-fold (Table 1; ~29-fold in vivo; ~14-fold for MMsgRNA(LC1)), and subculturing without IPTG restored luminescence to uninduced control levels (Fig. 3 caption mixes 'median specific luminosities', 'standard deviation', and t-tests on 'means' across 3 biological replicates).",
+        "locator": "xml:#Sec5",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12085384/",
+        "title": "Generation and validation of a versatile inducible multiplex CRISPRi system to examine bacterial regulation in the Euprymna-Vibrio fischeri symbiosis",
+        "claim": "Multiplex ES114:JMP1189/pMMsgRNA(RR1, LC1, FA1) subcultured in SWT with 0-2 mM IPTG to OD600 = 2.0 showed titratable repression of specific luminescence (RLU/OD600 normalized to ES114) in a 96-well multimodal plate reader (Fig. 6 caption prints verbatim 'triplicate 200 mL aliquots').",
+        "locator": "xml:#Sec7",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12085384/",
+        "title": "Generation and validation of a versatile inducible multiplex CRISPRi system to examine bacterial regulation in the Euprymna-Vibrio fischeri symbiosis",
+        "claim": "Juvenile E. scolopes hatchlings (n = 5 animals/treatment) colonized with WT ES114 or ES114:JMP1189/psgRNA(LC1) (+/- 2 mM IPTG pre-induction or 3 mM IPTG at 24 h) showed repressed luminescence by 48-96 h and declining symbiont CFU/LO (Fig. 4A mislabels strains as 'multiplex'; Fig. 4B specifies SWT agar plates at serial 24-h time points).",
+        "locator": "xml:#Sec6",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Endogenous bacterial luxICDABEG-operon bioluminescence light output normalized to optical density (in vitro) or per colonized host animal (in vivo).",
+    "readout": "Instrument-dependent luminescence reported as raw RLU (Sec25), density-normalized specific luminosity/luminescence in RLU/OD600 at OD600 = 2.0 (Sec5 Fig. 3, 3 biological replicates; normalized to ES114 control in Sec7 Fig. 6), approximate maximum repression fold change (Table 1: ~20x in vitro, ~29x in vivo for sgRNA(LC1); ~14x for MMsgRNA(LC1)), and in vivo juvenile squid arbitrary light units (LU per animal, 15 s integration, n = 5 animals/treatment) paired with CFU/LO (Sec6, Sec24).",
+    "interpretation": "Elevated RLU/OD600 at high cell density (OD600 = 2.0) reflects active luxICDABEG-operon expression and luciferase light emission, whereas reversible IPTG-dependent reductions (~14-20-fold in vitro, ~29-fold in vivo) restored upon IPTG removal verify transcriptional repression of luxC and downstream operon genes (Sec5, Sec6, Sec7); arbitrary RLU/LU units are instrument-specific and not directly comparable across luminometers without calibration.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12085384/",
+        "title": "Generation and validation of a versatile inducible multiplex CRISPRi system to examine bacterial regulation in the Euprymna-Vibrio fischeri symbiosis",
+        "claim": "Targeting luxC (VF_A0923) in V. fischeri ES114:JMP1189/psgRNA(LC1) with 2 mM IPTG repressed in vitro specific luminosity (RLU/OD600 at OD600 = 2.0) by ~20-fold (Table 1; ~29-fold in vivo; ~14-fold for MMsgRNA(LC1)), and subculturing without IPTG restored luminescence to uninduced control levels (Fig. 3 caption mixes 'median specific luminosities', 'standard deviation', and t-tests on 'means' across 3 biological replicates).",
+        "locator": "xml:#Sec5",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12085384/",
+        "title": "Generation and validation of a versatile inducible multiplex CRISPRi system to examine bacterial regulation in the Euprymna-Vibrio fischeri symbiosis",
+        "claim": "Juvenile E. scolopes hatchlings (n = 5 animals/treatment) colonized with WT ES114 or ES114:JMP1189/psgRNA(LC1) (+/- 2 mM IPTG pre-induction or 3 mM IPTG at 24 h) showed repressed luminescence by 48-96 h and declining symbiont CFU/LO (Fig. 4A mislabels strains as 'multiplex'; Fig. 4B specifies SWT agar plates at serial 24-h time points).",
+        "locator": "xml:#Sec6",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12085384/",
+        "title": "Generation and validation of a versatile inducible multiplex CRISPRi system to examine bacterial regulation in the Euprymna-Vibrio fischeri symbiosis",
+        "claim": "Multiplex ES114:JMP1189/pMMsgRNA(RR1, LC1, FA1) subcultured in SWT with 0-2 mM IPTG to OD600 = 2.0 showed titratable repression of specific luminescence (RLU/OD600 normalized to ES114) in a 96-well multimodal plate reader (Fig. 6 caption prints verbatim 'triplicate 200 mL aliquots').",
+        "locator": "xml:#Sec7",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12085384/",
+        "title": "Generation and validation of a versatile inducible multiplex CRISPRi system to examine bacterial regulation in the Euprymna-Vibrio fischeri symbiosis",
+        "claim": "Notes polar repression of luxCDABEG via luxC, explains why culture repression rates do not predict in vivo light-organ kinetics, cites 'Fig. 5' for the squid colonization experiment, and reports a CFU/LO drop at '55 h' post-inoculation.",
+        "locator": "xml:#Sec9",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12085384/",
+        "title": "Generation and validation of a versatile inducible multiplex CRISPRi system to examine bacterial regulation in the Euprymna-Vibrio fischeri symbiosis",
+        "claim": "Colonized squid hatchlings in 5 mL sterile ASW in 30-mL glass scintillation vials were read for 15 s in a Turner Designs TD20/20 luminometer (triplicate LU readings averaged per animal), rinsed 3x in 5 mL sterile ASW, homogenized in 0.5 mL sterile ASW, and 100 uL serial dilutions plated in triplicate on LBS agar at 28 °C for 24 h to determine CFU/LO.",
+        "locator": "xml:#Sec24",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12085384/",
+        "title": "Generation and validation of a versatile inducible multiplex CRISPRi system to examine bacterial regulation in the Euprymna-Vibrio fischeri symbiosis",
+        "claim": "In vitro SWT cultures were grown with shaking at 28 °C (+/- CRISPRi induction); 1 mL aliquots were read for OD600 in 1-mL cuvettes (VWR UV-3100PC) and 5 mL aliquots in 30-mL glass scintillation vials were read for RLU in a Turner Designs TD-20/20 luminometer, alongside a SpectraMax iD5 multimodal plate reader for OD600 and bioluminescence.",
+        "locator": "xml:#Sec25",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Uninduced (no-IPTG) ES114:JMP1189/psgRNA(LC1) and wild-type V. fischeri ES114 strains assayed in parallel in vitro at OD600 = 2.0 and in vivo in E. scolopes hatchlings as luminescence baselines.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12085384/",
+          "title": "Generation and validation of a versatile inducible multiplex CRISPRi system to examine bacterial regulation in the Euprymna-Vibrio fischeri symbiosis",
+          "claim": "Targeting luxC (VF_A0923) in V. fischeri ES114:JMP1189/psgRNA(LC1) with 2 mM IPTG repressed in vitro specific luminosity (RLU/OD600 at OD600 = 2.0) by ~20-fold (Table 1; ~29-fold in vivo; ~14-fold for MMsgRNA(LC1)), and subculturing without IPTG restored luminescence to uninduced control levels (Fig. 3 caption mixes 'median specific luminosities', 'standard deviation', and t-tests on 'means' across 3 biological replicates).",
+          "locator": "xml:#Sec5",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12085384/",
+          "title": "Generation and validation of a versatile inducible multiplex CRISPRi system to examine bacterial regulation in the Euprymna-Vibrio fischeri symbiosis",
+          "claim": "Juvenile E. scolopes hatchlings (n = 5 animals/treatment) colonized with WT ES114 or ES114:JMP1189/psgRNA(LC1) (+/- 2 mM IPTG pre-induction or 3 mM IPTG at 24 h) showed repressed luminescence by 48-96 h and declining symbiont CFU/LO (Fig. 4A mislabels strains as 'multiplex'; Fig. 4B specifies SWT agar plates at serial 24-h time points).",
+          "locator": "xml:#Sec6",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12085384/",
+          "title": "Generation and validation of a versatile inducible multiplex CRISPRi system to examine bacterial regulation in the Euprymna-Vibrio fischeri symbiosis",
+          "claim": "Multiplex ES114:JMP1189/pMMsgRNA(RR1, LC1, FA1) subcultured in SWT with 0-2 mM IPTG to OD600 = 2.0 showed titratable repression of specific luminescence (RLU/OD600 normalized to ES114) in a 96-well multimodal plate reader (Fig. 6 caption prints verbatim 'triplicate 200 mL aliquots').",
+          "locator": "xml:#Sec7",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "De-repression reversibility control in which IPTG-repressed ES114:JMP1189/psgRNA(LC1) was subcultured into IPTG-free SWT medium and re-measured at OD600 = 2.0, restoring specific luminosity to levels with no significant difference from uninduced control (P > 0.05).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12085384/",
+          "title": "Generation and validation of a versatile inducible multiplex CRISPRi system to examine bacterial regulation in the Euprymna-Vibrio fischeri symbiosis",
+          "claim": "Targeting luxC (VF_A0923) in V. fischeri ES114:JMP1189/psgRNA(LC1) with 2 mM IPTG repressed in vitro specific luminosity (RLU/OD600 at OD600 = 2.0) by ~20-fold (Table 1; ~29-fold in vivo; ~14-fold for MMsgRNA(LC1)), and subculturing without IPTG restored luminescence to uninduced control levels (Fig. 3 caption mixes 'median specific luminosities', 'standard deviation', and t-tests on 'means' across 3 biological replicates).",
+          "locator": "xml:#Sec5",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No sterile uninoculated SWT/ASW luminometer dark-background blank, no non-targeting sgRNA (psgRNA(NT)) or dCas9-only control was reported for the luxC bioluminescence assays, and no aposymbiotic (uninfected) squid background luminescence control was plotted in Sec6 Fig. 4A."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Shaking rpm, culture flask volume, sampling interval schedule, TD-20/20 integration time for in vitro RLU (15 s is stated only for squid in Sec24), 96-well plate color/brand and SpectraMax iD5 integration/gain settings, which instrument generated Sec5 Fig. 3, raw numeric RLU/LU tables, and resolution of the 200 mL (typo for 200 uL) aliquot error (Sec7), SWT vs LBS agar contradiction (Sec6 vs Sec24), median/SD/mean-t-test mismatch (Sec5), and Fig. 5/55 h citation errors (Sec9) are omitted."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO deprecated METPO:1000038 (obsolete bioluminescence) and contains no active phenotype class or object property for endogenous bacterial lux-operon bioluminescence."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T16:03:43Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/vibrio-fischeri-lux-bioluminescence-luminometry-assay/2026-12-10T160343Z-assay-microbio-curation-d4545c.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:41:27Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "history_file": "history/records/vibrio-fischeri-lux-bioluminescence-luminometry-assay/2026-12-10T164127Z-assay-microbio-curation-8db90a.yaml"
+    }
+  ]
+}

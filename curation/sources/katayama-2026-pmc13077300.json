@@ -1,0 +1,37 @@
+{
+  "source_id": "katayama-2026-pmc13077300",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13077300/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec13": {
+      "section_title": "Stationary-phase hydrogenogenic carbon monoxide oxidation in three Anoxybacillaceae isolates",
+      "facts": [
+        "Across triplicate bottles in 15 mM pyruvate minimal medium (25% CO + 75% N2 vs 100% N2), CO oxidation was negligible during exponential growth and initiated in stationary phase (after 10 h), depleting 2.0-2.1 mmol CO to below detection limit after 21-40 h with near-equimolar accumulation of 2.2-2.4 mmol H2 and 1.6-2.1 mmol CO2 and higher 70 h OD600 (4.2x G301, 1.5x P. thermoglucosidasius WT, 1.2x B1-1 vs CO-free), while CO-dependent enhancement was absent in delta-cooCSF (P < 0.05); Fig. 3 caption lists 5 mM sodium pyruvate for nitrate-respiring G301 where H2 was not produced."
+      ]
+    },
+    "xml:#sec15": {
+      "section_title": "Nickel-containing carbon monoxide dehydrogenase recycles low levels of carbon monoxide produced under anaerobic conditions",
+      "facts": [
+        "In anaerobic trace-CO experiments, CO remained below the 0.5 ppm detection limit in cell-free minimal medium whereas cell-free rich TGP medium generated 2.5-5.4 ppm CO over 4 h and delta-cooCSF accumulated 29.5 +/- 6.2 ppm CO after 19 h compared with WT and other CODH-encoding strains."
+      ]
+    },
+    "xml:#sec16": {
+      "section_title": "Discussion",
+      "facts": [
+        "Discussion states all three isolates initiated stationary-phase hydrogenogenic CO oxidation under external electron-acceptor limitation and completely consumed 25% CO within 80 h, redefining anaerobic Ni-CODH/ECH CO oxidation as an auxiliary low-energy survival/maintenance strategy rather than CO-driven growth."
+      ]
+    },
+    "xml:#sec5": {
+      "section_title": "Organisms",
+      "facts": [
+        "Tested thermophilic facultative anaerobes were Parageobacillus thermoglucosidasius NBRC 107763T WT and its markerless delta-cooCSF mutant, Parageobacillus sp. G301, Thermolongibacillus altinsuensis B1-1, and Parageobacillus toebii NBRC 107807."
+      ]
+    },
+    "xml:#sec8": {
+      "section_title": "Culture experiments",
+      "facts": [
+        "Three independently inoculated 300 mL sealed glass bottles (bromobutyl rubber stoppers, phenol resin screw caps) with 100 mL minimal medium (0.01% yeast extract, 15 mM sodium pyruvate as electron donor and carbon source, 25 mM MOPS-NaOH pH 6.8 at 65 °C) and 200 mL headspace (25% CO + 75% N2; optional 25 mM KNO3 or 15% O2) were incubated at 65 °C, 100 rpm; OD600 was read on Ultrospec 2100 Pro and headspace gases were analyzed on a Shimadzu GC-2014 TCD with Shincarbon ST packed column (2.0 m x 3.0 mm, argon carrier, 40-200 °C) with Henry's law/van't Hoff dissolved-gas calculation (65 °C, 1 atm) and linear mixed-effects statistical analysis."
+      ]
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "source_id": "xu-2024-pmc11708043",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11708043/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s2-1": {
+      "section_title": "Isolation, cultivation, and phylogenetic affiliation",
+      "facts": [
+        "Strain MAB10 was enriched and cultured aerobically in basal medium (after Yu and Leadbetter) containing 1 mM ammonia and 20-50 mM MnCO3 at 28 °C under light (50 mL in 150-mL flasks, 100 rpm, 60-65 umol m^-2 s^-1)."
+      ]
+    },
+    "xml:#s2-3": {
+      "section_title": "Mn oxide examination",
+      "facts": [
+        "MAB10 cultivated aerobically in basal medium with 30 mM MnCO3 at 28 °C for 2 months was examined for Mn oxides using a colorimetric leucoberbelin blue (LBB) assay (Zhang et al., ref 36) alongside SEM-EDS, XRD, and FTIR."
+      ]
+    },
+    "xml:#s2-5": {
+      "section_title": "Mn(II)-oxidizing activity assay",
+      "facts": [
+        "Recombinant GE001273 expressed in E. coli BL21(DE3) (0.5 mM IPTG + 0.25 mM CuCl2, 16 °C, 20 h; cells harvested, washed, sonicated, HisTrap FF-purified in 10 mM HEPES pH 7.5 to 1.38 mg mL^-1) was assayed at 0.55 uM with 5 mM MnCl2, 0.25 mM CuCl2, and 10 mM HEPES (pH 7.5) overnight at room temperature; LBB solution was added and Mn oxides were quantified at 620 nm (Hitachi U-2900 UV/VIS) against a KMnO4 standard curve."
+      ]
+    },
+    "xml:#s3-2": {
+      "section_title": "Strain MAB10 formed manganese oxides during photoautotrophy",
+      "facts": [
+        "Photoautotrophic MAB10 formed 1-5 um dark Mn-oxide particles confirmed as pyrolusite (beta-MnO2) by XRD and FTIR (400-800 cm^-1 Mn-O peak), with XPS showing oxidized Mn increasing from 15.8% to 24.28% and Mn(II) decreasing from 23.5% to 16.10% (printed verbatim with typo 'Mn(VI)')."
+      ]
+    },
+    "xml:#s3-4": {
+      "section_title": "Mn(II) oxidation-coupled anoxygenic photoautotrophy",
+      "facts": [
+        "Whole-cell Mn-oxide equivalents (Fig. 4C, n = 3) were significantly higher under light conditions than under dark conditions in MAB10 cultures."
+      ]
+    },
+    "xml:#s3-5": {
+      "section_title": "Protein GE001273 is responsible for Mn(II) oxidation in the outer membrane",
+      "facts": [
+        "Purified recombinant 100.7 kDa GE001273 catalyzed Mn-oxide formation at 5.84 +/- 1.22 umol Mn oxides per umol GE001273 overnight (printed verbatim 'µmoL', n = 4, Fig. 5B; Fig. 5 XML alt-text prints 'Mn-oxide concentration in micromoles') compared with enzyme-free 10 mM HEPES (pH 7.5) + MnCl2 + CuCl2 + LBB control."
+      ]
+    }
+  }
+}

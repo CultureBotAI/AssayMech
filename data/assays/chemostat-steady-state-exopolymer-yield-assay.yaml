@@ -1,0 +1,203 @@
+{
+  "id": "AssayMech:chemostat-steady-state-exopolymer-yield-assay",
+  "name": "Stirred-tank chemostat steady-state biomass, substrate consumption, and exopolymer yield assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify steady-state microbial biomass, lactose consumption, exopolymer (EPS + polyglutamic acid) titer, biomass/substrate yields, ethanol-pellet purity, and volumetric productivity of halophilic Chromohalobacter canadensis 28 across five dilution rates (D = 0.02, 0.035, 0.05, 0.075, and 0.1 h^-1) in a 2.4 L working-volume stirred-tank chemostat at 55 °C, 900 rpm, and 1.0 vvm in 15% NaCl lactose-tryptone-yeast-extract medium.",
+  "limitations": [
+    "Because the cultivation medium contains complex organic nitrogen/carbon substrates (1.0% tryptone and 0.5% yeast extract) in addition to 1.0% lactose and a single fixed 15% NaCl salinity, this assay cannot establish lactose as sole carbon source or define halophily/salinity or temperature ranges (sec2dot1-microorganisms-08-01935, sec2dot2-microorganisms-08-01935).",
+    "Steady-state dry biomass and exopolymer criteria permitted up to 15% standard deviation for biomass and 5% for exopolymer across five steady-state samples (printed verbatim 'Five samples were taken each hour', leaving 1-h spacing vs 5 samples/h cadence ambiguous) after >=3 residence times (sec2dot3-microorganisms-08-01935), and only a single halophilic strain (C. canadensis 28) was tested without a non-producing negative comparator.",
+    "Source-internal contradictions: (1) sec2dot1-microorganisms-08-01935 assigns two conflicting NBIMCC accession numbers to C. canadensis 28 in one sentence (NBIMCC 8836 and 8924) and grows the seed preculture at 30 °C whereas sec2dot2-microorganisms-08-01935 runs the chemostat at 55 °C; (2) sec3dot1-microorganisms-08-01935 reports 18-h batch OD660 of 3.7 as 1.7 mg/mL, conflicting with the 1 OD660 = 1.05-1.1 mg/mL dry-cell factor in sec2dot3-microorganisms-08-01935, and prints D = 0.35 h^-1 (instead of 0.035 h^-1) for the 10-day continuous stability run despite washout at D = 0.1 h^-1; (3) sec3dot1-microorganisms-08-01935 prose gives peak EP 2.1 mg/mL and batch lactose 7 mg/mL versus 2.15 mg/mL EP in sec4-microorganisms-08-01935 (and 7.2 mg/mL in the referenced Table 1 float), while the referenced Table 1 and Table 2 floats contain 1000-fold unit errors (YEP/S labeled mg/g for g/g values 0.04-0.34; Table 2 Dry Weight and EP labeled ug/mL for mg/mL values 0.27-3.00).",
+    "This record defines an operational continuous-bioreactor fermentation assay and assigns no growth-kinetic or exopolymer-production outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7762148/",
+      "title": "Improved Exopolymer Production by Chromohalobacter canadensis Cultures for Its Potential Cosmeceutical Applications",
+      "claim": "Chromohalobacter canadensis 28 (printed both NBIMCC 8836 and NBIMCC 8924) was grown in optimal medium (1.0% lactose, 15% NaCl, 1.0% tryptone, 0.5% yeast extract, pH 7.5): single colony in 20 mL (72 h, 30 °C, rotary shaker), 3 mL into 100 mL fresh medium (18 h to OD660 2-2.5), and 3.0% (v/v) seed inoculated into the bioreactor.",
+      "locator": "xml:#sec2dot1-microorganisms-08-01935",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7762148/",
+      "title": "Improved Exopolymer Production by Chromohalobacter canadensis Cultures for Its Potential Cosmeceutical Applications",
+      "claim": "Fermentations ran in a 5 L jacketed glass reactor (LF-2, 0.05 m Narcissus hydrofoil impeller, 2.4 L working volume) at 900 rpm, 1.0 vvm (2.4 L/min filtered air), 55 °C, pH 7.2-7.8 (~7.4 steady), and Antifoam 204; batch ran to OD660 3.7 before continuous chemostat operation (D = F/V, peristaltic pumps) at D = 0.02, 0.035, 0.05, 0.075, and 0.1 h^-1 (D = 0.035 and 0.075 repeated three times; others twice; sampled every 3 h in batch and 6 h in continuous mode).",
+      "locator": "xml:#sec2dot2-microorganisms-08-01935",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7762148/",
+      "title": "Improved Exopolymer Production by Chromohalobacter canadensis Cultures for Its Potential Cosmeceutical Applications",
+      "claim": "Growth was measured at OD660 and by constant-weight dry biomass (4000 x g 10 min, washed twice with distilled water; 1 OD660 = 1.05-1.1 mg/mL dry cells); supernatant EP was ethanol-precipitated (-18 °C overnight, 13,000 x g 30 min, washed twice with 50% ethanol, hot-water redissolved, dialyzed, dried) and assayed by phenol/sulfuric acid (glucose standard; 14.3% w/w EPS), Lowry (BSA standard; 72% w/w protein/PGA), UV 260/280 nm (<=0.9% nucleic acid), and DNS (lactose standard), averaging five 20 mL samples (printed verbatim 'Five samples were taken each hour') after >=3 residence times once SD <=15% (biomass) and <=5% (EP).",
+      "locator": "xml:#sec2dot3-microorganisms-08-01935",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7762148/",
+      "title": "Improved Exopolymer Production by Chromohalobacter canadensis Cultures for Its Potential Cosmeceutical Applications",
+      "claim": "Batch reached OD660 3.7 (printed 1.7 mg/mL, pO2 75%) at 18 h; continuous dry biomass held at 2.5 mg/mL (D = 0.02-0.05 h^-1), 2.2 mg/mL (D = 0.075 h^-1), and 0.5 mg/mL (D = 0.1 h^-1, near washout), with EP peaking at 2.1 mg/mL at D = 0.035 h^-1 vs 0.27 mg/mL at D = 0.1 h^-1, used lactose 5.3-6.6 mg/mL (7 mg/mL batch; Table 1 referenced), highest productivity at D = 0.075 h^-1 (~250% above batch), EP pellet purity 88%-96% vs 78% batch (Table 2 referenced), and a 10-day stability run misprinted as D = 0.35 h^-1.",
+      "locator": "xml:#sec3dot1-microorganisms-08-01935",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7762148/",
+      "title": "Improved Exopolymer Production by Chromohalobacter canadensis Cultures for Its Potential Cosmeceutical Applications",
+      "claim": "Discussion reports continuous EP of 2.15 mg/mL vs batch 2.34 mg/mL, 48-h total EP in 2.4 L of 2.9 g (batch), 8.67 g (D = 0.035 h^-1, 84 mL/h feed), and 12.00 g (D = 0.075 h^-1, 180 mL/h feed), with ~140% higher productivity at D = 0.075 h^-1 than at D = 0.035 h^-1.",
+      "locator": "xml:#sec4-microorganisms-08-01935",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000202",
+      "term_name": "produces",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO produces captures steady-state extracellular exopolymer (exopolysaccharide and polyglutamic acid) production quantified across chemostat dilution rates.",
+          "locator": "/graphs/0/nodes/1522",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Grow Chromohalobacter canadensis 28 seed cultures in 1.0% lactose, 15% NaCl, 1.0% tryptone, 0.5% yeast extract (pH 7.5; 20 mL for 72 h at 30 °C, then 3 mL into 100 mL for 18 h to OD660 2-2.5) and inoculate 3.0% (v/v) into a 5 L jacketed glass bioreactor (LF-2, 0.05 m Narcissus hydrofoil impeller, 2.4 L working volume) operated at 55 °C, 900 rpm, 1.0 vvm (2.4 L/min filtered air), monitored dissolved oxygen, and Antifoam 204 (sec2dot1-microorganisms-08-01935, sec2dot2-microorganisms-08-01935). Run batch cultivation to OD660 3.7 (18 h; sec3dot1-microorganisms-08-01935), then initiate constant-volume (2.4 L) peristaltic chemostat feeding across D = 0.02, 0.035, 0.05, 0.075, and 0.1 h^-1 (D = 0.035 and 0.075 repeated three times; others repeated twice; sampled every 3 h in batch and 6 h in continuous mode). After >=3 residence times (steady-state SD <=15% biomass, <=5% EP), collect five 20 mL samples (printed verbatim 'Five samples were taken each hour'): measure OD660 and dry biomass (4000 x g 10 min, washed twice with distilled water, dried to constant weight), precipitate supernatant EP overnight at -18 °C with 1 volume cold absolute ethanol (13,000 x g 30 min, washed twice with 50% ethanol, redissolved in hot water, dialyzed, dried), and assay carbohydrate (phenol/sulfuric acid, glucose standard), protein/PGA (Lowry, BSA standard), nucleic acids (UV 260/280 nm), and residual lactose (DNS, lactose standard) (sec2dot3-microorganisms-08-01935).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7762148/",
+        "title": "Improved Exopolymer Production by Chromohalobacter canadensis Cultures for Its Potential Cosmeceutical Applications",
+        "claim": "Chromohalobacter canadensis 28 (printed both NBIMCC 8836 and NBIMCC 8924) was grown in optimal medium (1.0% lactose, 15% NaCl, 1.0% tryptone, 0.5% yeast extract, pH 7.5): single colony in 20 mL (72 h, 30 °C, rotary shaker), 3 mL into 100 mL fresh medium (18 h to OD660 2-2.5), and 3.0% (v/v) seed inoculated into the bioreactor.",
+        "locator": "xml:#sec2dot1-microorganisms-08-01935",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7762148/",
+        "title": "Improved Exopolymer Production by Chromohalobacter canadensis Cultures for Its Potential Cosmeceutical Applications",
+        "claim": "Fermentations ran in a 5 L jacketed glass reactor (LF-2, 0.05 m Narcissus hydrofoil impeller, 2.4 L working volume) at 900 rpm, 1.0 vvm (2.4 L/min filtered air), 55 °C, pH 7.2-7.8 (~7.4 steady), and Antifoam 204; batch ran to OD660 3.7 before continuous chemostat operation (D = F/V, peristaltic pumps) at D = 0.02, 0.035, 0.05, 0.075, and 0.1 h^-1 (D = 0.035 and 0.075 repeated three times; others twice; sampled every 3 h in batch and 6 h in continuous mode).",
+        "locator": "xml:#sec2dot2-microorganisms-08-01935",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7762148/",
+        "title": "Improved Exopolymer Production by Chromohalobacter canadensis Cultures for Its Potential Cosmeceutical Applications",
+        "claim": "Growth was measured at OD660 and by constant-weight dry biomass (4000 x g 10 min, washed twice with distilled water; 1 OD660 = 1.05-1.1 mg/mL dry cells); supernatant EP was ethanol-precipitated (-18 °C overnight, 13,000 x g 30 min, washed twice with 50% ethanol, hot-water redissolved, dialyzed, dried) and assayed by phenol/sulfuric acid (glucose standard; 14.3% w/w EPS), Lowry (BSA standard; 72% w/w protein/PGA), UV 260/280 nm (<=0.9% nucleic acid), and DNS (lactose standard), averaging five 20 mL samples (printed verbatim 'Five samples were taken each hour') after >=3 residence times once SD <=15% (biomass) and <=5% (EP).",
+        "locator": "xml:#sec2dot3-microorganisms-08-01935",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7762148/",
+        "title": "Improved Exopolymer Production by Chromohalobacter canadensis Cultures for Its Potential Cosmeceutical Applications",
+        "claim": "Batch reached OD660 3.7 (printed 1.7 mg/mL, pO2 75%) at 18 h; continuous dry biomass held at 2.5 mg/mL (D = 0.02-0.05 h^-1), 2.2 mg/mL (D = 0.075 h^-1), and 0.5 mg/mL (D = 0.1 h^-1, near washout), with EP peaking at 2.1 mg/mL at D = 0.035 h^-1 vs 0.27 mg/mL at D = 0.1 h^-1, used lactose 5.3-6.6 mg/mL (7 mg/mL batch; Table 1 referenced), highest productivity at D = 0.075 h^-1 (~250% above batch), EP pellet purity 88%-96% vs 78% batch (Table 2 referenced), and a 10-day stability run misprinted as D = 0.35 h^-1.",
+        "locator": "xml:#sec3dot1-microorganisms-08-01935",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Steady-state dry cell biomass, lactose consumption, ethanol-precipitated exopolymer (EPS + polyglutamic acid) concentration, yield coefficients, pellet purity, and volumetric productivity across chemostat dilution rates.",
+    "readout": "Multi-parameter quantitative steady-state outputs averaged over five 20 mL steady-state samples (printed verbatim 'Five samples were taken each hour'): dry biomass (mg/mL and OD660; 2.5 mg/mL at D = 0.02-0.05 h^-1 dropping to 0.5 mg/mL at D = 0.1 h^-1), exopolymer titer (mg/mL; peaking at 2.1-2.15 mg/mL at D = 0.035 h^-1 vs 0.27 mg/mL at D = 0.1 h^-1), consumed lactose (mg/mL; 5.3-6.6 mg/mL across D = 0.02-0.075 h^-1), ethanol-pellet EP purity (%; 88%-96% continuous vs 78% batch), and volumetric productivity (peaking at D = 0.075 h^-1, ~250% above batch); single measurement unit omitted due to multi-metric outputs and 1000-fold unit errors in the referenced Table 1 and Table 2 floats.",
+    "interpretation": "Constant dry biomass at D = 0.02-0.05 h^-1 with sharp decline at D = 0.1 h^-1 defines proximity to washout (critical dilution rate); peak EP titer at D = 0.035 h^-1 versus peak volumetric productivity at D = 0.075 h^-1 reflects partially growth-associated exopolymer synthesis where incoming medium flow trades substrate utilization against volumetric output.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7762148/",
+        "title": "Improved Exopolymer Production by Chromohalobacter canadensis Cultures for Its Potential Cosmeceutical Applications",
+        "claim": "Growth was measured at OD660 and by constant-weight dry biomass (4000 x g 10 min, washed twice with distilled water; 1 OD660 = 1.05-1.1 mg/mL dry cells); supernatant EP was ethanol-precipitated (-18 °C overnight, 13,000 x g 30 min, washed twice with 50% ethanol, hot-water redissolved, dialyzed, dried) and assayed by phenol/sulfuric acid (glucose standard; 14.3% w/w EPS), Lowry (BSA standard; 72% w/w protein/PGA), UV 260/280 nm (<=0.9% nucleic acid), and DNS (lactose standard), averaging five 20 mL samples (printed verbatim 'Five samples were taken each hour') after >=3 residence times once SD <=15% (biomass) and <=5% (EP).",
+        "locator": "xml:#sec2dot3-microorganisms-08-01935",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7762148/",
+        "title": "Improved Exopolymer Production by Chromohalobacter canadensis Cultures for Its Potential Cosmeceutical Applications",
+        "claim": "Batch reached OD660 3.7 (printed 1.7 mg/mL, pO2 75%) at 18 h; continuous dry biomass held at 2.5 mg/mL (D = 0.02-0.05 h^-1), 2.2 mg/mL (D = 0.075 h^-1), and 0.5 mg/mL (D = 0.1 h^-1, near washout), with EP peaking at 2.1 mg/mL at D = 0.035 h^-1 vs 0.27 mg/mL at D = 0.1 h^-1, used lactose 5.3-6.6 mg/mL (7 mg/mL batch; Table 1 referenced), highest productivity at D = 0.075 h^-1 (~250% above batch), EP pellet purity 88%-96% vs 78% batch (Table 2 referenced), and a 10-day stability run misprinted as D = 0.35 h^-1.",
+        "locator": "xml:#sec3dot1-microorganisms-08-01935",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7762148/",
+        "title": "Improved Exopolymer Production by Chromohalobacter canadensis Cultures for Its Potential Cosmeceutical Applications",
+        "claim": "Discussion reports continuous EP of 2.15 mg/mL vs batch 2.34 mg/mL, 48-h total EP in 2.4 L of 2.9 g (batch), 8.67 g (D = 0.035 h^-1, 84 mL/h feed), and 12.00 g (D = 0.075 h^-1, 180 mL/h feed), with ~140% higher productivity at D = 0.075 h^-1 than at D = 0.035 h^-1.",
+        "locator": "xml:#sec4-microorganisms-08-01935",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Batch bioreactor cultivation of C. canadensis 28 in the same 2.4 L stirred-tank vessel (900 rpm, 1.0 vvm, 55 °C, optimal lactose-NaCl medium) serving as the baseline comparator for continuous steady-state EP titer, purity (78% vs 88%-96%), 48-h total EP mass (2.9 g vs 8.67-12.00 g), and volumetric productivity.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7762148/",
+          "title": "Improved Exopolymer Production by Chromohalobacter canadensis Cultures for Its Potential Cosmeceutical Applications",
+          "claim": "Fermentations ran in a 5 L jacketed glass reactor (LF-2, 0.05 m Narcissus hydrofoil impeller, 2.4 L working volume) at 900 rpm, 1.0 vvm (2.4 L/min filtered air), 55 °C, pH 7.2-7.8 (~7.4 steady), and Antifoam 204; batch ran to OD660 3.7 before continuous chemostat operation (D = F/V, peristaltic pumps) at D = 0.02, 0.035, 0.05, 0.075, and 0.1 h^-1 (D = 0.035 and 0.075 repeated three times; others twice; sampled every 3 h in batch and 6 h in continuous mode).",
+          "locator": "xml:#sec2dot2-microorganisms-08-01935",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7762148/",
+          "title": "Improved Exopolymer Production by Chromohalobacter canadensis Cultures for Its Potential Cosmeceutical Applications",
+          "claim": "Batch reached OD660 3.7 (printed 1.7 mg/mL, pO2 75%) at 18 h; continuous dry biomass held at 2.5 mg/mL (D = 0.02-0.05 h^-1), 2.2 mg/mL (D = 0.075 h^-1), and 0.5 mg/mL (D = 0.1 h^-1, near washout), with EP peaking at 2.1 mg/mL at D = 0.035 h^-1 vs 0.27 mg/mL at D = 0.1 h^-1, used lactose 5.3-6.6 mg/mL (7 mg/mL batch; Table 1 referenced), highest productivity at D = 0.075 h^-1 (~250% above batch), EP pellet purity 88%-96% vs 78% batch (Table 2 referenced), and a 10-day stability run misprinted as D = 0.35 h^-1.",
+          "locator": "xml:#sec3dot1-microorganisms-08-01935",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7762148/",
+          "title": "Improved Exopolymer Production by Chromohalobacter canadensis Cultures for Its Potential Cosmeceutical Applications",
+          "claim": "Discussion reports continuous EP of 2.15 mg/mL vs batch 2.34 mg/mL, 48-h total EP in 2.4 L of 2.9 g (batch), 8.67 g (D = 0.035 h^-1, 84 mL/h feed), and 12.00 g (D = 0.075 h^-1, 180 mL/h feed), with ~140% higher productivity at D = 0.075 h^-1 than at D = 0.035 h^-1.",
+          "locator": "xml:#sec4-microorganisms-08-01935",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "Analytical calibration standards (glucose for phenol/sulfuric acid EPS assay, bovine serum albumin for Lowry protein/PGA assay, and lactose for DNS residual sugar assay) used to quantify exopolymer fractions and consumed substrate.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7762148/",
+          "title": "Improved Exopolymer Production by Chromohalobacter canadensis Cultures for Its Potential Cosmeceutical Applications",
+          "claim": "Growth was measured at OD660 and by constant-weight dry biomass (4000 x g 10 min, washed twice with distilled water; 1 OD660 = 1.05-1.1 mg/mL dry cells); supernatant EP was ethanol-precipitated (-18 °C overnight, 13,000 x g 30 min, washed twice with 50% ethanol, hot-water redissolved, dialyzed, dried) and assayed by phenol/sulfuric acid (glucose standard; 14.3% w/w EPS), Lowry (BSA standard; 72% w/w protein/PGA), UV 260/280 nm (<=0.9% nucleic acid), and DNS (lactose standard), averaging five 20 mL samples (printed verbatim 'Five samples were taken each hour') after >=3 residence times once SD <=15% (biomass) and <=5% (EP).",
+          "locator": "xml:#sec2dot3-microorganisms-08-01935",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No uninoculated medium sterility/ethanol-precipitation blank or non-exopolymer-producing negative control strain was reported in the chemostat runs."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Exact seed-culture rotary shaking speed (sec2dot1-microorganisms-08-01935), incubator temperature during the 18-h second seed stage, Antifoam 204 dosage, active pH control versus passive drift (pH 7.2 to 7.8 to ~7.4), dialysis membrane molecular-weight cutoff and drying temperature, spectrophotometer models, and explicit equations for YEP/X, YEP/S, and volumetric productivity are omitted; Table 1 and Table 2 floats referenced by sec3dot1-microorganisms-08-01935 contain conflicting units."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T15:58:34Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/chemostat-steady-state-exopolymer-yield-assay/2026-12-10T155834Z-assay-microbio-curation-249cdc.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:38:15Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "history_file": "history/records/chemostat-steady-state-exopolymer-yield-assay/2026-12-10T163815Z-assay-microbio-curation-df539f.yaml"
+    }
+  ]
+}

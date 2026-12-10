@@ -1,0 +1,107 @@
+{
+  "id": "AssayMech:slide-coagulase-clumping-factor-assay",
+  "name": "Slide coagulase (clumping factor / bound coagulase) rabbit-plasma agglutination assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Screen presumptive coagulase-positive Staphylococci subcultured on tryptone soya yeast agar (37 °C, 24-48 h) for cell-wall-bound coagulase (clumping factor) on sterile microscope slides using rabbit plasma, paired alongside ISO 6888-1 free tube coagulase testing and molecular/FTIR confirmation.",
+  "limitations": [
+    "Slide coagulase (clumping factor) alone exhibits substantial false-negative rates relative to free tube coagulase and species-level molecular confirmation: in s3, only 73.60% of tested dairy Staphylococcus aureus isolates were clumping-factor positive (26.40% negative), compared with 91.01% free tube coagulase positive, and 5.62% were negative by both tests despite nuc-PCR and FTIR confirmation as S. aureus.",
+    "Source-internal denominator contradiction verbatim in s3: the text states 187 S. aureus strains were isolated (72 QM + 47 BTM + 68 dairy = 187), yet the immediately following sentence computes hemolysis, clumping-factor (73.60% = 131/178; 26.40% = 47/178), and coagulase (91.01% = 162/178; 8.99% = 16/178; 5.62% double-negative = 10/178) percentages across '178 S. aureus strains' without accounting for the remaining 9 isolates.",
+    "Methods (s2) omit plasma drop volume, bacterial emulsification step, saline autoagglutination control, observation time window, and coagulase-positive/negative control strains, and print 'Tryptone Soya Agar supplemented with 6% yeast' (likely 0.6% yeast extract).",
+    "This record defines an operational slide coagulase assay and assigns no clumping-factor or coagulase outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5061776/",
+      "title": "Staphylococcus aureus Entrance into the Dairy Chain: Tracking S. aureus from Dairy Cow to Cheese",
+      "claim": "Presumptive CPS and CNS colonies from Baird-Parker and Columbia 5% sheep blood agar were subcultivated on Tryptone Soya Agar supplemented with 6% yeast [sic] (Oxoid) for 24-48 h at 37 °C; CPS colonies were tested for bound coagulase (clumping factor) by slide coagulase test on sterile microscope slides and free coagulase by ISO 6888-1 (1999) tube coagulase test with Oxoid rabbit plasma, with S. aureus confirmed by nuc PCR and FTIR.",
+      "locator": "xml:#s2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5061776/",
+      "title": "Staphylococcus aureus Entrance into the Dairy Chain: Tracking S. aureus from Dairy Cow to Cheese",
+      "claim": "Of 313 presumptive Staphylococcus isolates, 187 (60%) were assigned to S. aureus (nuc-PCR and FTIR confirmed); among 178 reported S. aureus strains (9 fewer than 187), 73.60% were clumping-factor positive and 26.40% negative, 91.01% were free-coagulase positive and 8.99% negative, and 5.62% were negative in both tests.",
+      "locator": "xml:#s3",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1007089",
+      "term_name": "coagulase activity",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO coagulase activity encompasses bacterial bound-coagulase (clumping factor) plasma-clumping activity tested operationally on sterile microscope slides with rabbit plasma alongside free tube coagulase.",
+          "locator": "/graphs/0/nodes/1449",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Isolate presumptive Staphylococcus colonies from dairy-chain samples on Baird-Parker agar (37 °C, 24-48 h) and Columbia 5% sheep blood agar, subcultivate up to five presumptive coagulase-positive (CPS) and coagulase-negative (CNS) colonies on Tryptone Soya Agar supplemented with 6% yeast [sic] (Oxoid) for 24-48 h at 37 °C, and test CPS colonies for bound coagulase (clumping factor) by slide coagulase test on sterile microscope slides using rabbit plasma (Oxoid, Basingstoke, UK) in parallel with ISO 6888-1 (1999) tube coagulase testing and nuc PCR / FTIR species confirmation (s2).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5061776/",
+        "title": "Staphylococcus aureus Entrance into the Dairy Chain: Tracking S. aureus from Dairy Cow to Cheese",
+        "claim": "Presumptive CPS and CNS colonies from Baird-Parker and Columbia 5% sheep blood agar were subcultivated on Tryptone Soya Agar supplemented with 6% yeast [sic] (Oxoid) for 24-48 h at 37 °C; CPS colonies were tested for bound coagulase (clumping factor) by slide coagulase test on sterile microscope slides and free coagulase by ISO 6888-1 (1999) tube coagulase test with Oxoid rabbit plasma, with S. aureus confirmed by nuc PCR and FTIR.",
+        "locator": "xml:#s2",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Cell-surface-bound coagulase (clumping factor) interaction with rabbit plasma fibrinogen on sterile microscope slides.",
+    "readout": "Qualitative binary slide coagulase reaction (clumping factor positive versus negative per isolate, summarized in s3 as cohort proportions across tested S. aureus strains).",
+    "interpretation": "A positive slide clumping reaction indicates presumptive bound coagulase (clumping factor) activity, whereas a negative slide reaction does not exclude Staphylococcus aureus (26.40% clumping-factor negative in s3) and requires parallel free tube coagulase testing and molecular (e.g., nuc PCR) confirmation.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5061776/",
+        "title": "Staphylococcus aureus Entrance into the Dairy Chain: Tracking S. aureus from Dairy Cow to Cheese",
+        "claim": "Presumptive CPS and CNS colonies from Baird-Parker and Columbia 5% sheep blood agar were subcultivated on Tryptone Soya Agar supplemented with 6% yeast [sic] (Oxoid) for 24-48 h at 37 °C; CPS colonies were tested for bound coagulase (clumping factor) by slide coagulase test on sterile microscope slides and free coagulase by ISO 6888-1 (1999) tube coagulase test with Oxoid rabbit plasma, with S. aureus confirmed by nuc PCR and FTIR.",
+        "locator": "xml:#s2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5061776/",
+        "title": "Staphylococcus aureus Entrance into the Dairy Chain: Tracking S. aureus from Dairy Cow to Cheese",
+        "claim": "Of 313 presumptive Staphylococcus isolates, 187 (60%) were assigned to S. aureus (nuc-PCR and FTIR confirmed); among 178 reported S. aureus strains (9 fewer than 187), 73.60% were clumping-factor positive and 26.40% negative, 91.01% were free-coagulase positive and 8.99% negative, and 5.62% were negative in both tests.",
+        "locator": "xml:#s3",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No physiological-saline autoagglutination negative control on the microscope slide, no known coagulase-positive reference strain (e.g., S. aureus ATCC 25923), and no coagulase-negative control strain (e.g., S. epidermidis) are reported in s2 or s3."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Rabbit plasma drop volume, colony emulsification diluent, maximum reading time (e.g., 10 s), visual clumping scoring criteria, slide test outcomes for the 126 non-S. aureus CNS isolates, and the discrepancy between 187 isolated and 178 phenotypically reported S. aureus strains (s3) are omitted; verify '6% yeast' agar supplement in s2."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T16:03:12Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/slide-coagulase-clumping-factor-assay/2026-12-10T160312Z-assay-microbio-curation-cd506c.yaml"
+    }
+  ]
+}

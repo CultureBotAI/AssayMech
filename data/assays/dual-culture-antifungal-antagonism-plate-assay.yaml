@@ -1,0 +1,148 @@
+{
+  "id": "AssayMech:dual-culture-antifungal-antagonism-plate-assay",
+  "name": "Four-point dual-culture plate confrontation antifungal antagonism assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify in vitro antifungal antagonism of candidate endophytic fungi against phytopathogenic fungi on potato dextrose agar (PDA) plates at 28 °C by surrounding a central 7-mm pathogen mycelial disc with four equidistant (2 cm) 7-mm test-fungus discs and computing percentage radial mycelial growth inhibition when pathogen-only control colonies cover two-thirds of the plate.",
+  "limitations": [
+    "Because antagonist and pathogen share a continuous unpartitioned PDA surface, percentage inhibition of radial mycelial diameter reflects a composite of space/nutrient competition, physical contact or mycoparasitism, diffusible antifungal compounds, and volatile metabolites; this assay alone does not isolate secreted antimicrobial production.",
+    "Section sec2dot5-microorganisms-14-00758 omits the confrontation Petri dish diameter (9 cm is stated only for isolation/morphology in sec2dot2 and sec3dot1), agar volume, exact incubation duration in days required for each of the six pathogens to reach two-thirds plate coverage, light/dark incubation regime, and raw colony diameters (mm).",
+    "Source-internal boundary discrepancies between sec3dot3-microorganisms-14-00758 prose and Table 3 (stored in XML floats-group outside body sections): sec3dot3 prose states DG4 and DG3 achieved inhibition rates 'greater than 70.14%' against five named pathogens (omitting Colletotrichum gloeosporioides) and CLG3 and CLG6 exceeded '73.01%' only against F. oxysporum, whereas floats-group Table 3 lists exact means of 70.14 +/- 0.91% for DG4 against Cladosporium fulvum, 73.01 +/- 0.90% for CLG3 against F. oxysporum, and 68.33 +/- 4.16% for DG3 against C. gloeosporioides.",
+    "This record defines an operational dual-culture antagonism plate assay and assigns no organism-level biocontrol or antifungal outcome."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13119494/",
+      "title": "Biocontrol Efficiency of Endophytic Fungi Against Stem-Rot in Cymbidium goeringii",
+      "claim": "Endophytic fungal strains were isolated from surface-sterilized Cymbidium goeringii root segments on 9-cm diameter PDA Petri dishes at 28 °C, maintained on PDA slants, and identified morphologically and by ITS1/ITS4 rDNA sequencing.",
+      "locator": "xml:#sec2dot2-microorganisms-14-00758",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13119494/",
+      "title": "Biocontrol Efficiency of Endophytic Fungi Against Stem-Rot in Cymbidium goeringii",
+      "claim": "In plate confrontation assays against six phytopathogenic fungi (Colletotrichum truncatum, Fusarium solani, Fusarium oxysporum, Colletotrichum gloeosporioides, Monilinia fructicola, Cladosporium fulvum), 7-mm mycelial discs were cut by cork borer once revived PDA colonies reached two-thirds dish diameter; one central pathogen disc was surrounded by four endophytic discs positioned ~2 cm away (top, bottom, left, right) on fresh PDA at 28 °C, with pathogen-only plates as control and three replicates per treatment. When control colonies covered two-thirds of the plate, colony diameters (mm) were measured by the cross-hair method to compute Inhibition rate (%) = [(Diameter of control colony - Diameter of treated colony)/(Diameter of control colony - Diameter of fungal disc)] x 100.",
+      "locator": "xml:#sec2dot5-microorganisms-14-00758",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13119494/",
+      "title": "Biocontrol Efficiency of Endophytic Fungi Against Stem-Rot in Cymbidium goeringii",
+      "claim": "All experiments used at least three biological replicates and were analyzed in SPSS 19.0 using Duncan's Multiple Range Test for significant differences.",
+      "locator": "xml:#sec2dot9-microorganisms-14-00758",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13119494/",
+      "title": "Biocontrol Efficiency of Endophytic Fungi Against Stem-Rot in Cymbidium goeringii",
+      "claim": "The five isolated endophytic fungi grown on 9-cm PDA dishes at 28 °C were phylogenetically assigned as DG3 (Bjerkandera sp.), DG4 (Cylindrocarpon sp.), CLG3 (Talaromyces sp.), CLG6 (Clonostachys sp.), and Z3 (Trichoderma sp.).",
+      "locator": "xml:#sec3dot1-microorganisms-14-00758",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13119494/",
+      "title": "Biocontrol Efficiency of Endophytic Fungi Against Stem-Rot in Cymbidium goeringii",
+      "claim": "All five endophytic strains inhibited pathogenic fungal growth in vitro to varying degrees (Fig. 4a, Table 3): Z3 showed the strongest antagonism (95.33% against Cladosporium fulvum and 86.30% against F. oxysporum); DG4 and DG3 achieved prose-reported inhibition rates >70.14% against F. oxysporum, F. solani, M. fructicola, C. truncatum, and C. fulvum; CLG3 and CLG6 exhibited the weakest inhibition, exceeding 73.01% only against F. oxysporum.",
+      "locator": "xml:#sec3dot3-microorganisms-14-00758",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Isolate and maintain candidate endophytic fungi on PDA (9-cm Petri dishes, 28 °C; sec2dot2). Revive both endophytic and pathogenic fungal strains (Colletotrichum truncatum, Fusarium solani, Fusarium oxysporum, Colletotrichum gloeosporioides, Monilinia fructicola, and Cladosporium fulvum) on PDA until colonies reach two-thirds of the dish diameter, then excise 7-mm mycelial discs aseptically with a cork borer (sec2dot5). Place one pathogen mycelial disc at the center of a fresh PDA plate and four endophytic fungal discs approximately 2 cm away at top, bottom, left, and right, with pathogen-only plates as controls; replicate each treatment three times (sec2dot5, sec2dot9). Incubate at 28 °C until the control pathogen colony covers two-thirds of the plate, measure colony diameters (mm) by the cross-hair method, and calculate Inhibition rate (%) = [(D_control - D_treated) / (D_control - D_disc)] x 100, analyzing differences by Duncan's Multiple Range Test in SPSS 19.0 (sec2dot5, sec2dot9).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13119494/",
+        "title": "Biocontrol Efficiency of Endophytic Fungi Against Stem-Rot in Cymbidium goeringii",
+        "claim": "Endophytic fungal strains were isolated from surface-sterilized Cymbidium goeringii root segments on 9-cm diameter PDA Petri dishes at 28 °C, maintained on PDA slants, and identified morphologically and by ITS1/ITS4 rDNA sequencing.",
+        "locator": "xml:#sec2dot2-microorganisms-14-00758",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13119494/",
+        "title": "Biocontrol Efficiency of Endophytic Fungi Against Stem-Rot in Cymbidium goeringii",
+        "claim": "In plate confrontation assays against six phytopathogenic fungi (Colletotrichum truncatum, Fusarium solani, Fusarium oxysporum, Colletotrichum gloeosporioides, Monilinia fructicola, Cladosporium fulvum), 7-mm mycelial discs were cut by cork borer once revived PDA colonies reached two-thirds dish diameter; one central pathogen disc was surrounded by four endophytic discs positioned ~2 cm away (top, bottom, left, right) on fresh PDA at 28 °C, with pathogen-only plates as control and three replicates per treatment. When control colonies covered two-thirds of the plate, colony diameters (mm) were measured by the cross-hair method to compute Inhibition rate (%) = [(Diameter of control colony - Diameter of treated colony)/(Diameter of control colony - Diameter of fungal disc)] x 100.",
+        "locator": "xml:#sec2dot5-microorganisms-14-00758",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13119494/",
+        "title": "Biocontrol Efficiency of Endophytic Fungi Against Stem-Rot in Cymbidium goeringii",
+        "claim": "All experiments used at least three biological replicates and were analyzed in SPSS 19.0 using Duncan's Multiple Range Test for significant differences.",
+        "locator": "xml:#sec2dot9-microorganisms-14-00758",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Antagonistic suppression of radial mycelial colony expansion of a central phytopathogenic fungus confronted by four surrounding fungal discs on PDA.",
+    "readout": "Quantitative percentage mycelial growth inhibition (%) calculated from cross-hair colony diameters (mm) minus the 7-mm inoculum disc diameter relative to pathogen-only control plates (e.g., Trichoderma sp. Z3 achieved 95.33% against Cladosporium fulvum and 86.30% against F. oxysporum in sec3dot3).",
+    "unit": "%",
+    "interpretation": "Higher percentage inhibition relative to pathogen-only PDA controls indicates stronger in vitro suppression of pathogen radial colony expansion under four-point dual-culture confrontation; mechanistic attribution to antibiosis, volatile compounds, mycoparasitism, or resource competition requires secondary assays.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13119494/",
+        "title": "Biocontrol Efficiency of Endophytic Fungi Against Stem-Rot in Cymbidium goeringii",
+        "claim": "In plate confrontation assays against six phytopathogenic fungi (Colletotrichum truncatum, Fusarium solani, Fusarium oxysporum, Colletotrichum gloeosporioides, Monilinia fructicola, Cladosporium fulvum), 7-mm mycelial discs were cut by cork borer once revived PDA colonies reached two-thirds dish diameter; one central pathogen disc was surrounded by four endophytic discs positioned ~2 cm away (top, bottom, left, right) on fresh PDA at 28 °C, with pathogen-only plates as control and three replicates per treatment. When control colonies covered two-thirds of the plate, colony diameters (mm) were measured by the cross-hair method to compute Inhibition rate (%) = [(Diameter of control colony - Diameter of treated colony)/(Diameter of control colony - Diameter of fungal disc)] x 100.",
+        "locator": "xml:#sec2dot5-microorganisms-14-00758",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13119494/",
+        "title": "Biocontrol Efficiency of Endophytic Fungi Against Stem-Rot in Cymbidium goeringii",
+        "claim": "All five endophytic strains inhibited pathogenic fungal growth in vitro to varying degrees (Fig. 4a, Table 3): Z3 showed the strongest antagonism (95.33% against Cladosporium fulvum and 86.30% against F. oxysporum); DG4 and DG3 achieved prose-reported inhibition rates >70.14% against F. oxysporum, F. solani, M. fructicola, C. truncatum, and C. fulvum; CLG3 and CLG6 exhibited the weakest inhibition, exceeding 73.01% only against F. oxysporum.",
+        "locator": "xml:#sec3dot3-microorganisms-14-00758",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Pathogen-only PDA control plates inoculated solely with a central 7-mm pathogenic fungal mycelial disc (no surrounding endophytic discs) incubated at 28 °C in three replicates to establish uninhibited pathogen colony diameter and assay endpoint (two-thirds plate coverage).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13119494/",
+          "title": "Biocontrol Efficiency of Endophytic Fungi Against Stem-Rot in Cymbidium goeringii",
+          "claim": "In plate confrontation assays against six phytopathogenic fungi (Colletotrichum truncatum, Fusarium solani, Fusarium oxysporum, Colletotrichum gloeosporioides, Monilinia fructicola, Cladosporium fulvum), 7-mm mycelial discs were cut by cork borer once revived PDA colonies reached two-thirds dish diameter; one central pathogen disc was surrounded by four endophytic discs positioned ~2 cm away (top, bottom, left, right) on fresh PDA at 28 °C, with pathogen-only plates as control and three replicates per treatment. When control colonies covered two-thirds of the plate, colony diameters (mm) were measured by the cross-hair method to compute Inhibition rate (%) = [(Diameter of control colony - Diameter of treated colony)/(Diameter of control colony - Diameter of fungal disc)] x 100.",
+          "locator": "xml:#sec2dot5-microorganisms-14-00758",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO (commit 800c9d27913158efdf466edf2cd710dbf1ce893f) has no active phenotype class or object property for fungal-fungal dual-culture antagonism or radial mycelial growth inhibition; METPO:2000202 (produces) is withheld because unpartitioned co-culture does not isolate secreted metabolite production from space/nutrient competition or mycoparasitism."
+    },
+    {
+      "scope": "controls",
+      "reason": "No positive chemical fungicide or reference biocontrol strain control, no sterile blank PDA-plug surrounding-disc comparator, no non-antagonistic fungal strain control, and no uninoculated PDA sterility plate were reported for the plate confrontation assay in sec2dot5."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Petri dish diameter and PDA volume in sec2dot5, pathogen-specific incubation durations (days) to reach two-thirds control plate coverage, light/dark regime, colony margin age for cork-borer excision, raw colony diameters (mm), and inline full-table values within body sections (Table 3 resides in XML floats-group) are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T15:59:46Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/dual-culture-antifungal-antagonism-plate-assay/2026-12-10T155946Z-assay-microbio-curation-5dc1fb.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:39:04Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "history_file": "history/records/dual-culture-antifungal-antagonism-plate-assay/2026-12-10T163904Z-assay-microbio-curation-b85e15.yaml"
+    }
+  ]
+}

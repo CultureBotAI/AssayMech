@@ -1,0 +1,37 @@
+{
+  "source_id": "kalvelage-2011-pmc3247244",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s2c": {
+      "section_title": "15N labeling experiments",
+      "facts": [
+        "At Namibian (St. 206, 252) and Peruvian (printed 'St. 36, 44, 54 and 63' in prose vs 'M77-62' in Table 1) OMZ stations, 12-mL Exetainers (Labco) amended with 15NH4+ (+14NO2-), 15NO2- (+14NH4+), or 15NO3- (+14NO2-) were terminated at ~0, 6, 12, 24, and 48 h with saturated HgCl2 and analyzed for N2 isotopes by GC/IRMS (Fisons VG Optima); rates (nmol N L^-1 d^-1, Table 1) were taken from significant linear regressions without lag (p < 0.05, R^2 > 0.8), corrected for initial 15N mole fractions but not isotope dilution."
+      ]
+    },
+    "xml:#s2d": {
+      "section_title": "Oxygen sensitivity experiments",
+      "facts": [
+        "For O2-sensitivity assays, 250-mL serum bottles were He-purged ~15 min, topped up headspace-free, adjusted with air-saturated water (~3.5-12 uM O2 off Namibia; ~1.5-24 uM off Peru; plus He-purged anoxic control), amended with 15N/14N substrates and 84 uM ATU in extra ~11.5 uM O2 samples at St. 206/252, checked by Clark O2 micro-sensor (~0.5 uM LOD) or STOX sensor, and transferred to Exetainers (O2 monitored at every incubation time point at St. 206/252 only, vs initial time point only at remaining stations)."
+      ]
+    },
+    "xml:#s3c1": {
+      "section_title": "Distribution of anammox activity",
+      "facts": [
+        "15N14N (29N2) formed at all 6 Namibian depths (13-496 nmol N L^-1 d^-1) and 22 of 24 Peruvian depths (2.2-108 nmol N L^-1 d^-1, including St. 62; undetectable at St. 36 150 and 337 m) with no detectable 15N15N (30N2) in 15NO2- or 15NO3- incubations, attributing N2 loss to anammox rather than denitrification."
+      ]
+    },
+    "xml:#s3d1": {
+      "section_title": "Oxygen sensitivity of anammox",
+      "facts": [
+        "Anammox 15N14N rates showed significant linear negative correlations with O2 at St. 206 (15NH4+/15NO2-), St. 252 (15NH4+), St. 44, and St. 62 (r = -0.95 to -0.99, P < 0.05; open-ocean St. 36 180 m and St. 54 75 m dropped to zero by 2.8-4.0 uM; Table 2 shows St. 62 and anammox anoxic-control O2 readings of 0.5-2.0 uM), O2 drift averaged +/-0.44 uM over 0-48 h, and ATU addition did not substantially alter 15N14N formation at 11-12 uM O2 (78 +/- 7 vs 77 +/- 4 at St. 206; 179 +/- 7 vs 167 +/- 7 nmol N L^-1 d^-1 at St. 252)."
+      ]
+    },
+    "xml:#s4a": {
+      "section_title": "Oxygen sensitivity of anammox in OMZ waters",
+      "facts": [
+        "Table 3 reports O2 at 50% anammox rate reduction (1.9-16.0 uM across Namibian and Peruvian OMZs, estimated upper limit ~20 uM O2) and transposes in situ O2 between Namibian 15NO2- rows (St. 206 100 m printed 0.0 vs St. 252 105 m printed 2.1 uM)."
+      ]
+    }
+  }
+}

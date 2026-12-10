@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/cefoxitin-disk-diffusion-mrsa-screen-assay.yaml",
+    "slug": "cefoxitin-disk-diffusion-mrsa-screen-assay"
+  },
+  "session": {
+    "id": "2026-12-10T155826Z-assay-microbio-curation-99c428",
+    "timestamp": "2026-12-10T15:58:26Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "details": "Author Wave 3 operational microbiology characterization assay AssayMech:cefoxitin-disk-diffusion-mrsa-screen-assay (Cefoxitin 30 ug disc diffusion MRSA susceptibility screening assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC10920565/ and pinned METPO metadata."
+    }
+  ]
+}

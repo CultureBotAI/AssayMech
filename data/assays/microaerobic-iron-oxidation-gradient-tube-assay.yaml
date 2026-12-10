@@ -1,0 +1,151 @@
+{
+  "id": "AssayMech:microaerobic-iron-oxidation-gradient-tube-assay",
+  "name": "FeS-plug semi-solid gradient-tube microaerobic Fe(II) oxidation MPN assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Enumerate and enrich culturable microaerobic Fe(II)-oxidizing bacteria (FeOB) from environmental sediments by 4-fold serial-dilution MPN (three replicates) in semi-solid FeS-plug gradient tubes amended with 1:60 creek sediment extract (22 °C, 24 days, dark), scoring distinct rust-colored iron-oxide bands versus diffuse abiotic oxidation in uninoculated controls, with a modified two-overlayer or FeSO4-plug variant for 6-week Co, Ni, and Cd tolerance testing.",
+  "limitations": [
+    "All nested Methods, Results, and Discussion subheadings in PMC3866512 lack XML id attributes, so every section locator resolves to top-level xml:#s2, xml:#s3, or xml:#s4.",
+    "The gradient tubes were inoculated with mixed acid-mine-drainage creek sediments and amended with sterile-filtered sediment extract containing 26 mg L^-1 DOC and micromolar heavy metals, so pure-culture isolation and strict autotrophic energy conservation from Fe(II) alone are not established.",
+    "Basal gradient-tube mineral composition, gelling-agent concentration, overlayer pH, headspace gas composition, and MPN tube volumes are delegated to cited protocols (Emerson and Moyer 1997; Lüdecke et al. 2010), and incubation temperature/darkness are omitted for the 6-week metal-tolerance tubes.",
+    "Source-internal typographical and rounding discrepancies: s2 prints filter pore sizes verbatim as '0.45 μM pre-filter followed by a 0.2 μM filter' (molar symbol instead of micrometer μm), and s3 reports maximum ICP-MS-measured dissolved metal concentrations supporting FeOB growth as 34.45 mM Co, 24.01 mM Ni, and 1.32 mM Cd whereas s4 rounds them to 35 mM Co, 24 mM Ni, and 1.3 mM Cd, and s3 notes that sorption to agarose or iron oxides lowers dissolved metal bioavailability below nominal amendments.",
+    "This record defines an operational microaerobic Fe(II)-oxidation gradient-tube assay and assigns no iron-oxidation or metal-tolerance outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3866512/",
+      "title": "Surprising abundance of Gallionella-related iron oxidizers in creek sediments at pH 4.4 or at high heavy metal concentrations",
+      "claim": "Culturable microaerobic FeOB from creek sediments were enumerated by 4-fold serial-dilution MPN (three replicates in sterile 0.7% NaCl) in FeS-plug semi-solid gradient tubes amended 1:60 with sterile-filtered sediment extract (26 mg L^-1 DOC), incubated at 22 °C for 24 days in the dark, and scored positive for a distinct rust-colored band versus diffuse oxidation in uninoculated controls (De Man 1983 tables); metal-tolerance gradient tubes used two overlayers (1 mL metal-free + 5 mL CoCl2/NiCl2) on FeS or one CdCl2 overlayer on a 30 mM FeSO4 plug (0.5-50 mM, 10^-1 R3 inoculum, 4-fold with two uninoculated controls each, 6 weeks) with ICP-MS dissolved-metal verification after 3,000 x g centrifugation and filtration (printed verbatim as '0.45 μM' and '0.2 μM').",
+      "locator": "xml:#s2",
+      "source_license": "CC-BY-3.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3866512/",
+      "title": "Surprising abundance of Gallionella-related iron oxidizers in creek sediments at pH 4.4 or at high heavy metal concentrations",
+      "claim": "Cultured microaerobic FeOB MPN abundances fell within 10^4-10^5 cells per g wet wt (95% certainty ranges: R1, 0.2-4.8 x 10^4; R2, 0.2-4.8 x 10^5; R3, 0.4-8.9 x 10^4 cells per g wet wt); in metal-amended gradient tubes from pH 6.3 R3 sediment, distinct rust-colored iron-oxide rings formed up to nominal 50 mM Co, 50 mM Ni, and 10 mM Cd, corresponding to ICP-MS-measured dissolved concentrations in uninoculated controls of 34.45 mM Co, 24.01 mM Ni, and 1.32 mM Cd.",
+      "locator": "xml:#s3",
+      "source_license": "CC-BY-3.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3866512/",
+      "title": "Surprising abundance of Gallionella-related iron oxidizers in creek sediments at pH 4.4 or at high heavy metal concentrations",
+      "claim": "Discussion summarizes R3 microaerobic FeOB gradient-tube metal tolerance as rounded dissolved concentrations of 35 mM Co, 24 mM Ni, and 1.3 mM Cd, emphasizing that dissolved concentrations represent the biologically relevant exposure.",
+      "locator": "xml:#s4",
+      "source_license": "CC-BY-3.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000016",
+      "term_name": "oxidizes",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO oxidizes captures microaerobic microbial Fe(II) oxidation detected as a distinct rust-colored iron-oxide band in FeS- or FeSO4-plug semi-solid gradient tubes relative to diffuse abiotic oxidation in uninoculated controls.",
+          "locator": "/graphs/0/nodes/1471",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "For MPN enumeration, prepare 4-fold serial dilutions of creek sediment in sterile 0.7% NaCl (three replicates) and inoculate into FeS-plug semi-solid gradient tubes (Emerson and Moyer 1997; Lüdecke et al. 2010) amended 1:60 with sterile-filtered creek sediment extract (1:5 sediment in ultra-pure water, mixed 10 min, centrifuged 5 min at 2,700 x g; 26 mg L^-1 DOC), incubating at 22 °C for 24 days in the dark alongside uninoculated controls and computing MPN with 95% confidence limits from De Man (1983) tables (s2). For metal-tolerance testing, pour 1 mL metal-free overlayer atop the FeS plug followed by 5 mL CoCl2- or NiCl2-containing overlayer (or a single CdCl2-containing overlayer over a 30 mM FeSO4 plug instead of FeS) across 0.5, 1.0, 5.0, 10, or 50 mM metal salt, inoculate with a 10^-1 R3 sediment dilution in 0.7% NaCl (4-fold with two uninoculated controls each), incubate 6 weeks, and verify dissolved Co, Ni, and Cd in uninoculated overlayers within 24 h by centrifugation (3,000 x g, 10 min), sequential filtration, nitric-acid acidification, and ICP-MS (s2).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3866512/",
+        "title": "Surprising abundance of Gallionella-related iron oxidizers in creek sediments at pH 4.4 or at high heavy metal concentrations",
+        "claim": "Culturable microaerobic FeOB from creek sediments were enumerated by 4-fold serial-dilution MPN (three replicates in sterile 0.7% NaCl) in FeS-plug semi-solid gradient tubes amended 1:60 with sterile-filtered sediment extract (26 mg L^-1 DOC), incubated at 22 °C for 24 days in the dark, and scored positive for a distinct rust-colored band versus diffuse oxidation in uninoculated controls (De Man 1983 tables); metal-tolerance gradient tubes used two overlayers (1 mL metal-free + 5 mL CoCl2/NiCl2) on FeS or one CdCl2 overlayer on a 30 mM FeSO4 plug (0.5-50 mM, 10^-1 R3 inoculum, 4-fold with two uninoculated controls each, 6 weeks) with ICP-MS dissolved-metal verification after 3,000 x g centrifugation and filtration (printed verbatim as '0.45 μM' and '0.2 μM').",
+        "locator": "xml:#s2",
+        "source_license": "CC-BY-3.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Microaerobic microbial Fe(II) oxidation forming a localized rust-colored iron-oxide band at the opposing Fe(II)/O2 gradient in semi-solid tubes, quantified as culturable MPN abundance (and maximum tolerated nominal and dissolved Co, Ni, or Cd concentrations in metal-amended tubes).",
+    "readout": "Qualitative visual scoring of a distinct rust-colored iron-oxide band (or rust-colored ring of iron oxides) versus diffuse abiotic iron oxidation in uninoculated controls, converted via standard De Man (1983) MPN tables into 95% certainty abundance ranges in cells per g wet wt (and maximum tolerated dissolved metal concentrations in mM by ICP-MS).",
+    "unit": "cells per g wet wt",
+    "interpretation": "Formation of a sharp, localized rust-colored iron-oxide band distinct from diffuse abiotic oxidation in paired uninoculated tubes indicates biological microaerobic Fe(II) oxidation in that dilution or metal treatment; MPN values reflect culturable FeOB under the specific gradient-tube chemistry and sediment-extract amendment and do not exclude co-occurring non-FeOB taxa.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3866512/",
+        "title": "Surprising abundance of Gallionella-related iron oxidizers in creek sediments at pH 4.4 or at high heavy metal concentrations",
+        "claim": "Culturable microaerobic FeOB from creek sediments were enumerated by 4-fold serial-dilution MPN (three replicates in sterile 0.7% NaCl) in FeS-plug semi-solid gradient tubes amended 1:60 with sterile-filtered sediment extract (26 mg L^-1 DOC), incubated at 22 °C for 24 days in the dark, and scored positive for a distinct rust-colored band versus diffuse oxidation in uninoculated controls (De Man 1983 tables); metal-tolerance gradient tubes used two overlayers (1 mL metal-free + 5 mL CoCl2/NiCl2) on FeS or one CdCl2 overlayer on a 30 mM FeSO4 plug (0.5-50 mM, 10^-1 R3 inoculum, 4-fold with two uninoculated controls each, 6 weeks) with ICP-MS dissolved-metal verification after 3,000 x g centrifugation and filtration (printed verbatim as '0.45 μM' and '0.2 μM').",
+        "locator": "xml:#s2",
+        "source_license": "CC-BY-3.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3866512/",
+        "title": "Surprising abundance of Gallionella-related iron oxidizers in creek sediments at pH 4.4 or at high heavy metal concentrations",
+        "claim": "Cultured microaerobic FeOB MPN abundances fell within 10^4-10^5 cells per g wet wt (95% certainty ranges: R1, 0.2-4.8 x 10^4; R2, 0.2-4.8 x 10^5; R3, 0.4-8.9 x 10^4 cells per g wet wt); in metal-amended gradient tubes from pH 6.3 R3 sediment, distinct rust-colored iron-oxide rings formed up to nominal 50 mM Co, 50 mM Ni, and 10 mM Cd, corresponding to ICP-MS-measured dissolved concentrations in uninoculated controls of 34.45 mM Co, 24.01 mM Ni, and 1.32 mM Cd.",
+        "locator": "xml:#s3",
+        "source_license": "CC-BY-3.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3866512/",
+        "title": "Surprising abundance of Gallionella-related iron oxidizers in creek sediments at pH 4.4 or at high heavy metal concentrations",
+        "claim": "Discussion summarizes R3 microaerobic FeOB gradient-tube metal tolerance as rounded dissolved concentrations of 35 mM Co, 24 mM Ni, and 1.3 mM Cd, emphasizing that dissolved concentrations represent the biologically relevant exposure.",
+        "locator": "xml:#s4",
+        "source_license": "CC-BY-3.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Uninoculated gradient-tube controls incubated in parallel for MPN enumeration (distinguishing diffuse abiotic iron oxidation from a distinct microbial rust-colored band) and for metal-tolerance assays (two uninoculated tubes per metal concentration, also sampled within 24 h for ICP-MS quantification of dissolved Co, Ni, and Cd).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3866512/",
+          "title": "Surprising abundance of Gallionella-related iron oxidizers in creek sediments at pH 4.4 or at high heavy metal concentrations",
+          "claim": "Culturable microaerobic FeOB from creek sediments were enumerated by 4-fold serial-dilution MPN (three replicates in sterile 0.7% NaCl) in FeS-plug semi-solid gradient tubes amended 1:60 with sterile-filtered sediment extract (26 mg L^-1 DOC), incubated at 22 °C for 24 days in the dark, and scored positive for a distinct rust-colored band versus diffuse oxidation in uninoculated controls (De Man 1983 tables); metal-tolerance gradient tubes used two overlayers (1 mL metal-free + 5 mL CoCl2/NiCl2) on FeS or one CdCl2 overlayer on a 30 mM FeSO4 plug (0.5-50 mM, 10^-1 R3 inoculum, 4-fold with two uninoculated controls each, 6 weeks) with ICP-MS dissolved-metal verification after 3,000 x g centrifugation and filtration (printed verbatim as '0.45 μM' and '0.2 μM').",
+          "locator": "xml:#s2",
+          "source_license": "CC-BY-3.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3866512/",
+          "title": "Surprising abundance of Gallionella-related iron oxidizers in creek sediments at pH 4.4 or at high heavy metal concentrations",
+          "claim": "Cultured microaerobic FeOB MPN abundances fell within 10^4-10^5 cells per g wet wt (95% certainty ranges: R1, 0.2-4.8 x 10^4; R2, 0.2-4.8 x 10^5; R3, 0.4-8.9 x 10^4 cells per g wet wt); in metal-amended gradient tubes from pH 6.3 R3 sediment, distinct rust-colored iron-oxide rings formed up to nominal 50 mM Co, 50 mM Ni, and 10 mM Cd, corresponding to ICP-MS-measured dissolved concentrations in uninoculated controls of 34.45 mM Co, 24.01 mM Ni, and 1.32 mM Cd.",
+          "locator": "xml:#s3",
+          "source_license": "CC-BY-3.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No pure-culture positive FeOB reference strain, heat-killed sediment abiotic sorption control, or non-iron-oxidizing negative bacterial control was included in the gradient-tube MPN or metal-tolerance assays."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Basal gradient-tube mineral formulation, agarose concentration, overlayer pH, headspace gas composition, MPN tube volume, serial-dilution depth, inoculation volume, and incubation temperature/darkness for the 6-week metal-tolerance tubes are omitted from s2; filter pore sizes are printed verbatim as '0.45 μM' and '0.2 μM' rather than micrometers."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T16:01:33Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/microaerobic-iron-oxidation-gradient-tube-assay/2026-12-10T160133Z-assay-microbio-curation-ee75de.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:40:21Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "history_file": "history/records/microaerobic-iron-oxidation-gradient-tube-assay/2026-12-10T164021Z-assay-microbio-curation-24fa4e.yaml"
+    }
+  ]
+}

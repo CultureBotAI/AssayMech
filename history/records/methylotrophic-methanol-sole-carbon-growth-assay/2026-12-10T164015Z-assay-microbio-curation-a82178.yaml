@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/methylotrophic-methanol-sole-carbon-growth-assay.yaml",
+    "slug": "methylotrophic-methanol-sole-carbon-growth-assay"
+  },
+  "session": {
+    "id": "2026-12-10T164015Z-assay-microbio-curation-a82178",
+    "timestamp": "2026-12-10T16:40:15Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "details": "Remediate confirmed independent adversarial review findings on Wave 3 record methylotrophic-methanol-sole-carbon-growth-assay: fixed sub-field evidence locator bindings, removed cross-section bleeds and unverified dispersion/reagent wording, retained missing source sections (S0003/Sec13/s4-10), narrowed METPO:2000043 scope on methylotrophic-methanol-sole-carbon-growth-assay, and synchronized source projections and catalogue SHA-256 digests."
+    }
+  ]
+}

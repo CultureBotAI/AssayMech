@@ -1,0 +1,37 @@
+{
+  "source_id": "ji-2026-pmc13119494",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13119494/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec2dot2-microorganisms-14-00758": {
+      "section_title": "2.2. Isolation and Identification of Endophytic Fungi from C. goeringii",
+      "facts": [
+        "Endophytic fungal strains were isolated from surface-sterilized Cymbidium goeringii root segments on 9-cm diameter PDA Petri dishes at 28 °C, maintained on PDA slants, and identified morphologically and by ITS1/ITS4 rDNA sequencing."
+      ]
+    },
+    "xml:#sec2dot5-microorganisms-14-00758": {
+      "section_title": "2.5. Plate Confrontation Assays",
+      "facts": [
+        "In plate confrontation assays against six phytopathogenic fungi (Colletotrichum truncatum, Fusarium solani, Fusarium oxysporum, Colletotrichum gloeosporioides, Monilinia fructicola, Cladosporium fulvum), 7-mm mycelial discs were cut by cork borer once revived PDA colonies reached two-thirds dish diameter; one central pathogen disc was surrounded by four endophytic discs positioned ~2 cm away (top, bottom, left, right) on fresh PDA at 28 °C, with pathogen-only plates as control and three replicates per treatment. When control colonies covered two-thirds of the plate, colony diameters (mm) were measured by the cross-hair method to compute Inhibition rate (%) = [(Diameter of control colony - Diameter of treated colony)/(Diameter of control colony - Diameter of fungal disc)] x 100."
+      ]
+    },
+    "xml:#sec2dot9-microorganisms-14-00758": {
+      "section_title": "2.9. Statistical Analysis",
+      "facts": [
+        "All experiments used at least three biological replicates and were analyzed in SPSS 19.0 using Duncan's Multiple Range Test for significant differences."
+      ]
+    },
+    "xml:#sec3dot1-microorganisms-14-00758": {
+      "section_title": "3.1. Isolation and Identification of Endophytic Fungi from C. goeringii",
+      "facts": [
+        "The five isolated endophytic fungi grown on 9-cm PDA dishes at 28 °C were phylogenetically assigned as DG3 (Bjerkandera sp.), DG4 (Cylindrocarpon sp.), CLG3 (Talaromyces sp.), CLG6 (Clonostachys sp.), and Z3 (Trichoderma sp.)."
+      ]
+    },
+    "xml:#sec3dot3-microorganisms-14-00758": {
+      "section_title": "3.3. Antimicrobial Effects of Five Endophytic Fungal Strains In Vitro and In Vivo",
+      "facts": [
+        "All five endophytic strains inhibited pathogenic fungal growth in vitro to varying degrees (Fig. 4a, Table 3): Z3 showed the strongest antagonism (95.33% against Cladosporium fulvum and 86.30% against F. oxysporum); DG4 and DG3 achieved prose-reported inhibition rates >70.14% against F. oxysporum, F. solani, M. fructicola, C. truncatum, and C. fulvum; CLG3 and CLG6 exhibited the weakest inhibition, exceeding 73.01% only against F. oxysporum."
+      ]
+    }
+  }
+}

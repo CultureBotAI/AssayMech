@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/hoechst-33342-polyphosphate-fluorometric-assay.yaml",
+    "slug": "hoechst-33342-polyphosphate-fluorometric-assay"
+  },
+  "session": {
+    "id": "2026-12-10T160047Z-assay-microbio-curation-b404f6",
+    "timestamp": "2026-12-10T16:00:47Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "details": "Author Wave 3 operational microbiology characterization assay AssayMech:hoechst-33342-polyphosphate-fluorometric-assay (Hoechst 33342 (NucBlue) 96-well fluorometric intracellular polyphosphate assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC12632274/ and pinned METPO metadata."
+    }
+  ]
+}

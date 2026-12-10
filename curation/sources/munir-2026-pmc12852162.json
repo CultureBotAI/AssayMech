@@ -1,0 +1,37 @@
+{
+  "source_id": "munir-2026-pmc12852162",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12852162/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#Sec13": {
+      "section_title": "Validation of CRISPRi system",
+      "facts": [
+        "Wood-Ljungdahl pathway converts CO2/CO or CO2/H2 into acetyl-CoA for synthesis of main products (acetate and ethanol) and biomass; CRISPRi knockdowns of fdhA, hytC, and hytE (printed 'hytE1' in Fig. 2 caption) were compared against pMTL-IPL12-Control under PETC[CO/CO2], PETC[CO2/H2], and PETC[Fructose] (representative of three replicates)."
+      ]
+    },
+    "xml:#Sec14": {
+      "section_title": "The application of CRISPRi system in the carbon anabolic metabolism pathway",
+      "facts": [
+        "Growth curves and acetate and ethanol product concentrations (raw g/l and OD600-normalized g·l^-1·OD600^-1; cultured in triplicate) were quantified for pfor1, pfor2, aor1, aor2, gap1, and gap2 CRISPRi knockdowns vs control under CO2/CO, CO2/H2, and fructose, with control ethanol reaching 1 g/l in Fig. 5 and knockdown strains shifting biomass-normalized flux toward higher acetate and lower ethanol (Fig. 6)."
+      ]
+    },
+    "xml:#Sec3": {
+      "section_title": "Bacterial strains and growth conditions",
+      "facts": [
+        "C. ljungdahlii DSM 13528 and derived strains were maintained anaerobically in YTF medium in a COY anaerobic chamber at 37 °C; autotrophic fermentation used modified PETC medium (Leang et al. 2013) with 80% CO / 20% CO2 (PETC[CO/CO2]) or 25% CO2 / 75% H2 (PETC[CO2/H2]) pressurized to 0.2 MPa (vs 5 g/l fructose for heterotrophic growth), with 5 ug/ml clarithromycin when needed."
+      ]
+    },
+    "xml:#Sec7": {
+      "section_title": "Fermentation",
+      "facts": [
+        "Autotrophic fermentations used 50 ml PETC medium in 260-ml serum bottles pressurized to 0.2 MPa with CO/CO2 or CO2/H2, supplemented with 5 ug/ml clarithromycin and 10 ng/ml aTc, inoculated with substrate-adapted mid-log cultures at OD600 = 0.01 alongside pMTL-Tet3n0-Control or pMTL-IPL12-Control strains, incubated overnight at 37 °C then shaken at 100 rpm for 5-7 days with 12-h (exponential) or 24-h sampling."
+      ]
+    },
+    "xml:#Sec8": {
+      "section_title": "Product quantification",
+      "facts": [
+        "Centrifuged culture supernatants (1 ml) were 0.22-um syringe-filtered and 10 uL injected onto an Agilent 1200 HPLC (HPX-87H 300 x 7.8 mm column at 40 °C, RID 1 A detector, 5 mM H2SO4 at 0.6 ml/min) calibrated with pure compounds, reporting titers in g/l and biomass-normalized g·l^-1·OD600^-1."
+      ]
+    }
+  }
+}

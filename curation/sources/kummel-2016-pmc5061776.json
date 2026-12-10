@@ -1,0 +1,19 @@
+{
+  "source_id": "kummel-2016-pmc5061776",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5061776/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s2": {
+      "section_title": "Materials and methods",
+      "facts": [
+        "Presumptive CPS and CNS colonies from Baird-Parker and Columbia 5% sheep blood agar were subcultivated on Tryptone Soya Agar supplemented with 6% yeast [sic] (Oxoid) for 24-48 h at 37 °C; CPS colonies were tested for bound coagulase (clumping factor) by slide coagulase test on sterile microscope slides and free coagulase by ISO 6888-1 (1999) tube coagulase test with Oxoid rabbit plasma, with S. aureus confirmed by nuc PCR and FTIR."
+      ]
+    },
+    "xml:#s3": {
+      "section_title": "Results",
+      "facts": [
+        "Of 313 presumptive Staphylococcus isolates, 187 (60%) were assigned to S. aureus (nuc-PCR and FTIR confirmed); among 178 reported S. aureus strains (9 fewer than 187), 73.60% were clumping-factor positive and 26.40% negative, 91.01% were free-coagulase positive and 8.99% negative, and 5.62% were negative in both tests."
+      ]
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": "AssayMech:zinc-oxide-agar-solubilization-plate-assay",
+  "name": "Insoluble zinc oxide (ZnO) agar halo-clearance solubilization index assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Screen microbial mobilization of insoluble zinc oxide (1 g/L ZnO) on pH 7.0 glucose-ammonium mineral agar after 7 days at 30 °C by measuring clear-halo formation around central colonies and calculating the dimensionless zinc solubilization index (SI = [colony diameter + halo zone diameter] / colony diameter).",
+  "limitations": [
+    "Clear-halo formation on solid ZnO agar provides only a semi-quantitative screening index (SI) and does not directly quantify dissolved Zn2+ concentration (e.g., via ICP-OES/AAS) or identify whether dissolution is mediated by organic-acid acidification, proton extrusion, or siderophore/ligand chelation.",
+    "Source-internal methodological omissions: unlike biofilm (40 replicates), motility (5 replicates), IAA (5 replicates), and siderophore (5 replicates) tests in s4-2, the replicate count for zinc solubilization is omitted despite s2-3 reporting 1.48 +/- 0.1 (dispersion metric — SD vs SEM — unstated); additionally, s4-2 states 'buffered to pH 7.0' without naming the buffer (which can strongly alter acid-mediated ZnO dissolution).",
+    "The reported formula '(colony diameter + halo zone diameter) / colony diameter' is ambiguous unless 'halo zone diameter' is explicitly defined as annular clearance width rather than total clearance diameter, and only a single endophytic strain (Priestia megaterium B1) was assayed.",
+    "This record defines an operational zinc-solubilization agar plate assay and assigns no zinc-solubilization outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11302069/",
+      "title": "Comparative genomic analysis of strain Priestia megaterium B1 reveals conserved potential for adaptation to endophytism and plant growth promotion",
+      "claim": "Zinc solubilization agar (g/L: glucose 10.0, (NH4)2SO4 1.0, KCl 0.2, K2HPO4 0.1, MgSO4 0.2, ZnO 1, agar 15 in 1,000 mL distilled water, buffered to pH 7.0) was center-inoculated from an overnight culture of B1 and incubated 7 days at 30 °C, expressing halo clearance as zinc SI = (colony diameter + halo zone diameter) / colony diameter.",
+      "locator": "xml:#s4-2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11302069/",
+      "title": "Comparative genomic analysis of strain Priestia megaterium B1 reveals conserved potential for adaptation to endophytism and plant growth promotion",
+      "claim": "Priestia megaterium B1 tested positive for zinc solubilization (Fig. S3C) with a zinc SI of 1.48 +/- 0.1.",
+      "locator": "xml:#s2-3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11302069/",
+      "title": "Comparative genomic analysis of strain Priestia megaterium B1 reveals conserved potential for adaptation to endophytism and plant growth promotion",
+      "claim": "Discussion notes B1's ZnO solubilization possibly proceeds through siderophore and/or organic acid production.",
+      "locator": "xml:#s3-2",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Prepare zinc solubilization agar (g/L: glucose 10.0, (NH4)2SO4 1.0, KCl 0.2, K2HPO4 0.1, MgSO4 0.2, ZnO 1, BD agar 15 in 1,000 mL distilled water, buffered to pH 7.0), inoculate the center of the agar plate from an overnight bacterial culture, incubate at 30 °C for 7 days, observe clear halo formation surrounding the colony, and calculate zinc solubilization index (SI) as (colony diameter + halo zone diameter) / colony diameter (s4-2).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11302069/",
+        "title": "Comparative genomic analysis of strain Priestia megaterium B1 reveals conserved potential for adaptation to endophytism and plant growth promotion",
+        "claim": "Zinc solubilization agar (g/L: glucose 10.0, (NH4)2SO4 1.0, KCl 0.2, K2HPO4 0.1, MgSO4 0.2, ZnO 1, agar 15 in 1,000 mL distilled water, buffered to pH 7.0) was center-inoculated from an overnight culture of B1 and incubated 7 days at 30 °C, expressing halo clearance as zinc SI = (colony diameter + halo zone diameter) / colony diameter.",
+        "locator": "xml:#s4-2",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Microbial dissolution of insoluble particulate zinc oxide (ZnO) suspended in solid mineral agar around growing colonies.",
+    "readout": "Qualitative presence of a clear halo surrounding the bacterial colony and dimensionless zinc solubilization index (SI = [colony diameter + halo zone diameter] / colony diameter; e.g., 1.48 +/- 0.1 for Priestia megaterium B1 in s2-3).",
+    "interpretation": "A visible translucent clearing zone around the colony (SI > 1) indicates presumptive solubilization of insoluble ZnO under the tested glucose-mineral agar conditions; mechanistic attribution (organic acid acidification vs chelation) and dissolved zinc yield require liquid-culture chemical quantification.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11302069/",
+        "title": "Comparative genomic analysis of strain Priestia megaterium B1 reveals conserved potential for adaptation to endophytism and plant growth promotion",
+        "claim": "Zinc solubilization agar (g/L: glucose 10.0, (NH4)2SO4 1.0, KCl 0.2, K2HPO4 0.1, MgSO4 0.2, ZnO 1, agar 15 in 1,000 mL distilled water, buffered to pH 7.0) was center-inoculated from an overnight culture of B1 and incubated 7 days at 30 °C, expressing halo clearance as zinc SI = (colony diameter + halo zone diameter) / colony diameter.",
+        "locator": "xml:#s4-2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11302069/",
+        "title": "Comparative genomic analysis of strain Priestia megaterium B1 reveals conserved potential for adaptation to endophytism and plant growth promotion",
+        "claim": "Priestia megaterium B1 tested positive for zinc solubilization (Fig. S3C) with a zinc SI of 1.48 +/- 0.1.",
+        "locator": "xml:#s2-3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11302069/",
+        "title": "Comparative genomic analysis of strain Priestia megaterium B1 reveals conserved potential for adaptation to endophytism and plant growth promotion",
+        "claim": "Discussion notes B1's ZnO solubilization possibly proceeds through siderophore and/or organic acid production.",
+        "locator": "xml:#s3-2",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No non-solubilizing negative-control bacterial strain, no positive-control zinc-solubilizing strain, and no uninoculated ZnO agar plate blank are reported in s4-2 or s2-3."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Replicate plate count (omitted despite +/- 0.1 dispersion reported in s2-3 (SD vs SEM unstated)), buffer reagent identity/concentration for 'buffered to pH 7.0', overnight culture medium, inoculum volume/OD600 and spotting method, ZnO supplier/particle size, and geometric definition of 'halo zone diameter' in the SI equation are omitted from s4-2."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO contains no active phenotype class or object property for insoluble inorganic zinc oxide (ZnO) mineral solubilization (distinct from METPO:1007074 metal tolerance)."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T16:04:10Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/zinc-oxide-agar-solubilization-plate-assay/2026-12-10T160410Z-assay-microbio-curation-790d84.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:41:49Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "history_file": "history/records/zinc-oxide-agar-solubilization-plate-assay/2026-12-10T164149Z-assay-microbio-curation-94a4f8.yaml"
+    }
+  ]
+}

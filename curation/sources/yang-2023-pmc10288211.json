@@ -1,0 +1,97 @@
+{
+  "source_id": "yang-2023-pmc10288211",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec1": {
+      "section_title": "Introduction",
+      "facts": [
+        "Introduces viability PCR combining PMA with qPCR/ddPCR to exclude dead-cell DNA (misprinting 'propidium iodide (PMA)' once in background text)."
+      ]
+    },
+    "xml:#sec10": {
+      "section_title": "Enumeration of Vibrio cholerae at different proportions of viable bacteria",
+      "facts": [
+        "Live and heat-killed V. cholerae suspensions (constant 1.53 x 10^5 CFU/mL total) were mixed at 0, 5, 10, 25, 50, and 100% live proportions (300 uL after 5 min at 37 °C), PMA-treated, and assayed by ddPCR and qPCR in three independent replicates."
+      ]
+    },
+    "xml:#sec11": {
+      "section_title": "Evaluation of quantitative detection of Vibrio cholerae in spiked seawater samples",
+      "facts": [
+        "Spiked artificial seawater (40 g/L sea salt, 0.22 um filtered; 1.53 x 10^2 to 1.53 x 10^6 CFU/mL) and 25 simulated seawater samples (16 positive described as 12 single-target and 4 three-target, plus 9 negative) were tested by PMA-triplex ddPCR and single-target qPCR in three independent replicates."
+      ]
+    },
+    "xml:#sec14": {
+      "section_title": "The basic performance of qPCR, singleplex ddPCR, and triplex ddPCR",
+      "facts": [
+        "Table 2 reports linear dynamic ranges for qPCR (30 fg/uL to 3.0 ng/uL, R^2 = 0.995-0.998) and ddPCR (3.0 fg/uL to 300 pg/uL, R^2 = 0.991-0.999, copies/uL), with ddPCR droplet saturation (>ULOD) at 3.0 ng/uL DNA."
+      ]
+    },
+    "xml:#sec16": {
+      "section_title": "The optimal concentration and light exposure time of PMA treatment",
+      "facts": [
+        "Optimal PMA conditions were 20 uM PMA (plateauing dead-cell ΔCt while keeping live-cell ΔCt at 0-0.69 vs >1.0 above 20 uM) and 20 min exposure to a 650 W halogen lamp (Fig. 2)."
+      ]
+    },
+    "xml:#sec17": {
+      "section_title": "Performance of PMA-triplex ddPCR and PMA-qPCR to detect Vibrio cholerae under pure culture conditions",
+      "facts": [
+        "In pure culture, PMA-triplex ddPCR achieved LODs of 127.91 CFU/mL (O1), 120.23 CFU/mL (O139), and 1.5 copies/reaction (ctxA) with zero positive droplets in negative controls and non-target strains, versus ~10^3 CFU/mL for PMA-qPCR (Fig. 3)."
+      ]
+    },
+    "xml:#sec18": {
+      "section_title": "Validation of the ability of ddPCR to detect viable cells",
+      "facts": [
+        "Across 0-100% viable-cell mixtures, PMA-triplex ddPCR counts did not differ significantly from plate counting whereas untreated qPCR remained invariant to live-cell proportion (Fig. 3J,K)."
+      ]
+    },
+    "xml:#sec19": {
+      "section_title": "Performance of PMA-ddPCR to detect spiked seawater samples",
+      "facts": [
+        "In spiked artificial seawater, PMA-triplex ddPCR LODs were 150.66 CFU/mL (O1), 147.57 CFU/mL (O139), and 2 copies/reaction (ctxA), achieving 100% sensitivity (16/16, here called double-target or triple-target) and 100% specificity (9/9) vs 50.0% (8/16) sensitivity for single-target qPCR."
+      ]
+    },
+    "xml:#sec20": {
+      "section_title": "Discussion",
+      "facts": [
+        "Discussion notes seawater salinity/turbidity effects, droplet saturation above 10^7 CFU/mL requiring dilution, and prints '650 nm halogen lamp' for the 20 min photoactivation step."
+      ]
+    },
+    "xml:#sec3": {
+      "section_title": "Bacterial culture and preparation of live/dead bacterial suspension",
+      "facts": [
+        "Overnight LB cultures (37 °C, 180 rpm) were pelleted (6,000 x g, 3 min), washed twice with PBS, adjusted to 0.5 McFarland (~1.5 x 10^8 CFU/mL), and split into viable versus heat-killed (95 °C, 15 min) aliquots verified by absence of colonies after plating 500 uL in triplicate on nutrient agar (37 °C, 48 h)."
+      ]
+    },
+    "xml:#sec4": {
+      "section_title": "Genomic DNA extraction",
+      "facts": [
+        "Genomic DNA from 300 uL bacterial suspensions was extracted with a Qiagen bacterial genomic DNA kit and eluted in 70 uL TE buffer."
+      ]
+    },
+    "xml:#sec6": {
+      "section_title": "Quantitative real-time PCR",
+      "facts": [
+        "Singleplex TaqMan qPCR (20 uL, PerfeCTa qPCR ThoughMix [sic], 0.4 uM primers, 0.2 uM probe, 2 uL DNA) ran on CFX 96 (95 °C 5 min; 40 cycles 95 °C 15 s, 58 °C 45 s; positive Ct < 35; 3 independent replicates)."
+      ]
+    },
+    "xml:#sec7": {
+      "section_title": "ddPCR",
+      "facts": [
+        "Singleplex and triplex ddPCR (25 uL, PerfeCTa qPCR ThoughMix [sic], 1.0 uM primers, 0.25 uM rfb O1/O139 probes, 0.4 uM ctxA probe, 2 uL DNA) ran on the Stilla Naica Sapphire Chip system (FAM/VIC/Cy5; 94 °C 5 min; 45 cycles 94 °C 15 s, 58 °C 45 s; 3 independent replicates)."
+      ]
+    },
+    "xml:#sec8": {
+      "section_title": "Optimization of PMA treatment conditions",
+      "facts": [
+        "PMA optimization tested 0-40 uM PMA (from 1.0 mM working stock of 20 mM Biotium PMA) on 300 uL live and heat-killed (95 °C, 10 min) suspensions (1.53 x 10^2 and 1.53 x 10^5 CFU/mL) with 15 min dark incubation and 0-30 min exposure to a 650 W halogen lamp on ice (3 independent replicates)."
+      ]
+    },
+    "xml:#sec9": {
+      "section_title": "Sensitivity and specificity of PMA-triplex ddPCR",
+      "facts": [
+        "Sensitivity and specificity testing used V. cholerae O1/O139 dilutions (1.53 x 10^1 to 1.53 x 10^6 CFU/mL), ctxA DNA dilutions (0.1 fg/uL to 10.0 pg/uL), 30 DNase-free water blanks for LOB (NCCLS EP17-A), low-level samples for LOD, and 17 non-target bacterial DNA controls (0.1 ng/uL)."
+      ]
+    }
+  }
+}

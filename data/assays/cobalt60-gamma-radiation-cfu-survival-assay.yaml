@@ -1,0 +1,204 @@
+{
+  "id": "AssayMech:cobalt60-gamma-radiation-cfu-survival-assay",
+  "name": "Cobalt-60 gamma ionizing radiation CFU survival and D10 assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify microbial ionizing gamma-radiation survival by exposing 100 uL aqueous cell suspensions (10^8 cells/mL in cold water in PCR tubes, three biological replicates per dose) to 0, 500, 1000, and 1500 Gy from a Cobalt-60 source (~22.7 Gy/min), plating each biological replicate onto two YPD agar plates for relative CFU enumeration, and deriving the D10 dose (Gy) reducing survival to 10%.",
+  "limitations": [
+    "Post-irradiation YPD colony-forming unit (CFU) enumeration measures culturable survival after acute Cobalt-60 gamma exposure in cold-water suspension and does not separate DNA double-strand-break repair, DHN-melanin shielding, or carotenoid radioprotection (Sec17), nor detect viable-but-nonculturable cells.",
+    "No external radiation-sensitive or radiation-resistant reference organism was irradiated concurrently in the same Cobalt-60 run (comparisons to Exophiala lecanii-corni D10 ~1000 Gy and E. dermatitidis D10 ~3000 Gy in Sec17 rely solely on cited literature), and no EvPks1 genetic complementation control or uninoculated YPD sterility plate is reported.",
+    "Source-internal discrepancies: (1) within the same stress-assay pairing, Sec7 states UV-C doses of 0, 25, 50, or 75 mJ/cm^2 whereas Sec17 states 5-75 mJ/cm^2; (2) Sec17 misnumbers the temperature spot-assay panel as 'Fig. 6C' (actually Fig. 7C); (3) the melanin-deficient mutant is variously named 'Evpks1Δ' (Sec6), 'Evpks1 mutant' (Sec7), 'EvPks1Δ' (Sec15, Sec17), and 'Pks1Δ' (Sec17, Fig. 7); (4) Sec7 and Sec17 omit serial-dilution factors, plated volume, post-irradiation YPD incubation temperature/duration, sample temperature control during the ~66-min 1500 Gy irradiation, Cobalt-60 dosimetry calibration, per-dose numeric survival values (plotted only in Fig. 7B), D10 curve-fitting method, and statistical hypothesis tests.",
+    "This record defines an operational ionizing-radiation survival assay and assigns no organism-level radiation-tolerance outcome."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12507995/",
+      "title": "Genetic, structural, and functional characterization of allomelanin from black yeast Exophiala viscosa, a chassis for fungal melanin production",
+      "claim": "Exophiala viscosa JF 03-3F CBS 148801 was routinely cultivated at 25 °C in liquid or solid YPD medium (10 g/L yeast extract, 20 g/L peptone, 20 g/L glucose), with liquid cultures shaken at 200 RPM.",
+      "locator": "xml:#Sec3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12507995/",
+      "title": "Genetic, structural, and functional characterization of allomelanin from black yeast Exophiala viscosa, a chassis for fungal melanin production",
+      "claim": "The E. viscosa Evpks1Δ deletion mutant was constructed via homologous recombination replacing the target gene with a hygromycin-resistance (hph) cassette via protoplast electroporation and confirmed by PCR.",
+      "locator": "xml:#Sec6",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12507995/",
+      "title": "Genetic, structural, and functional characterization of allomelanin from black yeast Exophiala viscosa, a chassis for fungal melanin production",
+      "claim": "For gamma-radiation survival assays, E. viscosa wild-type and Evpks1 mutant cells were grown 6 days in 2.5 mL YPD in 15 mL tubes, re-suspended to 10^8 cells/mL in cold water on ice, and 100 uL aliquots in PCR tubes (three biological replicates per sample and dose) were exposed to 0, 500, 1000, or 1500 Gy from a Cobalt-60 source (~22.7 Gy/min); each biological replicate was plated onto two YPD plates to count CFUs for relative survival with SD calculated in Microsoft Excel (adjacent UV-C assay lists 0, 25, 50, or 75 mJ/cm^2).",
+      "locator": "xml:#Sec7",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12507995/",
+      "title": "Genetic, structural, and functional characterization of allomelanin from black yeast Exophiala viscosa, a chassis for fungal melanin production",
+      "claim": "Deletion of EvPks1 (polyketide synthase initiating DHN-melanin synthesis) produced melanin-deficient pink colonies on YPD agar, revealing carotenoid pigmentation normally masked by melanin in wild-type E. viscosa.",
+      "locator": "xml:#Sec15",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12507995/",
+      "title": "Genetic, structural, and functional characterization of allomelanin from black yeast Exophiala viscosa, a chassis for fungal melanin production",
+      "claim": "Wild-type E. viscosa exhibited a gamma-radiation D10 value (dose at which 10% of cells survive) of approximately 1500 Gy (Fig. 7B, dose rate 22.7 Gy/min), while melanin-deficient EvPks1Δ/Pks1Δ showed only a moderate reduction in gamma-radiation resistance across 500, 1000, and 1500 Gy (prose also states UV-C 5-75 mJ/cm^2 and mis-cites temperature Fig. 7C as Fig. 6C).",
+      "locator": "xml:#Sec17",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1007072",
+      "term_name": "radiation tolerance",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO radiation tolerance captures microbial ability to withstand ionizing gamma radiation quantified operationally by post-irradiation CFU relative survival across 0-1500 Gy Cobalt-60 doses and D10 lethal dose (Gy).",
+          "locator": "/graphs/0/nodes/1435",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Cultivate Exophiala viscosa JF 03-3F CBS 148801 wild-type and melanin-deficient Evpks1 deletion mutant (Sec3, Sec6) in 2.5 mL YPD (10 g/L yeast extract, 20 g/L peptone, 20 g/L glucose; standard cultivation 25 °C, 200 RPM in Sec3) inside 15 mL culture tubes for 6 days (Sec7). Re-suspend cells to 10^8 cells/mL in cold water and place on ice, then aliquot 100 uL into PCR tubes and expose three biological replicates per strain and dose to 0, 500, 1000, or 1500 Gy gamma radiation from a Cobalt-60 source at approximately 22.7 Gy/min (Sec7). After irradiation, plate each biological replicate onto two YPD agar plates, count colony-forming units (CFUs) to compute relative survival with standard deviations in Microsoft Excel (Sec7), and determine the D10 dose (dose reducing survival to 10%; Sec17).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12507995/",
+        "title": "Genetic, structural, and functional characterization of allomelanin from black yeast Exophiala viscosa, a chassis for fungal melanin production",
+        "claim": "Exophiala viscosa JF 03-3F CBS 148801 was routinely cultivated at 25 °C in liquid or solid YPD medium (10 g/L yeast extract, 20 g/L peptone, 20 g/L glucose), with liquid cultures shaken at 200 RPM.",
+        "locator": "xml:#Sec3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12507995/",
+        "title": "Genetic, structural, and functional characterization of allomelanin from black yeast Exophiala viscosa, a chassis for fungal melanin production",
+        "claim": "The E. viscosa Evpks1Δ deletion mutant was constructed via homologous recombination replacing the target gene with a hygromycin-resistance (hph) cassette via protoplast electroporation and confirmed by PCR.",
+        "locator": "xml:#Sec6",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12507995/",
+        "title": "Genetic, structural, and functional characterization of allomelanin from black yeast Exophiala viscosa, a chassis for fungal melanin production",
+        "claim": "For gamma-radiation survival assays, E. viscosa wild-type and Evpks1 mutant cells were grown 6 days in 2.5 mL YPD in 15 mL tubes, re-suspended to 10^8 cells/mL in cold water on ice, and 100 uL aliquots in PCR tubes (three biological replicates per sample and dose) were exposed to 0, 500, 1000, or 1500 Gy from a Cobalt-60 source (~22.7 Gy/min); each biological replicate was plated onto two YPD plates to count CFUs for relative survival with SD calculated in Microsoft Excel (adjacent UV-C assay lists 0, 25, 50, or 75 mJ/cm^2).",
+        "locator": "xml:#Sec7",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12507995/",
+        "title": "Genetic, structural, and functional characterization of allomelanin from black yeast Exophiala viscosa, a chassis for fungal melanin production",
+        "claim": "Wild-type E. viscosa exhibited a gamma-radiation D10 value (dose at which 10% of cells survive) of approximately 1500 Gy (Fig. 7B, dose rate 22.7 Gy/min), while melanin-deficient EvPks1Δ/Pks1Δ showed only a moderate reduction in gamma-radiation resistance across 500, 1000, and 1500 Gy (prose also states UV-C 5-75 mJ/cm^2 and mis-cites temperature Fig. 7C as Fig. 6C).",
+        "locator": "xml:#Sec17",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Post-irradiation culturable survival and decimal reduction dose (D10) of microbial cells exposed to Cobalt-60 ionizing gamma radiation.",
+    "readout": "Relative CFU survival normalized to 0 Gy unirradiated controls across 0, 500, 1000, and 1500 Gy (plotted as mean +/- SD of three biological replicates plated onto two YPD plates each in Fig. 7B) and derived D10 dose in Gy (unit 'Gy' applies specifically to D10; relative CFU survival is a dimensionless fraction) (reported as approximately 1500 Gy for wild-type E. viscosa, with only moderate reduction in EvPks1Δ across 500-1500 Gy in Sec17; exact per-dose survival fractions are omitted from prose).",
+    "unit": "Gy",
+    "interpretation": "Higher relative CFU survival across 500-1500 Gy and higher D10 dose (Gy) indicate greater acute Cobalt-60 gamma-radiation tolerance under cold-water suspension conditions; attributing survival differences specifically to melanin versus carotenoids or DNA repair requires genetic complementation and mechanistic assays.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12507995/",
+        "title": "Genetic, structural, and functional characterization of allomelanin from black yeast Exophiala viscosa, a chassis for fungal melanin production",
+        "claim": "For gamma-radiation survival assays, E. viscosa wild-type and Evpks1 mutant cells were grown 6 days in 2.5 mL YPD in 15 mL tubes, re-suspended to 10^8 cells/mL in cold water on ice, and 100 uL aliquots in PCR tubes (three biological replicates per sample and dose) were exposed to 0, 500, 1000, or 1500 Gy from a Cobalt-60 source (~22.7 Gy/min); each biological replicate was plated onto two YPD plates to count CFUs for relative survival with SD calculated in Microsoft Excel (adjacent UV-C assay lists 0, 25, 50, or 75 mJ/cm^2).",
+        "locator": "xml:#Sec7",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12507995/",
+        "title": "Genetic, structural, and functional characterization of allomelanin from black yeast Exophiala viscosa, a chassis for fungal melanin production",
+        "claim": "Wild-type E. viscosa exhibited a gamma-radiation D10 value (dose at which 10% of cells survive) of approximately 1500 Gy (Fig. 7B, dose rate 22.7 Gy/min), while melanin-deficient EvPks1Δ/Pks1Δ showed only a moderate reduction in gamma-radiation resistance across 500, 1000, and 1500 Gy (prose also states UV-C 5-75 mJ/cm^2 and mis-cites temperature Fig. 7C as Fig. 6C).",
+        "locator": "xml:#Sec17",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Unirradiated 0 Gy control aliquots (100 uL of 10^8 cells/mL in cold water in PCR tubes; three biological replicates plated onto two YPD plates each) processed identically to define 100% baseline survival for relative CFU calculation.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12507995/",
+          "title": "Genetic, structural, and functional characterization of allomelanin from black yeast Exophiala viscosa, a chassis for fungal melanin production",
+          "claim": "For gamma-radiation survival assays, E. viscosa wild-type and Evpks1 mutant cells were grown 6 days in 2.5 mL YPD in 15 mL tubes, re-suspended to 10^8 cells/mL in cold water on ice, and 100 uL aliquots in PCR tubes (three biological replicates per sample and dose) were exposed to 0, 500, 1000, or 1500 Gy from a Cobalt-60 source (~22.7 Gy/min); each biological replicate was plated onto two YPD plates to count CFUs for relative survival with SD calculated in Microsoft Excel (adjacent UV-C assay lists 0, 25, 50, or 75 mJ/cm^2).",
+          "locator": "xml:#Sec7",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "Isogenic DHN-melanin-deficient EvPks1 deletion mutant (hph replacement of polyketide synthase gene EvPks1) irradiated in parallel with wild-type E. viscosa JF 03-3F CBS 148801 to test the contribution of cell-wall melanin to gamma-radiation survival.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12507995/",
+          "title": "Genetic, structural, and functional characterization of allomelanin from black yeast Exophiala viscosa, a chassis for fungal melanin production",
+          "claim": "The E. viscosa Evpks1Δ deletion mutant was constructed via homologous recombination replacing the target gene with a hygromycin-resistance (hph) cassette via protoplast electroporation and confirmed by PCR.",
+          "locator": "xml:#Sec6",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12507995/",
+          "title": "Genetic, structural, and functional characterization of allomelanin from black yeast Exophiala viscosa, a chassis for fungal melanin production",
+          "claim": "For gamma-radiation survival assays, E. viscosa wild-type and Evpks1 mutant cells were grown 6 days in 2.5 mL YPD in 15 mL tubes, re-suspended to 10^8 cells/mL in cold water on ice, and 100 uL aliquots in PCR tubes (three biological replicates per sample and dose) were exposed to 0, 500, 1000, or 1500 Gy from a Cobalt-60 source (~22.7 Gy/min); each biological replicate was plated onto two YPD plates to count CFUs for relative survival with SD calculated in Microsoft Excel (adjacent UV-C assay lists 0, 25, 50, or 75 mJ/cm^2).",
+          "locator": "xml:#Sec7",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12507995/",
+          "title": "Genetic, structural, and functional characterization of allomelanin from black yeast Exophiala viscosa, a chassis for fungal melanin production",
+          "claim": "Deletion of EvPks1 (polyketide synthase initiating DHN-melanin synthesis) produced melanin-deficient pink colonies on YPD agar, revealing carotenoid pigmentation normally masked by melanin in wild-type E. viscosa.",
+          "locator": "xml:#Sec15",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12507995/",
+          "title": "Genetic, structural, and functional characterization of allomelanin from black yeast Exophiala viscosa, a chassis for fungal melanin production",
+          "claim": "Wild-type E. viscosa exhibited a gamma-radiation D10 value (dose at which 10% of cells survive) of approximately 1500 Gy (Fig. 7B, dose rate 22.7 Gy/min), while melanin-deficient EvPks1Δ/Pks1Δ showed only a moderate reduction in gamma-radiation resistance across 500, 1000, and 1500 Gy (prose also states UV-C 5-75 mJ/cm^2 and mis-cites temperature Fig. 7C as Fig. 6C).",
+          "locator": "xml:#Sec17",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No concurrent external radiation-resistant or radiation-sensitive benchmark organism (e.g., E. dermatitidis or S. cerevisiae irradiated in the same Cobalt-60 run), no EvPks1 genetic complementation rescue strain, and no uninoculated YPD sterility control plate were reported in Sec7 or Sec17."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Cell harvesting/re-suspension procedure before cold-water adjustment, cell-counting method for 10^8 cells/mL standardization, temperature maintenance of PCR tubes inside the Cobalt-60 irradiator during extended (~66 min at 1500 Gy) exposure, Cobalt-60 irradiator model and dosimetry calibration, post-irradiation serial dilution series and plated volume, YPD incubation temperature and days before CFU counting, per-dose numerical survival fractions, D10 curve-fitting equation, and statistical comparisons between WT and EvPks1Δ are omitted (Sec7, Sec17)."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T15:59:16Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/cobalt60-gamma-radiation-cfu-survival-assay/2026-12-10T155916Z-assay-microbio-curation-ca2f6c.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:38:43Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "history_file": "history/records/cobalt60-gamma-radiation-cfu-survival-assay/2026-12-10T163843Z-assay-microbio-curation-cf4ce9.yaml"
+    }
+  ]
+}

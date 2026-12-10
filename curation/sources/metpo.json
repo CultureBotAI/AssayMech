@@ -960,6 +960,30 @@
         ]
       }
     },
+    "/graphs/0/nodes/1225": {
+      "id": "https://w3id.org/metpo/1000805",
+      "lbl": "Electron transfer",
+      "type": "CLASS",
+      "meta": {
+        "definition": {
+          "val": "A metabolism in which electrons are transferred from an electron donor to an electron acceptor.",
+          "meta": {
+            "basicPropertyValues": [
+              {
+                "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                "val": "http://purl.obolibrary.org/obo/GO_0009055"
+              }
+            ]
+          }
+        },
+        "basicPropertyValues": [
+          {
+            "pred": "http://purl.obolibrary.org/obo/IAO_0000117",
+            "val": "Jed Dongjin Kim-Ozaeta"
+          }
+        ]
+      }
+    },
     "/graphs/0/nodes/1226": {
       "id": "https://w3id.org/metpo/1000806",
       "lbl": "Disproportionation",
@@ -1026,6 +1050,44 @@
           {
             "pred": "http://purl.obolibrary.org/obo/IAO_0000117",
             "val": "Luke Wang"
+          }
+        ]
+      }
+    },
+    "/graphs/0/nodes/1265": {
+      "id": "https://w3id.org/metpo/1000845",
+      "lbl": "Acetogenesis",
+      "type": "CLASS",
+      "meta": {
+        "definition": {
+          "val": "A metabolism that produces acetate as the primary end product through the reduction of carbon dioxide or other carbon compounds using the Wood-Ljungdahl pathway, typically performed by acetogenic bacteria under anaerobic conditions."
+        },
+        "synonyms": [
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "Acetate fermentation"
+          },
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "acetogenesis",
+            "meta": {
+              "basicPropertyValues": [
+                {
+                  "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                  "val": "https://github.com/jmadin/bacteria_archaea_traits"
+                }
+              ]
+            }
+          }
+        ],
+        "basicPropertyValues": [
+          {
+            "pred": "http://purl.obolibrary.org/obo/IAO_0000117",
+            "val": "Anthea Guo"
+          },
+          {
+            "pred": "http://purl.obolibrary.org/obo/IAO_0000117",
+            "val": "Jed Dongjin Kim-Ozaeta"
           }
         ]
       }
@@ -1298,6 +1360,72 @@
         ]
       }
     },
+    "/graphs/0/nodes/1337": {
+      "id": "https://w3id.org/metpo/1002005",
+      "lbl": "Fermentation",
+      "type": "CLASS",
+      "meta": {
+        "definition": {
+          "val": "A metabolism in which energy is generated through the oxidation of organic compounds without using an external electron acceptor, using organic molecules as both electron donors and final electron acceptors.",
+          "meta": {
+            "basicPropertyValues": [
+              {
+                "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                "val": "http://purl.obolibrary.org/obo/GO_0006113"
+              }
+            ]
+          }
+        },
+        "synonyms": [
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "fermentation",
+            "meta": {
+              "basicPropertyValues": [
+                {
+                  "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                  "val": "https://github.com/jmadin/bacteria_archaea_traits"
+                }
+              ]
+            }
+          },
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "fermentation",
+            "meta": {
+              "basicPropertyValues": [
+                {
+                  "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                  "val": "https://metatraits.embl.de/"
+                }
+              ]
+            }
+          }
+        ],
+        "basicPropertyValues": [
+          {
+            "pred": "http://purl.obolibrary.org/obo/IAO_0000117",
+            "val": "Luke Wang"
+          }
+        ]
+      }
+    },
+    "/graphs/0/nodes/1338": {
+      "id": "https://w3id.org/metpo/1002006",
+      "lbl": "Syntrophy",
+      "type": "CLASS",
+      "meta": {
+        "definition": {
+          "val": "A metabolism in which the metabolism of one species is thermodynamically dependent on the removal of its products by another species."
+        },
+        "basicPropertyValues": [
+          {
+            "pred": "http://purl.obolibrary.org/obo/IAO_0000117",
+            "val": "Jed Dongjin Kim-Ozaeta"
+          }
+        ]
+      }
+    },
     "/graphs/0/nodes/1373": {
       "id": "https://w3id.org/metpo/1003000",
       "lbl": "pH growth preference",
@@ -1358,6 +1486,206 @@
                 }
               ]
             }
+          }
+        ]
+      }
+    },
+    "/graphs/0/nodes/1394": {
+      "id": "https://w3id.org/metpo/1004000",
+      "lbl": "pathogenic to host",
+      "type": "CLASS",
+      "meta": {
+        "definition": {
+          "val": "A phenotype in which a microbe is a pathogen of some host organism, having the ability to produce an infectious disease or disorder in that host.",
+          "meta": {
+            "basicPropertyValues": [
+              {
+                "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                "val": "http://purl.obolibrary.org/obo/OMP_0000197"
+              },
+              {
+                "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                "val": "http://purl.obolibrary.org/obo/PATO_0040003"
+              },
+              {
+                "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                "val": "http://purl.obolibrary.org/obo/RO_0002556"
+              }
+            ]
+          }
+        },
+        "synonyms": [
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "General.keywords",
+            "meta": {
+              "basicPropertyValues": [
+                {
+                  "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                  "val": "https://bacdive.dsmz.de/"
+                }
+              ]
+            }
+          },
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "Safety information.risk assessment",
+            "meta": {
+              "basicPropertyValues": [
+                {
+                  "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                  "val": "https://bacdive.dsmz.de/"
+                }
+              ]
+            }
+          },
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "pathogenic"
+          },
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "pathogenicity phenotype"
+          }
+        ]
+      }
+    },
+    "/graphs/0/nodes/1395": {
+      "id": "https://w3id.org/metpo/1004002",
+      "lbl": "animal pathogen",
+      "type": "CLASS",
+      "meta": {
+        "definition": {
+          "val": "A pathogenic to host phenotype in which the host organism is an animal (Metazoa).",
+          "meta": {
+            "basicPropertyValues": [
+              {
+                "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                "val": "http://purl.obolibrary.org/obo/NCBITaxon_33208"
+              },
+              {
+                "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                "val": "http://purl.obolibrary.org/obo/RO_0002556"
+              }
+            ]
+          }
+        },
+        "synonyms": [
+          {
+            "pred": "hasExactSynonym",
+            "val": "zoopathogen"
+          },
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "animal pathogen",
+            "meta": {
+              "basicPropertyValues": [
+                {
+                  "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                  "val": "https://bacdive.dsmz.de/"
+                }
+              ]
+            }
+          },
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "pathogenic to animals"
+          }
+        ]
+      }
+    },
+    "/graphs/0/nodes/1396": {
+      "id": "https://w3id.org/metpo/1004003",
+      "lbl": "plant pathogen",
+      "type": "CLASS",
+      "meta": {
+        "definition": {
+          "val": "A pathogenic to host phenotype in which the host organism is a green plant (Viridiplantae).",
+          "meta": {
+            "basicPropertyValues": [
+              {
+                "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                "val": "http://purl.obolibrary.org/obo/NCBITaxon_33090"
+              },
+              {
+                "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                "val": "http://purl.obolibrary.org/obo/RO_0002556"
+              }
+            ]
+          }
+        },
+        "synonyms": [
+          {
+            "pred": "hasExactSynonym",
+            "val": "phytopathogen"
+          },
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "pathogenic to plants"
+          },
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "plant pathogen",
+            "meta": {
+              "basicPropertyValues": [
+                {
+                  "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                  "val": "https://bacdive.dsmz.de/"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "/graphs/0/nodes/1397": {
+      "id": "https://w3id.org/metpo/1004004",
+      "lbl": "human pathogen",
+      "type": "CLASS",
+      "meta": {
+        "definition": {
+          "val": "A pathogenic to host phenotype in which the host organism is a human (Homo sapiens).",
+          "meta": {
+            "basicPropertyValues": [
+              {
+                "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                "val": "http://purl.obolibrary.org/obo/IDO_0000639"
+              },
+              {
+                "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                "val": "http://purl.obolibrary.org/obo/IDO_0000666"
+              },
+              {
+                "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                "val": "http://purl.obolibrary.org/obo/NCBITaxon_9606"
+              },
+              {
+                "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                "val": "http://purl.obolibrary.org/obo/RO_0002556"
+              }
+            ]
+          }
+        },
+        "synonyms": [
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "human pathogen",
+            "meta": {
+              "basicPropertyValues": [
+                {
+                  "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                  "val": "https://bacdive.dsmz.de/"
+                }
+              ]
+            }
+          },
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "human-infecting"
+          },
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "infectious human pathogen"
           }
         ]
       }
@@ -2816,6 +3144,50 @@
         ]
       }
     },
+    "/graphs/0/nodes/1475": {
+      "id": "https://w3id.org/metpo/2000020",
+      "lbl": "uses as sulfur source",
+      "type": "PROPERTY",
+      "propertyType": "OBJECT",
+      "meta": {
+        "synonyms": [
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "sulfur source",
+            "meta": {
+              "basicPropertyValues": [
+                {
+                  "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                  "val": "https://bacdive.dsmz.de/"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "/graphs/0/nodes/1498": {
+      "id": "https://w3id.org/metpo/2000043",
+      "lbl": "uses for aerobic growth",
+      "type": "PROPERTY",
+      "propertyType": "OBJECT",
+      "meta": {
+        "synonyms": [
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "aerobic growth",
+            "meta": {
+              "basicPropertyValues": [
+                {
+                  "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                  "val": "https://bacdive.dsmz.de/"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
     "/graphs/0/nodes/1504": {
       "id": "https://w3id.org/metpo/2000049",
       "lbl": "uses for anaerobic growth",
@@ -2826,6 +3198,28 @@
           {
             "pred": "hasRelatedSynonym",
             "val": "anaerobic growth",
+            "meta": {
+              "basicPropertyValues": [
+                {
+                  "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                  "val": "https://bacdive.dsmz.de/"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "/graphs/0/nodes/1506": {
+      "id": "https://w3id.org/metpo/2000051",
+      "lbl": "uses for anaerobic growth with light",
+      "type": "PROPERTY",
+      "propertyType": "OBJECT",
+      "meta": {
+        "synonyms": [
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "anaerobic growth with light",
             "meta": {
               "basicPropertyValues": [
                 {
@@ -3075,6 +3469,11 @@
       "pred": "is_a",
       "obj": "https://w3id.org/metpo/1000800"
     },
+    "/graphs/0/edges/1230": {
+      "sub": "https://w3id.org/metpo/1000805",
+      "pred": "is_a",
+      "obj": "https://w3id.org/metpo/1000060"
+    },
     "/graphs/0/edges/1231": {
       "sub": "https://w3id.org/metpo/1000806",
       "pred": "is_a",
@@ -3082,6 +3481,11 @@
     },
     "/graphs/0/edges/1269": {
       "sub": "https://w3id.org/metpo/1000844",
+      "pred": "is_a",
+      "obj": "https://w3id.org/metpo/1000060"
+    },
+    "/graphs/0/edges/1270": {
+      "sub": "https://w3id.org/metpo/1000845",
       "pred": "is_a",
       "obj": "https://w3id.org/metpo/1000060"
     },
@@ -3110,6 +3514,16 @@
       "pred": "is_a",
       "obj": "https://w3id.org/metpo/1000059"
     },
+    "/graphs/0/edges/1342": {
+      "sub": "https://w3id.org/metpo/1002005",
+      "pred": "is_a",
+      "obj": "https://w3id.org/metpo/1000060"
+    },
+    "/graphs/0/edges/1343": {
+      "sub": "https://w3id.org/metpo/1002006",
+      "pred": "is_a",
+      "obj": "https://w3id.org/metpo/1000060"
+    },
     "/graphs/0/edges/1378": {
       "sub": "https://w3id.org/metpo/1003000",
       "pred": "is_a",
@@ -3119,6 +3533,26 @@
       "sub": "https://w3id.org/metpo/1003021",
       "pred": "is_a",
       "obj": "https://w3id.org/metpo/1000059"
+    },
+    "/graphs/0/edges/1399": {
+      "sub": "https://w3id.org/metpo/1004000",
+      "pred": "is_a",
+      "obj": "https://w3id.org/metpo/1000059"
+    },
+    "/graphs/0/edges/1400": {
+      "sub": "https://w3id.org/metpo/1004002",
+      "pred": "is_a",
+      "obj": "https://w3id.org/metpo/1004000"
+    },
+    "/graphs/0/edges/1401": {
+      "sub": "https://w3id.org/metpo/1004003",
+      "pred": "is_a",
+      "obj": "https://w3id.org/metpo/1004000"
+    },
+    "/graphs/0/edges/1402": {
+      "sub": "https://w3id.org/metpo/1004004",
+      "pred": "is_a",
+      "obj": "https://w3id.org/metpo/1004000"
     },
     "/graphs/0/edges/1404": {
       "sub": "https://w3id.org/metpo/1005001",

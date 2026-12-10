@@ -1,0 +1,43 @@
+{
+  "source_id": "hughes-2025-pmc12186936",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12186936/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec003": {
+      "section_title": "MIC results/Isolate susceptibility post transformation",
+      "facts": [
+        "Susceptible wild-type Pasteurella multocida strain PM6 exhibited a florfenicol MIC of 0.35 mg/L (whereas floR-transformed PM6_R2 had an MIC of 25.6 mg/L)."
+      ]
+    },
+    "xml:#sec006": {
+      "section_title": "Spontaneous mutation frequency.",
+      "facts": [
+        "PM6 yielded a standardized rifampicin mutation rate of 4.5 x 10^-10 per cell per division (described as 10-fold and 1000-fold lower than literature wild-type and hypermutator E. coli strains) and was judged non-hypermutator alongside cumulative mutant distribution plots; for spontaneous florfenicol resistance, approximately 9 x 10^11 CFU/mL (reported in concentration units) were plated onto selective agar, yielding one resistant mutant with MIC 1.4 mg/L (4x ancestral MIC)."
+      ]
+    },
+    "xml:#sec011": {
+      "section_title": "Isolates",
+      "facts": [
+        "Clinical Pasteurella multocida isolates (PM6, PM4) were recovered on MHF agar consisting of cation-adjusted Mueller-Hinton agar supplemented with 5% defibrinated horse blood and 20 mg/L beta-NAD."
+      ]
+    },
+    "xml:#sec013": {
+      "section_title": "Minimum inhibitory concentration",
+      "facts": [
+        "Florfenicol MICs were determined by CLSI 2-fold broth microdilution and 20% step refinements (0.25-2 mg/L) in MHF broth using Streptococcus pneumoniae ATCC 49619 solely as the MIC quality-control strain."
+      ]
+    },
+    "xml:#sec021": {
+      "section_title": "Assessment for hypermutator phenotype: rifampicin assay.",
+      "facts": [
+        "The rifampicin fluctuation assay grew 24 independent PM6 replicates (~2000 CFU initial inoculum in 250 uL) overnight at 37 °C, plated 100 uL per culture (fraction plated = 0.4) onto MHF agar with 100 mg/L rifampicin alongside non-selective MHF agar serial-dilution (to 10^-7 in PBS) spot counts (Fig. 5C), counted CFU after overnight incubation, and computed mutation rate via bz-rates according to the Luria-Delbrück distribution."
+      ]
+    },
+    "xml:#sec023": {
+      "section_title": "Luria-Delbrück assay.",
+      "facts": [
+        "The florfenicol Luria-Delbrück assay grew ten independent 20 mL MHF cultures of PM6 from 8000 CFU/mL for 24 h, centrifuged at 5000 x g for 5 min, resuspended each pellet in 400 uL MHF, spread equally onto florfenicol-selective MHF agar at 2x and 4x PM6 MIC (0.7 and 1.4 mg/L), incubated at 37 °C for 48 h, and assessed resistant growth at 24 and 48 h."
+      ]
+    }
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "id": "AssayMech:elastin-congo-red-elastase-assay",
+  "name": "Elastin-Congo red (ECR) spectrophotometric elastase activity assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Measure extracellular bacterial elastase (LasB) proteolytic activity in 0.22-um-filtered Pseudomonas aeruginosa culture supernatant by incubating 100 uL supernatant with 10 mg insoluble elastin-Congo red in 1 mL 0.1 M Tris-HCl (pH 7.5), 1 mM CaCl2 at 37 °C for 2 h with continuous rotation, centrifuging out residual substrate, and reading supernatant absorbance at 495 nm.",
+  "limitations": [
+    "Solubilization of elastin-Congo red by crude 0.22-um-filtered culture supernatant measures net extracellular elastolytic proteolysis (ascribed to LasB elastase in sec2-7-1) without metalloprotease-inhibitor confirmation separating LasB from LasA or other proteases, and sec2-7-2 does not normalize A495 to endpoint bacterial OD600.",
+    "No reaction-level substrate blank (elastin-Congo red in Tris-HCl/CaCl2 with uninoculated LB medium to subtract spontaneous dye leaching), no heat-inactivated supernatant control, and no commercial elastase calibration standard are reported in sec2-7-2.",
+    "Source-internal contradictions: (1) sec3-7 prose cites 'Fig. 5c' for BOTH pyocyanin production and elastase activity, whereas the Fig. 5 caption assigns '(b)' to elastase activity and '(c)' to pyocyanin levels; (2) Fig. 5 caption prints '20 nm AI-2' versus '20 nM' AI-2 in sec2-7-1 and sec3-7 prose; (3) sec2-7-1 states AidC/QQ-2 were added to overnight PAO1 cultures adjusted to OD600nm 0.5 and incubated 18 hr, whereas sec3-7 states AidC and QQ-2 were added to a 'log-phase culture'; (4) sec3-4 prose writes '200 ug enzyme treatment' versus '200 ug/mL' in sec2-7-1 and Fig. 2 caption.",
+    "This record defines an operational spectrophotometric enzyme assay and assigns no organism-level elastase or virulence outcome."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10536470/",
+      "title": "Reducing the virulence of Pseudomonas aeruginosa by using multiple quorum-quenching enzymes",
+      "claim": "Pseudomonas aeruginosa PAO1 was routinely cultivated in Luria-Bertani (LB) broth.",
+      "locator": "xml:#sec2-2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10536470/",
+      "title": "Reducing the virulence of Pseudomonas aeruginosa by using multiple quorum-quenching enzymes",
+      "claim": "For supernatant preparation, overnight P. aeruginosa PAO1 cultures were adjusted to OD600nm of 0.5 in LB medium (optionally supplemented with 20 nM AI-2) and incubated with AidC (100-200 ug/mL) or AidC (200 ug/mL) plus QQ-2 (30 ug/mL) for 18 hr, centrifuged at 10,000 rpm for 15 min, passed through a 0.22-um Millipore syringe filter, and used immediately or stored at -80 °C.",
+      "locator": "xml:#sec2-7-1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10536470/",
+      "title": "Reducing the virulence of Pseudomonas aeruginosa by using multiple quorum-quenching enzymes",
+      "claim": "Each 1 mL elastase reaction mixture contained 10 mg elastin-Congo red, 0.1 M Tris-HCl (pH 7.5), 1 mM CaCl2, and 100 uL culture supernatant, incubated at 37 °C for 2 hr with continuous rotation, centrifuged at 12,000 rpm for 10 min to sediment insoluble substrate, and measured for supernatant absorbance at 495 nm.",
+      "locator": "xml:#sec2-7-2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10536470/",
+      "title": "Reducing the virulence of Pseudomonas aeruginosa by using multiple quorum-quenching enzymes",
+      "claim": "Incubation of P. aeruginosa PAO1 with 100, 150, or 200 ug/mL AidC did not affect growth (Fig. 2a) while reducing 18-hr elastase production in culture supernatants by more than fourfold at the 200 ug enzyme treatment compared with the control culture (Fig. 2c).",
+      "locator": "xml:#sec3-4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10536470/",
+      "title": "Reducing the virulence of Pseudomonas aeruginosa by using multiple quorum-quenching enzymes",
+      "claim": "Adding 20 nM AI-2 to P. aeruginosa PAO1 exerted a slight effect on elastase activity (prose mis-cites Fig. 5c, whereas Fig. 5 caption assigns panel b to elastase and panel c to pyocyanin and prints '20 nm AI-2'), and combined AidC (200 ug/mL) plus QQ-2 (30 ug/mL) added to log-phase cultures reduced protease, elastase, and pyocyanin yields compared with untreated/AI-2-supplemented comparators (Fig. 5a-c).",
+      "locator": "xml:#sec3-7",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000013",
+      "term_name": "hydrolyzes",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO hydrolyzes captures extracellular enzymatic proteolysis of insoluble elastin-Congo red into soluble Congo-red-labeled peptides quantified spectrophotometrically at 495 nm.",
+          "locator": "/graphs/0/nodes/1468",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000302",
+      "term_name": "shows activity of",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO shows activity of captures extracellular bacterial elastase (LasB) catalytic activity measured in 0.22-um-filtered culture supernatants by elastin-Congo red dye release.",
+          "locator": "/graphs/0/nodes/1561",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Grow Pseudomonas aeruginosa PAO1 overnight in LB broth (sec2-2), adjust to OD600nm = 0.5 in LB medium (with or without 20 nM AI-2 and quorum-quenching enzymes AidC at 100-200 ug/mL or AidC 200 ug/mL + QQ-2 30 ug/mL), and incubate for 18 hr (sec2-7-1). Centrifuge cultures at 10,000 rpm for 15 min, pass supernatants through a 0.22-um Millipore syringe filter, and use immediately or store at -80 °C (sec2-7-1). Prepare a 1 mL elastase reaction mixture containing 10 mg elastin-Congo red, 0.1 M Tris-HCl (pH 7.5), 1 mM CaCl2, and 100 uL filtered culture supernatant; incubate at 37 °C for 2 hr with continuous rotation, centrifuge at 12,000 rpm for 10 min to pellet insoluble substrate, and measure supernatant absorbance at 495 nm (sec2-7-2).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10536470/",
+        "title": "Reducing the virulence of Pseudomonas aeruginosa by using multiple quorum-quenching enzymes",
+        "claim": "Pseudomonas aeruginosa PAO1 was routinely cultivated in Luria-Bertani (LB) broth.",
+        "locator": "xml:#sec2-2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10536470/",
+        "title": "Reducing the virulence of Pseudomonas aeruginosa by using multiple quorum-quenching enzymes",
+        "claim": "For supernatant preparation, overnight P. aeruginosa PAO1 cultures were adjusted to OD600nm of 0.5 in LB medium (optionally supplemented with 20 nM AI-2) and incubated with AidC (100-200 ug/mL) or AidC (200 ug/mL) plus QQ-2 (30 ug/mL) for 18 hr, centrifuged at 10,000 rpm for 15 min, passed through a 0.22-um Millipore syringe filter, and used immediately or stored at -80 °C.",
+        "locator": "xml:#sec2-7-1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10536470/",
+        "title": "Reducing the virulence of Pseudomonas aeruginosa by using multiple quorum-quenching enzymes",
+        "claim": "Each 1 mL elastase reaction mixture contained 10 mg elastin-Congo red, 0.1 M Tris-HCl (pH 7.5), 1 mM CaCl2, and 100 uL culture supernatant, incubated at 37 °C for 2 hr with continuous rotation, centrifuged at 12,000 rpm for 10 min to sediment insoluble substrate, and measured for supernatant absorbance at 495 nm.",
+        "locator": "xml:#sec2-7-2",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Extracellular elastolytic cleavage of insoluble elastin-Congo red releasing soluble Congo red dye into the reaction supernatant.",
+    "readout": "Spectrophotometric supernatant absorbance at 495 nm after 2 hr reaction at 37 °C and centrifugation (12,000 rpm, 10 min), presented graphically in Fig. 2c and Fig. 5b with prose reporting a >fourfold reduction in elastase production at 18 hr with 200 ug/mL AidC (printed verbatim as '200 µg enzyme treatment' in sec3-4); no explicit absorbance unit symbol or enzyme-unit conversion formula is printed in text.",
+    "interpretation": "Higher 495 nm supernatant absorbance relative to untreated or quenched PAO1 comparators indicates greater extracellular elastase proteolytic cleavage of elastin-Congo red; quantitative activity comparisons require reagent-blank subtraction, replicate variance reporting, and biomass normalization.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10536470/",
+        "title": "Reducing the virulence of Pseudomonas aeruginosa by using multiple quorum-quenching enzymes",
+        "claim": "Each 1 mL elastase reaction mixture contained 10 mg elastin-Congo red, 0.1 M Tris-HCl (pH 7.5), 1 mM CaCl2, and 100 uL culture supernatant, incubated at 37 °C for 2 hr with continuous rotation, centrifuged at 12,000 rpm for 10 min to sediment insoluble substrate, and measured for supernatant absorbance at 495 nm.",
+        "locator": "xml:#sec2-7-2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10536470/",
+        "title": "Reducing the virulence of Pseudomonas aeruginosa by using multiple quorum-quenching enzymes",
+        "claim": "Incubation of P. aeruginosa PAO1 with 100, 150, or 200 ug/mL AidC did not affect growth (Fig. 2a) while reducing 18-hr elastase production in culture supernatants by more than fourfold at the 200 ug enzyme treatment compared with the control culture (Fig. 2c).",
+        "locator": "xml:#sec3-4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10536470/",
+        "title": "Reducing the virulence of Pseudomonas aeruginosa by using multiple quorum-quenching enzymes",
+        "claim": "Adding 20 nM AI-2 to P. aeruginosa PAO1 exerted a slight effect on elastase activity (prose mis-cites Fig. 5c, whereas Fig. 5 caption assigns panel b to elastase and panel c to pyocyanin and prints '20 nm AI-2'), and combined AidC (200 ug/mL) plus QQ-2 (30 ug/mL) added to log-phase cultures reduced protease, elastase, and pyocyanin yields compared with untreated/AI-2-supplemented comparators (Fig. 5a-c).",
+        "locator": "xml:#sec3-7",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Untreated P. aeruginosa PAO1 control culture supernatants (grown without AidC/QQ-2 enzymes in sec3-4, and without 20 nM AI-2 supplementation in sec3-7) assayed in parallel as baseline elastase comparators.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10536470/",
+          "title": "Reducing the virulence of Pseudomonas aeruginosa by using multiple quorum-quenching enzymes",
+          "claim": "Incubation of P. aeruginosa PAO1 with 100, 150, or 200 ug/mL AidC did not affect growth (Fig. 2a) while reducing 18-hr elastase production in culture supernatants by more than fourfold at the 200 ug enzyme treatment compared with the control culture (Fig. 2c).",
+          "locator": "xml:#sec3-4",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10536470/",
+          "title": "Reducing the virulence of Pseudomonas aeruginosa by using multiple quorum-quenching enzymes",
+          "claim": "Adding 20 nM AI-2 to P. aeruginosa PAO1 exerted a slight effect on elastase activity (prose mis-cites Fig. 5c, whereas Fig. 5 caption assigns panel b to elastase and panel c to pyocyanin and prints '20 nm AI-2'), and combined AidC (200 ug/mL) plus QQ-2 (30 ug/mL) added to log-phase cultures reduced protease, elastase, and pyocyanin yields compared with untreated/AI-2-supplemented comparators (Fig. 5a-c).",
+          "locator": "xml:#sec3-7",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No elastin-Congo red reagent blank (buffer + substrate + uninoculated LB without supernatant), no heat-inactivated supernatant or elastase-deficient (lasB) negative control strain, and no purified commercial elastase positive calibration standard were reported in sec2-7-2."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Culture incubation temperature, shaking speed, and volume during the 18-hr supernatant preparation (sec2-7-1), centrifugation g-force conversion for 10,000 and 12,000 rpm, reaction-termination reagent (if any), spectrophotometer instrument and cuvette pathlength, biological/technical replicate counts, statistical tests, absorbance unit/activity definition, and numeric OD495 values (plotted only in Figs. 2c and 5b) are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T15:59:55Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/elastin-congo-red-elastase-assay/2026-12-10T155955Z-assay-microbio-curation-a9e69a.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:39:12Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "history_file": "history/records/elastin-congo-red-elastase-assay/2026-12-10T163912Z-assay-microbio-curation-658d77.yaml"
+    }
+  ]
+}

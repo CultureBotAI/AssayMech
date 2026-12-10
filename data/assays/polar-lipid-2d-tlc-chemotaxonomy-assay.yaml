@@ -1,0 +1,147 @@
+{
+  "id": "AssayMech:polar-lipid-2d-tlc-chemotaxonomy-assay",
+  "name": "Two-dimensional thin-layer chromatography (2D-TLC) cellular polar lipid chemotaxonomy assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Profile bacterial membrane polar lipid classes from exponentially grown cells using two-dimensional thin-layer chromatography (Minnikin et al.) with four class-specific spray reagents (ethanolic molybdophosphoric acid, ninhydrin, Dittmer-Lester reagent, and alpha-naphthol/sulphuric acid) and comparison against an authentic phosphatidylethanolamine (PE) standard.",
+  "limitations": [
+    "Extraction solvent system, silica-gel TLC stationary phase/plate dimensions, first- and second-dimension mobile-phase solvent systems, spray reagent concentrations, charring conditions, and exact harvest OD600 for polar lipid extraction are omitted inline and delegated to Minnikin et al. [35] (OD600 = 0.7-0.8 in s7 is stated specifically for fatty acid methyl ester harvesting).",
+    "Authentic lipid standards were reported only for phosphatidylethanolamine (PE), leaving unidentified aminolipids (AL) and unidentified lipids (L) unassigned to exact molecular structures.",
+    "Source-internal table-footnote discrepancy in s6 Table 2: the in-study asterisk footnote ('*These analyses were conducted under the same conditions in this study') is attached to major fatty acids and enzymatic/hydrolysis rows but omitted from 'Polar lipids†', indicating reference-strain polar lipid rows were compiled from prior publications rather than co-assayed.",
+    "This record defines an operational chemotaxonomic 2D-TLC assay and assigns no polar-lipid composition to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12688033/",
+      "title": "Flagellimonas ulvae sp. nov. and Flagellimonas rhodophyticola sp. nov., isolated from marine algae",
+      "claim": "Strains S174T and W118T were routinely cultured in marine broth (MB, MBcell) at 25 °C for 3 days.",
+      "locator": "xml:#s2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12688033/",
+      "title": "Flagellimonas ulvae sp. nov. and Flagellimonas rhodophyticola sp. nov., isolated from marine algae",
+      "claim": "Polar lipids from exponentially grown cells were separated by 2D-TLC (Minnikin et al. [35]) and visualized with ethanolic molybdophosphoric acid (total polar lipids), ninhydrin (aminolipids), Dittmer-Lester reagent (phospholipids), and alpha-naphthol/sulphuric acid (glycolipids), identifying PE against authentic standards (Sigma-Aldrich); both strains contained major PE plus two unidentified aminolipids and three unidentified lipids.",
+      "locator": "xml:#s7",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12688033/",
+      "title": "Flagellimonas ulvae sp. nov. and Flagellimonas rhodophyticola sp. nov., isolated from marine algae",
+      "claim": "Table 2 summarizes polar lipids of strains S174T and W118T (PE, AL, L) alongside literature-cited Flagellimonas reference strains (polar lipid row lacks the in-study asterisk footnote).",
+      "locator": "xml:#s6",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12688033/",
+      "title": "Flagellimonas ulvae sp. nov. and Flagellimonas rhodophyticola sp. nov., isolated from marine algae",
+      "claim": "Species description of Flagellimonas ulvae sp. nov. (strain S174T) reports PE as the major polar lipid.",
+      "locator": "xml:#s9",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12688033/",
+      "title": "Flagellimonas ulvae sp. nov. and Flagellimonas rhodophyticola sp. nov., isolated from marine algae",
+      "claim": "Species description of Flagellimonas rhodophyticola sp. nov. (strain W118T) reports PE as the major polar lipid.",
+      "locator": "xml:#s10",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Cultivate bacterial strains (marine isolates routinely grown in Marine Broth at 25 °C, s2) and harvest exponentially grown cells for polar lipid extraction and two-dimensional thin-layer chromatography following Minnikin et al. [35] (s7). Visualize total and class-specific polar lipids on developed 2D-TLC plates using ethanolic molybdophosphoric acid (total polar lipids), ninhydrin (aminolipids), Dittmer-Lester reagent (phospholipids), and alpha-naphthol/sulphuric acid (glycolipids), identifying phosphatidylethanolamine (PE) by comparison with authentic PE standards (Sigma-Aldrich) (s7).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12688033/",
+        "title": "Flagellimonas ulvae sp. nov. and Flagellimonas rhodophyticola sp. nov., isolated from marine algae",
+        "claim": "Polar lipids from exponentially grown cells were separated by 2D-TLC (Minnikin et al. [35]) and visualized with ethanolic molybdophosphoric acid (total polar lipids), ninhydrin (aminolipids), Dittmer-Lester reagent (phospholipids), and alpha-naphthol/sulphuric acid (glycolipids), identifying PE against authentic standards (Sigma-Aldrich); both strains contained major PE plus two unidentified aminolipids and three unidentified lipids.",
+        "locator": "xml:#s7",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12688033/",
+        "title": "Flagellimonas ulvae sp. nov. and Flagellimonas rhodophyticola sp. nov., isolated from marine algae",
+        "claim": "Strains S174T and W118T were routinely cultured in marine broth (MB, MBcell) at 25 °C for 3 days.",
+        "locator": "xml:#s2",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Cellular membrane polar lipid class composition (total polar lipids, phospholipids, aminolipids, and glycolipids).",
+    "readout": "Qualitative 2D-TLC spot profile across four class-specific spray reagents, reporting named lipids matching authentic standards (e.g., phosphatidylethanolamine [PE]) and counts of unidentified class-specific spots (e.g., two unidentified aminolipids [AL] and three unidentified lipids [L]).",
+    "interpretation": "Co-migration with authentic standards (such as PE) combined with differential colorimetric reactivity across the four spray reagents defines chemotaxonomic polar lipid profiles used for genus- and species-level taxonomic delineation (e.g., PE as major polar lipid in Flagellimonas strains S174T and W118T); uncharacterized spots require additional standards or mass spectrometry.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12688033/",
+        "title": "Flagellimonas ulvae sp. nov. and Flagellimonas rhodophyticola sp. nov., isolated from marine algae",
+        "claim": "Polar lipids from exponentially grown cells were separated by 2D-TLC (Minnikin et al. [35]) and visualized with ethanolic molybdophosphoric acid (total polar lipids), ninhydrin (aminolipids), Dittmer-Lester reagent (phospholipids), and alpha-naphthol/sulphuric acid (glycolipids), identifying PE against authentic standards (Sigma-Aldrich); both strains contained major PE plus two unidentified aminolipids and three unidentified lipids.",
+        "locator": "xml:#s7",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12688033/",
+        "title": "Flagellimonas ulvae sp. nov. and Flagellimonas rhodophyticola sp. nov., isolated from marine algae",
+        "claim": "Table 2 summarizes polar lipids of strains S174T and W118T (PE, AL, L) alongside literature-cited Flagellimonas reference strains (polar lipid row lacks the in-study asterisk footnote).",
+        "locator": "xml:#s6",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12688033/",
+        "title": "Flagellimonas ulvae sp. nov. and Flagellimonas rhodophyticola sp. nov., isolated from marine algae",
+        "claim": "Species description of Flagellimonas ulvae sp. nov. (strain S174T) reports PE as the major polar lipid.",
+        "locator": "xml:#s9",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12688033/",
+        "title": "Flagellimonas ulvae sp. nov. and Flagellimonas rhodophyticola sp. nov., isolated from marine algae",
+        "claim": "Species description of Flagellimonas rhodophyticola sp. nov. (strain W118T) reports PE as the major polar lipid.",
+        "locator": "xml:#s10",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Authentic phosphatidylethanolamine (PE) chemical standard (Sigma-Aldrich, USA) used as a chromatographic reference to identify PE spots on 2D-TLC plates.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12688033/",
+          "title": "Flagellimonas ulvae sp. nov. and Flagellimonas rhodophyticola sp. nov., isolated from marine algae",
+          "claim": "Polar lipids from exponentially grown cells were separated by 2D-TLC (Minnikin et al. [35]) and visualized with ethanolic molybdophosphoric acid (total polar lipids), ninhydrin (aminolipids), Dittmer-Lester reagent (phospholipids), and alpha-naphthol/sulphuric acid (glycolipids), identifying PE against authentic standards (Sigma-Aldrich); both strains contained major PE plus two unidentified aminolipids and three unidentified lipids.",
+          "locator": "xml:#s7",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No authentic standards for other polar lipid classes (e.g., PG, DPG, PC, glycolipids, aminolipids), no solvent extraction blank TLC plate, and no parallel in-study experimental 2D-TLC runs of reference type strains were reported."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Lipid extraction solvent ratios, dry biomass weight, exact harvest OD600/time for polar lipids, TLC plate material/dimensions, 1D/2D developing solvent mixtures, spray reagent concentrations, charring temperature/duration, and replicate count are omitted inline (delegated to Minnikin et al. [35])."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO contains no active phenotype class or object property for membrane polar lipid 2D-TLC chemotaxonomy."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T16:02:53Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/polar-lipid-2d-tlc-chemotaxonomy-assay/2026-12-10T160253Z-assay-microbio-curation-702f4f.yaml"
+    }
+  ]
+}

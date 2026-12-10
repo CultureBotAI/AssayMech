@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/anammox-15n-isotope-pairing-gc-irms-assay.yaml",
+    "slug": "anammox-15n-isotope-pairing-gc-irms-assay"
+  },
+  "session": {
+    "id": "2026-12-10T155725Z-assay-microbio-curation-f3044e",
+    "timestamp": "2026-12-10T15:57:25Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "details": "Author Wave 3 operational microbiology characterization assay AssayMech:anammox-15n-isotope-pairing-gc-irms-assay (15N isotope-pairing Exetainer GC/IRMS anaerobic ammonium oxidation (anammox) assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/ and pinned METPO metadata."
+    }
+  ]
+}

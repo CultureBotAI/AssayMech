@@ -1,0 +1,31 @@
+{
+  "source_id": "lutz-2026-pmc13436325",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13436325/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s2-1": {
+      "section_title": "Bacterial strains, growth conditions, phenotypic testing, and manipulations",
+      "facts": [
+        "Two clinical K. pneumoniae isolates were tested: SPK0509 (ST86, KL2, natively peg-344-positive, liver abscess) and SPK152528 (ST29, KL54, natively peg-344-negative, mouth abscess), grown in LB with 60 ug/mL chloramphenicol and 0.4 uM ATc (from 10 mM stock in 70% wt/vol ethanol) when indicated (Table 1)."
+      ]
+    },
+    "xml:#s2-6": {
+      "section_title": "Galleria mellonella infection model",
+      "facts": [
+        "Non-melanized G. mellonella larvae (Euro Esche; mean 512 +/- 33 mg, 3.2 +/- 0.2 cm) were injected in the left proleg via 100 uL Hamilton 710N syringe (flushed with sterile water, ethanol, PBS) with 5 uL PBS-washed K. pneumoniae suspension (grown 3 h from OD600 0.1 in 10 mL LB/Cm60 +/- 0.4 uM ATc at 37 °C, 300 rpm, washed and resuspended in ~1.5 mL PBS; text states both '~2 x 10^6 cells per mL' and '5 uL (containing about 1 x 10^3 cells)'), confirmed by LB/Cm60 plating, incubated in the dark at 37 °C (10 larvae/Petri dish, 3-4 batch replicates = 30-40 larvae/condition), scored for non-responsiveness to touch/complete melanization at five time points over 72 h, and analyzed by Kaplan-Meier log-rank test in GraphPad Prism 10.4.0."
+      ]
+    },
+    "xml:#s3-2": {
+      "section_title": "Effects of inducible expression of peg-344 in hvKp in the Galleria mellonella infection model",
+      "facts": [
+        "In G. mellonella larvae monitored up to 72 h, ATc pre-induction of pRAB101-peg-344 showed non-significant trends toward increased larval killing in SPK152528 (P = 0.055; Fig. 3B caption misprints strain as SPK152538) and SPK0509 (P = 0.279; Fig. 3C), whereas empty-vector pRAB101e showed no survival difference +/- ATc (P > 0.999 for SPK152528; P = 0.627 for SPK0509)."
+      ]
+    },
+    "xml:#s4": {
+      "section_title": "DISCUSSION",
+      "facts": [
+        "Authors note G. mellonella suitability requires standardizing larval fitness (melanization) and developmental stage, cite debate over differentiating cKp vs hvKp in G. mellonella, note only two hvKp strains were evaluated without cKp comparators, and note peg-344 induction was performed prior to larval infection."
+      ]
+    }
+  }
+}

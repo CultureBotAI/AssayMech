@@ -1,0 +1,243 @@
+{
+  "id": "AssayMech:scfa-organic-acid-fermentation-hplc-rid-assay",
+  "name": "Anaerobic fermentation short-chain fatty acid and organic acid HPLC-RID assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify anaerobic bacterial fermentation end products including short-chain fatty acids (acetate, propionate, formate) and organic acids (succinate, lactate) plus xylose consumption in clarified culture supernatants by ion-exclusion HPLC with refractive index detection (Aminex HPX-87H, 5 mM H2SO4, 65 °C, 1.2 mL/min) normalized to cell dry weight (mmol/gDW).",
+  "limitations": [
+    "Defined minimal medium with xylose (DMMX) includes 2 mM potassium butyrate as an exogenous growth supplement (Sec3), so butyrate in DMMX is a medium component rather than a de novo fermentation product; moreover, Phocaeicola vulgatus couples mixed-acid fermentation (acetate, formate, lactate) with an endogenous fumarate-reductase branch generating succinate and propionate (Sec10, Sec14).",
+    "Source-internal inconsistencies verbatim in the XML: culture replicate counts vary across sections ('at least 12 cultures' in Sec7 and Sec13 Fig. 5, 'At least 20 cultures' in Sec11 Fig. 2, and 'Twelve cultures' in Sec12 Fig. 3); Sec11-Sec12 omit standard deviations for triple-mutant succinate (9.0 mmol/gDW), WT acetate (9.7 mmol/gDW), Δmcm acetate (10 mmol/gDW), Δmcm Δldh acetate (11.9 mmol/gDW), and formate (2.6 and 2.1 mmol/gDW); WT propionate is plotted graphically only; and although Sec7 targets xylose, Results (Sec11-Sec13) never report numeric residual xylose concentrations or carbon balances.",
+    "HPLC injection volume, supernatant filtration/acidification steps, chromatographic run time, calibration concentration ranges, and dry-weight-to-OD600 determination protocol (345 mg/L at OD600 1.0 in Sec11 Fig. 2) are omitted.",
+    "This record defines an operational anaerobic fermentation HPLC-RID assay and assigns no fermentation or SCFA-production outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11405475/",
+      "title": "Genetic optimization of the human gut bacterium Phocaeicola vulgatus for enhanced succinate production",
+      "claim": "P. vulgatus DSM 1447 strains grew anaerobically at 37 °C in N2/CO2 (80%/20%) butyl-stoppered serum flasks in modified DMMX supplemented with 18 mM xylose, 0.5 g/L L-cysteine, 1 uL/L vitamin K1, 1 mL/L vitamin solution, 5 mg/L hemin, and 2 mM potassium butyrate, monitoring OD600.",
+      "locator": "xml:#Sec3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11405475/",
+      "title": "Genetic optimization of the human gut bacterium Phocaeicola vulgatus for enhanced succinate production",
+      "claim": "1 mL samples from at least 12 exponential-phase cultures were centrifuged (10,000 rpm, 2 min, 10 °C) and supernatants analyzed on a Knauer Smartline HPLC (Aminex HPX-87H 300 x 7.8 mm, 5 mM H2SO4, 65 °C, 1.2 mL/min, refractive index detector) using calibration curves.",
+      "locator": "xml:#Sec7",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11405475/",
+      "title": "Genetic optimization of the human gut bacterium Phocaeicola vulgatus for enhanced succinate production",
+      "claim": "Reconstructs P. vulgatus xylose central carbon metabolism dividing at PEP into a fermentative branch (lactate, formate, acetate) and an endogenous fumarate-reduction branch (succinate, propionate).",
+      "locator": "xml:#Sec10",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11405475/",
+      "title": "Genetic optimization of the human gut bacterium Phocaeicola vulgatus for enhanced succinate production",
+      "claim": "Fig. 2 correlates supernatant metabolites (at least 20 cultures) to dry weight (345 mg/L at OD600 1.0): WT produced 3.9 +/- 0.14 mmol succinate/gDW and 9.7 mmol acetate/gDW plus propionate, whereas Δmcm eliminated propionate and produced 7.6 +/- 0.13 mmol succinate/gDW and 10 mmol acetate/gDW.",
+      "locator": "xml:#Sec11",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11405475/",
+      "title": "Genetic optimization of the human gut bacterium Phocaeicola vulgatus for enhanced succinate production",
+      "claim": "Twelve cultures per strain (Fig. 3) showed Δmcm Δldh eliminated propionate and lactate (8.3 +/- 0.3 mmol succinate/gDW, 11.9 mmol acetate/gDW, 2.6 vs WT 2.1 mmol formate/gDW) and Δmcm Δldh Δpfl eliminated propionate, lactate, and formate (9.0 mmol succinate/gDW [no SD], 11.4 +/- 0.5 mmol acetate/gDW).",
+      "locator": "xml:#Sec12",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11405475/",
+      "title": "Genetic optimization of the human gut bacterium Phocaeicola vulgatus for enhanced succinate production",
+      "claim": "Across at least 12 cultures (Fig. 5), tkt overexpression in the triple mutant yielded 10.9 +/- 0.4 mmol succinate/gDW (2.8-fold WT) with no detectable formate, lactate, or propionate.",
+      "locator": "xml:#Sec13",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11405475/",
+      "title": "Genetic optimization of the human gut bacterium Phocaeicola vulgatus for enhanced succinate production",
+      "claim": "Discussion notes Bacteroides/Phocaeicola perform mixed-acid fermentation forming succinate, propionate, acetate, lactate, and formate, and reports WT lactate production of 0.15 mmol/gDW under the defined conditions.",
+      "locator": "xml:#Sec14",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1002005",
+      "term_name": "Fermentation",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO Fermentation captures anaerobic catabolism of carbohydrates (xylose) without an external terminal electron acceptor into mixed organic acid and SCFA end products (acetate, propionate, formate, succinate, lactate).",
+          "locator": "/graphs/0/nodes/1337",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000202",
+      "term_name": "produces",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO produces captures quantitative microbial secretion of short-chain fatty acids (acetate, propionate, formate) and organic acids (succinate, lactate) measured in culture supernatant as mmol/gDW.",
+          "locator": "/graphs/0/nodes/1522",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Cultivate anaerobes at 37 °C in butyl-rubber-stoppered serum flasks flushed with 80% N2 / 20% CO2 containing modified defined minimal medium with xylose (DMMX: 18 mM xylose, 0.5 g/L L-cysteine, 1 uL/L vitamin K1, 1 mL/L vitamin solution, 5 mg/L hemin, 2 mM potassium butyrate; Sec3). Harvest 1 mL samples from at least 12 exponential-phase cultures at varying OD600, centrifuge (10,000 rpm, 2 min, 10 °C), and analyze supernatants on a Knauer Smartline HPLC with a Bio-Rad Aminex HPX-87H column (300 mm x 7.8 mm), 5 mM H2SO4 mobile phase at 1.2 mL/min, 65 °C column temperature, and refractive index detector using calibration curves (Sec7), correlating product concentrations to cell dry weight (345 mg/L at OD600 1.0, Sec11).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11405475/",
+        "title": "Genetic optimization of the human gut bacterium Phocaeicola vulgatus for enhanced succinate production",
+        "claim": "1 mL samples from at least 12 exponential-phase cultures were centrifuged (10,000 rpm, 2 min, 10 °C) and supernatants analyzed on a Knauer Smartline HPLC (Aminex HPX-87H 300 x 7.8 mm, 5 mM H2SO4, 65 °C, 1.2 mL/min, refractive index detector) using calibration curves.",
+        "locator": "xml:#Sec7",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11405475/",
+        "title": "Genetic optimization of the human gut bacterium Phocaeicola vulgatus for enhanced succinate production",
+        "claim": "P. vulgatus DSM 1447 strains grew anaerobically at 37 °C in N2/CO2 (80%/20%) butyl-stoppered serum flasks in modified DMMX supplemented with 18 mM xylose, 0.5 g/L L-cysteine, 1 uL/L vitamin K1, 1 mL/L vitamin solution, 5 mg/L hemin, and 2 mM potassium butyrate, monitoring OD600.",
+        "locator": "xml:#Sec3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11405475/",
+        "title": "Genetic optimization of the human gut bacterium Phocaeicola vulgatus for enhanced succinate production",
+        "claim": "Fig. 2 correlates supernatant metabolites (at least 20 cultures) to dry weight (345 mg/L at OD600 1.0): WT produced 3.9 +/- 0.14 mmol succinate/gDW and 9.7 mmol acetate/gDW plus propionate, whereas Δmcm eliminated propionate and produced 7.6 +/- 0.13 mmol succinate/gDW and 10 mmol acetate/gDW.",
+        "locator": "xml:#Sec11",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Extracellular short-chain fatty acids (acetate, propionate, formate), dicarboxylic/hydroxy organic acids (succinate, lactate), and residual carbohydrate substrate (xylose) produced during anaerobic fermentation.",
+    "readout": "Quantitative supernatant metabolite yields normalized to bacterial dry weight (mmol/gDW) derived from HPLC-RID calibration curves and product-versus-DW regression slopes across exponential-phase cultures.",
+    "unit": "mmol/gDW",
+    "interpretation": "Accumulation of SCFAs and organic acids paired with xylose consumption quantifies anaerobic fermentative carbon flux (e.g., WT P. vulgatus 3.9 +/- 0.14 mmol succinate/gDW, 9.7 mmol acetate/gDW, 2.1 mmol formate/gDW, 0.15 mmol lactate/gDW, plus propionate; sequential Δmcm, Δldh, Δpfl deletions eliminating propionate, lactate, and formate while raising succinate up to 10.9 +/- 0.4 mmol/gDW with tkt overexpression).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11405475/",
+        "title": "Genetic optimization of the human gut bacterium Phocaeicola vulgatus for enhanced succinate production",
+        "claim": "1 mL samples from at least 12 exponential-phase cultures were centrifuged (10,000 rpm, 2 min, 10 °C) and supernatants analyzed on a Knauer Smartline HPLC (Aminex HPX-87H 300 x 7.8 mm, 5 mM H2SO4, 65 °C, 1.2 mL/min, refractive index detector) using calibration curves.",
+        "locator": "xml:#Sec7",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11405475/",
+        "title": "Genetic optimization of the human gut bacterium Phocaeicola vulgatus for enhanced succinate production",
+        "claim": "Fig. 2 correlates supernatant metabolites (at least 20 cultures) to dry weight (345 mg/L at OD600 1.0): WT produced 3.9 +/- 0.14 mmol succinate/gDW and 9.7 mmol acetate/gDW plus propionate, whereas Δmcm eliminated propionate and produced 7.6 +/- 0.13 mmol succinate/gDW and 10 mmol acetate/gDW.",
+        "locator": "xml:#Sec11",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11405475/",
+        "title": "Genetic optimization of the human gut bacterium Phocaeicola vulgatus for enhanced succinate production",
+        "claim": "Twelve cultures per strain (Fig. 3) showed Δmcm Δldh eliminated propionate and lactate (8.3 +/- 0.3 mmol succinate/gDW, 11.9 mmol acetate/gDW, 2.6 vs WT 2.1 mmol formate/gDW) and Δmcm Δldh Δpfl eliminated propionate, lactate, and formate (9.0 mmol succinate/gDW [no SD], 11.4 +/- 0.5 mmol acetate/gDW).",
+        "locator": "xml:#Sec12",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11405475/",
+        "title": "Genetic optimization of the human gut bacterium Phocaeicola vulgatus for enhanced succinate production",
+        "claim": "Across at least 12 cultures (Fig. 5), tkt overexpression in the triple mutant yielded 10.9 +/- 0.4 mmol succinate/gDW (2.8-fold WT) with no detectable formate, lactate, or propionate.",
+        "locator": "xml:#Sec13",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11405475/",
+        "title": "Genetic optimization of the human gut bacterium Phocaeicola vulgatus for enhanced succinate production",
+        "claim": "Discussion notes Bacteroides/Phocaeicola perform mixed-acid fermentation forming succinate, propionate, acetate, lactate, and formate, and reports WT lactate production of 0.15 mmol/gDW under the defined conditions.",
+        "locator": "xml:#Sec14",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Analyte calibration curves used to calculate supernatant concentrations from HPLC-RID peak areas (curve type, standard sources, and concentration ranges omitted in Sec7).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11405475/",
+          "title": "Genetic optimization of the human gut bacterium Phocaeicola vulgatus for enhanced succinate production",
+          "claim": "1 mL samples from at least 12 exponential-phase cultures were centrifuged (10,000 rpm, 2 min, 10 °C) and supernatants analyzed on a Knauer Smartline HPLC (Aminex HPX-87H 300 x 7.8 mm, 5 mM H2SO4, 65 °C, 1.2 mL/min, refractive index detector) using calibration curves.",
+          "locator": "xml:#Sec7",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "Wild-type Phocaeicola vulgatus DSM 1447 cultured and assayed in parallel as the metabolic baseline against Δmcm, Δmcm Δldh, Δmcm Δldh Δpfl, and tkt-overexpression mutants.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11405475/",
+          "title": "Genetic optimization of the human gut bacterium Phocaeicola vulgatus for enhanced succinate production",
+          "claim": "Fig. 2 correlates supernatant metabolites (at least 20 cultures) to dry weight (345 mg/L at OD600 1.0): WT produced 3.9 +/- 0.14 mmol succinate/gDW and 9.7 mmol acetate/gDW plus propionate, whereas Δmcm eliminated propionate and produced 7.6 +/- 0.13 mmol succinate/gDW and 10 mmol acetate/gDW.",
+          "locator": "xml:#Sec11",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11405475/",
+          "title": "Genetic optimization of the human gut bacterium Phocaeicola vulgatus for enhanced succinate production",
+          "claim": "Twelve cultures per strain (Fig. 3) showed Δmcm Δldh eliminated propionate and lactate (8.3 +/- 0.3 mmol succinate/gDW, 11.9 mmol acetate/gDW, 2.6 vs WT 2.1 mmol formate/gDW) and Δmcm Δldh Δpfl eliminated propionate, lactate, and formate (9.0 mmol succinate/gDW [no SD], 11.4 +/- 0.5 mmol acetate/gDW).",
+          "locator": "xml:#Sec12",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11405475/",
+          "title": "Genetic optimization of the human gut bacterium Phocaeicola vulgatus for enhanced succinate production",
+          "claim": "Across at least 12 cultures (Fig. 5), tkt overexpression in the triple mutant yielded 10.9 +/- 0.4 mmol succinate/gDW (2.8-fold WT) with no detectable formate, lactate, or propionate.",
+          "locator": "xml:#Sec13",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No uninoculated sterile DMMX medium blank (important given supplemental 2 mM potassium butyrate and 18 mM xylose) or internal HPLC quantification standard is described in Sec7."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "HPLC injection volume, supernatant filtration/acidification pretreatment, total chromatographic run time, standard-curve concentration ranges, limits of detection/quantification, basal DMMX mineral salts (delegated to Varel and Bryant 1974), and experimental derivation of the 345 mg/L dry-weight factor are omitted; reconcile sample count discrepancies (12 vs >=12 vs >=20 cultures across Sec7, Sec11-Sec13), and numeric residual xylose / carbon-balance data are omitted from Results."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T16:03:03Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/scfa-organic-acid-fermentation-hplc-rid-assay/2026-12-10T160303Z-assay-microbio-curation-75af97.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:41:00Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "history_file": "history/records/scfa-organic-acid-fermentation-hplc-rid-assay/2026-12-10T164100Z-assay-microbio-curation-cae699.yaml"
+    }
+  ]
+}

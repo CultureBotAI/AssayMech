@@ -1,0 +1,37 @@
+{
+  "source_id": "sobol-2026-pmc13436075",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13436075/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s2-6": {
+      "section_title": "Persister cell formation in strong biofilm producers",
+      "facts": [
+        "Across 13 strong biofilm-forming clinical UPEC isolates, ciprofloxacin-susceptible strains showed rapid ~3-4 log10 CFU/mL killing by 4 h followed by a plateau through 24 h (Fig. 3a), whereas four ciprofloxacin-resistant isolates showed heterogeneous responses (two with limited killing, two with reduction-and-plateau dynamics, Fig. 3b) and variable killing under 200 ug/mL gentamicin."
+      ]
+    },
+    "xml:#s2-7": {
+      "section_title": "Secretion-marker patterns among strong biofilm producers",
+      "facts": [
+        "At 24 h under ciprofloxacin challenge, surviving biofilm counts ranged from 2.98 x 10^6 to 1.23 x 10^8 CFU/mL in hcp-positive strong biofilm producers compared with 6.13 x 10^6 to 1.73 x 10^7 CFU/mL in hcp-negative isolates."
+      ]
+    },
+    "xml:#s3-6": {
+      "section_title": "Persister cell formation associates with type VI secretion marker",
+      "facts": [
+        "Viable counts in matched no-antibiotic biofilm controls remained stable over the same time course (Fig. S3)."
+      ]
+    },
+    "xml:#s4-10": {
+      "section_title": "Persister cells in biofilm",
+      "facts": [
+        "Biofilms prepared through the PBS washing step received 120 uL LB with 5 ug/mL ciprofloxacin (>=20x highest susceptible MIC) or 200 ug/mL gentamicin (for ciprofloxacin-resistant isolates) vs matched no-antibiotic controls at 37 °C; at 0, 4, and 24 h cells were detached (900 RPM vortex 5 min, water-bath sonication 5 min), pelleted (6,000 RPM, 3 min), resuspended in PBS, 10-fold diluted, and 10 uL spotted in triplicate on LB agar (24 h, 37 °C; at least three independent biological replicates, printed n = 3)."
+      ]
+    },
+    "xml:#s4-9": {
+      "section_title": "Biofilm formation assay",
+      "facts": [
+        "Initial 24 h static biofilms at 37 °C were formed in flat-bottom 96-well microtiter plates from overnight 3 mL BHI cultures (140 RPM, 37 °C) by inoculating 20 uL into 180 uL LB broth (stated verbatim as ~1% [vol/vol] despite 10% ratio) and washing biofilms twice with PBS."
+      ]
+    }
+  }
+}

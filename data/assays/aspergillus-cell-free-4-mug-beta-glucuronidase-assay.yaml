@@ -1,0 +1,203 @@
+{
+  "id": "AssayMech:aspergillus-cell-free-4-mug-beta-glucuronidase-assay",
+  "name": "Fungal cell-free extract 4-MUG fluorometric beta-glucuronidase (GUS) reporter assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Quantify heterologous intracellular beta-glucuronidase (gusA/GUS) reporter activity in ground mycelial cell-free extracts of engineered filamentous fungus Aspergillus nidulans by fluorometric detection of 4-methylumbelliferone (4-MU; 365 nm excitation, 455 nm emission) released from 2 mM 4-methylumbelliferyl-beta-D-glucuronide (4-MUG) at 37 °C alongside Bradford total-protein determination.",
+  "limitations": [
+    "Strictly scoped to heterologous intracellular gusA promoter-reporter expression in cell-free extracts of engineered filamentous fungus Aspergillus nidulans (strains expressing GUS under PniaD [A.n-PniaD-gusA] or PniiA); this is NOT a whole-cell bacterial diagnostic MUG agar/broth identification assay (e.g., for Escherichia coli uidA).",
+    "Source-internal unit and reporting errors: (1) Sec15 defines the enzyme unit verbatim as 'One unit (mU) was defined as the amount of enzyme required to produce 1 pM 4-MU in 1 minute under 2 mM 4-MUG at 37 ℃', which commits both a dimensional error ('1 pM' is a molar concentration in pmol/L rather than a molar amount without a stated reaction volume) and a 10^3-fold scaling contradiction against standard milliunits (1 mU = 1 nmol/min, not 1 pmol/min); (2) Sec15 prints the substrate verbatim as '4-methylumbelliferyl-b-glucuronide'; (3) Sec3 and Sec4 plot GUS activity only graphically (Figs. 2c and 3c) without tabulating numeric activity values or stating whether plotted units were normalized per mg Bradford protein.",
+    "Mycelial grinding procedure, reaction buffer composition and total volume, extract aliquot volume, incubation duration, alkaline stop reagent (e.g., Na2CO3), 4-MU standard calibration curve, microplate reader model, biological/technical replicate counts, and gusA donor-gene origin (deferred to Additional file 1: Table S1 in Sec12) are omitted from the main text.",
+    "No non-transformed parental A. nidulans ABPUN extract negative control, substrate-only 4-MUG spontaneous-hydrolysis blank, or commercial purified GUS positive control is reported.",
+    "This record defines an operational fungal cell-free fluorometric GUS reporter assay and assigns no endogenous beta-glucuronidase outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9047365/",
+      "title": "Development of an auto-inducible expression system by nitrogen sources switching based on the nitrogen catabolite repression regulation",
+      "claim": "Using GUS as an artificial promoter-reporter in A. nidulans transferred from 10 mM proline to 10 mM NH4+ or 10 mM NO3-, GUS expression under 10 mM NH4+ was low while 10 mM NO3- induced PniaD approximately 17-fold compared with a 6-fold induction ratio and higher NH4+ background for PniiA (Fig. 2c).",
+      "locator": "xml:#Sec3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9047365/",
+      "title": "Development of an auto-inducible expression system by nitrogen sources switching based on the nitrogen catabolite repression regulation",
+      "claim": "In A.n-PniaD-gusA grown across varying NO3-/NH4+ concentration ratios, GUS activity (Fig. 3c) remained very low with NH4+ alone, rose during growth with NO3- alone, and exhibited delayed auto-inducible onset proportional to initial NH4+ concentration in mixed NO3-/NH4+ media.",
+      "locator": "xml:#Sec4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9047365/",
+      "title": "Development of an auto-inducible expression system by nitrogen sources switching based on the nitrogen catabolite repression regulation",
+      "claim": "Parental A. nidulans ABPUN and recombinant transformants were cultured in glucose minimal medium (GMM, pH 6.5, 37 °C) supplemented with 0.5 g/L uracil, 0.6 g/L uridine, 0.4 g/L biotin B, and 0.4 g/L pyridoxine (plus 0.5 g/L arginine for parental ABPUN).",
+      "locator": "xml:#Sec11",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9047365/",
+      "title": "Development of an auto-inducible expression system by nitrogen sources switching based on the nitrogen catabolite repression regulation",
+      "claim": "Seamless cloning plasmids were transformed into A. nidulans ABPUN to generate recombinant strains, with full strain and plasmid tables deferred to Additional file 1: Table S1.",
+      "locator": "xml:#Sec12",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9047365/",
+      "title": "Development of an auto-inducible expression system by nitrogen sources switching based on the nitrogen catabolite repression regulation",
+      "claim": "Ground mycelia were extracted in 50 mM sodium phosphate buffer (pH 7.0), 10 mM beta-mercaptoethanol, 10 mM Na2EDTA, and 0.1% (v/v) Triton X-100; protein was measured by Bradford; GUS activity was measured using 2 mM 4-methylumbelliferyl-b-glucuronide (4-MUG) at 37 °C via microplate fluorescence of 4-MU (365 nm excitation, 455 nm emission), with 'One unit (mU)' defined verbatim as 'the amount of enzyme required to produce 1 pM 4-MU in 1 minute under 2 mM 4-MUG at 37 ℃'.",
+      "locator": "xml:#Sec15",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000302",
+      "term_name": "shows activity of",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO shows activity of captures enzymatic beta-glucuronidase (GUS) catalytic activity quantified fluorometrically in fungal cell-free mycelial extracts using 4-MUG.",
+          "locator": "/graphs/0/nodes/1561",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000013",
+      "term_name": "hydrolyzes",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO hydrolyzes captures enzymatic glycoside cleavage of 4-methylumbelliferyl-beta-D-glucuronide (4-MUG) to release fluorescent 4-methylumbelliferone (4-MU) detected at 365 nm excitation and 455 nm emission.",
+          "locator": "/graphs/0/nodes/1468",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Cultivate recombinant Aspergillus nidulans gusA reporter transformants (ABPUN background in glucose minimal medium, pH 6.5, 37 °C, supplemented with 0.5 g/L uracil, 0.6 g/L uridine, 0.4 g/L biotin B, and 0.4 g/L pyridoxine; Sec11) under repressing (NH4+), inducing (NO3-), or mixed NO3-/NH4+ nitrogen conditions (Sec3, Sec4). Harvest and grind mycelia to prepare cell-free crude protein extracts in intracellular extraction buffer (50 mM sodium phosphate buffer pH 7.0, 10 mM beta-mercaptoethanol, 10 mM Na2EDTA, and 0.1% v/v Triton X-100; ref 47), measure total protein concentration by the Bradford method, incubate extracts with 2 mM 4-methylumbelliferyl-beta-D-glucuronide (printed '4-methylumbelliferyl-b-glucuronide', 4-MUG) at 37 °C, and quantify fluorescent 4-methylumbelliferone (4-MU) formation on a microplate reader at 365 nm excitation and 455 nm emission (Sec15).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9047365/",
+        "title": "Development of an auto-inducible expression system by nitrogen sources switching based on the nitrogen catabolite repression regulation",
+        "claim": "Ground mycelia were extracted in 50 mM sodium phosphate buffer (pH 7.0), 10 mM beta-mercaptoethanol, 10 mM Na2EDTA, and 0.1% (v/v) Triton X-100; protein was measured by Bradford; GUS activity was measured using 2 mM 4-methylumbelliferyl-b-glucuronide (4-MUG) at 37 °C via microplate fluorescence of 4-MU (365 nm excitation, 455 nm emission), with 'One unit (mU)' defined verbatim as 'the amount of enzyme required to produce 1 pM 4-MU in 1 minute under 2 mM 4-MUG at 37 ℃'.",
+        "locator": "xml:#Sec15",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9047365/",
+        "title": "Development of an auto-inducible expression system by nitrogen sources switching based on the nitrogen catabolite repression regulation",
+        "claim": "Parental A. nidulans ABPUN and recombinant transformants were cultured in glucose minimal medium (GMM, pH 6.5, 37 °C) supplemented with 0.5 g/L uracil, 0.6 g/L uridine, 0.4 g/L biotin B, and 0.4 g/L pyridoxine (plus 0.5 g/L arginine for parental ABPUN).",
+        "locator": "xml:#Sec11",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9047365/",
+        "title": "Development of an auto-inducible expression system by nitrogen sources switching based on the nitrogen catabolite repression regulation",
+        "claim": "Using GUS as an artificial promoter-reporter in A. nidulans transferred from 10 mM proline to 10 mM NH4+ or 10 mM NO3-, GUS expression under 10 mM NH4+ was low while 10 mM NO3- induced PniaD approximately 17-fold compared with a 6-fold induction ratio and higher NH4+ background for PniiA (Fig. 2c).",
+        "locator": "xml:#Sec3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9047365/",
+        "title": "Development of an auto-inducible expression system by nitrogen sources switching based on the nitrogen catabolite repression regulation",
+        "claim": "In A.n-PniaD-gusA grown across varying NO3-/NH4+ concentration ratios, GUS activity (Fig. 3c) remained very low with NH4+ alone, rose during growth with NO3- alone, and exhibited delayed auto-inducible onset proportional to initial NH4+ concentration in mixed NO3-/NH4+ media.",
+        "locator": "xml:#Sec4",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Heterologous intracellular beta-glucuronidase (GUS) enzymatic hydrolysis of 4-MUG to fluorescent 4-MU in Aspergillus nidulans cell-free mycelial extracts.",
+    "readout": "Microplate fluorescence intensity of hydrolyzed 4-MU (365 nm excitation, 455 nm emission) generated under 2 mM 4-MUG at 37 °C paired with Bradford protein quantification; reported graphically in Figs. 2c and 3c and as fold-induction ratios in prose (~17-fold for PniaD and 6-fold for PniiA in 10 mM NO3- vs 10 mM NH4+), with the source defining 'One unit (mU)' dimensionally inconsistently as '1 pM 4-MU in 1 minute'.",
+    "interpretation": "Elevated 365/455 nm 4-MU fluorescence in nitrate-induced extracts relative to ammonium-repressed comparator extracts indicates inducible heterologous GUS enzymatic activity; absolute specific activity cannot be reliably converted from the stated 'mU' definition without resolving the verbatim '1 pM' concentration-versus-amount error and reaction volume.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9047365/",
+        "title": "Development of an auto-inducible expression system by nitrogen sources switching based on the nitrogen catabolite repression regulation",
+        "claim": "Ground mycelia were extracted in 50 mM sodium phosphate buffer (pH 7.0), 10 mM beta-mercaptoethanol, 10 mM Na2EDTA, and 0.1% (v/v) Triton X-100; protein was measured by Bradford; GUS activity was measured using 2 mM 4-methylumbelliferyl-b-glucuronide (4-MUG) at 37 °C via microplate fluorescence of 4-MU (365 nm excitation, 455 nm emission), with 'One unit (mU)' defined verbatim as 'the amount of enzyme required to produce 1 pM 4-MU in 1 minute under 2 mM 4-MUG at 37 ℃'.",
+        "locator": "xml:#Sec15",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9047365/",
+        "title": "Development of an auto-inducible expression system by nitrogen sources switching based on the nitrogen catabolite repression regulation",
+        "claim": "Using GUS as an artificial promoter-reporter in A. nidulans transferred from 10 mM proline to 10 mM NH4+ or 10 mM NO3-, GUS expression under 10 mM NH4+ was low while 10 mM NO3- induced PniaD approximately 17-fold compared with a 6-fold induction ratio and higher NH4+ background for PniiA (Fig. 2c).",
+        "locator": "xml:#Sec3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9047365/",
+        "title": "Development of an auto-inducible expression system by nitrogen sources switching based on the nitrogen catabolite repression regulation",
+        "claim": "In A.n-PniaD-gusA grown across varying NO3-/NH4+ concentration ratios, GUS activity (Fig. 3c) remained very low with NH4+ alone, rose during growth with NO3- alone, and exhibited delayed auto-inducible onset proportional to initial NH4+ concentration in mixed NO3-/NH4+ media.",
+        "locator": "xml:#Sec4",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Ammonium-repressed cultures (10 mM NH4+ in Sec3; NH4+-only nitrogen medium in Sec4) of the same recombinant A. nidulans PniaD- and PniiA-driven GUS reporter strains (including A.n-PniaD-gusA) assayed in parallel against 10 mM NO3- induced and mixed NO3-/NH4+ cultures to quantify basal leaky expression and induction ratios.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9047365/",
+          "title": "Development of an auto-inducible expression system by nitrogen sources switching based on the nitrogen catabolite repression regulation",
+          "claim": "Using GUS as an artificial promoter-reporter in A. nidulans transferred from 10 mM proline to 10 mM NH4+ or 10 mM NO3-, GUS expression under 10 mM NH4+ was low while 10 mM NO3- induced PniaD approximately 17-fold compared with a 6-fold induction ratio and higher NH4+ background for PniiA (Fig. 2c).",
+          "locator": "xml:#Sec3",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9047365/",
+          "title": "Development of an auto-inducible expression system by nitrogen sources switching based on the nitrogen catabolite repression regulation",
+          "claim": "In A.n-PniaD-gusA grown across varying NO3-/NH4+ concentration ratios, GUS activity (Fig. 3c) remained very low with NH4+ alone, rose during growth with NO3- alone, and exhibited delayed auto-inducible onset proportional to initial NH4+ concentration in mixed NO3-/NH4+ media.",
+          "locator": "xml:#Sec4",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No non-transformed parental A. nidulans ABPUN extract negative control (for endogenous fungal background fluorescence or glucuronidase activity), no 4-MUG substrate-only buffer blank, no commercial GUS positive enzyme standard, and no 4-MU fluorometric calibration curve are reported in Sec3, Sec4, or Sec15."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Cell-free extraction grinding/centrifugation steps (delegated to ref 47), assay reaction buffer and volume, extract volume/protein mass loaded, incubation duration, reaction-termination/alkalinization buffer, microplate reader model, biological and technical replicate counts, Bradford protein-normalization denominator, numeric GUS activity values, and resolution of the verbatim 'One unit (mU) = 1 pM 4-MU in 1 minute' unit error are omitted from Sec3, Sec4, Sec12, and Sec15."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T15:57:44Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/aspergillus-cell-free-4-mug-beta-glucuronidase-assay/2026-12-10T155744Z-assay-microbio-curation-f49b27.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:37:40Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "history_file": "history/records/aspergillus-cell-free-4-mug-beta-glucuronidase-assay/2026-12-10T163740Z-assay-microbio-curation-1e5ce3.yaml"
+    }
+  ]
+}

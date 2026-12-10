@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/d-zone-inducible-clindamycin-resistance-assay.yaml",
+    "slug": "d-zone-inducible-clindamycin-resistance-assay"
+  },
+  "session": {
+    "id": "2026-12-10T163850Z-assay-microbio-curation-e0788c",
+    "timestamp": "2026-12-10T16:38:50Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "details": "Remediate confirmed independent adversarial review findings on Wave 3 record d-zone-inducible-clindamycin-resistance-assay: fixed sub-field evidence locator bindings, removed cross-section bleeds and unverified dispersion/reagent wording, retained missing source sections (S0003/Sec13/s4-10), narrowed METPO:2000043 scope on methylotrophic-methanol-sole-carbon-growth-assay, and synchronized source projections and catalogue SHA-256 digests."
+    }
+  ]
+}

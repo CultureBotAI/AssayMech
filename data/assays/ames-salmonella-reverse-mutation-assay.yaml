@@ -1,0 +1,153 @@
+{
+  "id": "AssayMech:ames-salmonella-reverse-mutation-assay",
+  "name": "Ames Salmonella typhimurium histidine reverse mutation pre-incubation plate assay (OECD 471)",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Evaluate chemical mutagenic potential by pre-incubating histidine-auxotrophic Salmonella typhimurium tester strains TA98 and TA100 (0.1 mL at 10^9 cells/mL) with test substance (1.7-5000 μg/plate in DMSO) and 0.5 mL of 5% v/v mammalian S9 metabolic activation mix or 0.1 M phosphate buffer for 30 min, plating in 3 mL molten (45 +/- 2 °C) top agar onto selective agar for 48 +/- 4 h at 37.0 +/- 1.0 °C, and counting his+ revertant colonies.",
+  "limitations": [
+    "Although sec1-10915818231215692 places the battery under OECD Test Guideline No. 471, only two tester strains (S. typhimurium TA98 and TA100) were assayed rather than a full five-strain OECD 471 regulatory panel, limiting detection to mutation classes covered by TA98 and TA100.",
+    "Positive controls were plated in singular (n = 1 plate per condition) rather than in triplicate, and bacterial reverse mutation in vitro cannot capture whole-animal toxicokinetics or non-mutagenic genotoxicity mechanisms (sec1-10915818231215692).",
+    "Source-internal reporting discrepancies: (1) sec10-10915818231215692 Figure 2 caption prints 'tester strand TA98' and 'tester strand TA100' (typo for 'strain'); (2) Tables 1 and 2 footnote 'a' refers to 'Entries shaded in grey' marking slight microcolony-lawn thinning, but no grey-shading markup is preserved in the XML cells, leaving the exact cytotoxic dose levels unspecified beyond prose ('higher BondLynx concentrations in the absence of S9'); and (3) sec4-10915818231215692 states precipitate occurred 'at some higher concentrations' whereas sec10-10915818231215692 specifies precipitation only at 5000 μg/plate without S9.",
+    "This record defines an operational bacterial mutagenicity screening assay and assigns no mutagenicity or auxotrophy outcome to any organism or chemical."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10916352/",
+      "title": "Safety Evaluation of a Prototypical Diazirine-Based Covalent Crosslinker and Molecular Adhesive",
+      "claim": "Places the bacterial reverse mutation test under OECD Test No. 471 using S. typhimurium tester strains TA98 and TA100 and notes in vitro assays do not capture whole-animal systems.",
+      "locator": "xml:#sec1-10915818231215692",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10916352/",
+      "title": "Safety Evaluation of a Prototypical Diazirine-Based Covalent Crosslinker and Molecular Adhesive",
+      "claim": "S. typhimurium TA98 and TA100 (0.1 mL at 10^9 cells/mL), 0.1 mL BondLynx in DMSO (1.7-5000 μg/plate in triplicate), DMSO vehicle (triplicate), or singular positive controls (2-nitrofluorene 10 μg/plate TA98 -S9; methyl mesylate 650 μg/plate TA100 -S9; 2-aminoanthracene 1 or 5 μg/plate +S9), and 0.5 mL of 5% v/v S9 mix or 0.1 M phosphate buffer were pre-incubated 30 min, mixed into 3 mL molten (45 +/- 2 °C) top agar, poured onto selective agar, incubated inverted at 37.0 +/- 1.0 °C for 48 +/- 4 h, counted with a Sorcerer Colony Counter, and checked for background lawn condition and minimal precipitate.",
+      "locator": "xml:#sec4-10915818231215692",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10916352/",
+      "title": "Safety Evaluation of a Prototypical Diazirine-Based Covalent Crosslinker and Molecular Adhesive",
+      "claim": "Tables 1 and 2 report TA98 and TA100 revertant colonies/plate (+/- S9): BondLynx means remained 8-14 (-S9) and 11-21 (+S9) for TA98 (DMSO 11 +/- 1, 14 +/- 8; +controls 1962, 657) and 88-112 (-S9) and 88-100 (+S9) for TA100 (DMSO 98 +/- 1, 84 +/- 15; +controls 646, 363), all below <3x (TA98) and <2x (TA100) vehicle criteria, with precipitation noted at 5000 μg/plate (-S9, italicized) and slight microcolony lawn thinning at higher doses (-S9; Table footnote 'a' grey shading not rendered in XML; Fig. 2 prints 'tester strand').",
+      "locator": "xml:#sec10-10915818231215692",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "method": {
+    "summary": "Prepare eight concentrations of test substance in DMSO (1.7, 5.4, 17, 52, 164, 512, 1600, and 5000 μg/plate; triplicate plates per dose) alongside triplicate DMSO vehicle controls and singular (n = 1) strain-specific positive controls in DMSO: 2-nitrofluorene (10 μg/plate, TA98 -S9), methyl mesylate (650 μg/plate, TA100 -S9), and 2-aminoanthracene with S9 (1 μg/plate for TA98; 5 μg/plate for TA100) (sec4-10915818231215692). Combine 0.1 mL fresh S. typhimurium TA98 or TA100 culture (10^9 cells/mL), 0.1 mL test dilution or control, and 0.5 mL of 5% v/v mammalian S9 activation mix or 0.1 M phosphate buffer, pre-incubate 30 min, add to 3 mL molten (45 +/- 2 °C) top agar, vortex-mix, and pour onto selective agar plates (sec4-10915818231215692). After solidification, invert and incubate plates at 37.0 +/- 1.0 °C for 48 +/- 4 h, enumerate revertant colonies on a Sorcerer Colony Counter, and inspect the bacterial background lawn macroscopically and/or under a dissecting microscope for cytotoxicity and test-item precipitation (sec4-10915818231215692).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10916352/",
+        "title": "Safety Evaluation of a Prototypical Diazirine-Based Covalent Crosslinker and Molecular Adhesive",
+        "claim": "S. typhimurium TA98 and TA100 (0.1 mL at 10^9 cells/mL), 0.1 mL BondLynx in DMSO (1.7-5000 μg/plate in triplicate), DMSO vehicle (triplicate), or singular positive controls (2-nitrofluorene 10 μg/plate TA98 -S9; methyl mesylate 650 μg/plate TA100 -S9; 2-aminoanthracene 1 or 5 μg/plate +S9), and 0.5 mL of 5% v/v S9 mix or 0.1 M phosphate buffer were pre-incubated 30 min, mixed into 3 mL molten (45 +/- 2 °C) top agar, poured onto selective agar, incubated inverted at 37.0 +/- 1.0 °C for 48 +/- 4 h, counted with a Sorcerer Colony Counter, and checked for background lawn condition and minimal precipitate.",
+        "locator": "xml:#sec4-10915818231215692",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10916352/",
+        "title": "Safety Evaluation of a Prototypical Diazirine-Based Covalent Crosslinker and Molecular Adhesive",
+        "claim": "Places the bacterial reverse mutation test under OECD Test No. 471 using S. typhimurium tester strains TA98 and TA100 and notes in vitro assays do not capture whole-animal systems.",
+        "locator": "xml:#sec1-10915818231215692",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Induction of histidine-prototrophic (his+) reverse mutation colonies in S. typhimurium tester strains TA98 and TA100 in the absence and presence of 5% v/v S9 metabolic activation, paired with background-lawn cytotoxicity inspection.",
+    "readout": "Quantitative revertant colony counts per plate (automated Sorcerer Colony Counter; triplicate mean +/- SD for test doses and DMSO vehicle, single-plate counts for positive controls) plus qualitative assessment of background microcolony lawn thinning and test-item precipitation.",
+    "unit": "revertant colonies/plate",
+    "interpretation": "A dose-related increase exceeding the strain-specific threshold (>=2x concurrent vehicle control for TA100; >=3x concurrent vehicle control for TA98) indicates mutagenic activity when concurrent vehicle and positive controls fall within historical control ranges, whereas counts below these thresholds without dose dependence indicate non-mutagenicity under the tested two-strain conditions (sec10-10915818231215692).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10916352/",
+        "title": "Safety Evaluation of a Prototypical Diazirine-Based Covalent Crosslinker and Molecular Adhesive",
+        "claim": "S. typhimurium TA98 and TA100 (0.1 mL at 10^9 cells/mL), 0.1 mL BondLynx in DMSO (1.7-5000 μg/plate in triplicate), DMSO vehicle (triplicate), or singular positive controls (2-nitrofluorene 10 μg/plate TA98 -S9; methyl mesylate 650 μg/plate TA100 -S9; 2-aminoanthracene 1 or 5 μg/plate +S9), and 0.5 mL of 5% v/v S9 mix or 0.1 M phosphate buffer were pre-incubated 30 min, mixed into 3 mL molten (45 +/- 2 °C) top agar, poured onto selective agar, incubated inverted at 37.0 +/- 1.0 °C for 48 +/- 4 h, counted with a Sorcerer Colony Counter, and checked for background lawn condition and minimal precipitate.",
+        "locator": "xml:#sec4-10915818231215692",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10916352/",
+        "title": "Safety Evaluation of a Prototypical Diazirine-Based Covalent Crosslinker and Molecular Adhesive",
+        "claim": "Tables 1 and 2 report TA98 and TA100 revertant colonies/plate (+/- S9): BondLynx means remained 8-14 (-S9) and 11-21 (+S9) for TA98 (DMSO 11 +/- 1, 14 +/- 8; +controls 1962, 657) and 88-112 (-S9) and 88-100 (+S9) for TA100 (DMSO 98 +/- 1, 84 +/- 15; +controls 646, 363), all below <3x (TA98) and <2x (TA100) vehicle criteria, with precipitation noted at 5000 μg/plate (-S9, italicized) and slight microcolony lawn thinning at higher doses (-S9; Table footnote 'a' grey shading not rendered in XML; Fig. 2 prints 'tester strand').",
+        "locator": "xml:#sec10-10915818231215692",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Concurrent DMSO vehicle negative control plated in triplicate for TA98 (-S9: 11 +/- 1; +S9: 14 +/- 8 revertants/plate) and TA100 (-S9: 98 +/- 1; +S9: 84 +/- 15 revertants/plate), verified against historical control ranges.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10916352/",
+          "title": "Safety Evaluation of a Prototypical Diazirine-Based Covalent Crosslinker and Molecular Adhesive",
+          "claim": "S. typhimurium TA98 and TA100 (0.1 mL at 10^9 cells/mL), 0.1 mL BondLynx in DMSO (1.7-5000 μg/plate in triplicate), DMSO vehicle (triplicate), or singular positive controls (2-nitrofluorene 10 μg/plate TA98 -S9; methyl mesylate 650 μg/plate TA100 -S9; 2-aminoanthracene 1 or 5 μg/plate +S9), and 0.5 mL of 5% v/v S9 mix or 0.1 M phosphate buffer were pre-incubated 30 min, mixed into 3 mL molten (45 +/- 2 °C) top agar, poured onto selective agar, incubated inverted at 37.0 +/- 1.0 °C for 48 +/- 4 h, counted with a Sorcerer Colony Counter, and checked for background lawn condition and minimal precipitate.",
+          "locator": "xml:#sec4-10915818231215692",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10916352/",
+          "title": "Safety Evaluation of a Prototypical Diazirine-Based Covalent Crosslinker and Molecular Adhesive",
+          "claim": "Tables 1 and 2 report TA98 and TA100 revertant colonies/plate (+/- S9): BondLynx means remained 8-14 (-S9) and 11-21 (+S9) for TA98 (DMSO 11 +/- 1, 14 +/- 8; +controls 1962, 657) and 88-112 (-S9) and 88-100 (+S9) for TA100 (DMSO 98 +/- 1, 84 +/- 15; +controls 646, 363), all below <3x (TA98) and <2x (TA100) vehicle criteria, with precipitation noted at 5000 μg/plate (-S9, italicized) and slight microcolony lawn thinning at higher doses (-S9; Table footnote 'a' grey shading not rendered in XML; Fig. 2 prints 'tester strand').",
+          "locator": "xml:#sec10-10915818231215692",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "Strain- and S9-specific mutagenic positive controls tested in singular (n = 1 plate): 2-nitrofluorene 10 μg/plate (TA98 -S9: 1962 revertants), methyl mesylate 650 μg/plate (TA100 -S9: 646 revertants), and 2-aminoanthracene with S9 at 1 μg/plate (TA98 +S9: 657 revertants) and 5 μg/plate (TA100 +S9: 363 revertants), verifying strain responsiveness and S9 metabolic activation.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10916352/",
+          "title": "Safety Evaluation of a Prototypical Diazirine-Based Covalent Crosslinker and Molecular Adhesive",
+          "claim": "S. typhimurium TA98 and TA100 (0.1 mL at 10^9 cells/mL), 0.1 mL BondLynx in DMSO (1.7-5000 μg/plate in triplicate), DMSO vehicle (triplicate), or singular positive controls (2-nitrofluorene 10 μg/plate TA98 -S9; methyl mesylate 650 μg/plate TA100 -S9; 2-aminoanthracene 1 or 5 μg/plate +S9), and 0.5 mL of 5% v/v S9 mix or 0.1 M phosphate buffer were pre-incubated 30 min, mixed into 3 mL molten (45 +/- 2 °C) top agar, poured onto selective agar, incubated inverted at 37.0 +/- 1.0 °C for 48 +/- 4 h, counted with a Sorcerer Colony Counter, and checked for background lawn condition and minimal precipitate.",
+          "locator": "xml:#sec4-10915818231215692",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10916352/",
+          "title": "Safety Evaluation of a Prototypical Diazirine-Based Covalent Crosslinker and Molecular Adhesive",
+          "claim": "Tables 1 and 2 report TA98 and TA100 revertant colonies/plate (+/- S9): BondLynx means remained 8-14 (-S9) and 11-21 (+S9) for TA98 (DMSO 11 +/- 1, 14 +/- 8; +controls 1962, 657) and 88-112 (-S9) and 88-100 (+S9) for TA100 (DMSO 98 +/- 1, 84 +/- 15; +controls 646, 363), all below <3x (TA98) and <2x (TA100) vehicle criteria, with precipitation noted at 5000 μg/plate (-S9, italicized) and slight microcolony lawn thinning at higher doses (-S9; Table footnote 'a' grey shading not rendered in XML; Fig. 2 prints 'tester strand').",
+          "locator": "xml:#sec10-10915818231215692",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "Positive controls were tested on single plates (singular, n = 1) rather than in triplicate, no untreated (solvent-free) negative control or media/S9 sterility check plates were reported, and no tester-strain genotype verification checks (histidine auxotrophy, rfa, uvrB, R-factor plasmid) were documented inline."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Only two strains (TA98, TA100) were assayed rather than a full five-strain OECD 471 panel; temperature and agitation during the 30-min pre-incubation, S9 animal species/enzyme-inducer/cofactor formulation, top-agar histidine and biotin concentrations, minimal selective agar recipe, and the exact BondLynx doses exhibiting slight microcolony-lawn thinning (grey shading cited in Tables 1-2 footnotes is absent in XML) are omitted."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO contains no active phenotype class or object property for bacterial reverse mutation (Ames mutagenicity / genotoxicity testing)."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T15:57:08Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/ames-salmonella-reverse-mutation-assay/2026-12-10T155708Z-assay-microbio-curation-50abf9.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:37:06Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "history_file": "history/records/ames-salmonella-reverse-mutation-assay/2026-12-10T163706Z-assay-microbio-curation-9c24ce.yaml"
+    }
+  ]
+}

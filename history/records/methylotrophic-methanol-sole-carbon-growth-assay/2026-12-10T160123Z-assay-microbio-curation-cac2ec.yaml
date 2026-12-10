@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/methylotrophic-methanol-sole-carbon-growth-assay.yaml",
+    "slug": "methylotrophic-methanol-sole-carbon-growth-assay"
+  },
+  "session": {
+    "id": "2026-12-10T160123Z-assay-microbio-curation-cac2ec",
+    "timestamp": "2026-12-10T16:01:23Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "details": "Author Wave 3 operational microbiology characterization assay AssayMech:methylotrophic-methanol-sole-carbon-growth-assay (Methylotrophic yeast buffered minimal methanol growth-kinetics and HPLC-RI substrate-consumption assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC10655335/ and pinned METPO metadata."
+    }
+  ]
+}

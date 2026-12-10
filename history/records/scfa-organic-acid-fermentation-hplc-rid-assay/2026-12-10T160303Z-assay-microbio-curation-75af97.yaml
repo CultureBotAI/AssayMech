@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/scfa-organic-acid-fermentation-hplc-rid-assay.yaml",
+    "slug": "scfa-organic-acid-fermentation-hplc-rid-assay"
+  },
+  "session": {
+    "id": "2026-12-10T160303Z-assay-microbio-curation-75af97",
+    "timestamp": "2026-12-10T16:03:03Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "details": "Author Wave 3 operational microbiology characterization assay AssayMech:scfa-organic-acid-fermentation-hplc-rid-assay (Anaerobic fermentation short-chain fatty acid and organic acid HPLC-RID assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC11405475/ and pinned METPO metadata."
+    }
+  ]
+}

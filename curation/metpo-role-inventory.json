@@ -257,6 +257,18 @@
       ]
     },
     {
+      "term_id": "METPO:1000805",
+      "term_name": "Electron transfer",
+      "source_locator": "/graphs/0/nodes/1225",
+      "source_entity_type": "CLASS",
+      "property_type": null,
+      "curated_role": "MEASURES_PHENOTYPE",
+      "disposition": "SEEDED",
+      "seed_ids": [
+        "AssayMech:bioelectrochemical-chronoamperometry-eet-assay"
+      ]
+    },
+    {
       "term_id": "METPO:1000806",
       "term_name": "Disproportionation",
       "source_locator": "/graphs/0/nodes/1226",
@@ -277,7 +289,20 @@
       "curated_role": "MEASURES_PHENOTYPE",
       "disposition": "SEEDED",
       "seed_ids": [
-        "AssayMech:hydrogenotrophic-methanogenesis-gc-assay"
+        "AssayMech:hydrogenotrophic-methanogenesis-gc-assay",
+        "AssayMech:syntrophic-propionate-methanogenesis-coculture-assay"
+      ]
+    },
+    {
+      "term_id": "METPO:1000845",
+      "term_name": "Acetogenesis",
+      "source_locator": "/graphs/0/nodes/1265",
+      "source_entity_type": "CLASS",
+      "property_type": null,
+      "curated_role": "MEASURES_PHENOTYPE",
+      "disposition": "SEEDED",
+      "seed_ids": [
+        "AssayMech:h2-co2-autotrophic-acetogenesis-serum-bottle-hplc-assay"
       ]
     },
     {
@@ -337,6 +362,30 @@
       ]
     },
     {
+      "term_id": "METPO:1002005",
+      "term_name": "Fermentation",
+      "source_locator": "/graphs/0/nodes/1337",
+      "source_entity_type": "CLASS",
+      "property_type": null,
+      "curated_role": "MEASURES_PHENOTYPE",
+      "disposition": "SEEDED",
+      "seed_ids": [
+        "AssayMech:scfa-organic-acid-fermentation-hplc-rid-assay"
+      ]
+    },
+    {
+      "term_id": "METPO:1002006",
+      "term_name": "Syntrophy",
+      "source_locator": "/graphs/0/nodes/1338",
+      "source_entity_type": "CLASS",
+      "property_type": null,
+      "curated_role": "MEASURES_PHENOTYPE",
+      "disposition": "SEEDED",
+      "seed_ids": [
+        "AssayMech:syntrophic-propionate-methanogenesis-coculture-assay"
+      ]
+    },
+    {
       "term_id": "METPO:1003000",
       "term_name": "pH growth preference",
       "source_locator": "/graphs/0/nodes/1373",
@@ -361,6 +410,48 @@
         "AssayMech:bacteriochlorophyll-carotenoid-hplc-pigment-assay",
         "AssayMech:pseudomonas-pyocyanin-chloroform-extraction-assay"
       ]
+    },
+    {
+      "term_id": "METPO:1004000",
+      "term_name": "pathogenic to host",
+      "source_locator": "/graphs/0/nodes/1394",
+      "source_entity_type": "CLASS",
+      "property_type": null,
+      "curated_role": "MEASURES_PHENOTYPE",
+      "disposition": "SEEDED",
+      "seed_ids": [
+        "AssayMech:galleria-mellonella-larvae-virulence-survival-assay"
+      ]
+    },
+    {
+      "term_id": "METPO:1004002",
+      "term_name": "animal pathogen",
+      "source_locator": "/graphs/0/nodes/1395",
+      "source_entity_type": "CLASS",
+      "property_type": null,
+      "curated_role": "OUTCOME_CONCEPT",
+      "disposition": "CONTEXT_ONLY",
+      "seed_ids": []
+    },
+    {
+      "term_id": "METPO:1004003",
+      "term_name": "plant pathogen",
+      "source_locator": "/graphs/0/nodes/1396",
+      "source_entity_type": "CLASS",
+      "property_type": null,
+      "curated_role": "OUTCOME_CONCEPT",
+      "disposition": "CONTEXT_ONLY",
+      "seed_ids": []
+    },
+    {
+      "term_id": "METPO:1004004",
+      "term_name": "human pathogen",
+      "source_locator": "/graphs/0/nodes/1397",
+      "source_entity_type": "CLASS",
+      "property_type": null,
+      "curated_role": "OUTCOME_CONCEPT",
+      "disposition": "CONTEXT_ONLY",
+      "seed_ids": []
     },
     {
       "term_id": "METPO:1005001",
@@ -577,6 +668,7 @@
       "curated_role": "MEASURES_PHENOTYPE",
       "disposition": "SEEDED",
       "seed_ids": [
+        "AssayMech:cobalt60-gamma-radiation-cfu-survival-assay",
         "AssayMech:uv-radiation-cfu-survival-assay"
       ]
     },
@@ -626,6 +718,7 @@
       "curated_role": "MEASURES_PHENOTYPE",
       "disposition": "SEEDED",
       "seed_ids": [
+        "AssayMech:clsm-live-dead-biofilm-3d-architecture-assay",
         "AssayMech:congo-red-rdar-colony-biofilm-assay",
         "AssayMech:crystal-violet-microtiter-biofilm-assay",
         "AssayMech:mbec-calgary-peg-biofilm-assay"
@@ -739,6 +832,7 @@
       "curated_role": "MEASURES_PHENOTYPE",
       "disposition": "SEEDED",
       "seed_ids": [
+        "AssayMech:slide-coagulase-clumping-factor-assay",
         "AssayMech:tube-coagulase-plasma-assay"
       ]
     },
@@ -841,6 +935,7 @@
       "seed_ids": [
         "AssayMech:auxanographic-carbohydrate-assimilation-assay",
         "AssayMech:biolog-phenotype-microarray-assay",
+        "AssayMech:methylotrophic-methanol-sole-carbon-growth-assay",
         "AssayMech:simmons-citrate-utilization-assay"
       ]
     },
@@ -869,6 +964,7 @@
       "disposition": "SEEDED",
       "seed_ids": [
         "AssayMech:acetylene-block-n2o-denitrification-assay",
+        "AssayMech:bioelectrochemical-chronoamperometry-eet-assay",
         "AssayMech:sulfate-reduction-srb-batch-assay"
       ]
     },
@@ -882,6 +978,7 @@
       "disposition": "SEEDED",
       "seed_ids": [
         "AssayMech:batch-ammonia-oxidation-nitrification-assay",
+        "AssayMech:bioelectrochemical-chronoamperometry-eet-assay",
         "AssayMech:chemolithotrophic-sulfur-oxidation-ic-assay",
         "AssayMech:clark-electrode-oxygen-respiration-assay",
         "AssayMech:hydrogenotrophic-methanogenesis-gc-assay"
@@ -939,14 +1036,18 @@
       "curated_role": "TESTS_PREDICATE",
       "disposition": "SEEDED",
       "seed_ids": [
+        "AssayMech:aspergillus-cell-free-4-mug-beta-glucuronidase-assay",
         "AssayMech:bile-esculin-azide-agar-assay",
         "AssayMech:birchwood-xylan-congo-red-xylanase-assay",
+        "AssayMech:carba-np-colorimetric-carbapenemase-assay",
         "AssayMech:christensen-urea-agar-urease-assay",
         "AssayMech:cmc-congo-red-cellulase-assay",
         "AssayMech:colloidal-chitin-lugols-chitinase-assay",
         "AssayMech:dnase-agar-hydrolysis-assay",
         "AssayMech:egg-yolk-mcclung-toabe-lecithinase-assay",
+        "AssayMech:elastin-congo-red-elastase-assay",
         "AssayMech:esculin-hydrolysis-spot-assay",
+        "AssayMech:fibrin-plate-fibrinolytic-assay",
         "AssayMech:gelatin-liquefaction-hydrolysis-assay",
         "AssayMech:hippurate-hydrolysis-ninhydrin-assay",
         "AssayMech:l-asparaginase-phenol-red-plate-assay",
@@ -985,10 +1086,15 @@
       "seed_ids": [
         "AssayMech:abts-spectrophotometric-laccase-assay",
         "AssayMech:aerobic-methanotrophy-headspace-gc-assay",
+        "AssayMech:anaerobic-hydrogenogenic-co-oxidation-gc-tcd-assay",
+        "AssayMech:anammox-15n-isotope-pairing-gc-irms-assay",
         "AssayMech:batch-ammonia-oxidation-nitrification-assay",
         "AssayMech:chemolithotrophic-sulfur-oxidation-ic-assay",
         "AssayMech:hugh-leifson-of-assay",
-        "AssayMech:hydrocarbon-degradation-2-6-dcpip-assay"
+        "AssayMech:hydrocarbon-degradation-2-6-dcpip-assay",
+        "AssayMech:manganese-lignin-peroxidase-spectrophotometric-assay",
+        "AssayMech:manganese-oxidation-leucoberbelin-blue-assay",
+        "AssayMech:microaerobic-iron-oxidation-gradient-tube-assay"
       ]
     },
     {
@@ -1001,7 +1107,9 @@
       "disposition": "SEEDED",
       "seed_ids": [
         "AssayMech:acetylene-reduction-nitrogenase-assay",
+        "AssayMech:anammox-15n-isotope-pairing-gc-irms-assay",
         "AssayMech:ax17-extracted-feii-ferrozine",
+        "AssayMech:chromate-reduction-diphenylcarbazide-assay",
         "AssayMech:nitrate-reduction-broth-assay",
         "AssayMech:resazurin-microplate-viability-assay",
         "AssayMech:sulfate-reduction-srb-batch-assay",
@@ -1034,6 +1142,30 @@
       ]
     },
     {
+      "term_id": "METPO:2000020",
+      "term_name": "uses as sulfur source",
+      "source_locator": "/graphs/0/nodes/1475",
+      "source_entity_type": "PROPERTY",
+      "property_type": "OBJECT",
+      "curated_role": "TESTS_PREDICATE",
+      "disposition": "SEEDED",
+      "seed_ids": [
+        "AssayMech:sole-sulfur-source-minimal-growth-assay"
+      ]
+    },
+    {
+      "term_id": "METPO:2000043",
+      "term_name": "uses for aerobic growth",
+      "source_locator": "/graphs/0/nodes/1498",
+      "source_entity_type": "PROPERTY",
+      "property_type": "OBJECT",
+      "curated_role": "TESTS_PREDICATE",
+      "disposition": "SEEDED",
+      "seed_ids": [
+        "AssayMech:phototrophic-anaerobic-light-aerobic-dark-growth-assay"
+      ]
+    },
+    {
       "term_id": "METPO:2000049",
       "term_name": "uses for anaerobic growth",
       "source_locator": "/graphs/0/nodes/1504",
@@ -1047,6 +1179,18 @@
       ]
     },
     {
+      "term_id": "METPO:2000051",
+      "term_name": "uses for anaerobic growth with light",
+      "source_locator": "/graphs/0/nodes/1506",
+      "source_entity_type": "PROPERTY",
+      "property_type": "OBJECT",
+      "curated_role": "TESTS_PREDICATE",
+      "disposition": "SEEDED",
+      "seed_ids": [
+        "AssayMech:phototrophic-anaerobic-light-aerobic-dark-growth-assay"
+      ]
+    },
+    {
       "term_id": "METPO:2000064",
       "term_name": "tolerates",
       "source_locator": "/graphs/0/nodes/1513",
@@ -1055,9 +1199,13 @@
       "curated_role": "TESTS_PREDICATE",
       "disposition": "SEEDED",
       "seed_ids": [
+        "AssayMech:agar-dilution-mic-assay",
+        "AssayMech:antifungal-broth-microdilution-mic-assay",
         "AssayMech:antimicrobial-time-kill-kinetic-assay",
         "AssayMech:broth-microdilution-mic-assay",
+        "AssayMech:cefoxitin-disk-diffusion-mrsa-screen-assay",
         "AssayMech:checkerboard-antimicrobial-interaction-assay",
+        "AssayMech:d-zone-inducible-clindamycin-resistance-assay",
         "AssayMech:esbl-combination-disk-confirmation-assay",
         "AssayMech:etest-gradient-strip-mic-assay",
         "AssayMech:ethanol-stress-tolerance-assay",
@@ -1080,9 +1228,13 @@
       "curated_role": "TESTS_PREDICATE",
       "disposition": "SEEDED",
       "seed_ids": [
+        "AssayMech:agar-dilution-mic-assay",
+        "AssayMech:antifungal-broth-microdilution-mic-assay",
         "AssayMech:antimicrobial-time-kill-kinetic-assay",
         "AssayMech:broth-microdilution-mic-assay",
+        "AssayMech:cefoxitin-disk-diffusion-mrsa-screen-assay",
         "AssayMech:checkerboard-antimicrobial-interaction-assay",
+        "AssayMech:d-zone-inducible-clindamycin-resistance-assay",
         "AssayMech:esbl-combination-disk-confirmation-assay",
         "AssayMech:etest-gradient-strip-mic-assay",
         "AssayMech:ethanol-stress-tolerance-assay",
@@ -1118,14 +1270,18 @@
       "disposition": "SEEDED",
       "seed_ids": [
         "AssayMech:ahl-chromobacterium-cv026-biosensor-assay",
+        "AssayMech:anaerobic-hydrogenogenic-co-oxidation-gc-tcd-assay",
+        "AssayMech:anammox-15n-isotope-pairing-gc-irms-assay",
         "AssayMech:bacteriochlorophyll-carotenoid-hplc-pigment-assay",
         "AssayMech:bacteriocin-cfs-agar-well-diffusion-assay",
         "AssayMech:chemolithotrophic-sulfur-oxidation-ic-assay",
+        "AssayMech:chemostat-steady-state-exopolymer-yield-assay",
         "AssayMech:chrome-azurol-s-siderophore-assay",
         "AssayMech:congo-red-rdar-colony-biofilm-assay",
         "AssayMech:drop-collapse-biosurfactant-assay",
         "AssayMech:emulsification-index-e24-biosurfactant-assay",
         "AssayMech:eps-phenol-sulfuric-microplate-assay",
+        "AssayMech:h2-co2-autotrophic-acetogenesis-serum-bottle-hplc-assay",
         "AssayMech:hydrogenotrophic-methanogenesis-gc-assay",
         "AssayMech:kovacs-reagent-indole-assay",
         "AssayMech:lead-acetate-h2s-production-assay",
@@ -1135,6 +1291,8 @@
         "AssayMech:picric-acid-hcn-production-assay",
         "AssayMech:pseudomonas-pyocyanin-chloroform-extraction-assay",
         "AssayMech:salkowski-colorimetric-iaa-assay",
+        "AssayMech:scfa-organic-acid-fermentation-hplc-rid-assay",
+        "AssayMech:split-plate-volatile-antagonism-assay",
         "AssayMech:sulfate-reduction-srb-batch-assay",
         "AssayMech:triple-sugar-iron-agar-assay",
         "AssayMech:voges-proskauer-barritt-assay"
@@ -1150,6 +1308,8 @@
       "disposition": "SEEDED",
       "seed_ids": [
         "AssayMech:fusarium-intracellular-bi-tem-eds",
+        "AssayMech:hoechst-33342-polyphosphate-fluorometric-assay",
+        "AssayMech:nile-red-pha-granule-fluorescence-assay",
         "AssayMech:phb-crotonic-acid-uv-235nm-assay",
         "AssayMech:sudan-black-b-phb-granule-stain"
       ]
@@ -1167,15 +1327,21 @@
         "AssayMech:acc-deaminase-dnph-colorimetric-assay",
         "AssayMech:api-miniaturized-biochemical-panel-assay",
         "AssayMech:arginine-dihydrolase-mineral-oil-assay",
+        "AssayMech:aspergillus-cell-free-4-mug-beta-glucuronidase-assay",
         "AssayMech:birchwood-xylan-congo-red-xylanase-assay",
+        "AssayMech:carba-np-colorimetric-carbapenemase-assay",
         "AssayMech:cmc-congo-red-cellulase-assay",
         "AssayMech:colloidal-chitin-lugols-chitinase-assay",
         "AssayMech:dnase-agar-hydrolysis-assay",
         "AssayMech:egg-yolk-mcclung-toabe-lecithinase-assay",
+        "AssayMech:elastin-congo-red-elastase-assay",
         "AssayMech:esbl-combination-disk-confirmation-assay",
+        "AssayMech:fibrin-plate-fibrinolytic-assay",
         "AssayMech:gelatin-liquefaction-hydrolysis-assay",
         "AssayMech:hippurate-hydrolysis-ninhydrin-assay",
         "AssayMech:l-asparaginase-phenol-red-plate-assay",
+        "AssayMech:manganese-lignin-peroxidase-spectrophotometric-assay",
+        "AssayMech:manganese-oxidation-leucoberbelin-blue-assay",
         "AssayMech:mcim-ecim-carbapenemase-inactivation-assay",
         "AssayMech:moeller-ornithine-decarboxylase-assay",
         "AssayMech:onpg-beta-galactosidase-assay",

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/hcr-fish-epifluorescence-cell-enumeration-assay.yaml",
+    "slug": "hcr-fish-epifluorescence-cell-enumeration-assay"
+  },
+  "session": {
+    "id": "2026-12-10T165500Z-assay-microbio-curation-164e69",
+    "timestamp": "2026-12-10T16:55:00Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Resolve Wave 3 re-review residual sub-field locator and wording notes",
+      "details": "Add omitted measurement.evidence locator or remove duplicated phrase identified in Wave 3 re-review of hcr-fish-epifluorescence-cell-enumeration-assay."
+    }
+  ]
+}

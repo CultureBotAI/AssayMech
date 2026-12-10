@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/biofilm-persister-biphasic-time-kill-assay.yaml",
+    "slug": "biofilm-persister-biphasic-time-kill-assay"
+  },
+  "session": {
+    "id": "2026-12-10T155802Z-assay-microbio-curation-c76364",
+    "timestamp": "2026-12-10T15:58:02Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "details": "Author Wave 3 operational microbiology characterization assay AssayMech:biofilm-persister-biphasic-time-kill-assay (Biofilm-associated antibiotic persister biphasic time-kill CFU assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC13436075/ and pinned METPO metadata."
+    }
+  ]
+}

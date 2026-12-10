@@ -1,0 +1,149 @@
+{
+  "id": "AssayMech:galleria-mellonella-larvae-virulence-survival-assay",
+  "name": "Galleria mellonella larva hemocoel injection Kaplan-Meier virulence survival assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Assess in vivo bacterial pathogenicity and host-killing virulence by injecting 5 uL PBS-washed Klebsiella pneumoniae suspension into the left proleg of healthy non-melanized Galleria mellonella larvae (mean 512 +/- 33 mg, 3.2 +/- 0.2 cm; 30-40 larvae per strain/condition across 3-4 larval batches), incubating in the dark at 37 °C for 72 h, scoring larval death by loss of touch response/complete melanization at five time points, and comparing Kaplan-Meier survival curves via log-rank test.",
+  "limitations": [
+    "Acute invertebrate hemocoel-injection lethality in G. mellonella evaluates pathogenicity in an insect host model and does not establish mammalian infection virulence or by itself distinguish classic from hypervirulent K. pneumoniae (s4); moreover, ATc (0.4 uM) induction occurred solely during pre-injection culture rather than in vivo (s2-6, s4), and pRAB101-peg-344 survival shifts did not reach P < 0.05 (P = 0.055 for SPK152528; P = 0.279 for SPK0509 in s3-2).",
+    "No PBS-only sham/trauma injection control group, no uninjected larval viability control, no heat-killed inoculum control, and no avirulent or classic K. pneumoniae negative bacterial comparator strain are reported in s2-6, s3-2, or s4.",
+    "Source-internal contradictions: (1) s2-6 contains a 10-fold inoculum arithmetic contradiction stating bacterial suspensions were 'adjusted to contain about 2 x 10^6 cells per mL' and larvae were injected with '5 uL (containing about 1 x 10^3 cells)', whereas 5 uL of 2 x 10^6 cells/mL delivers 1 x 10^4 cells (actual LB/Cm60 confirmatory CFU plate counts are omitted); (2) s3-2 Fig. 3B caption misprints clinical strain SPK152528 (s2-1 Table 1, s3-2 prose) as 'SPK152538'.",
+    "This record defines an operational invertebrate host-survival virulence assay and assigns no organism-level pathogenicity outcome."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13436325/",
+      "title": "Tet-ON and Tet-OFF regulation in hypervirulent Klebsiella pneumoniae",
+      "claim": "Two clinical K. pneumoniae isolates were tested: SPK0509 (ST86, KL2, natively peg-344-positive, liver abscess) and SPK152528 (ST29, KL54, natively peg-344-negative, mouth abscess), grown in LB with 60 ug/mL chloramphenicol and 0.4 uM ATc (from 10 mM stock in 70% wt/vol ethanol) when indicated (Table 1).",
+      "locator": "xml:#s2-1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13436325/",
+      "title": "Tet-ON and Tet-OFF regulation in hypervirulent Klebsiella pneumoniae",
+      "claim": "Non-melanized G. mellonella larvae (Euro Esche; mean 512 +/- 33 mg, 3.2 +/- 0.2 cm) were injected in the left proleg via 100 uL Hamilton 710N syringe (flushed with sterile water, ethanol, PBS) with 5 uL PBS-washed K. pneumoniae suspension (grown 3 h from OD600 0.1 in 10 mL LB/Cm60 +/- 0.4 uM ATc at 37 °C, 300 rpm, washed and resuspended in ~1.5 mL PBS; text states both '~2 x 10^6 cells per mL' and '5 uL (containing about 1 x 10^3 cells)'), confirmed by LB/Cm60 plating, incubated in the dark at 37 °C (10 larvae/Petri dish, 3-4 batch replicates = 30-40 larvae/condition), scored for non-responsiveness to touch/complete melanization at five time points over 72 h, and analyzed by Kaplan-Meier log-rank test in GraphPad Prism 10.4.0.",
+      "locator": "xml:#s2-6",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13436325/",
+      "title": "Tet-ON and Tet-OFF regulation in hypervirulent Klebsiella pneumoniae",
+      "claim": "In G. mellonella larvae monitored up to 72 h, ATc pre-induction of pRAB101-peg-344 showed non-significant trends toward increased larval killing in SPK152528 (P = 0.055; Fig. 3B caption misprints strain as SPK152538) and SPK0509 (P = 0.279; Fig. 3C), whereas empty-vector pRAB101e showed no survival difference +/- ATc (P > 0.999 for SPK152528; P = 0.627 for SPK0509).",
+      "locator": "xml:#s3-2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13436325/",
+      "title": "Tet-ON and Tet-OFF regulation in hypervirulent Klebsiella pneumoniae",
+      "claim": "Authors note G. mellonella suitability requires standardizing larval fitness (melanization) and developmental stage, cite debate over differentiating cKp vs hvKp in G. mellonella, note only two hvKp strains were evaluated without cKp comparators, and note peg-344 induction was performed prior to larval infection.",
+      "locator": "xml:#s4",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:1004000",
+      "term_name": "pathogenic to host",
+      "entity_type": "CLASS",
+      "relation": "MEASURES_PHENOTYPE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO pathogenic to host captures in vivo host virulence and lethal pathogenicity assessed operationally by monitoring Galleria mellonella larval survival over 72 h after bacterial hemocoel injection.",
+          "locator": "/graphs/0/nodes/1394",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Inoculate 10 mL LB broth containing 60 ug/mL chloramphenicol (Cm60) with or without 0.4 uM anhydrotetracycline (ATc, prepared from 10 mM stock in 70% wt/vol ethanol; s2-1) using overnight K. pneumoniae cultures (clinical hvKp isolates SPK0509 and SPK152528 carrying pRAB101-peg-344 or empty-vector pRAB101e) to start OD600 = 0.1, and grow for 3 h at 37 °C, 300 rpm (s2-6). Collect cells, wash in PBS, resuspend in ~1.5 mL PBS, adjust cell density (reported as ~2 x 10^6 cells/mL), and confirm viable dose by plating on LB/Cm60 agar (s2-6). Select non-melanized G. mellonella larvae (Euro Esche; mean 512 +/- 33 mg, 3.2 +/- 0.2 cm), inject 5 uL inoculum (stated as ~1 x 10^3 cells) into the left proleg using a 100 uL Hamilton 710N syringe flushed sequentially with sterile water, ethanol, and PBS between injections, and incubate in the dark at 37 °C in Petri dishes (10 larvae/dish) across 3-4 larval batch replicates (30-40 larvae per strain/condition; s2-6). Score death (failure to respond to touch, equivalent to complete melanization) at five time points within 72 h, terminate survivors at -20 °C, and analyze Kaplan-Meier curves by log-rank test in GraphPad Prism 10.4.0 (s2-6).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13436325/",
+        "title": "Tet-ON and Tet-OFF regulation in hypervirulent Klebsiella pneumoniae",
+        "claim": "Two clinical K. pneumoniae isolates were tested: SPK0509 (ST86, KL2, natively peg-344-positive, liver abscess) and SPK152528 (ST29, KL54, natively peg-344-negative, mouth abscess), grown in LB with 60 ug/mL chloramphenicol and 0.4 uM ATc (from 10 mM stock in 70% wt/vol ethanol) when indicated (Table 1).",
+        "locator": "xml:#s2-1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13436325/",
+        "title": "Tet-ON and Tet-OFF regulation in hypervirulent Klebsiella pneumoniae",
+        "claim": "Non-melanized G. mellonella larvae (Euro Esche; mean 512 +/- 33 mg, 3.2 +/- 0.2 cm) were injected in the left proleg via 100 uL Hamilton 710N syringe (flushed with sterile water, ethanol, PBS) with 5 uL PBS-washed K. pneumoniae suspension (grown 3 h from OD600 0.1 in 10 mL LB/Cm60 +/- 0.4 uM ATc at 37 °C, 300 rpm, washed and resuspended in ~1.5 mL PBS; text states both '~2 x 10^6 cells per mL' and '5 uL (containing about 1 x 10^3 cells)'), confirmed by LB/Cm60 plating, incubated in the dark at 37 °C (10 larvae/Petri dish, 3-4 batch replicates = 30-40 larvae/condition), scored for non-responsiveness to touch/complete melanization at five time points over 72 h, and analyzed by Kaplan-Meier log-rank test in GraphPad Prism 10.4.0.",
+        "locator": "xml:#s2-6",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Acute in vivo host lethality in G. mellonella larvae following standardized hemocoel injection of bacterial cells.",
+    "readout": "Binary live/dead larval status (death defined as non-responsiveness to touch, equivalent to complete melanization) scored at five time points over 72 h across 30-40 larvae per group, plotted as Kaplan-Meier survival curves and compared by log-rank test P-values (s3-2 reports P = 0.055 for SPK152528 and P = 0.279 for SPK0509 with pRAB101-peg-344 +/- ATc vs P > 0.999 and P = 0.627 for pRAB101e empty-vector comparators; numeric survival percentages and median survival times are omitted from prose).",
+    "interpretation": "Statistically significant reduction in Kaplan-Meier larval survival relative to matched vector/uninduced comparators over 72 h at 37 °C indicates increased acute pathogenicity in the G. mellonella host model; because no PBS sham or avirulent strain baseline is reported and pRAB101-peg-344 comparisons remained above P = 0.05, absolute background mortality and dose-response virulence thresholds remain unestablished.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13436325/",
+        "title": "Tet-ON and Tet-OFF regulation in hypervirulent Klebsiella pneumoniae",
+        "claim": "Non-melanized G. mellonella larvae (Euro Esche; mean 512 +/- 33 mg, 3.2 +/- 0.2 cm) were injected in the left proleg via 100 uL Hamilton 710N syringe (flushed with sterile water, ethanol, PBS) with 5 uL PBS-washed K. pneumoniae suspension (grown 3 h from OD600 0.1 in 10 mL LB/Cm60 +/- 0.4 uM ATc at 37 °C, 300 rpm, washed and resuspended in ~1.5 mL PBS; text states both '~2 x 10^6 cells per mL' and '5 uL (containing about 1 x 10^3 cells)'), confirmed by LB/Cm60 plating, incubated in the dark at 37 °C (10 larvae/Petri dish, 3-4 batch replicates = 30-40 larvae/condition), scored for non-responsiveness to touch/complete melanization at five time points over 72 h, and analyzed by Kaplan-Meier log-rank test in GraphPad Prism 10.4.0.",
+        "locator": "xml:#s2-6",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13436325/",
+        "title": "Tet-ON and Tet-OFF regulation in hypervirulent Klebsiella pneumoniae",
+        "claim": "In G. mellonella larvae monitored up to 72 h, ATc pre-induction of pRAB101-peg-344 showed non-significant trends toward increased larval killing in SPK152528 (P = 0.055; Fig. 3B caption misprints strain as SPK152538) and SPK0509 (P = 0.279; Fig. 3C), whereas empty-vector pRAB101e showed no survival difference +/- ATc (P > 0.999 for SPK152528; P = 0.627 for SPK0509).",
+        "locator": "xml:#s3-2",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Empty-vector (pRAB101e) K. pneumoniae SPK0509 and SPK152528 strains grown with or without 0.4 uM ATc, alongside uninduced (-ATc) pRAB101-peg-344 strains, injected into parallel cohorts of 30-40 larvae to control for plasmid carriage and ATc pre-treatment effects.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13436325/",
+          "title": "Tet-ON and Tet-OFF regulation in hypervirulent Klebsiella pneumoniae",
+          "claim": "Non-melanized G. mellonella larvae (Euro Esche; mean 512 +/- 33 mg, 3.2 +/- 0.2 cm) were injected in the left proleg via 100 uL Hamilton 710N syringe (flushed with sterile water, ethanol, PBS) with 5 uL PBS-washed K. pneumoniae suspension (grown 3 h from OD600 0.1 in 10 mL LB/Cm60 +/- 0.4 uM ATc at 37 °C, 300 rpm, washed and resuspended in ~1.5 mL PBS; text states both '~2 x 10^6 cells per mL' and '5 uL (containing about 1 x 10^3 cells)'), confirmed by LB/Cm60 plating, incubated in the dark at 37 °C (10 larvae/Petri dish, 3-4 batch replicates = 30-40 larvae/condition), scored for non-responsiveness to touch/complete melanization at five time points over 72 h, and analyzed by Kaplan-Meier log-rank test in GraphPad Prism 10.4.0.",
+          "locator": "xml:#s2-6",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13436325/",
+          "title": "Tet-ON and Tet-OFF regulation in hypervirulent Klebsiella pneumoniae",
+          "claim": "In G. mellonella larvae monitored up to 72 h, ATc pre-induction of pRAB101-peg-344 showed non-significant trends toward increased larval killing in SPK152528 (P = 0.055; Fig. 3B caption misprints strain as SPK152538) and SPK0509 (P = 0.279; Fig. 3C), whereas empty-vector pRAB101e showed no survival difference +/- ATc (P > 0.999 for SPK152528; P = 0.627 for SPK0509).",
+          "locator": "xml:#s3-2",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No PBS-only sham/injection-trauma control group, no uninjected larva baseline viability group, no heat-killed bacterial inoculum control, and no avirulent or classic K. pneumoniae (cKp) negative control strain were reported in s2-6, s3-2, or s4."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Actual confirmatory LB/Cm60 plated CFU doses (needed to resolve the 10-fold arithmetic conflict between 2 x 10^6 cells/mL x 5 uL = 1 x 10^4 cells and the stated 1 x 10^3 cells in s2-6), exact cell-density adjustment method (OD600 conversion vs hemocytometer), centrifugation/washing speed and volume, exact five scoring time points within 72 h, larval pre-experiment storage conditions, and tabular survival percentages or median survival times are omitted (s2-6, s3-2)."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T16:00:22Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/galleria-mellonella-larvae-virulence-survival-assay/2026-12-10T160022Z-assay-microbio-curation-47b076.yaml"
+    }
+  ]
+}

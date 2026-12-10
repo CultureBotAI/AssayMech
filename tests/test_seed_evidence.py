@@ -15,11 +15,11 @@ def seed_inputs():
 
 
 def test_actual_seed(seed_inputs):
-    assert audit(*seed_inputs) == dict(records=148, metpo_role_rows=93, sources=122, cmm_links=4)
+    assert audit(*seed_inputs) == dict(records=197, metpo_role_rows=104, sources=171, cmm_links=4)
 
 
 @pytest.mark.parametrize("term_id", [
-    "METPO:1007083", "METPO:1000697", "METPO:1000698", "METPO:1007089", "METPO:1007090", "METPO:1000429",
+    "METPO:1007083", "METPO:1000697", "METPO:1000698", "METPO:1007089", "METPO:1007090", "METPO:1000429", "METPO:1004002",
 ])
 def test_real_class_cannot_be_assay_identity(seed_inputs, term_id):
     records, _, _, roles, _ = seed_inputs
@@ -112,7 +112,7 @@ def test_concept_field_evidence_selects_own_assay(seed_inputs, field):
         entries = record["controls"][0]["evidence"]
     else:
         entries = record["evidence"] if field == "description" else record[field]["evidence"]
-    assert audit(*seed_inputs)["records"] == 148
+    assert audit(*seed_inputs)["records"] == 197
     entries[0]["locator"] = "/graphs/0/nodes/1400"  # Actual indole-test node.
     assert record["ontology_groundings"][0]["term_id"] == "METPO:1007080"
     with pytest.raises(ValueError, match="own assay identity"):

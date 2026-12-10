@@ -1,0 +1,220 @@
+{
+  "id": "AssayMech:anaerobic-hydrogenogenic-co-oxidation-gc-tcd-assay",
+  "name": "Anaerobic stationary-phase hydrogenogenic CO oxidation headspace GC-TCD assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Measure anaerobic stationary-phase hydrogenogenic carbon monoxide oxidation (CO + H2O -> CO2 + H2) in heterotrophic thermophilic facultative anaerobes cultivated at 65 °C in sealed 300 mL bottles containing 100 mL minimal medium supplemented with 15 mM sodium pyruvate and 0.01% yeast extract under 200 mL of 25% CO + 75% N2 headspace (versus 100% N2 controls), quantifying headspace CO depletion and H2/CO2 accumulation by GC-TCD alongside OD600 stationary-phase retention.",
+  "limitations": [
+    "This assay tests heterotrophic carboxydovore stationary-phase CO oxidation and survival in minimal medium supplemented with 15 mM sodium pyruvate (explicitly the carbon and electron source) and 0.01% yeast extract — NOT autotrophic CO-only carbon fixation or CO-driven exponential growth (CO oxidation was negligible during exponential phase and initiated during stationary phase, sec8, sec13, sec16).",
+    "Proton-motive force generation and ATP synthesis were not directly measured in the batch GC-TCD assay, and no uninoculated abiotic 25% CO medium bottle control was reported for the main sec8/sec13 hydrogenogenic experiment (cell-free medium controls were reported only for trace ppm-level CO assays in sec15).",
+    "Source-internal contradictions: (1) sec8 states main cultures contained 15 mM sodium pyruvate (including nitrate-supplemented bottles), whereas sec13 Fig. 3 caption specifies 5 mM sodium pyruvate for nitrate-respiring Parageobacillus sp. G301; (2) sec13 states 25% CO declined from 2.0-2.1 mmol to below detection limit after 21-40 h, whereas sec16 states all three isolates completely consumed 25% CO within 80 h; (3) sec13 states T. altinsuensis B1-1 did not show a sustained OD600 increase at 70 h yet in the next sentence states all strains showed increased cell density at 70 h (1.2-fold higher than CO-free for B1-1).",
+    "This record defines an operational anaerobic gas-chromatography metabolic assay and assigns no carboxydotrophic, carboxydovore, or CO-oxidation outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13077300/",
+      "title": "Carbon monoxide-driven proton respiration enables facultative anaerobes to survive electron acceptor limitation",
+      "claim": "Tested thermophilic facultative anaerobes were Parageobacillus thermoglucosidasius NBRC 107763T WT and its markerless delta-cooCSF mutant, Parageobacillus sp. G301, Thermolongibacillus altinsuensis B1-1, and Parageobacillus toebii NBRC 107807.",
+      "locator": "xml:#sec5",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13077300/",
+      "title": "Carbon monoxide-driven proton respiration enables facultative anaerobes to survive electron acceptor limitation",
+      "claim": "Three independently inoculated 300 mL sealed glass bottles (bromobutyl rubber stoppers, phenol resin screw caps) with 100 mL minimal medium (0.01% yeast extract, 15 mM sodium pyruvate as electron donor and carbon source, 25 mM MOPS-NaOH pH 6.8 at 65 °C) and 200 mL headspace (25% CO + 75% N2; optional 25 mM KNO3 or 15% O2) were incubated at 65 °C, 100 rpm; OD600 was read on Ultrospec 2100 Pro and headspace gases were analyzed on a Shimadzu GC-2014 TCD with Shincarbon ST packed column (2.0 m x 3.0 mm, argon carrier, 40-200 °C) with Henry's law/van't Hoff dissolved-gas calculation (65 °C, 1 atm) and linear mixed-effects statistical analysis.",
+      "locator": "xml:#sec8",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13077300/",
+      "title": "Carbon monoxide-driven proton respiration enables facultative anaerobes to survive electron acceptor limitation",
+      "claim": "Across triplicate bottles in 15 mM pyruvate minimal medium (25% CO + 75% N2 vs 100% N2), CO oxidation was negligible during exponential growth and initiated in stationary phase (after 10 h), depleting 2.0-2.1 mmol CO to below detection limit after 21-40 h with near-equimolar accumulation of 2.2-2.4 mmol H2 and 1.6-2.1 mmol CO2 and higher 70 h OD600 (4.2x G301, 1.5x P. thermoglucosidasius WT, 1.2x B1-1 vs CO-free), while CO-dependent enhancement was absent in delta-cooCSF (P < 0.05); Fig. 3 caption lists 5 mM sodium pyruvate for nitrate-respiring G301 where H2 was not produced.",
+      "locator": "xml:#sec13",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13077300/",
+      "title": "Carbon monoxide-driven proton respiration enables facultative anaerobes to survive electron acceptor limitation",
+      "claim": "In anaerobic trace-CO experiments, CO remained below the 0.5 ppm detection limit in cell-free minimal medium whereas cell-free rich TGP medium generated 2.5-5.4 ppm CO over 4 h and delta-cooCSF accumulated 29.5 +/- 6.2 ppm CO after 19 h compared with WT and other CODH-encoding strains.",
+      "locator": "xml:#sec15",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13077300/",
+      "title": "Carbon monoxide-driven proton respiration enables facultative anaerobes to survive electron acceptor limitation",
+      "claim": "Discussion states all three isolates initiated stationary-phase hydrogenogenic CO oxidation under external electron-acceptor limitation and completely consumed 25% CO within 80 h, redefining anaerobic Ni-CODH/ECH CO oxidation as an auxiliary low-energy survival/maintenance strategy rather than CO-driven growth.",
+      "locator": "xml:#sec16",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000016",
+      "term_name": "oxidizes",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO oxidizes captures anaerobic stationary-phase microbial oxidation of headspace carbon monoxide (CO) to CO2 quantified by GC-TCD in pyruvate-supplemented minimal medium.",
+          "locator": "/graphs/0/nodes/1471",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000202",
+      "term_name": "produces",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO produces captures near-equimolar microbial production of H2 and CO2 gas from CO + H2O quantified in sealed bottle headspaces by GC-TCD.",
+          "locator": "/graphs/0/nodes/1522",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Pre-culture thermophilic Anoxybacillaceae strains (Parageobacillus sp. G301, P. thermoglucosidasius NBRC 107763T WT and markerless delta-cooCSF disruptant, Thermolongibacillus altinsuensis B1-1; sec5) anaerobically in minimal medium (KCl, NH4Cl, KH2PO4, MgCl2·6H2O, CaCl2·2H2O, sodium silicate, NaHCO3, trace element solution SL6, vitamin solution, 0.01% yeast extract, 25 mM MOPS-NaOH pH 6.8 at 65 °C) with 15 mM sodium pyruvate. Inoculate three independent 300 mL sealed glass bottles (bromobutyl rubber stoppers, phenol resin screw caps) containing 100 mL minimal medium + 15 mM sodium pyruvate + 0.01% yeast extract and 200 mL headspace of 25% CO + 75% N2 (or 100% N2 CO-free controls; optional 25 mM KNO3 or 15% O2 electron-acceptor comparators), and incubate at 65 °C and 100 rpm. Monitor turbidity at OD600 (Ultrospec 2100 Pro) and analyze headspace CO, H2, and CO2 by GC-2014 gas chromatography with a thermal conductivity detector (Shincarbon ST packed column 2.0 m x 3.0 mm, argon carrier gas, column programmed 40 to 200 °C), calculating dissolved gases via Henry's law and the van't Hoff equation at 65 °C, 1 atm (sec8, sec13).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13077300/",
+        "title": "Carbon monoxide-driven proton respiration enables facultative anaerobes to survive electron acceptor limitation",
+        "claim": "Three independently inoculated 300 mL sealed glass bottles (bromobutyl rubber stoppers, phenol resin screw caps) with 100 mL minimal medium (0.01% yeast extract, 15 mM sodium pyruvate as electron donor and carbon source, 25 mM MOPS-NaOH pH 6.8 at 65 °C) and 200 mL headspace (25% CO + 75% N2; optional 25 mM KNO3 or 15% O2) were incubated at 65 °C, 100 rpm; OD600 was read on Ultrospec 2100 Pro and headspace gases were analyzed on a Shimadzu GC-2014 TCD with Shincarbon ST packed column (2.0 m x 3.0 mm, argon carrier, 40-200 °C) with Henry's law/van't Hoff dissolved-gas calculation (65 °C, 1 atm) and linear mixed-effects statistical analysis.",
+        "locator": "xml:#sec8",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13077300/",
+        "title": "Carbon monoxide-driven proton respiration enables facultative anaerobes to survive electron acceptor limitation",
+        "claim": "Tested thermophilic facultative anaerobes were Parageobacillus thermoglucosidasius NBRC 107763T WT and its markerless delta-cooCSF mutant, Parageobacillus sp. G301, Thermolongibacillus altinsuensis B1-1, and Parageobacillus toebii NBRC 107807.",
+        "locator": "xml:#sec5",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13077300/",
+        "title": "Carbon monoxide-driven proton respiration enables facultative anaerobes to survive electron acceptor limitation",
+        "claim": "Across triplicate bottles in 15 mM pyruvate minimal medium (25% CO + 75% N2 vs 100% N2), CO oxidation was negligible during exponential growth and initiated in stationary phase (after 10 h), depleting 2.0-2.1 mmol CO to below detection limit after 21-40 h with near-equimolar accumulation of 2.2-2.4 mmol H2 and 1.6-2.1 mmol CO2 and higher 70 h OD600 (4.2x G301, 1.5x P. thermoglucosidasius WT, 1.2x B1-1 vs CO-free), while CO-dependent enhancement was absent in delta-cooCSF (P < 0.05); Fig. 3 caption lists 5 mM sodium pyruvate for nitrate-respiring G301 where H2 was not produced.",
+        "locator": "xml:#sec13",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Anaerobic stationary-phase Ni-CODH/ECH-mediated hydrogenogenic CO oxidation (CO + H2O -> CO2 + H2) and associated stationary-phase cell density retention (OD600) in pyruvate-supplemented heterotrophic minimal medium.",
+    "readout": "Quantitative total bottle amounts of CO, H2, and CO2 (headspace plus Henry's-law-calculated dissolved gas, mmol) by GC-TCD alongside culture OD600 over 0-70 h (mean +/- SEM across triplicate bottles, evaluated by linear mixed-effects repeated-measures modeling).",
+    "unit": "mmol",
+    "interpretation": "Stationary-phase depletion of headspace CO (2.0-2.1 mmol to below detection limit) coupled to near-equimolar H2 (2.2-2.4 mmol) and CO2 (1.6-2.1 mmol) accumulation and elevated stationary-phase OD600 relative to 100% N2 and delta-cooCSF controls indicates Ni-CODH/ECH-mediated hydrogenogenic CO oxidation supporting heterotrophic survival under exogenous electron-acceptor limitation; absence of H2 during CO oxidation under KNO3 indicates alternative electron-acceptor coupling (e.g., Mo-CODH nitrate reduction) rather than proton reduction.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13077300/",
+        "title": "Carbon monoxide-driven proton respiration enables facultative anaerobes to survive electron acceptor limitation",
+        "claim": "Three independently inoculated 300 mL sealed glass bottles (bromobutyl rubber stoppers, phenol resin screw caps) with 100 mL minimal medium (0.01% yeast extract, 15 mM sodium pyruvate as electron donor and carbon source, 25 mM MOPS-NaOH pH 6.8 at 65 °C) and 200 mL headspace (25% CO + 75% N2; optional 25 mM KNO3 or 15% O2) were incubated at 65 °C, 100 rpm; OD600 was read on Ultrospec 2100 Pro and headspace gases were analyzed on a Shimadzu GC-2014 TCD with Shincarbon ST packed column (2.0 m x 3.0 mm, argon carrier, 40-200 °C) with Henry's law/van't Hoff dissolved-gas calculation (65 °C, 1 atm) and linear mixed-effects statistical analysis.",
+        "locator": "xml:#sec8",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13077300/",
+        "title": "Carbon monoxide-driven proton respiration enables facultative anaerobes to survive electron acceptor limitation",
+        "claim": "Across triplicate bottles in 15 mM pyruvate minimal medium (25% CO + 75% N2 vs 100% N2), CO oxidation was negligible during exponential growth and initiated in stationary phase (after 10 h), depleting 2.0-2.1 mmol CO to below detection limit after 21-40 h with near-equimolar accumulation of 2.2-2.4 mmol H2 and 1.6-2.1 mmol CO2 and higher 70 h OD600 (4.2x G301, 1.5x P. thermoglucosidasius WT, 1.2x B1-1 vs CO-free), while CO-dependent enhancement was absent in delta-cooCSF (P < 0.05); Fig. 3 caption lists 5 mM sodium pyruvate for nitrate-respiring G301 where H2 was not produced.",
+        "locator": "xml:#sec13",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13077300/",
+        "title": "Carbon monoxide-driven proton respiration enables facultative anaerobes to survive electron acceptor limitation",
+        "claim": "In anaerobic trace-CO experiments, CO remained below the 0.5 ppm detection limit in cell-free minimal medium whereas cell-free rich TGP medium generated 2.5-5.4 ppm CO over 4 h and delta-cooCSF accumulated 29.5 +/- 6.2 ppm CO after 19 h compared with WT and other CODH-encoding strains.",
+        "locator": "xml:#sec15",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "CO-free anaerobic control cultures under 100% N2 headspace in identical minimal medium with 15 mM sodium pyruvate and 0.01% yeast extract incubated in parallel to isolate CO-dependent stationary-phase OD600 retention.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13077300/",
+          "title": "Carbon monoxide-driven proton respiration enables facultative anaerobes to survive electron acceptor limitation",
+          "claim": "Across triplicate bottles in 15 mM pyruvate minimal medium (25% CO + 75% N2 vs 100% N2), CO oxidation was negligible during exponential growth and initiated in stationary phase (after 10 h), depleting 2.0-2.1 mmol CO to below detection limit after 21-40 h with near-equimolar accumulation of 2.2-2.4 mmol H2 and 1.6-2.1 mmol CO2 and higher 70 h OD600 (4.2x G301, 1.5x P. thermoglucosidasius WT, 1.2x B1-1 vs CO-free), while CO-dependent enhancement was absent in delta-cooCSF (P < 0.05); Fig. 3 caption lists 5 mM sodium pyruvate for nitrate-respiring G301 where H2 was not produced.",
+          "locator": "xml:#sec13",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "Markerless Ni-CODH disruptant (P. thermoglucosidasius NBRC 107763T delta-cooCSF) assayed in parallel under 25% CO + 75% N2 and 100% N2 as a genetic negative control showing loss of hydrogenogenic CO oxidation and stationary-phase OD600 enhancement.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13077300/",
+          "title": "Carbon monoxide-driven proton respiration enables facultative anaerobes to survive electron acceptor limitation",
+          "claim": "Tested thermophilic facultative anaerobes were Parageobacillus thermoglucosidasius NBRC 107763T WT and its markerless delta-cooCSF mutant, Parageobacillus sp. G301, Thermolongibacillus altinsuensis B1-1, and Parageobacillus toebii NBRC 107807.",
+          "locator": "xml:#sec5",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13077300/",
+          "title": "Carbon monoxide-driven proton respiration enables facultative anaerobes to survive electron acceptor limitation",
+          "claim": "Across triplicate bottles in 15 mM pyruvate minimal medium (25% CO + 75% N2 vs 100% N2), CO oxidation was negligible during exponential growth and initiated in stationary phase (after 10 h), depleting 2.0-2.1 mmol CO to below detection limit after 21-40 h with near-equimolar accumulation of 2.2-2.4 mmol H2 and 1.6-2.1 mmol CO2 and higher 70 h OD600 (4.2x G301, 1.5x P. thermoglucosidasius WT, 1.2x B1-1 vs CO-free), while CO-dependent enhancement was absent in delta-cooCSF (P < 0.05); Fig. 3 caption lists 5 mM sodium pyruvate for nitrate-respiring G301 where H2 was not produced.",
+          "locator": "xml:#sec13",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "Uninoculated cell-free minimal and rich TGP medium controls in the trace-CO assay (sec15) verifying abiotic CO generation in rich TGP medium (2.5-5.4 ppm at 4 h) versus <0.5 ppm detection limit in minimal medium.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13077300/",
+          "title": "Carbon monoxide-driven proton respiration enables facultative anaerobes to survive electron acceptor limitation",
+          "claim": "In anaerobic trace-CO experiments, CO remained below the 0.5 ppm detection limit in cell-free minimal medium whereas cell-free rich TGP medium generated 2.5-5.4 ppm CO over 4 h and delta-cooCSF accumulated 29.5 +/- 6.2 ppm CO after 19 h compared with WT and other CODH-encoding strains.",
+          "locator": "xml:#sec15",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No uninoculated abiotic 25% CO bottle control (or killed-cell control) was reported for the main 100 mL hydrogenogenic CO-oxidation experiment in sec8/sec13, and no pyruvate-free / yeast-extract-free CO-only autotrophic control was run in the sec13 batch comparison."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Inoculum volume or initial OD600, preculture incubation duration, GC-TCD injection volume, detector/injector temperatures, carrier gas flow rate, GC-TCD limit of detection for mmol-scale CO/H2/CO2, and both the composition of rich TGP medium and the trace-CO (0.5 ppm LOD) analytical method in sec15 are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T15:57:17Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/anaerobic-hydrogenogenic-co-oxidation-gc-tcd-assay/2026-12-10T155717Z-assay-microbio-curation-f148b0.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:37:14Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "history_file": "history/records/anaerobic-hydrogenogenic-co-oxidation-gc-tcd-assay/2026-12-10T163714Z-assay-microbio-curation-b4ebf1.yaml"
+    }
+  ]
+}

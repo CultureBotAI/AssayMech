@@ -1,0 +1,196 @@
+{
+  "id": "AssayMech:sole-sulfur-source-minimal-growth-assay",
+  "name": "Sole-sulfur-source defined minimal-medium automated growth curve assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Assess aerobic bacterial utilization of a single defined organosulfur compound (such as 10 mM dimethyl sulfide [DMS], 2 mM DMSO, or 2 mM DMSO2) versus 2 mM MgSO4 control as sole sulfur source in sulfur-defined MP minimal medium with 25 mM succinate via automated Bioscreen-C OD600 growth curves and sulfate-normalized relative growth rates.",
+  "limitations": [
+    "No sulfur-free (no-added-sulfur) negative growth control was reported to verify that washed sulfate-grown precultures cannot grow on intracellular sulfur reserves or trace medium sulfate contamination.",
+    "Bioscreen-C incubation temperature, total run duration, OD600 sampling interval, shaking parameters, inoculum starting OD600, well fill volume, preculture wash buffer, and volatile-DMS headspace containment details are omitted from sec6, sec18, and sec23.",
+    "Source-internal cross-reference error verbatim in sec23: prose discussing DMSO relative mutant growth rates cites 'Fig. 4D' (P = 5.1 x 10^-3), whereas DMSO relative growth is plotted in Fig. 5D (Fig. 4D appears in a separate uncited enzyme-screening section of the article).",
+    "This record defines an operational sole-sulfur-source growth assay and assigns no sulfur-utilization outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13352529/",
+      "title": "Elucidation of dimethyl sulfide assimilation in soil bacteria expands the enzymatic landscape of terrestrial sulfur cycling",
+      "claim": "Strains (A. baylyi ADP1 DSM 24193 and derivatives) were grown aerobically in MP minimal medium (10.3 mM Na2HPO4, 4.76 mM KH2PO4, 20 mM NH4Cl, 7.5 uM FeCl3, 2 mM MgCl2, 25 mM succinate) with 2 mM MgSO4, 2 mM test sulfur source, or 10 mM initial DMS to compensate for volatility.",
+      "locator": "xml:#sec6",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13352529/",
+      "title": "Elucidation of dimethyl sulfide assimilation in soil bacteria expands the enzymatic landscape of terrestrial sulfur cycling",
+      "claim": "Bioscreen-C OD600 growth curves (3 biological replicates, Fig. 3A-C) demonstrated impaired sole-sulfur-source utilization in ΔmsuD (on DMS, DMSO, DMSO2) and ΔssuD (all tested sulfur sources), while QTRAP 5500 LC-MS/MS metabolomics (5 independent cultures) detected DMSO, DMSO2, MSI, and MSA specifically in DMS-grown cells and not in sulfate-grown controls.",
+      "locator": "xml:#sec18",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13352529/",
+      "title": "Elucidation of dimethyl sulfide assimilation in soil bacteria expands the enzymatic landscape of terrestrial sulfur cycling",
+      "claim": "Washed sulfate-grown overnight precultures inoculated into MP medium with 10 mM DMS or 2 mM DMSO were monitored at OD600 on Bioscreen-C (3 biological replicates, Fig. 5); sulfate-normalized relative growth rates showed additive defects across Δdms2, Δdms1-dms2, and Δdms1-dms2-dms3 (prose erroneously cites Fig. 4D instead of Fig. 5D for Δdms1-dms2 DMSO P = 5.1 x 10^-3).",
+      "locator": "xml:#sec23",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13352529/",
+      "title": "Elucidation of dimethyl sulfide assimilation in soil bacteria expands the enzymatic landscape of terrestrial sulfur cycling",
+      "claim": "Sole-sulfur-source growth on DMS was additionally validated experimentally in Pseudomonas putida KT2440 and Rhodococcus opacus DSM 43205 (Fig. S6).",
+      "locator": "xml:#sec27",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000020",
+      "term_name": "uses as sulfur source",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO uses as sulfur source captures aerobic microbial growth supported by a single defined sulfur compound (DMS, DMSO, DMSO2, or MgSO4) in sulfur-defined MP minimal medium with succinate as carbon source.",
+          "locator": "/graphs/0/nodes/1475",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Grow independent overnight precultures in sulfur-defined MP minimal medium (10.3 mM Na2HPO4, 4.76 mM KH2PO4, 20 mM NH4Cl, 7.5 uM FeCl3, 2 mM MgCl2, 25 mM succinate) supplemented with sulfate (2 mM MgSO4), harvest and wash cells, and inoculate into MP minimal medium containing either 2 mM MgSO4 (control), 2 mM of the test sole sulfur source (e.g., DMSO, DMSO2), or 10 mM volatile DMS (sec6, sec23). Monitor absorbance at 600 nm (OD600) in an automated Bioscreen-C growth curve system across three biological replicates, and calculate relative growth as the ratio of growth rate on the test sulfur source to growth rate on sulfate (sec18, sec23).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13352529/",
+        "title": "Elucidation of dimethyl sulfide assimilation in soil bacteria expands the enzymatic landscape of terrestrial sulfur cycling",
+        "claim": "Strains (A. baylyi ADP1 DSM 24193 and derivatives) were grown aerobically in MP minimal medium (10.3 mM Na2HPO4, 4.76 mM KH2PO4, 20 mM NH4Cl, 7.5 uM FeCl3, 2 mM MgCl2, 25 mM succinate) with 2 mM MgSO4, 2 mM test sulfur source, or 10 mM initial DMS to compensate for volatility.",
+        "locator": "xml:#sec6",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13352529/",
+        "title": "Elucidation of dimethyl sulfide assimilation in soil bacteria expands the enzymatic landscape of terrestrial sulfur cycling",
+        "claim": "Bioscreen-C OD600 growth curves (3 biological replicates, Fig. 3A-C) demonstrated impaired sole-sulfur-source utilization in ΔmsuD (on DMS, DMSO, DMSO2) and ΔssuD (all tested sulfur sources), while QTRAP 5500 LC-MS/MS metabolomics (5 independent cultures) detected DMSO, DMSO2, MSI, and MSA specifically in DMS-grown cells and not in sulfate-grown controls.",
+        "locator": "xml:#sec18",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13352529/",
+        "title": "Elucidation of dimethyl sulfide assimilation in soil bacteria expands the enzymatic landscape of terrestrial sulfur cycling",
+        "claim": "Washed sulfate-grown overnight precultures inoculated into MP medium with 10 mM DMS or 2 mM DMSO were monitored at OD600 on Bioscreen-C (3 biological replicates, Fig. 5); sulfate-normalized relative growth rates showed additive defects across Δdms2, Δdms1-dms2, and Δdms1-dms2-dms3 (prose erroneously cites Fig. 4D instead of Fig. 5D for Δdms1-dms2 DMSO P = 5.1 x 10^-3).",
+        "locator": "xml:#sec23",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Aerobic bacterial growth and relative growth rate supported by a single defined sulfur substrate in sulfur-defined minimal medium.",
+    "readout": "Automated OD600 growth curves (Bioscreen-C, mean of 3 biological replicates) and dimensionless relative growth rate ratio (growth rate on test sulfur source divided by growth rate on 2 mM MgSO4), optionally corroborated by intracellular LC-MS/MS detection of DMS oxidation intermediates (DMSO, DMSO2, MSI, MSA).",
+    "interpretation": "Robust OD600 growth and sulfate-normalized relative growth rates close to wild-type confirm sole-sulfur-source utilization (validated in Acinetobacter baylyi ADP1, Pseudomonas putida KT2440, and Rhodococcus opacus DSM 43205), whereas sulfur-source-specific growth rate reductions relative to MgSO4 pinpoint pathway defects (e.g., ΔmsuD, ΔssuD, Δdms2, Δdms1-dms2, Δdms1-dms2-dms3).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13352529/",
+        "title": "Elucidation of dimethyl sulfide assimilation in soil bacteria expands the enzymatic landscape of terrestrial sulfur cycling",
+        "claim": "Bioscreen-C OD600 growth curves (3 biological replicates, Fig. 3A-C) demonstrated impaired sole-sulfur-source utilization in ΔmsuD (on DMS, DMSO, DMSO2) and ΔssuD (all tested sulfur sources), while QTRAP 5500 LC-MS/MS metabolomics (5 independent cultures) detected DMSO, DMSO2, MSI, and MSA specifically in DMS-grown cells and not in sulfate-grown controls.",
+        "locator": "xml:#sec18",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13352529/",
+        "title": "Elucidation of dimethyl sulfide assimilation in soil bacteria expands the enzymatic landscape of terrestrial sulfur cycling",
+        "claim": "Washed sulfate-grown overnight precultures inoculated into MP medium with 10 mM DMS or 2 mM DMSO were monitored at OD600 on Bioscreen-C (3 biological replicates, Fig. 5); sulfate-normalized relative growth rates showed additive defects across Δdms2, Δdms1-dms2, and Δdms1-dms2-dms3 (prose erroneously cites Fig. 4D instead of Fig. 5D for Δdms1-dms2 DMSO P = 5.1 x 10^-3).",
+        "locator": "xml:#sec23",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13352529/",
+        "title": "Elucidation of dimethyl sulfide assimilation in soil bacteria expands the enzymatic landscape of terrestrial sulfur cycling",
+        "claim": "Sole-sulfur-source growth on DMS was additionally validated experimentally in Pseudomonas putida KT2440 and Rhodococcus opacus DSM 43205 (Fig. S6).",
+        "locator": "xml:#sec27",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Positive sulfate sole-sulfur-source control (2 mM MgSO4 in MP minimal medium) used both to normalize test-substrate growth rates (DMS/SO4 and DMSO/SO4 ratios) and as the baseline comparator in intracellular LC-MS/MS metabolomics.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13352529/",
+          "title": "Elucidation of dimethyl sulfide assimilation in soil bacteria expands the enzymatic landscape of terrestrial sulfur cycling",
+          "claim": "Strains (A. baylyi ADP1 DSM 24193 and derivatives) were grown aerobically in MP minimal medium (10.3 mM Na2HPO4, 4.76 mM KH2PO4, 20 mM NH4Cl, 7.5 uM FeCl3, 2 mM MgCl2, 25 mM succinate) with 2 mM MgSO4, 2 mM test sulfur source, or 10 mM initial DMS to compensate for volatility.",
+          "locator": "xml:#sec6",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13352529/",
+          "title": "Elucidation of dimethyl sulfide assimilation in soil bacteria expands the enzymatic landscape of terrestrial sulfur cycling",
+          "claim": "Bioscreen-C OD600 growth curves (3 biological replicates, Fig. 3A-C) demonstrated impaired sole-sulfur-source utilization in ΔmsuD (on DMS, DMSO, DMSO2) and ΔssuD (all tested sulfur sources), while QTRAP 5500 LC-MS/MS metabolomics (5 independent cultures) detected DMSO, DMSO2, MSI, and MSA specifically in DMS-grown cells and not in sulfate-grown controls.",
+          "locator": "xml:#sec18",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13352529/",
+          "title": "Elucidation of dimethyl sulfide assimilation in soil bacteria expands the enzymatic landscape of terrestrial sulfur cycling",
+          "claim": "Washed sulfate-grown overnight precultures inoculated into MP medium with 10 mM DMS or 2 mM DMSO were monitored at OD600 on Bioscreen-C (3 biological replicates, Fig. 5); sulfate-normalized relative growth rates showed additive defects across Δdms2, Δdms1-dms2, and Δdms1-dms2-dms3 (prose erroneously cites Fig. 4D instead of Fig. 5D for Δdms1-dms2 DMSO P = 5.1 x 10^-3).",
+          "locator": "xml:#sec23",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "Wild-type Acinetobacter baylyi ADP1 parental strain assayed alongside sulfur-pathway deletion mutants (ΔmsuD, ΔmsuC, ΔssuD, Δdms1, Δdms2, Δdms3, Δdms1-dms2, Δdms1-dms2-dms3).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13352529/",
+          "title": "Elucidation of dimethyl sulfide assimilation in soil bacteria expands the enzymatic landscape of terrestrial sulfur cycling",
+          "claim": "Bioscreen-C OD600 growth curves (3 biological replicates, Fig. 3A-C) demonstrated impaired sole-sulfur-source utilization in ΔmsuD (on DMS, DMSO, DMSO2) and ΔssuD (all tested sulfur sources), while QTRAP 5500 LC-MS/MS metabolomics (5 independent cultures) detected DMSO, DMSO2, MSI, and MSA specifically in DMS-grown cells and not in sulfate-grown controls.",
+          "locator": "xml:#sec18",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13352529/",
+          "title": "Elucidation of dimethyl sulfide assimilation in soil bacteria expands the enzymatic landscape of terrestrial sulfur cycling",
+          "claim": "Washed sulfate-grown overnight precultures inoculated into MP medium with 10 mM DMS or 2 mM DMSO were monitored at OD600 on Bioscreen-C (3 biological replicates, Fig. 5); sulfate-normalized relative growth rates showed additive defects across Δdms2, Δdms1-dms2, and Δdms1-dms2-dms3 (prose erroneously cites Fig. 4D instead of Fig. 5D for Δdms1-dms2 DMSO P = 5.1 x 10^-3).",
+          "locator": "xml:#sec23",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No sulfur-free (no-added-sulfur) negative growth control or uninoculated sterile MP medium blank was reported for Bioscreen-C sole-sulfur-source phenotyping."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Bioscreen-C incubation temperature, run duration, reading interval, shaking regime, starting inoculum OD600, well volume, preculture wash buffer, volatile-DMS headspace sealing method, and numeric absolute growth rates (h^-1) are omitted from sec6, sec18, and sec23."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T16:03:20Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/sole-sulfur-source-minimal-growth-assay/2026-12-10T160320Z-assay-microbio-curation-60366f.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:41:08Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "history_file": "history/records/sole-sulfur-source-minimal-growth-assay/2026-12-10T164108Z-assay-microbio-curation-e9ac03.yaml"
+    }
+  ]
+}

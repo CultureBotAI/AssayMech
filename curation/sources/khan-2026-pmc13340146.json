@@ -1,0 +1,31 @@
+{
+  "source_id": "khan-2026-pmc13340146",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13340146/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s2-5": {
+      "section_title": "PSA5-1 exhibits a broad but structured host range across poultry-derived Salmonella isolates",
+      "facts": [
+        "Across 12 Salmonella isolates, spot-test heatmaps (Fig. 6A) scored dilutions 10^0-10^-6 (labeled PFU/spot) as 0 (no clearing), 1 (turbid), or 2 (clear), while EOP relative to S12 (Fig. 6O) separated high-EOP hosts (S5, S11) from reduced-EOP (S7, turbid plaques, <1 log reduction at 10^8 PFU/mL) and near-resistant hosts (S6, S8), showing discrepancies between EOP and liquid growth inhibition (e.g., S5)."
+      ]
+    },
+    "xml:#s4-1": {
+      "section_title": "Bacterial strains and growth conditions",
+      "facts": [
+        "Host strain S. enterica Typhimurium S12 (ATCC 25241) and 11 poultry-derived Salmonella isolates were cultured aerobically in LB broth or on LB agar at 37 °C."
+      ]
+    },
+    "xml:#s4-2": {
+      "section_title": "Phage PSA5-1 isolation, propagation, and purification",
+      "facts": [
+        "Purified phage PSA5-1 stocks were stored at 4 °C in phage buffer supplemented with 10 mM MgSO4 and 5 mM CaCl2, with titers determined by double-layer agar as PFU/mL."
+      ]
+    },
+    "xml:#s4-9": {
+      "section_title": "Phage–host interaction assays",
+      "facts": [
+        "Overnight cultures mixed with molten 0.5% LB soft agar were overlaid onto 1.5% LB agar, spotted with 2 uL purified PSA5-1, incubated at 37 °C for 18-24 h, and scored as clear, turbid, or absent; EOP values were calculated relative to reference host S12 in triplicate."
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "source_id": "mahmoud-2024-pmc11302069",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11302069/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s2-3": {
+      "section_title": "Potential of P. megaterium B1 for plant growth promotion",
+      "facts": [
+        "Priestia megaterium B1 tested positive for zinc solubilization (Fig. S3C) with a zinc SI of 1.48 +/- 0.1."
+      ]
+    },
+    "xml:#s3-2": {
+      "section_title": "Potential of P. megaterium B1 for plant growth promotion",
+      "facts": [
+        "Discussion notes B1's ZnO solubilization possibly proceeds through siderophore and/or organic acid production."
+      ]
+    },
+    "xml:#s4-2": {
+      "section_title": "Physiological potential of P. megaterium B1 for adapting to plant environment and enhancing plant growth",
+      "facts": [
+        "Zinc solubilization agar (g/L: glucose 10.0, (NH4)2SO4 1.0, KCl 0.2, K2HPO4 0.1, MgSO4 0.2, ZnO 1, agar 15 in 1,000 mL distilled water, buffered to pH 7.0) was center-inoculated from an overnight culture of B1 and incubated 7 days at 30 °C, expressing halo clearance as zinc SI = (colony diameter + halo zone diameter) / colony diameter."
+      ]
+    }
+  }
+}

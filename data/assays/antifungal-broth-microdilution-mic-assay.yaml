@@ -1,0 +1,236 @@
+{
+  "id": "AssayMech:antifungal-broth-microdilution-mic-assay",
+  "name": "Modified CLSI M27-A4 yeast-phase antifungal broth microdilution MIC assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Determine antifungal minimum inhibitory concentrations (MICs, μg/mL) for yeast-phase fungi (Talaromyces marneffei) by a modified CLSI M27-A4 96-well broth microdilution assay in MOPS-buffered RPMI-1640 (pH 7.0) using 1-2.5 x 10^4 CFU/mL final yeast inoculum incubated at 37 °C for 72 h, scoring 100% inhibition for amphotericin B and 50% inhibition for azoles visually with OD530 microplate reader verification.",
+  "limitations": [
+    "This modified CLSI M27-A4 protocol tests strictly yeast-phase cells (induced at 37 °C in BHI until >95% yeast conversion) using an elevated inoculum (1-2.5 x 10^4 CFU/mL final) and extended 72 h incubation for slow-growing dimorphic T. marneffei; correlation with mycelial-phase CLSI M38 MICs is unestablished, and derived epidemiological cutoff values (ECVs) are microbiological thresholds rather than clinical breakpoints predicting treatment outcome (s2-3, s4).",
+    "Source-internal numeric contradictions between s2-3, s3-1 Tables 1-2, and s3-2: (1) s2-3 specifies a 10-step concentration range of 4-0.008 μg/mL for isavuconazole (ISA), yet s3-1 Table 1 reports an ISA MIC range of 0.002-0.25 μg/mL and Table 2 tallies 6 isolates at 0.002 and 20 isolates at 0.004 μg/mL; (2) for fluconazole, Table 1 prints a MIC range of 0.25-64 μg/mL whereas Table 2 records zero isolates at 32 or 64 μg/mL (maximum bin 16 μg/mL, n = 6); and (3) for itraconazole (ECV 0.125 μg/mL), Table 1 and s3-2 report 16 (8.45%) non-WT isolates among 189 strains (note 16/189 = 8.47%), whereas Table 2 records only 10 isolates >0.125 μg/mL (7 at 0.25 and 3 at 0.5 μg/mL, 5.29%).",
+    "Section s2-3 specifies DMSO drug stocks at 'at least 10 times the highest tested concentration' without stating final per-well DMSO percentage or confirming that working drug dilutions were prepared at 2x final concentrations prior to 1:1 mixing with 100 uL yeast suspension, and omits a DMSO vehicle-only control well.",
+    "This record defines an operational antifungal broth microdilution assay and assigns no antifungal tolerance or susceptibility outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13712858/",
+      "title": "Establishment of epidemiological cutoff values for yeast-phase Talaromyces marneffei against six antifungal agents: a multicenter study in China",
+      "claim": "Modified CLSI M27-A4 yeast broth microdilution: Pure yeast-phase cultures grown in BHI at 37 °C for 3-10 days until >95% yeast phase, hemocytometer-adjusted to 2-5 x 10^6 CFU/mL and diluted 100x in MOPS-buffered RPMI-1640 (pH 7.0) to 2-5 x 10^4 CFU/mL (2x working suspension); 100 uL yeast + 100 uL drug (final 1-2.5 x 10^4 CFU/mL) across 10 two-fold dilutions from >=10x DMSO stocks (stated AMB 16-0.031, FLC 64-0.125, ITC/VRC/POS/ISA 4-0.008 μg/mL) with growth and blank controls, incubated capped 72 h at 37 °C, read visually (100% inhibition AMB; 50% inhibition azoles) with OD530 verification and retesting on disagreement.",
+      "locator": "xml:#s2-3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13712858/",
+      "title": "Establishment of epidemiological cutoff values for yeast-phase Talaromyces marneffei against six antifungal agents: a multicenter study in China",
+      "claim": "CLSI quality-control strains Candida krusei ATCC 6258 and C. parapsilosis ATCC 22019 were included in each assay, and batch data were accepted only when QC MICs met CLSI M27-A4 allowable ranges.",
+      "locator": "xml:#s2-4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13712858/",
+      "title": "Establishment of epidemiological cutoff values for yeast-phase Talaromyces marneffei against six antifungal agents: a multicenter study in China",
+      "claim": "Isolates with unclear growth endpoints or failed QC controls were excluded; overlapping subsets were tested across participating laboratories with one valid dataset per isolate retained, fulfilling CLSI M57 criteria (>100 isolates, >=3 laboratories, no lab >50%).",
+      "locator": "xml:#s2-5",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13712858/",
+      "title": "Establishment of epidemiological cutoff values for yeast-phase Talaromyces marneffei against six antifungal agents: a multicenter study in China",
+      "claim": "Multicenter raw MIC data (μg/mL) were fitted by maximum likelihood in ECOFFinder v2.1 per CLSI M57, selecting the 97.5% modeled wild-type upper limit as the ECV.",
+      "locator": "xml:#s2-6",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13712858/",
+      "title": "Establishment of epidemiological cutoff values for yeast-phase Talaromyces marneffei against six antifungal agents: a multicenter study in China",
+      "claim": "Across 207 T. marneffei isolates, 189-204 valid MICs per drug yielded 97.5% ECVs (Table 1) of AMB 8, FLC 8, ITC 0.125, VRC 0.03, POS 0.06, and ISA 0.125 μg/mL; however, Table 2 tallies 6 ISA isolates at 0.002 and 20 at 0.004 μg/mL (Table 1 range 0.002-0.25 vs prose stating azoles were mainly distributed in 0.008-0.25 μg/mL), zero FLC isolates above 16 μg/mL (vs Table 1 range 0.25-64), and only 10 ITC isolates >0.125 μg/mL (vs Table 1 16 [8.45%]).",
+      "locator": "xml:#s3-1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13712858/",
+      "title": "Establishment of epidemiological cutoff values for yeast-phase Talaromyces marneffei against six antifungal agents: a multicenter study in China",
+      "claim": "Reports non-WT (MIC > ECV) proportions of 0.0% AMB (0/196), 3.0% FLC (6/203), 8.45% ITC (16/189), 15.5% VRC (31/200, all from patients with prior VRC exposure), 6.37% POS (13/204), and 1.02% ISA (2/196).",
+      "locator": "xml:#s3-2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13712858/",
+      "title": "Establishment of epidemiological cutoff values for yeast-phase Talaromyces marneffei against six antifungal agents: a multicenter study in China",
+      "claim": "Notes testing was restricted to the pathogenic yeast phase at 37 °C (correlation with mycelial-phase CLSI M38 MICs remains unclear) and that ECVs are microbiological parameters distinct from clinical breakpoints.",
+      "locator": "xml:#s4",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000064",
+      "term_name": "tolerates",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO tolerates applies when yeast-phase fungal growth is not inhibited to the drug-specific inhibition threshold at a tested antifungal concentration (concentrations below the MIC, or non-wild-type growth persisting above the epidemiological cutoff value).",
+          "locator": "/graphs/0/nodes/1513",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000065",
+      "term_name": "does not tolerate",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO does not tolerate applies when yeast-phase fungal growth meets or exceeds the operational inhibition endpoint (100% inhibition for amphotericin B; 50% inhibition for azoles) at or above the antifungal MIC.",
+          "locator": "/graphs/0/nodes/1514",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Convert pure T. marneffei cultures to the yeast phase in BHI broth at 37 °C for 3-10 days with daily microscopy until >95% cells show typical septate yeast morphology, adjust cell density to 2-5 x 10^6 CFU/mL by hemocytometer, and dilute 100-fold in RPMI-1640 (MOPS buffer, pH 7.0) to prepare a 2x working suspension (2-5 x 10^4 CFU/mL) (s2-3). Prepare DMSO stocks (>=10x highest concentration, stored at -80 °C) of amphotericin B (AMB), fluconazole (FLC), itraconazole (ITC), voriconazole (VRC), posaconazole (POS), and isavuconazole (ISA; Sigma-Aldrich), make 10 serial two-fold dilutions in RPMI-1640 in 96-well microtiter plates (stated ranges: AMB 16-0.031, FLC 64-0.125, ITC/VRC/POS/ISA 4-0.008 μg/mL), and combine 100 uL working yeast suspension with 100 uL drug solution per well (final inoculum 1-2.5 x 10^4 CFU/mL) alongside per-plate growth (inoculum-only) and blank (medium-only) controls (s2-3). Cap plates, incubate at 37 °C for 72 h, read MICs primarily visually per CLSI M27-A4 (100% inhibition for AMB; 50% inhibition for FLC, ITC, VRC, POS, ISA) with microplate-reader OD530 as an objective reference, photograph plates, retest any visual-vs-OD530 discrepancies, validate every batch with Candida krusei ATCC 6258 and C. parapsilosis ATCC 22019 (s2-3, s2-4, s2-5), and fit multicenter MIC distributions with ECOFFinder v2.1 to derive 97.5% wild-type ECVs (s2-6).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13712858/",
+        "title": "Establishment of epidemiological cutoff values for yeast-phase Talaromyces marneffei against six antifungal agents: a multicenter study in China",
+        "claim": "Modified CLSI M27-A4 yeast broth microdilution: Pure yeast-phase cultures grown in BHI at 37 °C for 3-10 days until >95% yeast phase, hemocytometer-adjusted to 2-5 x 10^6 CFU/mL and diluted 100x in MOPS-buffered RPMI-1640 (pH 7.0) to 2-5 x 10^4 CFU/mL (2x working suspension); 100 uL yeast + 100 uL drug (final 1-2.5 x 10^4 CFU/mL) across 10 two-fold dilutions from >=10x DMSO stocks (stated AMB 16-0.031, FLC 64-0.125, ITC/VRC/POS/ISA 4-0.008 μg/mL) with growth and blank controls, incubated capped 72 h at 37 °C, read visually (100% inhibition AMB; 50% inhibition azoles) with OD530 verification and retesting on disagreement.",
+        "locator": "xml:#s2-3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13712858/",
+        "title": "Establishment of epidemiological cutoff values for yeast-phase Talaromyces marneffei against six antifungal agents: a multicenter study in China",
+        "claim": "CLSI quality-control strains Candida krusei ATCC 6258 and C. parapsilosis ATCC 22019 were included in each assay, and batch data were accepted only when QC MICs met CLSI M27-A4 allowable ranges.",
+        "locator": "xml:#s2-4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13712858/",
+        "title": "Establishment of epidemiological cutoff values for yeast-phase Talaromyces marneffei against six antifungal agents: a multicenter study in China",
+        "claim": "Isolates with unclear growth endpoints or failed QC controls were excluded; overlapping subsets were tested across participating laboratories with one valid dataset per isolate retained, fulfilling CLSI M57 criteria (>100 isolates, >=3 laboratories, no lab >50%).",
+        "locator": "xml:#s2-5",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13712858/",
+        "title": "Establishment of epidemiological cutoff values for yeast-phase Talaromyces marneffei against six antifungal agents: a multicenter study in China",
+        "claim": "Multicenter raw MIC data (μg/mL) were fitted by maximum likelihood in ECOFFinder v2.1 per CLSI M57, selecting the 97.5% modeled wild-type upper limit as the ECV.",
+        "locator": "xml:#s2-6",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Antifungal concentration-dependent growth inhibition of yeast-phase fungal cells in MOPS-buffered RPMI-1640 broth microdilution wells.",
+    "readout": "Lowest antifungal concentration (μg/mL) achieving 100% growth inhibition (amphotericin B) or 50% growth inhibition (fluconazole, itraconazole, voriconazole, posaconazole, isavuconazole) by visual reading corroborated by OD530 after 72 h at 37 °C, aggregated across 189-204 valid isolates per agent to derive MIC50 and 97.5% ECVs (AMB 8, FLC 8, ITC 0.125, VRC 0.03, POS 0.06, ISA 0.125 μg/mL; s3-1).",
+    "unit": "μg/mL",
+    "interpretation": "Growth remaining above the drug-specific inhibition threshold at a tested concentration indicates non-inhibition (METPO tolerates), whereas meeting the 100% (AMB) or 50% (azole) growth-inhibition endpoint defines the MIC (METPO does not tolerate); isolates with MIC > ECV are classified as microbiological non-wild-type (NWT) potentially harboring acquired resistance mechanisms, though clinical response requires formal breakpoints (s3-1, s3-2, s4).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13712858/",
+        "title": "Establishment of epidemiological cutoff values for yeast-phase Talaromyces marneffei against six antifungal agents: a multicenter study in China",
+        "claim": "Modified CLSI M27-A4 yeast broth microdilution: Pure yeast-phase cultures grown in BHI at 37 °C for 3-10 days until >95% yeast phase, hemocytometer-adjusted to 2-5 x 10^6 CFU/mL and diluted 100x in MOPS-buffered RPMI-1640 (pH 7.0) to 2-5 x 10^4 CFU/mL (2x working suspension); 100 uL yeast + 100 uL drug (final 1-2.5 x 10^4 CFU/mL) across 10 two-fold dilutions from >=10x DMSO stocks (stated AMB 16-0.031, FLC 64-0.125, ITC/VRC/POS/ISA 4-0.008 μg/mL) with growth and blank controls, incubated capped 72 h at 37 °C, read visually (100% inhibition AMB; 50% inhibition azoles) with OD530 verification and retesting on disagreement.",
+        "locator": "xml:#s2-3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13712858/",
+        "title": "Establishment of epidemiological cutoff values for yeast-phase Talaromyces marneffei against six antifungal agents: a multicenter study in China",
+        "claim": "Across 207 T. marneffei isolates, 189-204 valid MICs per drug yielded 97.5% ECVs (Table 1) of AMB 8, FLC 8, ITC 0.125, VRC 0.03, POS 0.06, and ISA 0.125 μg/mL; however, Table 2 tallies 6 ISA isolates at 0.002 and 20 at 0.004 μg/mL (Table 1 range 0.002-0.25 vs prose stating azoles were mainly distributed in 0.008-0.25 μg/mL), zero FLC isolates above 16 μg/mL (vs Table 1 range 0.25-64), and only 10 ITC isolates >0.125 μg/mL (vs Table 1 16 [8.45%]).",
+        "locator": "xml:#s3-1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13712858/",
+        "title": "Establishment of epidemiological cutoff values for yeast-phase Talaromyces marneffei against six antifungal agents: a multicenter study in China",
+        "claim": "Reports non-WT (MIC > ECV) proportions of 0.0% AMB (0/196), 3.0% FLC (6/203), 8.45% ITC (16/189), 15.5% VRC (31/200, all from patients with prior VRC exposure), 6.37% POS (13/204), and 1.02% ISA (2/196).",
+        "locator": "xml:#s3-2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13712858/",
+        "title": "Establishment of epidemiological cutoff values for yeast-phase Talaromyces marneffei against six antifungal agents: a multicenter study in China",
+        "claim": "Notes testing was restricted to the pathogenic yeast phase at 37 °C (correlation with mycelial-phase CLSI M38 MICs remains unclear) and that ECVs are microbiological parameters distinct from clinical breakpoints.",
+        "locator": "xml:#s4",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Per-plate drug-free growth control (yeast inoculum in medium only) and uninoculated blank control (RPMI-1640 medium only) included on every 96-well microtiter plate.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13712858/",
+          "title": "Establishment of epidemiological cutoff values for yeast-phase Talaromyces marneffei against six antifungal agents: a multicenter study in China",
+          "claim": "Modified CLSI M27-A4 yeast broth microdilution: Pure yeast-phase cultures grown in BHI at 37 °C for 3-10 days until >95% yeast phase, hemocytometer-adjusted to 2-5 x 10^6 CFU/mL and diluted 100x in MOPS-buffered RPMI-1640 (pH 7.0) to 2-5 x 10^4 CFU/mL (2x working suspension); 100 uL yeast + 100 uL drug (final 1-2.5 x 10^4 CFU/mL) across 10 two-fold dilutions from >=10x DMSO stocks (stated AMB 16-0.031, FLC 64-0.125, ITC/VRC/POS/ISA 4-0.008 μg/mL) with growth and blank controls, incubated capped 72 h at 37 °C, read visually (100% inhibition AMB; 50% inhibition azoles) with OD530 verification and retesting on disagreement.",
+          "locator": "xml:#s2-3",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "CLSI M27-A4 reference quality-control yeast strains Candida krusei ATCC 6258 and Candida parapsilosis ATCC 22019 tested with each assay batch; batches with out-of-range QC MICs were excluded.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13712858/",
+          "title": "Establishment of epidemiological cutoff values for yeast-phase Talaromyces marneffei against six antifungal agents: a multicenter study in China",
+          "claim": "CLSI quality-control strains Candida krusei ATCC 6258 and C. parapsilosis ATCC 22019 were included in each assay, and batch data were accepted only when QC MICs met CLSI M27-A4 allowable ranges.",
+          "locator": "xml:#s2-4",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13712858/",
+          "title": "Establishment of epidemiological cutoff values for yeast-phase Talaromyces marneffei against six antifungal agents: a multicenter study in China",
+          "claim": "Isolates with unclear growth endpoints or failed QC controls were excluded; overlapping subsets were tested across participating laboratories with one valid dataset per isolate retained, fulfilling CLSI M57 criteria (>100 isolates, >=3 laboratories, no lab >50%).",
+          "locator": "xml:#s2-5",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No DMSO solvent-vehicle control well matching the highest final per-well DMSO concentration was reported in s2-3, and observed MIC values/ranges for QC strains C. krusei ATCC 6258 and C. parapsilosis ATCC 22019 are not tabulated."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Final per-well DMSO concentration, explicit confirmation of 2x working drug dilution prior to 1:1 mixing, RPMI-1640 glucose content and MOPS molarity, 96-well plate brand/geometry, microplate reader model, technical well replicates per isolate, and resolution of the ISA 0.002-0.004 vs 0.008 μg/mL lower-bound, FLC 64 vs 16 μg/mL upper-bound, and ITC 16 vs 10 non-WT discrepancies across s2-3, s3-1, and s3-2 are omitted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T15:57:34Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/antifungal-broth-microdilution-mic-assay/2026-12-10T155734Z-assay-microbio-curation-fdbfdb.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:37:33Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "history_file": "history/records/antifungal-broth-microdilution-mic-assay/2026-12-10T163733Z-assay-microbio-curation-09cb05.yaml"
+    }
+  ]
+}

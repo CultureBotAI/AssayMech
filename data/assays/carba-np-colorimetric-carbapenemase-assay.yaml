@@ -1,0 +1,188 @@
+{
+  "id": "AssayMech:carba-np-colorimetric-carbapenemase-assay",
+  "name": "CarbAcineto NP rapid colorimetric imipenem-hydrolysis carbapenemase assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Detect bacterial carbapenemase activity in carbapenem-resistant Acinetobacter baumannii isolates by suspending 2-3 LB agar colonies in paired 5 M NaCl microcentrifuge tubes containing pH 7.8 phenol red and 0.1 mmol/L ZnSO4 revealing solution with (tube B) or without (tube A) 6 mg/mL imipenem, incubating up to 2 h at 37 °C, and scoring visual red-to-yellow/orange acidification from imipenem hydrolysis.",
+  "limitations": [
+    "Assay specificity was not evaluated in the cited study because all 74 tested clinical A. baumannii isolates were carbapenem-resistant and harbored blaOXA-51, blaOXA-23, and blaVIM by PCR (Sec3, Sec13), with no carbapenem-susceptible or carbapenemase-negative control isolates tested in CarbAcineto NP (K. pneumoniae ATCC 10031 in Sec5 was reported only for MHT).",
+    "A negative or non-interpretable CarbAcineto NP result does not exclude carbapenemase carriage (isolate A2 carrying blaVIM, blaOXA-51, and blaOXA-23 tested negative and isolates A87 and A89 were non-interpretable in Sec12 Table 3), which Sec14 attributes to possible low zinc concentration in culture medium or very low carbapenemase activity; furthermore, the assay does not distinguish Ambler carbapenemase classes without inhibitor or molecular tests.",
+    "Source-internal contradictions: (1) Sec12 reports 21 isolates (24.3%) positive in all phenotypic tests, whereas Table 3 sums to 21/74 = 28.4% (and prints 71/74 as 95.94% instead of 95.95% / 95.9% in Sec14); (2) Sec14 claims 100% MBL sensitivity for CarbAcineto NP, MHT, and CIM based on 9/9 blaNDM-positive isolates, even though Sec13 reports all 74 isolates carried the class B metallo-beta-lactamase gene blaVIM (including CarbAcineto NP negative A2 and NI A87/A89 in Sec12 Table 3).",
+    "This record defines an operational biochemical carbapenemase assay and assigns no carbapenemase outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6868752/",
+      "title": "Phenotypic and genotypic characterization of carbapenem-resistant Acinetobacter baumannii isolates from Egypt",
+      "claim": "Seventy-four clinical carbapenem-resistant A. baumannii isolates (non-duplicate across hospital wards in 2010 and 2015) were identified by phenotypic/growth methods, Vitek, blaOXA-51 PCR, and MALDI-TOF MS, with carbapenem resistance confirmed by CLSI 2018 disc diffusion and agar dilution MIC.",
+      "locator": "xml:#Sec3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6868752/",
+      "title": "Phenotypic and genotypic characterization of carbapenem-resistant Acinetobacter baumannii isolates from Egypt",
+      "claim": "Klebsiella pneumoniae ATCC 10031 was reported as a negative control specifically for the Modified Hodge test (MHT) rather than the CarbAcineto NP assay.",
+      "locator": "xml:#Sec5",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6868752/",
+      "title": "Phenotypic and genotypic characterization of carbapenem-resistant Acinetobacter baumannii isolates from Egypt",
+      "claim": "Two to three LB agar colonies per isolate were suspended in two Eppendorf tubes (A and B) containing 100 uL 5 M NaCl and 100 uL revealing solution (phenol red from 2 mL 0.5% wt/vol phenol red + 16.6 mL distilled water adjusted to pH 7.8 with 1 N NaOH, plus 0.1 mmol/L ZnSO4) with 6 mg/mL imipenem in tube B only; after up to 2 h at 37 °C, carbapenemase activity was detected by red-to-yellow/orange color change in tube B from imipenem hydrolysis to a carboxylic derivative lowering pH.",
+      "locator": "xml:#Sec8",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6868752/",
+      "title": "Phenotypic and genotypic characterization of carbapenem-resistant Acinetobacter baumannii isolates from Egypt",
+      "claim": "CarbAcineto NP detected 71/74 isolates (printed 95.94%; 4 [5.4%] red-to-yellow in <15 min and 67 [90.5%] by 2 h), with 2 (2.7%) non-interpretable (A87, A89) and 1 (1.4%) negative (A2) in Table 3; prose prints 21 isolates (24.3%) positive in all phenotypic tests whereas Table 3 counts 21/74 (28.4%).",
+      "locator": "xml:#Sec12",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6868752/",
+      "title": "Phenotypic and genotypic characterization of carbapenem-resistant Acinetobacter baumannii isolates from Egypt",
+      "claim": "PCR detected blaVIM (100%, 74/74), blaNDM-1 (12.1%, 9/74), blaOXA-51 (100%), blaOXA-23 (100%), blaOXA-58 (1.4%, A81), and ISAba1 (100%), with zero blaKPC, blaIMP, blaSIM, blaSPM, blaGIM, or blaOXA-40.",
+      "locator": "xml:#Sec13",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6868752/",
+      "title": "Phenotypic and genotypic characterization of carbapenem-resistant Acinetobacter baumannii isolates from Egypt",
+      "claim": "Discussion reports 95.9% CarbAcineto NP sensitivity, attributes rapid <15 min conversion in four isolates (including A81) to high enzyme activity and the false-negative A2 result to possible low zinc or very low carbapenemase activity, and states 9/9 blaNDM positives gave 100% MBL sensitivity despite 74/74 isolates harboring blaVIM.",
+      "locator": "xml:#Sec14",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000302",
+      "term_name": "shows activity of",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO shows activity of captures enzymatic carbapenemase activity detected operationally in whole-cell 5 M NaCl suspensions via the CarbAcineto NP colorimetric tube assay.",
+          "locator": "/graphs/0/nodes/1561",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000013",
+      "term_name": "hydrolyzes",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO hydrolyzes reflects enzymatic hydrolysis of imipenem into an acidic carboxylic derivative that lowers pH and shifts phenol red from red to yellow/orange in tube B.",
+          "locator": "/graphs/0/nodes/1468",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Pick 2-3 colonies of each tested A. baumannii isolate grown on Luria-Bertani (LB) agar and suspend them in two Eppendorf tubes (A and B), each containing 100 uL of 5 M NaCl and 100 uL of revealing solution (phenol red prepared from 2 mL of 0.5% wt/vol phenol red in 16.6 mL distilled water adjusted to pH 7.8 with 1 N NaOH, plus 0.1 mmol/L ZnSO4), with 6 mg/mL imipenem added exclusively to tube B. Incubate for a maximum of 2 h at 37 °C and visually inspect tubes A and B for color change from red to yellow/orange in tube B (Sec8).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6868752/",
+        "title": "Phenotypic and genotypic characterization of carbapenem-resistant Acinetobacter baumannii isolates from Egypt",
+        "claim": "Two to three LB agar colonies per isolate were suspended in two Eppendorf tubes (A and B) containing 100 uL 5 M NaCl and 100 uL revealing solution (phenol red from 2 mL 0.5% wt/vol phenol red + 16.6 mL distilled water adjusted to pH 7.8 with 1 N NaOH, plus 0.1 mmol/L ZnSO4) with 6 mg/mL imipenem in tube B only; after up to 2 h at 37 °C, carbapenemase activity was detected by red-to-yellow/orange color change in tube B from imipenem hydrolysis to a carboxylic derivative lowering pH.",
+        "locator": "xml:#Sec8",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6868752/",
+        "title": "Phenotypic and genotypic characterization of carbapenem-resistant Acinetobacter baumannii isolates from Egypt",
+        "claim": "Seventy-four clinical carbapenem-resistant A. baumannii isolates (non-duplicate across hospital wards in 2010 and 2015) were identified by phenotypic/growth methods, Vitek, blaOXA-51 PCR, and MALDI-TOF MS, with carbapenem resistance confirmed by CLSI 2018 disc diffusion and agar dilution MIC.",
+        "locator": "xml:#Sec3",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Carbapenemase-mediated hydrolysis of imipenem to an acidic carboxylic derivative lowering suspension pH in whole-cell 5 M NaCl extracts.",
+    "readout": "Qualitative visual phenol-red color shift in imipenem-containing tube B relative to paired imipenem-free tube A within a maximum of 2 h at 37 °C, scored as positive (red to yellow/orange; including rapid <15 min conversion in 4/74 isolates and 2 h conversion in 67/74 isolates), negative (no color change; 1/74), or non-interpretable (NI; 2/74).",
+    "interpretation": "A red-to-yellow/orange shift in tube B relative to tube A indicates enzymatic imipenem hydrolysis by a carbapenemase (achieving 71/74 [95.9%] sensitivity against PCR-confirmed carbapenemase-gene-bearing CR-AB isolates); negative or non-interpretable reactions require confirmatory phenotypic or molecular testing and positive reactions do not identify enzyme class.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6868752/",
+        "title": "Phenotypic and genotypic characterization of carbapenem-resistant Acinetobacter baumannii isolates from Egypt",
+        "claim": "Two to three LB agar colonies per isolate were suspended in two Eppendorf tubes (A and B) containing 100 uL 5 M NaCl and 100 uL revealing solution (phenol red from 2 mL 0.5% wt/vol phenol red + 16.6 mL distilled water adjusted to pH 7.8 with 1 N NaOH, plus 0.1 mmol/L ZnSO4) with 6 mg/mL imipenem in tube B only; after up to 2 h at 37 °C, carbapenemase activity was detected by red-to-yellow/orange color change in tube B from imipenem hydrolysis to a carboxylic derivative lowering pH.",
+        "locator": "xml:#Sec8",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6868752/",
+        "title": "Phenotypic and genotypic characterization of carbapenem-resistant Acinetobacter baumannii isolates from Egypt",
+        "claim": "CarbAcineto NP detected 71/74 isolates (printed 95.94%; 4 [5.4%] red-to-yellow in <15 min and 67 [90.5%] by 2 h), with 2 (2.7%) non-interpretable (A87, A89) and 1 (1.4%) negative (A2) in Table 3; prose prints 21 isolates (24.3%) positive in all phenotypic tests whereas Table 3 counts 21/74 (28.4%).",
+        "locator": "xml:#Sec12",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6868752/",
+        "title": "Phenotypic and genotypic characterization of carbapenem-resistant Acinetobacter baumannii isolates from Egypt",
+        "claim": "PCR detected blaVIM (100%, 74/74), blaNDM-1 (12.1%, 9/74), blaOXA-51 (100%), blaOXA-23 (100%), blaOXA-58 (1.4%, A81), and ISAba1 (100%), with zero blaKPC, blaIMP, blaSIM, blaSPM, blaGIM, or blaOXA-40.",
+        "locator": "xml:#Sec13",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6868752/",
+        "title": "Phenotypic and genotypic characterization of carbapenem-resistant Acinetobacter baumannii isolates from Egypt",
+        "claim": "Discussion reports 95.9% CarbAcineto NP sensitivity, attributes rapid <15 min conversion in four isolates (including A81) to high enzyme activity and the false-negative A2 result to possible low zinc or very low carbapenemase activity, and states 9/9 blaNDM positives gave 100% MBL sensitivity despite 74/74 isolates harboring blaVIM.",
+        "locator": "xml:#Sec14",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Paired imipenem-free internal control tube (tube A) containing 2-3 colonies of the same isolate in 100 uL 5 M NaCl and 100 uL pH 7.8 phenol red / 0.1 mmol/L ZnSO4 revealing solution without imipenem, incubated alongside tube B for up to 2 h at 37 °C to control for non-specific acidification.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6868752/",
+          "title": "Phenotypic and genotypic characterization of carbapenem-resistant Acinetobacter baumannii isolates from Egypt",
+          "claim": "Two to three LB agar colonies per isolate were suspended in two Eppendorf tubes (A and B) containing 100 uL 5 M NaCl and 100 uL revealing solution (phenol red from 2 mL 0.5% wt/vol phenol red + 16.6 mL distilled water adjusted to pH 7.8 with 1 N NaOH, plus 0.1 mmol/L ZnSO4) with 6 mg/mL imipenem in tube B only; after up to 2 h at 37 °C, carbapenemase activity was detected by red-to-yellow/orange color change in tube B from imipenem hydrolysis to a carboxylic derivative lowering pH.",
+          "locator": "xml:#Sec8",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No external carbapenemase-positive reference strain, carbapenemase-negative reference strain, or cell-free imipenem/reagent blank was reported for the CarbAcineto NP test (K. pneumoniae ATCC 10031 in Sec5 served only as an MHT negative control)."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Sec8 omits the operational rule defining non-interpretable (NI) tubes (e.g., color change in tube A), whether 6 mg/mL imipenem is the revealing-solution stock concentration prior to 1:1 mixing or the final concentration in tube B, the ZnSO4 stock volume added to the 18.6 mL phenol red solution, LB agar incubation time/temperature, vortex/lysis time, intermediate reading intervals before 2 h (beyond noting <15 min positives in Sec12), and replicate count."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T15:58:18Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/carba-np-colorimetric-carbapenemase-assay/2026-12-10T155818Z-assay-microbio-curation-aab71d.yaml"
+    }
+  ]
+}

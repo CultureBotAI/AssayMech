@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/d-zone-inducible-clindamycin-resistance-assay.yaml",
+    "slug": "d-zone-inducible-clindamycin-resistance-assay"
+  },
+  "session": {
+    "id": "2026-12-10T155926Z-assay-microbio-curation-26c21a",
+    "timestamp": "2026-12-10T15:59:26Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "details": "Author Wave 3 operational microbiology characterization assay AssayMech:d-zone-inducible-clindamycin-resistance-assay (Erythromycin-clindamycin D-zone inducible clindamycin resistance disk diffusion assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC7787115/ and pinned METPO metadata."
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "id": "AssayMech:d-zone-inducible-clindamycin-resistance-assay",
+  "name": "Erythromycin-clindamycin D-zone inducible clindamycin resistance disk diffusion assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Detect inducible macrolide-lincosamide-streptogramin B (iMLSB) clindamycin resistance in Staphylococcus aureus by Kirby-Bauer disk diffusion on 12-cm Mueller-Hinton agar plates placing erythromycin (15 ug) and clindamycin (2 ug) discs 15 mm apart and scoring D-shaped flattening of a >=21 mm clindamycin inhibition zone adjacent to the erythromycin disk.",
+  "limitations": [
+    "The primary study screened 64 S. aureus isolates from nasal samples of school children at two schools in Kathmandu, Nepal (S0003, S0012), without determining antimicrobial MIC values (S0016) or tabulating the MSSA antibiogram alongside MRSA (S0012).",
+    "Key CLSI disk-diffusion operational parameters are omitted from S0005 and S0007: Mueller-Hinton agar inoculum turbidity standardization (e.g., 0.5 McFarland), incubation temperature, incubation duration, atmosphere, whether the 15 mm erythromycin-clindamycin disk spacing was measured edge-to-edge or center-to-center, erythromycin resistance zone cutoff, and per-isolate inhibition zone diameters (37 °C aerobic 24-h incubation in S0004 is stated only for primary MSA/BA isolation).",
+    "Source-internal contradictions: (1) S0013 Table 2 reports 13/17 (76.4%) MRSA isolates positive for inducible clindamycin resistance (iMLSB), which exceeds BOTH the 10/17 (58.8%) erythromycin-resistant MRSA isolates and the 12/17 (70.5%) clindamycin-sensitive MRSA isolates reported in S0012 Table 1; (2) S0006 reverses standard CLSI cefoxitin (30 ug) MRSA breakpoints by defining inhibition zones >=22 mm as methicillin resistance and <=21 mm as methicillin susceptible; (3) S0012 Table 1 reports gentamicin sensitivity as 16 (88.2%) and resistance as 1 (5.8%) out of 17 MRSA (16/17 = 94.1%), and S0013 Table 2 footnote misprints MSSA as 'Methicillin-resistance S. aureus'.",
+    "This record defines an operational antimicrobial disk-diffusion assay and assigns no organism-level inducible clindamycin resistance or susceptibility outcome."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7787115/",
+      "title": "Inducible clindamycin resistance and erm genes in Staphylococcus aureus in school children in Kathmandu, Nepal",
+      "claim": "All microbiological media and antibiotic discs were obtained from HiMedia Pvt. Ltd., Co. (Mumbai, India).",
+      "locator": "xml:#S0002",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7787115/",
+      "title": "Inducible clindamycin resistance and erm genes in Staphylococcus aureus in school children in Kathmandu, Nepal",
+      "claim": "A 6-month cross-sectional study collected 160 nonduplicate nasal swab samples (sterile moistened cotton swabs, HiMedia, in transport media) from unmedicated school children at two schools in Kathmandu, Nepal (Kirtipur Secondary and Mangal Secondary School).",
+      "locator": "xml:#S0003",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7787115/",
+      "title": "Inducible clindamycin resistance and erm genes in Staphylococcus aureus in school children in Kathmandu, Nepal",
+      "claim": "Collected specimens were inoculated onto mannitol salt agar (MSA) and blood agar (BA) and incubated aerobically at 37 °C for 24 h, with S. aureus identified by beta-hemolytic 2-3 mm colonies, mannitol fermentation, Gram stain, catalase, oxidase, O-F, and free/bound coagulase tests.",
+      "locator": "xml:#S0004",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7787115/",
+      "title": "Inducible clindamycin resistance and erm genes in Staphylococcus aureus in school children in Kathmandu, Nepal",
+      "claim": "Antimicrobial susceptibility was tested by Kirby-Bauer disk diffusion on 12-cm diameter Mueller-Hinton agar plates following CLSI guidelines using penicillin (10 U), cefoxitin (30 ug), gentamicin (10 ug), erythromycin (15 ug), clindamycin (2 ug), and ciprofloxacin (5 ug), placing erythromycin (15 ug) and clindamycin (2 ug) discs 15 mm apart for inducible clindamycin resistance detection.",
+      "locator": "xml:#S0005",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7787115/",
+      "title": "Inducible clindamycin resistance and erm genes in Staphylococcus aureus in school children in Kathmandu, Nepal",
+      "claim": "With cefoxitin disks, isolates with inhibition zone diameter >=22 mm were classified as methicillin resistant and those <=21 mm as methicillin susceptible.",
+      "locator": "xml:#S0006",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7787115/",
+      "title": "Inducible clindamycin resistance and erm genes in Staphylococcus aureus in school children in Kathmandu, Nepal",
+      "claim": "Inducible clindamycin resistance (D-test positive) was defined by formation of a flattening shape (D shape) of the clindamycin inhibition zone >=21 mm around the erythromycin disk on Mueller-Hinton agar (Fig. 1), using S. aureus ATCC 25923 and a separate in-house inducible clindamycin-resistant strain for quality control.",
+      "locator": "xml:#S0007",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7787115/",
+      "title": "Inducible clindamycin resistance and erm genes in Staphylococcus aureus in school children in Kathmandu, Nepal",
+      "claim": "Of 160 processed samples, 64 yielded S. aureus including 17 (26.5%) MRSA; Table 1 MRSA antibiogram reports 10 (58.8%) erythromycin-resistant (4 sensitive, 3 intermediate), 12 (70.5%) clindamycin-sensitive (2 intermediate, 3 resistant), 17 (100%) penicillin-resistant, 10 (58.8%) ciprofloxacin-resistant, and 16 (88.2%) gentamicin-sensitive plus 1 (5.8%) gentamicin-resistant isolates.",
+      "locator": "xml:#S0012",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7787115/",
+      "title": "Inducible clindamycin resistance and erm genes in Staphylococcus aureus in school children in Kathmandu, Nepal",
+      "claim": "Table 2 reports inducible clindamycin resistance (iMLSB) in 15/64 (23.4%) total S. aureus isolates, comprising 13/17 (76.4%) MRSA and 2/47 (4.2%) MSSA (higher in MRSA than MSSA, p <= 0.05), with the Table 2 footnote misprinting MSSA as 'Methicillin-resistance S. aureus'.",
+      "locator": "xml:#S0013",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7787115/",
+      "title": "Inducible clindamycin resistance and erm genes in Staphylococcus aureus in school children in Kathmandu, Nepal",
+      "claim": "The study was limited to two schools in Kirtipur, Kathmandu, Nepal, and antibiotic MIC values were not determined.",
+      "locator": "xml:#S0016",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000064",
+      "term_name": "tolerates",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO tolerates captures antimicrobial resistance where bacterial growth is not inhibited by erythromycin (15 ug) or persists along the erythromycin-facing margin of the clindamycin (2 ug) zone to produce D-shaped flattening indicating inducible clindamycin resistance.",
+          "locator": "/graphs/0/nodes/1513",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000065",
+      "term_name": "does not tolerate",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO does not tolerate captures antimicrobial susceptibility where bacterial growth is inhibited around the clindamycin (2 ug) disk (>=21 mm inhibition zone without erythromycin-induced D-shape flattening) or erythromycin (15 ug) disk on Mueller-Hinton agar.",
+          "locator": "/graphs/0/nodes/1514",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Isolate S. aureus from nasal swabs on mannitol salt agar and blood agar (37 °C, aerobically, 24 h) and confirm by Gram stain, catalase, oxidase, O-F, and free/bound coagulase tests (S0003, S0004). Perform Kirby-Bauer disk diffusion on 12-cm diameter Mueller-Hinton agar plates (HiMedia; S0002, S0005) following CLSI guidelines with penicillin (10 U), cefoxitin (30 ug; S0006), gentamicin (10 ug), erythromycin (15 ug), clindamycin (2 ug), and ciprofloxacin (5 ug). Place erythromycin (15 ug) and clindamycin (2 ug) discs 15 mm apart (S0005) and examine the clindamycin inhibition zone (>=21 mm) for D-shaped flattening adjacent to the erythromycin disk (S0007).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7787115/",
+        "title": "Inducible clindamycin resistance and erm genes in Staphylococcus aureus in school children in Kathmandu, Nepal",
+        "claim": "All microbiological media and antibiotic discs were obtained from HiMedia Pvt. Ltd., Co. (Mumbai, India).",
+        "locator": "xml:#S0002",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7787115/",
+        "title": "Inducible clindamycin resistance and erm genes in Staphylococcus aureus in school children in Kathmandu, Nepal",
+        "claim": "Collected specimens were inoculated onto mannitol salt agar (MSA) and blood agar (BA) and incubated aerobically at 37 °C for 24 h, with S. aureus identified by beta-hemolytic 2-3 mm colonies, mannitol fermentation, Gram stain, catalase, oxidase, O-F, and free/bound coagulase tests.",
+        "locator": "xml:#S0004",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7787115/",
+        "title": "Inducible clindamycin resistance and erm genes in Staphylococcus aureus in school children in Kathmandu, Nepal",
+        "claim": "Antimicrobial susceptibility was tested by Kirby-Bauer disk diffusion on 12-cm diameter Mueller-Hinton agar plates following CLSI guidelines using penicillin (10 U), cefoxitin (30 ug), gentamicin (10 ug), erythromycin (15 ug), clindamycin (2 ug), and ciprofloxacin (5 ug), placing erythromycin (15 ug) and clindamycin (2 ug) discs 15 mm apart for inducible clindamycin resistance detection.",
+        "locator": "xml:#S0005",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7787115/",
+        "title": "Inducible clindamycin resistance and erm genes in Staphylococcus aureus in school children in Kathmandu, Nepal",
+        "claim": "With cefoxitin disks, isolates with inhibition zone diameter >=22 mm were classified as methicillin resistant and those <=21 mm as methicillin susceptible.",
+        "locator": "xml:#S0006",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7787115/",
+        "title": "Inducible clindamycin resistance and erm genes in Staphylococcus aureus in school children in Kathmandu, Nepal",
+        "claim": "Inducible clindamycin resistance (D-test positive) was defined by formation of a flattening shape (D shape) of the clindamycin inhibition zone >=21 mm around the erythromycin disk on Mueller-Hinton agar (Fig. 1), using S. aureus ATCC 25923 and a separate in-house inducible clindamycin-resistant strain for quality control.",
+        "locator": "xml:#S0007",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7787115/",
+        "title": "Inducible clindamycin resistance and erm genes in Staphylococcus aureus in school children in Kathmandu, Nepal",
+        "claim": "A 6-month cross-sectional study collected 160 nonduplicate nasal swab samples (sterile moistened cotton swabs, HiMedia, in transport media) from unmedicated school children at two schools in Kathmandu, Nepal (Kirtipur Secondary and Mangal Secondary School).",
+        "locator": "xml:#S0003",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Erythromycin-induced resistance to clindamycin (iMLSB phenotype) across adjacent erythromycin (15 ug) and clindamycin (2 ug) diffusion zones on Mueller-Hinton agar.",
+    "readout": "D-shaped flattening of the clindamycin inhibition zone (>=21 mm diameter) facing the adjacent erythromycin disk (scored qualitatively as D-test positive or negative; cohort results in S0013 Table 2 report 15/64 [23.4%] iMLSB-positive isolates, comprising 13/17 [76.4%] MRSA and 2/47 [4.2%] MSSA, without per-isolate zone diameters).",
+    "interpretation": "Flattening (D-shape) of a >=21 mm clindamycin inhibition zone toward an adjacent erythromycin (15 ug) disk indicates inducible clindamycin resistance (iMLSB), whereas a circular clindamycin zone without blunting indicates absence of inducible resistance under the tested disk geometry; because S0012 Table 1 and S0013 Table 2 counts contradict each other and S0006 inverts cefoxitin cutoffs, MRSA-stratified rates in the primary source require verification.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7787115/",
+        "title": "Inducible clindamycin resistance and erm genes in Staphylococcus aureus in school children in Kathmandu, Nepal",
+        "claim": "Inducible clindamycin resistance (D-test positive) was defined by formation of a flattening shape (D shape) of the clindamycin inhibition zone >=21 mm around the erythromycin disk on Mueller-Hinton agar (Fig. 1), using S. aureus ATCC 25923 and a separate in-house inducible clindamycin-resistant strain for quality control.",
+        "locator": "xml:#S0007",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7787115/",
+        "title": "Inducible clindamycin resistance and erm genes in Staphylococcus aureus in school children in Kathmandu, Nepal",
+        "claim": "Of 160 processed samples, 64 yielded S. aureus including 17 (26.5%) MRSA; Table 1 MRSA antibiogram reports 10 (58.8%) erythromycin-resistant (4 sensitive, 3 intermediate), 12 (70.5%) clindamycin-sensitive (2 intermediate, 3 resistant), 17 (100%) penicillin-resistant, 10 (58.8%) ciprofloxacin-resistant, and 16 (88.2%) gentamicin-sensitive plus 1 (5.8%) gentamicin-resistant isolates.",
+        "locator": "xml:#S0012",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7787115/",
+        "title": "Inducible clindamycin resistance and erm genes in Staphylococcus aureus in school children in Kathmandu, Nepal",
+        "claim": "Table 2 reports inducible clindamycin resistance (iMLSB) in 15/64 (23.4%) total S. aureus isolates, comprising 13/17 (76.4%) MRSA and 2/47 (4.2%) MSSA (higher in MRSA than MSSA, p <= 0.05), with the Table 2 footnote misprinting MSSA as 'Methicillin-resistance S. aureus'.",
+        "locator": "xml:#S0013",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7787115/",
+        "title": "Inducible clindamycin resistance and erm genes in Staphylococcus aureus in school children in Kathmandu, Nepal",
+        "claim": "With cefoxitin disks, isolates with inhibition zone diameter >=22 mm were classified as methicillin resistant and those <=21 mm as methicillin susceptible.",
+        "locator": "xml:#S0006",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Staphylococcus aureus ATCC 25923 and a separate in-house strain exhibiting inducible clindamycin resistance were included for D-test quality control.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7787115/",
+          "title": "Inducible clindamycin resistance and erm genes in Staphylococcus aureus in school children in Kathmandu, Nepal",
+          "claim": "Inducible clindamycin resistance (D-test positive) was defined by formation of a flattening shape (D shape) of the clindamycin inhibition zone >=21 mm around the erythromycin disk on Mueller-Hinton agar (Fig. 1), using S. aureus ATCC 25923 and a separate in-house inducible clindamycin-resistant strain for quality control.",
+          "locator": "xml:#S0007",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "Observed QC zone diameters and acceptance ranges for S. aureus ATCC 25923 and the in-house inducible clindamycin-resistant strain, an uninoculated Mueller-Hinton agar sterility control, and a non-inducible erythromycin-resistant/clindamycin-susceptible (MS-phenotype) negative D-zone control strain are omitted from S0007."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Mueller-Hinton agar inoculum turbidity standardization, agar depth, disk-spacing measurement convention (edge-to-edge vs center-to-center for 15 mm), incubation temperature, incubation time, atmosphere, erythromycin resistance breakpoint diameter, per-isolate inhibition zone diameters, MSSA antibiogram results, and MIC determinations are omitted (S0005, S0007, S0012, S0016)."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T15:59:26Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/d-zone-inducible-clindamycin-resistance-assay/2026-12-10T155926Z-assay-microbio-curation-26c21a.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:38:50Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "history_file": "history/records/d-zone-inducible-clindamycin-resistance-assay/2026-12-10T163850Z-assay-microbio-curation-e0788c.yaml"
+    }
+  ]
+}

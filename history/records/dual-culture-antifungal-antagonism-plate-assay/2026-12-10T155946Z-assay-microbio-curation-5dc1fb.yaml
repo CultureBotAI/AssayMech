@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/dual-culture-antifungal-antagonism-plate-assay.yaml",
+    "slug": "dual-culture-antifungal-antagonism-plate-assay"
+  },
+  "session": {
+    "id": "2026-12-10T155946Z-assay-microbio-curation-5dc1fb",
+    "timestamp": "2026-12-10T15:59:46Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "details": "Author Wave 3 operational microbiology characterization assay AssayMech:dual-culture-antifungal-antagonism-plate-assay (Four-point dual-culture plate confrontation antifungal antagonism assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC13119494/ and pinned METPO metadata."
+    }
+  ]
+}

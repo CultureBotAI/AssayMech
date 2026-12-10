@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "scope": "Expanded microbiology and critical-materials assay corpus: six METPO assay concepts, three primary-method CMM operational assays, and 139 primary-method microbiology operational characterization assays. No organism-level results are imported.",
+  "scope": "Expanded microbiology and critical-materials assay corpus: six METPO assay concepts, three primary-method CMM operational assays, and 188 primary-method microbiology operational characterization assays. No organism-level results are imported.",
   "record_ids": [
     "AssayMech:indole-test",
     "AssayMech:methyl-red-test",
@@ -149,7 +149,56 @@
     "AssayMech:phage-adsorption-rate-kinetics-assay",
     "AssayMech:phage-one-step-growth-burst-size-assay",
     "AssayMech:filter-mating-conjugation-frequency-assay",
-    "AssayMech:natural-competence-transformation-frequency-assay"
+    "AssayMech:natural-competence-transformation-frequency-assay",
+    "AssayMech:h2-co2-autotrophic-acetogenesis-serum-bottle-hplc-assay",
+    "AssayMech:agar-dilution-mic-assay",
+    "AssayMech:vibrio-harveyi-bb170-ai2-bioluminescence-bioassay",
+    "AssayMech:ames-salmonella-reverse-mutation-assay",
+    "AssayMech:anammox-15n-isotope-pairing-gc-irms-assay",
+    "AssayMech:antifungal-broth-microdilution-mic-assay",
+    "AssayMech:vibrio-fischeri-lux-bioluminescence-luminometry-assay",
+    "AssayMech:bioelectrochemical-chronoamperometry-eet-assay",
+    "AssayMech:dual-boncat-click-translational-activity-assay",
+    "AssayMech:calcofluor-white-fungal-cell-wall-stain-assay",
+    "AssayMech:carba-np-colorimetric-carbapenemase-assay",
+    "AssayMech:anaerobic-hydrogenogenic-co-oxidation-gc-tcd-assay",
+    "AssayMech:cefoxitin-disk-diffusion-mrsa-screen-assay",
+    "AssayMech:chemostat-steady-state-exopolymer-yield-assay",
+    "AssayMech:chromate-reduction-diphenylcarbazide-assay",
+    "AssayMech:clsm-live-dead-biofilm-3d-architecture-assay",
+    "AssayMech:coaggregation-spectrophotometric-assay",
+    "AssayMech:d-zone-inducible-clindamycin-resistance-assay",
+    "AssayMech:dual-culture-antifungal-antagonism-plate-assay",
+    "AssayMech:elastin-congo-red-elastase-assay",
+    "AssayMech:epithelial-cell-adhesion-cfu-assay",
+    "AssayMech:fibrin-plate-fibrinolytic-assay",
+    "AssayMech:hcr-fish-epifluorescence-cell-enumeration-assay",
+    "AssayMech:galleria-mellonella-larvae-virulence-survival-assay",
+    "AssayMech:cobalt60-gamma-radiation-cfu-survival-assay",
+    "AssayMech:microaerobic-iron-oxidation-gradient-tube-assay",
+    "AssayMech:luria-delbruck-fluctuation-mutation-rate-assay",
+    "AssayMech:manganese-lignin-peroxidase-spectrophotometric-assay",
+    "AssayMech:manganese-oxidation-leucoberbelin-blue-assay",
+    "AssayMech:methylotrophic-methanol-sole-carbon-growth-assay",
+    "AssayMech:aspergillus-cell-free-4-mug-beta-glucuronidase-assay",
+    "AssayMech:nile-red-pha-granule-fluorescence-assay",
+    "AssayMech:pairwise-relative-fitness-competition-assay",
+    "AssayMech:peptidoglycan-diamino-acid-tlc-chemotaxonomy-assay",
+    "AssayMech:biofilm-persister-biphasic-time-kill-assay",
+    "AssayMech:phage-spot-host-range-eop-assay",
+    "AssayMech:phage-transduction-frequency-cfu-pfu-assay",
+    "AssayMech:phototrophic-anaerobic-light-aerobic-dark-growth-assay",
+    "AssayMech:pma-viability-qpcr-ddpcr-assay",
+    "AssayMech:polar-lipid-2d-tlc-chemotaxonomy-assay",
+    "AssayMech:hoechst-33342-polyphosphate-fluorometric-assay",
+    "AssayMech:mitomycin-c-prophage-induction-plaque-assay",
+    "AssayMech:scfa-organic-acid-fermentation-hplc-rid-assay",
+    "AssayMech:slide-coagulase-clumping-factor-assay",
+    "AssayMech:sole-sulfur-source-minimal-growth-assay",
+    "AssayMech:syntrophic-propionate-methanogenesis-coculture-assay",
+    "AssayMech:split-plate-volatile-antagonism-assay",
+    "AssayMech:xtt-menadione-tetrazolium-metabolic-activity-assay",
+    "AssayMech:zinc-oxide-agar-solubilization-plate-assay"
   ],
   "operational_bindings": [
     {
@@ -894,6 +943,251 @@
     {
       "record_id": "AssayMech:natural-competence-transformation-frequency-assay",
       "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3380833/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:h2-co2-autotrophic-acetogenesis-serum-bottle-hplc-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12852162/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:agar-dilution-mic-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13825964/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:vibrio-harveyi-bb170-ai2-bioluminescence-bioassay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13492134/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:ames-salmonella-reverse-mutation-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10916352/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:anammox-15n-isotope-pairing-gc-irms-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:antifungal-broth-microdilution-mic-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13712858/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:vibrio-fischeri-lux-bioluminescence-luminometry-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12085384/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:bioelectrochemical-chronoamperometry-eet-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13786953/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:dual-boncat-click-translational-activity-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13188899/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:calcofluor-white-fungal-cell-wall-stain-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13687208/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:carba-np-colorimetric-carbapenemase-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6868752/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:anaerobic-hydrogenogenic-co-oxidation-gc-tcd-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13077300/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:cefoxitin-disk-diffusion-mrsa-screen-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10920565/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:chemostat-steady-state-exopolymer-yield-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7762148/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:chromate-reduction-diphenylcarbazide-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6556361/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:clsm-live-dead-biofilm-3d-architecture-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12269051/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:coaggregation-spectrophotometric-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9788042/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:d-zone-inducible-clindamycin-resistance-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7787115/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:dual-culture-antifungal-antagonism-plate-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13119494/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:elastin-congo-red-elastase-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10536470/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:epithelial-cell-adhesion-cfu-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13729200/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:fibrin-plate-fibrinolytic-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8353737/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:hcr-fish-epifluorescence-cell-enumeration-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077247/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:galleria-mellonella-larvae-virulence-survival-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13436325/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:cobalt60-gamma-radiation-cfu-survival-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12507995/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:microaerobic-iron-oxidation-gradient-tube-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3866512/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:luria-delbruck-fluctuation-mutation-rate-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12186936/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:manganese-lignin-peroxidase-spectrophotometric-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10269927/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:manganese-oxidation-leucoberbelin-blue-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11708043/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:methylotrophic-methanol-sole-carbon-growth-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10655335/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:aspergillus-cell-free-4-mug-beta-glucuronidase-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9047365/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:nile-red-pha-granule-fluorescence-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13020758/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:pairwise-relative-fitness-competition-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11658703/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:peptidoglycan-diamino-acid-tlc-chemotaxonomy-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7033078/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:biofilm-persister-biphasic-time-kill-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13436075/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:phage-spot-host-range-eop-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13340146/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:phage-transduction-frequency-cfu-pfu-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8826898/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:phototrophic-anaerobic-light-aerobic-dark-growth-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13343836/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:pma-viability-qpcr-ddpcr-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288211/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:polar-lipid-2d-tlc-chemotaxonomy-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12688033/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:hoechst-33342-polyphosphate-fluorometric-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12632274/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:mitomycin-c-prophage-induction-plaque-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12929009/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:scfa-organic-acid-fermentation-hplc-rid-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11405475/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:slide-coagulase-clumping-factor-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5061776/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:sole-sulfur-source-minimal-growth-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13352529/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:syntrophic-propionate-methanogenesis-coculture-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10787695/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:split-plate-volatile-antagonism-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12542781/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:xtt-menadione-tetrazolium-metabolic-activity-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13645139/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:zinc-oxide-agar-solubilization-plate-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11302069/",
       "cmm_targets": []
     }
   ],

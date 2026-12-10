@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/luria-delbruck-fluctuation-mutation-rate-assay.yaml",
+    "slug": "luria-delbruck-fluctuation-mutation-rate-assay"
+  },
+  "session": {
+    "id": "2026-12-10T160057Z-assay-microbio-curation-ab96d6",
+    "timestamp": "2026-12-10T16:00:57Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "assay-microbio-curation",
+        "model": "Gemini 4 Neon",
+        "agent_tool": "antigravity-cli"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "details": "Author Wave 3 operational microbiology characterization assay AssayMech:luria-delbruck-fluctuation-mutation-rate-assay (Luria-Delbrück fluctuation spontaneous mutation rate and mutant-screening assay) grounded in verified peer-reviewed primary OA JATS XML source https://pmc.ncbi.nlm.nih.gov/articles/PMC12186936/ and pinned METPO metadata."
+    }
+  ]
+}
