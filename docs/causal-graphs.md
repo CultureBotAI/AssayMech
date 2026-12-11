@@ -73,3 +73,9 @@ together with authentic standards; GG-BChl a and BChl a share an absorbance
 spectrum. This graph does not assert biosynthetic flux or photosynthetic function.
 Its evidence is the original Chen and Hunter JATS XML identified in
 [seed provenance](seed-provenance.md).
+
+The [ten-record follow-up review](../reviews/structured/20261211T040032Z-independent-ten-assay-causal-review/review.md)
+([authoritative YAML](../reviews/structured/20261211T040032Z-independent-ten-assay-causal-review/review.yaml))
+assesses the new graph and carries forward the unchanged nine-record findings
+with explicit lineage. It also resolves the operational edge-study binding
+defect found during the merge review.
