@@ -12,7 +12,7 @@
       "original_bytes": 1047983,
       "projection": "curation/sources/metpo.json",
       "projection_kind": "verbatim selected JSON objects at original JSON Pointers",
-      "projection_sha256": "53dd75f4e296752e63092d25b52e131059460079a77c7f8c2b154e343c982fad"
+      "projection_sha256": "f93fff8fe0ae89f12d3fc37136883e866307e16d5e103221178bd14a4a4a0ab9"
     },
     {
       "source_id": "cmm-neodymium",
@@ -163,6 +163,19 @@
       "projection_kind": "Curator paraphrases with PDF page and section locators",
       "rights_note": "Copyright American Society for Microbiology, 2016. No CC licence established; citation and factual paraphrase only.",
       "projection_sha256": "2ff3151092d2f382c29f82e211c67af215ed7a608c9bfc44d9e843825ee4acc6"
+    },
+    {
+      "source_id": "chen-2023-pmc10443036",
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10443036/",
+      "pmcid": "PMC10443036",
+      "doi": "10.1021/acssynbio.3c00237",
+      "original_sha256": "795cdba83950905d7f5745efa6e20fe953ab4ea72b4790704ff9476836201e3d",
+      "original_bytes": 96937,
+      "projection": "curation/sources/chen-2023-pmc10443036.json",
+      "projection_kind": "curator paraphrases at JATS XML section and figure locators",
+      "projection_sha256": "3092af697d31f47b4a822d86877f9439da32ad498d075264d0eb9b3c84219b19",
+      "source_license": "CC-BY-4.0",
+      "access_date": "2026-12-10"
     }
   ]
 }

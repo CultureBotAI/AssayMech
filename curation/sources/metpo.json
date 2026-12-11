@@ -609,6 +609,28 @@
         ]
       }
     },
+    "/graphs/0/nodes/1522": {
+      "id": "https://w3id.org/metpo/2000202",
+      "lbl": "produces",
+      "type": "PROPERTY",
+      "propertyType": "OBJECT",
+      "meta": {
+        "synonyms": [
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "produces",
+            "meta": {
+              "basicPropertyValues": [
+                {
+                  "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                  "val": "https://bacdive.dsmz.de/"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
     "/graphs/0/nodes/1530": {
       "id": "https://w3id.org/metpo/2000210",
       "lbl": "accumulates",
