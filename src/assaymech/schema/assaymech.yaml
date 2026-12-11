@@ -146,7 +146,7 @@ classes:
       source_license:
         description: Licence verified for the cited source; omit if not established.
   AssayCausalGraph:
-    description: A directed acyclic explanation of how an assay endpoint generates a readout. Every node must lead to a readout; every edge requires evidence and conditions.
+    description: A connected, directed acyclic explanation of how an assay endpoint generates a readout. Every node must lead to a readout; every edge requires evidence and conditions.
     attributes:
       scope:
         required: true
@@ -170,7 +170,8 @@ classes:
     attributes:
       node_id:
         required: true
-        pattern: '^[a-z][a-z0-9_]*$'
+        # A negative lookahead for any character enforces the absolute end, including final LF.
+        pattern: '^[a-z][a-z0-9_]*(?![\s\S])'
       label:
         required: true
       kind:
@@ -180,7 +181,7 @@ classes:
     attributes:
       edge_id:
         required: true
-        pattern: '^[a-z][a-z0-9_]*$'
+        pattern: '^[a-z][a-z0-9_]*(?![\s\S])'
       source:
         description: Local node_id of the cause, not a bibliographic source.
         required: true

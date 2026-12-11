@@ -144,14 +144,14 @@
     },
     {
       "source_id": "asm-urease",
-      "reference": "https://asm.org/getattachment/ac4fe214-106d-407c-b6c6-e3bb49ac6ffb/urease-test-protocol-3223.pdf",
-      "access_date": "2026-12-10",
-      "original_sha256": "4d7f5a12f79afa74bb08f23381c267781778b37d3c54b0dce083e9b04c339565",
-      "original_bytes": 11355,
+      "reference": "https://asm.org/getcontentasset/52f3914a-878d-473b-bbdf-9d914f0cd940/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/urease-test-protocol.pdf",
+      "access_date": "2026-12-11",
+      "original_sha256": "a2df3840c8eebbc3798149599d398ba3a64d6229975f0d9be396fa2ad7cd3520",
+      "original_bytes": 281852,
       "projection": "curation/sources/asm-urease.json",
-      "projection_kind": "Curator paraphrases with PDF page and section locators; inspected via Tavily PDF text extraction; original_sha256 and original_bytes identify retained extraction JSON, not original PDF bytes",
+      "projection_kind": "Curator paraphrases with PDF page and section locators",
       "rights_note": "Copyright American Society for Microbiology, 2016. No CC licence established; citation and factual paraphrase only.",
-      "projection_sha256": "f9060799da083a11724a9656df24b014d13f9404ebada8db0cfbeabe652a8212"
+      "projection_sha256": "8647daa0ca11ff8a495a0caa58dc85c5ab707661579c954c3ec67be0d956936f"
     },
     {
       "source_id": "asm-mrvp",

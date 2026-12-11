@@ -175,9 +175,11 @@ def validate_causal_graph(graph: dict) -> None:
     nodes = {node["node_id"]: node for node in graph["nodes"]}
     if len(nodes) != len(graph["nodes"]):
         raise ValueError("duplicate causal node ID")
+    if not any(node["kind"] == "PROCESS" for node in nodes.values()):
+        raise ValueError("causal graph needs a process")
     edge_ids = set()
-    pairs = set()
     outgoing = {key: set() for key in nodes}
+    incoming = {key: set() for key in nodes}
     for edge in graph["edges"]:
         if edge["edge_id"] in edge_ids:
             raise ValueError("duplicate causal edge ID")
@@ -187,16 +189,17 @@ def validate_causal_graph(graph: dict) -> None:
             raise ValueError("causal edge references an absent node")
         if source == target:
             raise ValueError("causal self-edge")
-        if (source, target) in pairs:
+        if target in outgoing[source]:
             raise ValueError("duplicate causal node pair; combine evidence on one edge")
-        pairs.add((source, target))
         outgoing[source].add(target)
+        incoming[target].add(source)
         if nodes[source]["kind"] == "READOUT":
             raise ValueError("causal readout must be terminal, not reverse inference")
         if ((edge["relation"] == "DETECTED_AS") != (nodes[target]["kind"] == "READOUT")):
             raise ValueError("DETECTED_AS must connect a cause to a readout")
-    if not any(node["kind"] == "PROCESS" for node in nodes.values()):
-        raise ValueError("causal graph needs a process")
+        if edge["relation"] == "PRODUCES" and (nodes[source]["kind"] != "PROCESS"
+                                              or nodes[target]["kind"] not in {"MATERIAL", "STATE"}):
+            raise ValueError("PRODUCES must connect a process to a material or state")
     readouts = {key for key, node in nodes.items() if node["kind"] == "READOUT"}
     if not readouts:
         raise ValueError("causal graph needs a readout")
@@ -215,15 +218,22 @@ def validate_causal_graph(graph: dict) -> None:
 
     for key in nodes:
         visit(key)
-    reachable = set(readouts)
-    while True:
-        expanded = reachable | {key for key, targets in outgoing.items() if targets & reachable}
-        if expanded == reachable:
-            break
-        reachable = expanded
-    if reachable != set(nodes) or any(not any(r in targets for targets in outgoing.values())
-                                     for r in readouts):
+    # In a DAG every path ends at a sink, so all sinks must be readouts.
+    if any(not outgoing[key] and key not in readouts for key in nodes) or any(
+        not incoming[key] for key in readouts
+    ):
         raise ValueError("every causal node must participate in a path to a readout")
+
+    start = next(iter(nodes))
+    connected = {start}
+    pending = [start]
+    while pending:
+        key = pending.pop()
+        neighbors = (outgoing[key] | incoming[key]) - connected
+        connected.update(neighbors)
+        pending.extend(neighbors)
+    if len(connected) != len(nodes):
+        raise ValueError("causal graph must be connected")
 
 
 def validate_path_components(root: Path, relative: str) -> None:

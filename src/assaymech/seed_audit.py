@@ -72,8 +72,10 @@ def locator_value(projection, locator):
         require((len(column) < 3 or column.upper() <= "XFD") and int(row) <= 1_048_576,
                 "invalid worksheet locator")
     else:
-        require(re.fullmatch(r"pdf:page=[1-9][0-9]*(?:-[1-9][0-9]*)?;section=.+", locator),
-                "unsupported source locator")
+        pages = re.fullmatch(r"pdf:page=([1-9][0-9]*)(?:-([1-9][0-9]*))?;section=(.+)", locator)
+        require(pages, "unsupported source locator")
+        first, last, section = pages.groups()
+        require(section.strip() and (last is None or int(first) <= int(last)), "invalid PDF locator")
     require(locator in projection["locators"], f"source locator not retained: {locator}")
     return projection["locators"][locator]
 

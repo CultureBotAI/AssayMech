@@ -4,6 +4,7 @@ from copy import deepcopy
 from pathlib import Path
 
 import pytest
+from jsonschema import ValidationError
 
 from assaymech.validate import load, validate_record
 
@@ -35,8 +36,50 @@ def graph_record():
     return record
 
 
-def test_valid_causal_graph(graph_record):
+@pytest.mark.parametrize("product_kind", ["MATERIAL", "STATE"])
+def test_valid_causal_graph(graph_record, product_kind):
+    graph_record["causal_graph"]["nodes"][1]["kind"] = product_kind
     validate_record(graph_record)
+
+
+def test_two_signal_chains_must_be_connected(graph_record):
+    graph = graph_record["causal_graph"]
+    graph["nodes"].extend([dict(node, node_id="other_" + node["node_id"])
+                           for node in graph["nodes"]])
+    graph["edges"].extend([dict(edge, edge_id="other_" + edge["edge_id"],
+                                source="other_" + edge["source"], target="other_" + edge["target"])
+                           for edge in graph["edges"]])
+    with pytest.raises(ValueError, match="graph must be connected"):
+        validate_record(graph_record)
+    # Both chains can contribute to a shared signal while also having distinct readouts.
+    graph["edges"].append(dict(graph["edges"][1], edge_id="shared_signal", target="other_signal"))
+    validate_record(graph_record)
+
+
+@pytest.mark.parametrize("source_kind, target_kind", [("MATERIAL", "MATERIAL"), ("PROCESS", "PROCESS")])
+def test_produces_requires_process_and_product(graph_record, source_kind, target_kind):
+    graph = graph_record["causal_graph"]
+    graph["nodes"][0]["kind"] = source_kind
+    graph["nodes"][1]["kind"] = target_kind
+    graph["nodes"].append({"node_id": "earlier", "label": "Earlier process", "kind": "PROCESS"})
+    graph["edges"].append(dict(graph["edges"][0], edge_id="prior", source="earlier",
+                               target="reaction", relation="CAUSES"))
+    with pytest.raises(ValueError, match="PRODUCES must connect a process to a material or state"):
+        validate_record(graph_record)
+
+
+@pytest.mark.parametrize("identifier", ["node_id", "edge_id"])
+def test_graph_identifier_rejects_trailing_newline(graph_record, identifier):
+    graph = graph_record["causal_graph"]
+    if identifier == "node_id":
+        graph["nodes"][0][identifier] += "\n"
+        graph["edges"][0]["source"] = graph["nodes"][0][identifier]
+    else:
+        graph["edges"][0][identifier] += "\n"
+    with pytest.raises(ValidationError) as raised:
+        validate_record(graph_record)
+    assert raised.value.validator == "pattern"
+    assert raised.value.path[-1] == identifier
 
 
 def test_current_corpus_has_valid_signal_graphs():
@@ -77,7 +120,7 @@ def test_reject_broken_causal_graph(graph_record, defect, message):
     elif defect == "self_edge":
         edges[0]["target"] = "reaction"
     elif defect == "cycle":
-        edges.append(dict(edges[0], edge_id="back", source="product", target="reaction"))
+        edges.append(dict(edges[0], edge_id="back", source="product", target="reaction", relation="CAUSES"))
     elif defect in {"orphan", "orphan_readout"}:
         nodes.append({"node_id": "unused", "label": "Unused",
                       "kind": "READOUT" if defect == "orphan_readout" else "STATE"})

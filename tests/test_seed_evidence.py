@@ -104,6 +104,12 @@ def test_precise_pdf_locator_is_bound_to_retained_projection():
         locator_value({"locators": {"pdf:page=0;section=Theory": {}}}, "pdf:page=0;section=Theory")
 
 
+@pytest.mark.parametrize("locator", ["pdf:page=9-2;section=Theory", "pdf:page=2;section=  "])
+def test_invalid_retained_pdf_locator(locator):
+    with pytest.raises(ValueError, match="invalid PDF locator"):
+        locator_value({"locators": {locator: "section"}}, locator)
+
+
 def test_cmm_bibliography_must_match_primary_identity(seed_inputs):
     source = seed_inputs[2]["curation/sources/cmm-iron.json"]
     source["locators"]["/sources/2"]["url"] = "https://doi.org/10.1128/AEM.71.2.876-882.2005"

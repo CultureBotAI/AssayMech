@@ -46,10 +46,9 @@ bioaccumulation. No new assay identities or organism outcomes are added.
 
 ASM's catalase, oxidase, indole, urease and paired MR/VP protocols supply the
 concept detection chemistry. The source catalogue retains page/section locators,
-curator paraphrases and source representation hashes. For urease, the retained
-hash identifies Tavily's PDF text extraction: the legacy PDF URL returned 404
-on direct retrieval, while the source text was accessible through Tavily. This
-is explicitly distinguished from a hash of the publisher's original PDF.
+curator paraphrases and publisher PDF hashes. The urease record cites pages
+1–4 of Brink's 2010 ASM PDF. Earlier review bundles retain the hash of the
+Tavily text extraction that reviewers used when the legacy PDF URL returned 404.
 
 The three CMM-linked operational graphs reuse the pinned primary studies and preserve
 their fraction and endpoint boundaries. The Bi graph starts at preparation of
