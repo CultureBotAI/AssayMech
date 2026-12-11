@@ -1,5 +1,5 @@
 {
-  "scope": "Six named assay parents selected from the pinned METPO ontology, their twelve outcome children, the Gram-stain phenotype counterexample, and two process predicates. This is a bounded curation inventory, not an exhaustive assay count for all METPO.",
+  "scope": "Six named assay parents selected from the pinned METPO ontology, their twelve outcome children, the Gram-stain phenotype counterexample, and three process predicates. This is a bounded curation inventory, not an exhaustive assay count for all METPO.",
   "source_reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
   "rows": [
     {
@@ -214,6 +214,18 @@
       "disposition": "SEEDED",
       "seed_ids": [
         "AssayMech:ax17-extracted-feii-ferrozine"
+      ]
+    },
+    {
+      "term_id": "METPO:2000202",
+      "term_name": "produces",
+      "source_locator": "/graphs/0/nodes/1522",
+      "source_entity_type": "PROPERTY",
+      "property_type": "OBJECT",
+      "curated_role": "TESTS_PREDICATE",
+      "disposition": "SEEDED",
+      "seed_ids": [
+        "AssayMech:bacteriochlorophyll-carotenoid-hplc-pigment-assay"
       ]
     },
     {

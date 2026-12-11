@@ -5,6 +5,7 @@ from pathlib import Path
 import pytest
 
 from assaymech.seed_audit import audit, load_inputs, locator_value
+from assaymech.validate import validate_record
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -15,7 +16,7 @@ def seed_inputs():
 
 
 def test_actual_seed(seed_inputs):
-    assert audit(*seed_inputs) == dict(records=9, metpo_role_rows=21, sources=9, cmm_links=4)
+    assert audit(*seed_inputs) == dict(records=10, metpo_role_rows=22, sources=10, cmm_links=4)
 
 
 @pytest.mark.parametrize("term_id", ["METPO:1007083", "METPO:1000697"])
@@ -110,8 +111,130 @@ def test_concept_field_evidence_selects_own_assay(seed_inputs, field):
         entries = record["controls"][0]["evidence"]
     else:
         entries = record["evidence"] if field == "description" else record[field]["evidence"]
-    assert audit(*seed_inputs)["records"] == 9
+    assert audit(*seed_inputs)["records"] == 10
     entries[0]["locator"] = "/graphs/0/nodes/1400"  # Actual indole-test node.
     assert record["ontology_groundings"][0]["term_id"] == "METPO:1007080"
     with pytest.raises(ValueError, match="own assay identity"):
+        audit(*seed_inputs)
+
+
+@pytest.mark.parametrize("locator", [
+    "xlsx:Summary data!B2", "xlsx:Worker's sheet!XFD1048576", "xlsx:Run!2!a1",
+    "xlsx:" + "s" * 31 + "!A1",
+])
+def test_valid_worksheet_locator(locator):
+    assert locator_value({"locators": {locator: "cell"}}, locator) == "cell"
+
+
+@pytest.mark.parametrize("locator", [
+    "xlsx:Data!XFE1", "xlsx:Data!A1048577", "xlsx:Data!AAAA1", "xlsx:Data!A0",
+    "xlsx:Data!A01", "xlsx:Bad/title!A1", "xlsx:'Data!A1", "xlsx:Data'!A1",
+    "xlsx:" + "s" * 32 + "!A1", "xlsx:!A1",
+])
+def test_invalid_worksheet_locator(locator):
+    with pytest.raises(ValueError, match="invalid worksheet locator"):
+        locator_value({"locators": {locator: "cell"}}, locator)
+
+
+@pytest.mark.parametrize("locator", [
+    "html:#fig+2", "html:#3", "html:#table\u00a02", "html:#sec:2",
+    "xml:#_réf·2", "xml:#β-section.1",
+])
+def test_retained_section_id(locator):
+    assert locator_value({"locators": {locator: "section"}}, locator) == "section"
+    with pytest.raises(ValueError, match="source locator not retained"):
+        locator_value({"locators": {}}, locator)
+
+
+@pytest.mark.parametrize("locator", [
+    "xml:#.", "xml:#-section", "xml:#1sec", "xml:#\u0301ref", "html:#two\tparts",
+    "html:#two\fparts", "xml:#:section", "xml:#sec:2",
+])
+def test_invalid_section_id(locator):
+    with pytest.raises(ValueError, match="invalid (XML|HTML) section locator"):
+        locator_value({"locators": {locator: "section"}}, locator)
+
+
+def test_outcome_requires_context_only_disposition(seed_inputs):
+    outcome = next(row for row in seed_inputs[3]["rows"] if row["curated_role"] == "OUTCOME_CONCEPT")
+    outcome["disposition"] = "UNKNOWN"
+    with pytest.raises(ValueError, match="METPO role disposition differs"):
+        audit(*seed_inputs)
+
+
+def test_binding_requires_operational_record(seed_inputs):
+    selection = seed_inputs[4]
+    binding = deepcopy(selection["operational_bindings"][0])
+    binding["record_id"] = "AssayMech:absent-fixture"
+    selection["operational_bindings"].append(binding)
+    with pytest.raises(ValueError, match="operational binding coverage"):
+        audit(*seed_inputs)
+
+
+def test_duplicate_secondary_reference(seed_inputs):
+    binding = next(binding for binding in seed_inputs[4]["operational_bindings"]
+                   if binding.get("secondary_references"))
+    references = binding["secondary_references"]
+    references.append(references[0])
+    with pytest.raises(ValueError, match="duplicate secondary study"):
+        audit(*seed_inputs)
+
+
+@pytest.mark.parametrize("as_mapping", [True, False], ids=["mapping", "non-string-member"])
+def test_secondary_references_require_list_of_strings(seed_inputs, as_mapping):
+    binding = next(item for item in seed_inputs[4]["operational_bindings"]
+                   if item.get("secondary_references"))
+    reference = binding["secondary_references"][0]
+    binding["secondary_references"] = {reference: False} if as_mapping else [reference, None]
+    with pytest.raises(ValueError, match="secondary_references must be a list of strings"):
+        audit(*seed_inputs)
+
+
+def test_empty_secondary_references_are_valid_for_single_source(seed_inputs):
+    binding = next(item for item in seed_inputs[4]["operational_bindings"]
+                   if "secondary_references" not in item)
+    binding["secondary_references"] = []
+    assert audit(*seed_inputs)["records"] == 10
+
+
+@pytest.mark.parametrize("field", ["measurement", "control"])
+def test_pigment_evidence_rejects_an_undeclared_study(seed_inputs, field):
+    records = {record["id"]: record for record in seed_inputs[0]}
+    pigment = records["AssayMech:bacteriochlorophyll-carotenoid-hplc-pigment-assay"]
+    unrelated = records["AssayMech:nd-bioleaching-icp-ms"]["method"]["evidence"][0]
+    part = pigment["measurement"] if field == "measurement" else pigment["controls"][0]
+    part["evidence"].append(deepcopy(unrelated))
+    with pytest.raises(ValueError, match="cites an undeclared study"):
+        audit(*seed_inputs)
+
+
+def test_pigment_gap_cannot_leave_stale_inventory_membership(seed_inputs):
+    pigment = next(record for record in seed_inputs[0]
+                   if record["id"] == "AssayMech:bacteriochlorophyll-carotenoid-hplc-pigment-assay")
+    del pigment["ontology_groundings"]
+    pigment["research_gaps"].append({"scope": "metpo", "reason": "Fixture with an unresolved mapping."})
+    validate_record(pigment)
+    with pytest.raises(ValueError, match="seed_ids differ from actual record groundings"):
+        audit(*seed_inputs)
+
+
+def test_duplicate_seeded_member_rejected(seed_inputs):
+    row = next(row for row in seed_inputs[3]["rows"] if row["term_id"] == "METPO:2000202")
+    row["seed_ids"].append(row["seed_ids"][0])
+    with pytest.raises(ValueError, match="duplicate assay ID in METPO role inventory"):
+        audit(*seed_inputs)
+
+
+def test_seed_ids_require_list_for_seeded_member(seed_inputs):
+    row = next(row for row in seed_inputs[3]["rows"] if row["term_id"] == "METPO:2000202")
+    row["seed_ids"] = {row["seed_ids"][0]: False}
+    with pytest.raises(ValueError, match="seed_ids must be a list of strings"):
+        audit(*seed_inputs)
+
+
+@pytest.mark.parametrize("invalid", ["", [None]], ids=["empty-string", "non-string-member"])
+def test_seed_ids_require_list_of_strings_for_context_only_term(seed_inputs, invalid):
+    row = next(row for row in seed_inputs[3]["rows"] if row["disposition"] == "CONTEXT_ONLY")
+    row["seed_ids"] = invalid
+    with pytest.raises(ValueError, match="seed_ids must be a list of strings"):
         audit(*seed_inputs)

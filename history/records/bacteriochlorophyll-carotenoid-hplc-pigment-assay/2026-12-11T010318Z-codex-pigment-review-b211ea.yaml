@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/bacteriochlorophyll-carotenoid-hplc-pigment-assay.yaml",
+    "slug": "bacteriochlorophyll-carotenoid-hplc-pigment-assay"
+  },
+  "session": {
+    "id": "2026-12-11T010318Z-codex-pigment-review-b211ea",
+    "timestamp": "2026-12-11T01:03:18Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-pigment-review",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Correct pigment assay evidence and limit the negative-control claim",
+      "details": "Checked Chen and Hunter sections 2.1 through 2.3 and 4.3, figures 2, 3 and 5, and the pinned METPO produces node. Corrected the chromatographic phases, yield interpretation, predicate evidence and target-specific control comparison."
+    }
+  ]
+}
