@@ -1,0 +1,26 @@
+{% set diagram = graph|diagram_layout %}
+<figure class="measurement-diagram">
+  <figcaption id="diagram-caption">Follow an arrow to its target. Select a relationship label to read its conditions and evidence.</figcaption>
+  <div class="diagram-scroll" role="region" aria-label="Scrollable causal measurement diagram" tabindex="0">
+    <svg xmlns="http://www.w3.org/2000/svg" role="group" aria-labelledby="diagram-title diagram-description"
+         width="{{ diagram.width }}" height="{{ diagram.height }}" viewBox="0 0 {{ diagram.width }} {{ diagram.height }}">
+      <title id="diagram-title">Causal measurement diagram</title>
+      <desc id="diagram-description">{{ diagram.nodes|length }} nodes and {{ diagram.edges|length }} directed relationships. The definitions and supporting evidence follow below.</desc>
+      <defs><marker id="measurement-arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L8 4 L0 8 Z"/></marker></defs>
+      {% for edge in diagram.edges %}
+      <a class="diagram-edge" href="#causal-edge-{{ edge.edge_id }}" aria-label="{{ edge.source_label }} — {{ edge.relation|label }} → {{ edge.target_label }}. Read edge evidence.">
+        <title>{{ edge.source_label }} — {{ edge.relation|label }} → {{ edge.target_label }}</title>
+        <path data-source="{{ edge.source }}" data-target="{{ edge.target }}" d="M184 {{ edge.start }} H{{ edge.bend }} V{{ edge.end }} H184" marker-end="url(#measurement-arrow)"/>
+        <text x="192" y="{{ edge.start - 4 }}">{{ edge.relation|label }}</text>
+      </a>
+      {% endfor %}
+      {% for node in diagram.nodes %}
+      <a class="diagram-node" href="#causal-node-{{ node.node_id }}" aria-label="{{ node.label }} ({{ node.kind|label }}). Read node definition.">
+        <rect x="8" y="{{ node.y }}" width="176" height="{{ node.height }}" rx="6"/>
+        <text class="diagram-kind" x="17" y="{{ node.y + 19 }}">{{ node.kind|label }}</text>
+        {% for line in node.lines %}<text class="diagram-label" x="17" y="{{ node.y + 38 + 18 * loop.index0 }}">{{ line }}</text>{% endfor %}
+      </a>
+      {% endfor %}
+    </svg>
+  </div>
+</figure>

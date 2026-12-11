@@ -35,6 +35,33 @@ def contrast(foreground, background):
     return (b + 0.05) / (a + 0.05)
 
 
+def verify_diagram(page, graph):
+    diagram = page.locator(".measurement-diagram")
+    assert diagram.count() == int(bool(graph))
+    if not graph:
+        return
+    edges = diagram.locator("a.diagram-edge")
+    nodes = diagram.locator("a.diagram-node")
+    assert edges.count() == len(graph["edges"]) and nodes.count() == len(graph["nodes"])
+    for edge in graph["edges"]:
+        link = edges.locator(f'path[data-source="{edge["source"]}"][data-target="{edge["target"]}"]')
+        assert link.first.get_attribute("marker-end") == "url(#measurement-arrow)"
+        evidence = diagram.locator(f'a[href="#causal-edge-{edge["edge_id"]}"]')
+        assert evidence.get_attribute("aria-label") and evidence.locator("text").text_content().strip()
+    assert nodes.evaluate_all("""nodes => nodes.every(node => {
+        const box = node.querySelector('rect').getBBox()
+        return [...node.querySelectorAll('text')].every(text => {
+            const bounds = text.getBBox()
+            return bounds.x >= box.x && bounds.x + bounds.width <= box.x + box.width
+        })
+    })""")
+    for link in [edges.first, nodes.first]:
+        target = link.get_attribute("href")
+        link.focus()
+        page.keyboard.press("Enter")
+        assert page.url.endswith(target) and page.locator(target).count() == 1
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--site", type=Path, required=True)
@@ -162,6 +189,7 @@ def main():
                 item = json.loads(path.read_text())
                 page.goto(url.rsplit("/", 1)[0] + f"/records/{path.stem}/index.html", wait_until="networkidle")
                 content = page.locator("main").inner_text()
+                verify_diagram(page, item.get("causal_graph"))
                 assert item["id"] in content
                 if item["record_kind"] == "ONTOLOGY_ASSAY_CONCEPT":
                     assert "Ontology assay concept." in content
@@ -181,6 +209,7 @@ def main():
             assert not page.locator("#controls").is_visible()
             page.locator(f'a[href="records/{source.stem}/index.html"]').click()
             assert record["id"] in page.locator("main").inner_text()
+            verify_diagram(page, record.get("causal_graph"))
             assert page.get_by_role("link", name="Source reference", exact=True).count() >= 1
             page.screenshot(path=str(args.evidence / "record-nojs-mobile.png"), full_page=True)
             nojs.close()
@@ -189,7 +218,8 @@ def main():
         result["checks"] = ["complete desktop/mobile catalogue", "identifier/name search",
                             "category/record-kind/reset", "METPO identifier search", "all concept/operational routes", "literal query and zero results", "keyboard skip/focus/scroll",
                             "nested catalogue/detail/YAML/evidence links", "no-JS catalogue/detail",
-                            "no viewport overflow", "computed text contrast >= 4.5", "no page errors or failed site requests"]
+                            "native diagram nodes, directed edges and keyboard evidence links", "no viewport overflow",
+                            "computed text contrast >= 4.5", "no page errors or failed site requests"]
         result["screenshots_sha256"] = {p.name: hashlib.sha256(p.read_bytes()).hexdigest()
                                         for p in args.evidence.glob("*.png")}
         result["passed"] = True

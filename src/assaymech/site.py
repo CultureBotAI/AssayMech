@@ -15,6 +15,7 @@ from urllib.parse import unquote, urlsplit
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
+from assaymech.site_diagram import diagram_layout
 from assaymech.validate import load, validate_repository
 
 PROJECT = "AssayMech"
@@ -49,7 +50,7 @@ def label(value: str) -> str:
 def render_environment() -> Environment:
     env = Environment(loader=FileSystemLoader(PACKAGE / "site_templates"),
                       autoescape=select_autoescape(["html"]))
-    env.filters.update(label=label, safe_url=safe_url)
+    env.filters.update(label=label, safe_url=safe_url, diagram_layout=diagram_layout)
     return env
 
 

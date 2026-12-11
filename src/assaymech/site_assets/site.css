@@ -60,3 +60,15 @@ form>div{flex-basis:100%}
 
 
 dt{font-weight:650}dd{margin:0 0 1rem 1rem}
+.measurement-diagram{margin:1rem 0}
+.measurement-diagram figcaption{margin-bottom:.5rem}
+.diagram-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:.6rem;background:var(--card)}
+.diagram-scroll svg{display:block;margin:0 auto}
+.diagram-scroll marker path{fill:var(--link)}
+.diagram-edge path{fill:none;stroke:var(--link);stroke-width:1.6}
+.diagram-edge text{font:600 13px system-ui,sans-serif;fill:var(--link);text-decoration:underline}
+.diagram-node rect{fill:var(--accent);stroke:var(--link);stroke-width:1.3}
+.diagram-node text{fill:var(--ink)}
+.diagram-kind{font:600 12px system-ui,sans-serif}
+.diagram-label{font:13px ui-monospace,monospace}
+.diagram-scroll a:focus-visible rect,.diagram-scroll a:focus-visible>path{stroke:var(--focus);stroke-width:3}

@@ -4,6 +4,7 @@ import json
 import shutil
 import subprocess
 from pathlib import Path
+from xml.etree import ElementTree
 
 import pytest
 import yaml
@@ -34,6 +35,37 @@ def bytes_tree(root):
             for p in root.rglob("*") if p.is_file()}
 
 
+def test_measurement_diagram_links_each_directed_edge_to_its_evidence():
+    nodes = [{"node_id": key, "label": text, "kind": "STATE"} for key, text in (
+        ("output", "Recorded output"), ("left", "Left <input>"), ("right", "Right input"))]
+    edges = [{"source": source, "target": "output", "edge_id": key, "relation": "CAUSES"}
+             for key, source in (("from_left", "left"), ("from_right", "right"), ("parallel", "left"))]
+    graph = {"nodes": nodes, "edges": edges}
+    template = render_environment().get_template("causal_diagram.html")
+    markup = template.render(graph=graph)
+    svg = ElementTree.fromstring(markup).find("{*}div/{*}svg")
+    assert svg is not None and svg.get("aria-labelledby")
+    arrows = {a.get("href"): a for a in svg.findall("{*}a[@class='diagram-edge']")}
+    boxes = {a.get("href"): a for a in svg.findall("{*}a[@class='diagram-node']")}
+    assert set(boxes) == {"#causal-node-" + n["node_id"] for n in nodes}
+    assert set(arrows) == {"#causal-edge-" + e["edge_id"] for e in edges}
+    assert "&lt;input&gt;" in markup
+    paths = []
+    for e in edges:
+        link = arrows["#causal-edge-" + e["edge_id"]]
+        path = link.find("{*}path")
+        assert (path.get("data-source"), path.get("data-target")) == (e["source"], e["target"])
+        assert path.get("marker-end") == "url(#measurement-arrow)"
+        assert link.find("{*}text").text == "Causes"
+        geometry = path.get("d").replace("M", "").replace("H", "").replace("V", "").split()
+        start, end = int(geometry[1]), int(geometry[3])
+        for endpoint, port in [(e["source"], start), (e["target"], end)]:
+            box = boxes["#causal-node-" + endpoint].find("{*}rect")
+            assert int(box.get("y")) < port < int(box.get("y")) + int(box.get("height"))
+        paths.append(path.get("d"))
+    assert len(paths) == len(set(paths))
+
+
 def test_complete_deterministic_catalogue_and_source_downloads(built):
     root, output = built
     first = bytes_tree(output)
@@ -47,7 +79,11 @@ def test_complete_deterministic_catalogue_and_source_downloads(built):
         assert record["id"] in detail
         for link in record.get("related_records", []):
             assert link["source_version"] in detail and link["target_locator"] in detail
-        for edge in record.get("causal_graph", {}).get("edges", []):
+        graph = record.get("causal_graph", {})
+        assert detail.count('class="diagram-edge"') == len(graph.get("edges", []))
+        assert detail.count('class="diagram-node"') == len(graph.get("nodes", []))
+        for edge in graph.get("edges", []):
+            assert f'href="#causal-edge-{edge["edge_id"]}"' in detail
             assert f'id="causal-edge-{edge["edge_id"]}"' in detail
             assert f'href="#causal-node-{edge["target"]}"' in detail
             assert edge["evidence"][0]["locator"] in detail
