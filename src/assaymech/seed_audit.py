@@ -1,4 +1,4 @@
-"""Read-only source-binding checks for the bounded initial assay seed.
+"""Read-only source-binding checks for the bounded assay seed.
 
 Checks retained identities, source roles, locators, study bindings and projection
 hashes. It does not independently establish scientific truth, authenticate the
@@ -15,7 +15,7 @@ from pathlib import Path
 
 from .validate import load, relative_path
 
-# This is the reviewed initial identity set, not a classifier for arbitrary METPO.
+# This is the reviewed identity set, not a classifier for arbitrary METPO.
 ASSAY_IDS = {
     "METPO:1005010", "METPO:1005013", "METPO:1005016",
     "METPO:1007080", "METPO:1007081", "METPO:1007082",
@@ -23,7 +23,16 @@ ASSAY_IDS = {
 OUTCOME_IDS = {f"METPO:{n}" for n in
                (1005011, 1005012, 1005014, 1005015, 1005017, 1005018,
                 1007083, 1007084, 1007085, 1007086, 1007087, 1007088)}
-PREDICATE_IDS = {"METPO:2000017", "METPO:2000210"}
+PREDICATE_IDS = {"METPO:2000017", "METPO:2000202", "METPO:2000210"}
+
+
+# XML 1.0 (Fifth Edition), NameStartChar and NameChar productions.
+_XML_NAME_START = (
+    r":A-Z_a-z\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u02FF\u0370-\u037D"
+    r"\u037F-\u1FFF\u200C-\u200D\u2070-\u218F\u2C00-\u2FEF\u3001-\uD7FF"
+    r"\uF900-\uFDCF\uFDF0-\uFFFD\U00010000-\U000EFFFF"
+)
+_XML_NAME = re.compile(rf"[{_XML_NAME_START}][{_XML_NAME_START}.0-9·\u0300-\u036F\u203F-\u2040-]*")
 
 
 def require(condition, message):
@@ -39,8 +48,25 @@ def locator_value(projection, locator):
             if re.fullmatch(r"-?[0-9]+", token) or token == "-":
                 require(re.fullmatch(r"0|[1-9][0-9]*", token),
                         "source array index must be canonical and nonnegative")
+    elif locator.startswith("xml:#"):
+        require(_XML_NAME.fullmatch(locator.removeprefix("xml:#")),
+                "invalid XML section locator")
+    elif locator.startswith("html:#"):
+        require(re.fullmatch(r"html:#[^\x00\t\n\f\r ]+", locator),
+                "invalid HTML section locator")
+    elif locator.startswith("xlsx:"):
+        # Titles are literal (including internal apostrophes and exclamation marks).
+        sheet, _, cell = locator.removeprefix("xlsx:").rpartition("!")
+        require(re.fullmatch(r"[^\\/?*:\[\]\x00\x03]{1,31}", sheet)
+                and not sheet.startswith("'") and not sheet.endswith("'"),
+                "invalid worksheet locator")
+        address = re.fullmatch(r"([A-Za-z]{1,3})([1-9][0-9]{0,6})", cell)
+        require(address, "invalid worksheet locator")
+        column, row = address.groups()
+        require((len(column) < 3 or column.upper() <= "XFD") and int(row) <= 1_048_576,
+                "invalid worksheet locator")
     else:
-        require(locator.startswith(("html:#", "xlsx:")), "unsupported source locator")
+        require(False, "unsupported source locator")
     require(locator in projection["locators"], f"source locator not retained: {locator}")
     return projection["locators"][locator]
 
@@ -107,6 +133,8 @@ def audit(records, catalogue, projections, roles, selection):
     for row in roles["rows"]:
         tid = row["term_id"]
         require(tid not in row_by_id, "duplicate METPO role row")
+        require(len(row["seed_ids"]) == len(set(row["seed_ids"])),
+                "duplicate assay ID in METPO role inventory")
         node = locator_value(metpo, row["source_locator"])
         require(node["id"] == "https://w3id.org/metpo/" + tid.split(":")[1]
                 and node["lbl"] == row["term_name"]
@@ -117,7 +145,7 @@ def audit(records, catalogue, projections, roles, selection):
                 "METPO semantic role differs from reviewed seed scope")
         require(not node.get("meta", {}).get("deprecated", False), "deprecated METPO term")
         seeded = tid in ASSAY_IDS | PREDICATE_IDS
-        require((row["disposition"] == "SEEDED") == seeded
+        require(row["disposition"] == ("SEEDED" if seeded else "CONTEXT_ONLY")
                 and bool(row["seed_ids"]) == seeded, "METPO role disposition differs")
         row_by_id[tid] = row
     require(set(row_by_id) == set(expected_roles), "METPO role inventory coverage differs")
@@ -127,6 +155,7 @@ def audit(records, catalogue, projections, roles, selection):
     require(len(bindings) == len(selection["operational_bindings"]), "duplicate operational binding")
     ids = set()
     link_count = 0
+    actual_seed_ids = {}
     for record in records:
         rid = record["id"]
         require(rid not in ids, "duplicate assay ID")
@@ -140,6 +169,7 @@ def audit(records, catalogue, projections, roles, selection):
             require(row["curated_role"] == grounding["relation"],
                     "METPO grounding role is not supported by the selected source concept")
             require(rid in row["seed_ids"], "METPO grounding belongs to another seed assay")
+            actual_seed_ids.setdefault(grounding["term_id"], set()).add(rid)
             node = locator_value(projection, row["source_locator"])
             source_type = "OBJECT_PROPERTY" if node.get("propertyType") == "OBJECT" else node["type"]
             require(grounding["term_name"] == node["lbl"]
@@ -164,9 +194,28 @@ def audit(records, catalogue, projections, roles, selection):
             require(rid in bindings, "operational seed has no reviewed study binding")
             binding = bindings[rid]
             primary_ref = binding["primary_reference"]
+            declared_refs = binding.get("secondary_references", [])
+            secondary_refs = set(declared_refs)
+            require(len(secondary_refs) == len(declared_refs), "duplicate secondary study reference")
+            require(primary_ref in sources and secondary_refs <= sources.keys(),
+                    "operational study reference not retained")
+            require(primary_ref not in secondary_refs,
+                    "primary study duplicated in secondary_references")
+            allowed_refs = {primary_ref} | secondary_refs
+            used_op_refs = set()
             for part in [record, record["method"], record["measurement"]]:
                 require(any(e["reference"] == primary_ref for e in part["evidence"]),
                         "operational method or measurement cites a different study")
+                require(all(e["reference"] in allowed_refs for e in part["evidence"]),
+                        "operational evidence cites an undeclared study")
+                used_op_refs.update(e["reference"] for e in part["evidence"])
+            for control in record.get("controls", []):
+                require(bool(control["evidence"])
+                        and all(e["reference"] in allowed_refs for e in control["evidence"]),
+                        "operational control cites an undeclared study")
+                used_op_refs.update(e["reference"] for e in control["evidence"])
+            require(secondary_refs <= used_op_refs,
+                    "declared secondary study reference is unused")
             actual_targets = {(link["identifier"], link["target_locator"])
                               for link in record.get("related_records", [])}
             expected_targets = {(t["identifier"], t["target_locator"])
@@ -195,9 +244,12 @@ def audit(records, catalogue, projections, roles, selection):
             require(any(b["id"] == primary_id and b["url"] in aliases for b in bibliography),
                     "CMM bibliography does not bind the cited study")
             link_count += 1
+    require(bindings.keys() <= ids, "operational binding coverage includes an absent record")
     require(ids == set(selection["record_ids"]), "seed record selection coverage differs")
     for row in roles["rows"]:
         require(set(row["seed_ids"]) <= ids, "role inventory references an absent assay")
+        require(actual_seed_ids.get(row["term_id"], set()) == set(row["seed_ids"]),
+                "METPO role inventory seed_ids differ from actual record groundings")
     return dict(records=len(records), metpo_role_rows=len(row_by_id),
                 sources=len(sources), cmm_links=link_count)
 

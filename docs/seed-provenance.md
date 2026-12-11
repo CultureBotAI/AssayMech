@@ -1,9 +1,8 @@
-# Initial assay seed: scope and provenance
+# Assay scope and provenance
 
-The seed contains nine records: six named METPO assay concepts and three
-operational assays drawn from primary CMM literature. There are no imported
-organism-level test results. Four links identify selected mechanisms in four
-CMM records; the iron and ferrihydrite links describe the same Ax17 experiment.
+The corpus contains six named METPO assay concepts, three CMM-linked operational
+assays and one assay for microbial pigments. Four links identify mechanisms in
+four CMM records. The iron and ferrihydrite links describe the same Ax17 experiment.
 
 | Records | Grounding | What the record establishes |
 | --- | --- | --- |
@@ -11,13 +10,14 @@ CMM records; the iron and ferrihydrite links describe the same Ax17 experiment.
 | Nd bioleachate ICP-MS | Explicit METPO gap; CMM neodymium mechanism | Filtered-leachate Nd in a laboratory synthetic-phosphate experiment |
 | Ax17 extracted Fe(II) ferrozine | METPO reduces object property; CMM iron and ferrihydrite mechanisms | Extraction-defined Fe(II), with abiotic controls; no mineral identity |
 | Fusarium intracellular Bi TEM-EDS | METPO accumulates object property; CMM bismuth mechanism | Intracellular elemental localization; no bulk uptake capacity or molecular-phase assignment |
+| Pigment HPLC with diode-array detection | METPO `produces` object property | Chromatographic identity and reported amounts of extracted pigments in the strains studied |
 
 `ASSAY_IDENTITY` is reserved for the six selected assay classes. Positive and
 negative outcome classes are distinct entities. The Gram-stain node is a
-phenotype, while `reduces` and `accumulates` are object properties. A process
+phenotype. The terms `reduces`, `produces` and `accumulates` are object properties. A process
 predicate can be tested by an assay; it is not that assay's identity.
-The 21-row METPO inventory retains all six selected parents, their twelve
-outcome classes, the Gram-stain phenotype and the two process predicates. It
+The 22-row METPO inventory retains all six selected parents, their twelve
+outcome classes, the Gram-stain phenotype and the three process predicates. It
 is a bounded selection and does not claim to catalogue every assay in METPO.
 
 ## Immutable repository sources
@@ -67,14 +67,20 @@ granule, and localization neither establishes a unique Bi compound nor
 quantifies whole-biomass uptake. This record does not conflate the microscopy
 assay with the paper's separate soluble-Bi time course.
 
+Chen and Hunter identified extracted pigments by retention time and absorbance
+spectra and reported amounts per cell. The main article leaves the conversion
+from chromatographic signal to molecules per cell, the replicate count and the
+dispersion statistic unspecified. The assay tests pigment
+production in the strains studied. [Primary study](https://doi.org/10.1021/acssynbio.3c00237)
+
 ## Offline checks and their limits
 
 `curation/source-catalogue.json` records original-byte SHA256 values, source
 URLs, immutable repository pins, projection hashes and rights provenance.
 `curation/sources/` contains compact selected-source projections. METPO and CMM
 objects preserve source fields; article projections are explicitly curator
-paraphrases with precise HTML or worksheet locators. Full paper HTML and the
-original workbook remain in durable private research state outside this
+paraphrases with HTML, JATS XML section and figure, or worksheet locators. Full articles
+and the original workbook remain in durable private research state outside this
 repository. Their digests make the reviewed input explicit; projection hashes
 check local integrity, not remote authenticity.
 

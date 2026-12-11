@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/bacteriochlorophyll-carotenoid-hplc-pigment-assay.yaml",
+    "slug": "bacteriochlorophyll-carotenoid-hplc-pigment-assay"
+  },
+  "session": {
+    "id": "2026-12-10T222257Z-codex-pr15-review-27947a",
+    "timestamp": "2026-12-10T22:22:57Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-pr15-review",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Align pigment assay grounding and limitations with the cited study",
+      "details": "Compared METPO node 1383 at 800c9d27 and Chen and Hunter sections 2.1–2.3 and 4.2–4.3. Removed the color phenotype mapping, retained the pigment production predicate, and clarified dispersion and light exposure."
+    }
+  ]
+}
