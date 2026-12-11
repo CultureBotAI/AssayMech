@@ -21,6 +21,7 @@
 {% if record.causal_graph is defined %}{% set graph = record.causal_graph %}
 <section aria-labelledby="causal-graph"><h2 id="causal-graph">Causal measurement graph</h2>
 <p>{{ graph.scope }}</p><p>Arrows follow signal generation from cause to effect. They do not assign an outcome to an organism.</p>
+{% include "causal_diagram.html" %}
 <dl>{% for node in graph.nodes %}<dt id="causal-node-{{ node.node_id }}">{{ node.label }}</dt><dd>{{ node.kind|label }} · <code>{{ node.node_id }}</code></dd>{% endfor %}</dl>
 {% for edge in graph.edges %}<article class="relation" id="causal-edge-{{ edge.edge_id }}">
 <h3><a href="#causal-node-{{ edge.source }}">{{ edge.source }}</a> → {{ edge.relation|label }} → <a href="#causal-node-{{ edge.target }}">{{ edge.target }}</a></h3>
