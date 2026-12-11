@@ -72,7 +72,10 @@ def locator_value(projection, locator):
         require((len(column) < 3 or column.upper() <= "XFD") and int(row) <= 1_048_576,
                 "invalid worksheet locator")
     else:
-        require(False, "unsupported source locator")
+        pages = re.fullmatch(r"pdf:page=([1-9][0-9]*)(?:-([1-9][0-9]*))?;section=(.+)", locator)
+        require(pages, "unsupported source locator")
+        first, last, section = pages.groups()
+        require(section.strip() and (last is None or int(first) <= int(last)), "invalid PDF locator")
     require(locator in projection["locators"], f"source locator not retained: {locator}")
     return projection["locators"][locator]
 
@@ -222,6 +225,11 @@ def audit(records, catalogue, projections, roles, selection):
                         and all(e["reference"] in allowed_refs for e in control["evidence"]),
                         "operational control cites an undeclared study")
                 used_op_refs.update(e["reference"] for e in control["evidence"])
+            for edge in record.get("causal_graph", {}).get("edges", []):
+                require(bool(edge["evidence"])
+                        and all(e["reference"] in allowed_refs for e in edge["evidence"]),
+                        "operational causal edge cites an undeclared study")
+                used_op_refs.update(e["reference"] for e in edge["evidence"])
             require(secondary_refs <= used_op_refs,
                     "declared secondary study reference is unused")
             actual_targets = {(link["identifier"], link["target_locator"])

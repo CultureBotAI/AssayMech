@@ -149,6 +149,96 @@
       "action": "CREATE",
       "summary": "Curate initial sourced assay concept or scoped operational assay",
       "history_file": "history/records/nd-bioleaching-icp-ms/2026-11-09T023832Z-assay-stream-c-26f319.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T08:33:46Z",
+      "curator": "codex-assay-causal",
+      "action": "EDIT",
+      "summary": "Add evidence-backed causal measurement graph",
+      "history_file": "history/records/nd-bioleaching-icp-ms/2026-12-10T083346Z-codex-assay-causal-b5b4f8.yaml"
     }
-  ]
+  ],
+  "causal_graph": {
+    "scope": "Bench-scale G. oxydans B58-derived biolixiviants contacting synthetic Mon2 Nd-phosphate feed in Marecos et al.; filtered-leachate Nd endpoint.",
+    "nodes": [
+      {
+        "node_id": "contact",
+        "label": "Biolixiviant-mediated dissolution during Mon2 contact",
+        "kind": "PROCESS"
+      },
+      {
+        "node_id": "leachate",
+        "label": "Nd mobilized into the sampled leachate",
+        "kind": "MATERIAL"
+      },
+      {
+        "node_id": "filtrate",
+        "label": "Nd in the filtered, acid-diluted analytical aliquot",
+        "kind": "MATERIAL"
+      },
+      {
+        "node_id": "signal",
+        "label": "ICP-MS Nd response",
+        "kind": "READOUT"
+      }
+    ],
+    "edges": [
+      {
+        "edge_id": "mobilization",
+        "source": "contact",
+        "target": "leachate",
+        "relation": "PRODUCES",
+        "mechanism": "Contact with the biolixiviant mobilizes Nd from the synthetic mineral feed.",
+        "conditions": "Bench-scale contact conditions with wild-type, proxy wild-type and no-bacteria controls.",
+        "evidence": [
+          {
+            "reference": "https://www.nature.com/articles/s42003-025-08061-4",
+            "title": "Marecos et al. (2025), Direct genome-scale screening of Gluconobacter oxydans B58 for rare earth element bioleaching",
+            "claim": "The direct measurement method contacts Mon2 with biolixiviant before leachate analysis.",
+            "locator": "html:#Sec16",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      {
+        "edge_id": "analytical_fraction",
+        "source": "leachate",
+        "target": "filtrate",
+        "relation": "CAUSES",
+        "mechanism": "Post-contact filtration and acid dilution transfer the sampled Nd fraction into the analytical aliquot.",
+        "conditions": "0.45 micrometre filtration followed by dilution in 2% trace-metal-grade nitric acid.",
+        "evidence": [
+          {
+            "reference": "https://www.nature.com/articles/s42003-025-08061-4",
+            "title": "Marecos et al. (2025), Direct genome-scale screening of Gluconobacter oxydans B58 for rare earth element bioleaching",
+            "claim": "Leachates are filtered and acid-diluted for ICP-MS.",
+            "locator": "html:#Sec16",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      {
+        "edge_id": "instrument_response",
+        "source": "filtrate",
+        "target": "signal",
+        "relation": "DETECTED_AS",
+        "mechanism": "ICP-MS analysis of the prepared aliquot generates the Nd response used for quantification.",
+        "conditions": "Rare-earth calibration mix, Rh internal standard, blanks and analytical quality controls.",
+        "evidence": [
+          {
+            "reference": "https://www.nature.com/articles/s42003-025-08061-4",
+            "title": "Marecos et al. (2025), Direct genome-scale screening of Gluconobacter oxydans B58 for rare earth element bioleaching",
+            "claim": "The method measures Nd with ICP-MS calibration and an internal standard.",
+            "locator": "html:#Sec16",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      }
+    ],
+    "limitations": [
+      "The graph does not assign dissolution to a specific acid, ligand or gene; those mechanisms are not resolved by this endpoint.",
+      "It does not establish intracellular uptake, purified recovery or a whole-feed recovery percentage.",
+      "The feed is Mon2 and filtration follows contact; cell removal before contact is not established."
+    ]
+  }
 }

@@ -17,6 +17,12 @@
       "claim": "The selected class defines the named assay; its identity alone is not an organism-level positive or negative result.",
       "locator": "/graphs/0/nodes/1406",
       "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://asm.org/getmedia/40946f85-9357-4563-aa8a-994427efa825/methyl-red-and-voges-proskauer-test-protocols.pdf",
+      "title": "McDevitt (2009), Methyl Red and Voges-Proskauer Test Protocols, American Society for Microbiology",
+      "claim": "The named assay has the scoped detection mechanism represented in the graph.",
+      "locator": "pdf:page=2-6;section=Theory and MR/VP interpretation"
     }
   ],
   "ontology_groundings": [
@@ -46,19 +52,11 @@
     },
     {
       "scope": "controls",
-      "reason": "The selected METPO definition does not establish an assay-specific positive/negative control protocol."
+      "reason": "A complete variant-specific control specification has not been curated into this concept record; consult the cited method."
     },
     {
       "scope": "protocol_parameters",
-      "reason": "Reagent concentrations, incubation conditions, decision thresholds and performance characteristics require a separately sourced operational protocol."
-    },
-    {
-      "scope": "method",
-      "reason": "The selected definition identifies the biological transformation but does not specify an operational detection method."
-    },
-    {
-      "scope": "measurement",
-      "reason": "Detection chemistry, response scale and a positive/negative decision rule are not established by the selected definition."
+      "reason": "The graph supplies detection chemistry, not a complete operational protocol with all reagent, timing and performance parameters."
     }
   ],
   "curation_history": [
@@ -68,6 +66,137 @@
       "action": "CREATE",
       "summary": "Curate initial sourced assay concept or scoped operational assay",
       "history_file": "history/records/voges-proskauer-test/2026-11-09T023833Z-assay-stream-c-3f6983.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T08:34:36Z",
+      "curator": "codex-assay-causal",
+      "action": "EDIT",
+      "summary": "Add evidence-backed causal measurement graph",
+      "history_file": "history/records/voges-proskauer-test/2026-12-10T083436Z-codex-assay-causal-62be5a.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T08:42:44Z",
+      "curator": "codex-assay-causal",
+      "action": "EDIT",
+      "summary": "Correct protocol evidence locator coverage after independent review",
+      "history_file": "history/records/voges-proskauer-test/2026-12-10T084244Z-codex-assay-causal-ad0cb1.yaml"
     }
-  ]
+  ],
+  "causal_graph": {
+    "scope": "Barritt-modified VP detection of acetoin from glucose fermentation; reagent chemistry is distinct from bacterial metabolism.",
+    "nodes": [
+      {
+        "node_id": "fermentation",
+        "label": "Glucose fermentation through the butanediol pathway",
+        "kind": "PROCESS"
+      },
+      {
+        "node_id": "acetoin",
+        "label": "Acetoin intermediate in the culture",
+        "kind": "MATERIAL"
+      },
+      {
+        "node_id": "diacetyl",
+        "label": "Diacetyl formed during the detection reaction",
+        "kind": "MATERIAL"
+      },
+      {
+        "node_id": "red",
+        "label": "Pink/red VP product",
+        "kind": "READOUT"
+      }
+    ],
+    "edges": [
+      {
+        "edge_id": "acetoin_generation",
+        "source": "fermentation",
+        "target": "acetoin",
+        "relation": "PRODUCES",
+        "mechanism": "The pathway forms acetoin as an intermediate.",
+        "conditions": "Culture conditions permit acetoin production and retention.",
+        "evidence": [
+          {
+            "reference": "https://asm.org/getmedia/40946f85-9357-4563-aa8a-994427efa825/methyl-red-and-voges-proskauer-test-protocols.pdf",
+            "title": "McDevitt (2009), Methyl Red and Voges-Proskauer Test Protocols, American Society for Microbiology",
+            "claim": "The VP theory identifies acetoin as the detected intermediate.",
+            "locator": "pdf:page=2-6;section=Theory and MR/VP interpretation"
+          }
+        ]
+      },
+      {
+        "edge_id": "acetoin_oxidation",
+        "source": "acetoin",
+        "target": "diacetyl",
+        "relation": "CAUSES",
+        "mechanism": "Acetoin is oxidized to diacetyl during reagent development.",
+        "conditions": "Oxygen and alkali are supplied in the Barritt detection reaction.",
+        "evidence": [
+          {
+            "reference": "https://asm.org/getmedia/40946f85-9357-4563-aa8a-994427efa825/methyl-red-and-voges-proskauer-test-protocols.pdf",
+            "title": "McDevitt (2009), Methyl Red and Voges-Proskauer Test Protocols, American Society for Microbiology",
+            "claim": "VP detection requires oxidation of acetoin to diacetyl.",
+            "locator": "pdf:page=2-6;section=Theory and MR/VP interpretation"
+          }
+        ]
+      },
+      {
+        "edge_id": "chromogen_generation",
+        "source": "diacetyl",
+        "target": "red",
+        "relation": "DETECTED_AS",
+        "mechanism": "Diacetyl reacts with guanidine groups from peptone to form the coloured product.",
+        "conditions": "Peptone guanidine compounds and Barritt reagents are present; alpha-naphthol intensifies colour.",
+        "evidence": [
+          {
+            "reference": "https://asm.org/getmedia/40946f85-9357-4563-aa8a-994427efa825/methyl-red-and-voges-proskauer-test-protocols.pdf",
+            "title": "McDevitt (2009), Methyl Red and Voges-Proskauer Test Protocols, American Society for Microbiology",
+            "claim": "Diacetyl reaction with peptone guanidine groups produces the VP colour.",
+            "locator": "pdf:page=2-6;section=Theory and MR/VP interpretation"
+          }
+        ]
+      }
+    ],
+    "limitations": [
+      "The assay detects acetoin indirectly; it is not a direct measurement of 2,3-butanediol.",
+      "Incubation, aeration and reading time matter; late reagent colour may mislead."
+    ]
+  },
+  "method": {
+    "summary": "Barritt-modified VP detection of acetoin from glucose fermentation; reagent chemistry is distinct from bacterial metabolism.",
+    "evidence": [
+      {
+        "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+        "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+        "claim": "The pinned node is the named assay parent, distinct from its positive and negative outcome classes.",
+        "locator": "/graphs/0/nodes/1406",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://asm.org/getmedia/40946f85-9357-4563-aa8a-994427efa825/methyl-red-and-voges-proskauer-test-protocols.pdf",
+        "title": "McDevitt (2009), Methyl Red and Voges-Proskauer Test Protocols, American Society for Microbiology",
+        "claim": "The protocol describes the biological endpoint and the selected detection chemistry.",
+        "locator": "pdf:page=2-6;section=Theory and MR/VP interpretation"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Glucose fermentation through the butanediol pathway",
+    "readout": "Pink/red VP product",
+    "interpretation": "The cited detection variant explains the graph; complete operational parameters remain outside this concept record. No organism outcome is asserted.",
+    "evidence": [
+      {
+        "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+        "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+        "claim": "The pinned node is the named assay parent, distinct from its positive and negative outcome classes.",
+        "locator": "/graphs/0/nodes/1406",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://asm.org/getmedia/40946f85-9357-4563-aa8a-994427efa825/methyl-red-and-voges-proskauer-test-protocols.pdf",
+        "title": "McDevitt (2009), Methyl Red and Voges-Proskauer Test Protocols, American Society for Microbiology",
+        "claim": "The protocol describes the biological endpoint and the selected detection chemistry.",
+        "locator": "pdf:page=2-6;section=Theory and MR/VP interpretation"
+      }
+    ]
+  }
 }

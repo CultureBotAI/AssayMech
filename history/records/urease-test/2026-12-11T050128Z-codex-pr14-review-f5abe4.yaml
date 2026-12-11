@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/urease-test.yaml",
+    "slug": "urease-test"
+  },
+  "session": {
+    "id": "2026-12-11T050128Z-codex-pr14-review-f5abe4",
+    "timestamp": "2026-12-11T05:01:28Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-pr14-review",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Restore the working ASM urease citation",
+      "details": "Verified the Brink 2010 publisher PDF, pages 1–4, for urease hydrolysis, the pH indicator response and the medium-specific interpretation. Replaced the expired URL on all six evidence items."
+    }
+  ]
+}

@@ -136,6 +136,78 @@
       "action": "CREATE",
       "summary": "Curate initial sourced assay concept or scoped operational assay",
       "history_file": "history/records/fusarium-intracellular-bi-tem-eds/2026-11-09T023832Z-assay-stream-c-a2281d.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T08:33:10Z",
+      "curator": "codex-assay-causal",
+      "action": "EDIT",
+      "summary": "Add evidence-backed causal measurement graph",
+      "history_file": "history/records/fusarium-intracellular-bi-tem-eds/2026-12-10T083310Z-codex-assay-causal-bfa442.yaml"
     }
-  ]
+  ],
+  "causal_graph": {
+    "scope": "TEM-guided EDS of washed, sectioned Fusarium sp. BI biomass from the 96-hour Bi-subsalicylate versus salicylate comparison in Dodge and Wackett.",
+    "nodes": [
+      {
+        "node_id": "preparation",
+        "label": "Preparation of washed biomass as ultrathin sections",
+        "kind": "PROCESS"
+      },
+      {
+        "node_id": "region",
+        "label": "Bi-bearing intracellular region retained in the prepared section",
+        "kind": "MATERIAL"
+      },
+      {
+        "node_id": "spectrum",
+        "label": "Bi elemental signal in the TEM-targeted EDS spectrum",
+        "kind": "READOUT"
+      }
+    ],
+    "edges": [
+      {
+        "edge_id": "section_preparation",
+        "source": "preparation",
+        "target": "region",
+        "relation": "PRODUCES",
+        "mechanism": "Fixation, embedding and sectioning produce thin sections exposing retained intracellular regions for analysis.",
+        "conditions": "Bi-containing biomass is washed and prepared as in the primary method; granule retention through preparation is not guaranteed.",
+        "evidence": [
+          {
+            "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC546758/",
+            "title": "Dodge and Wackett (2005), Metabolism of Bismuth Subsalicylate and Intracellular Accumulation of Bismuth by Fusarium sp. Strain BI",
+            "claim": "The electron microscopy method prepares washed biomass as approximately 60 nm sections.",
+            "locator": "html:#sec7"
+          },
+          {
+            "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC546758/",
+            "title": "Dodge and Wackett (2005), Metabolism of Bismuth Subsalicylate and Intracellular Accumulation of Bismuth by Fusarium sp. Strain BI",
+            "claim": "The localization results describe retained intracellular granules and apparent granule loss from some sections.",
+            "locator": "html:#sec15"
+          }
+        ]
+      },
+      {
+        "edge_id": "elemental_detection",
+        "source": "region",
+        "target": "spectrum",
+        "relation": "DETECTED_AS",
+        "mechanism": "EDS interrogation of the TEM-selected region yields the local Bi elemental signal.",
+        "conditions": "Compare intracellular regions with surrounding material and identically prepared salicylate-grown controls; the beam is wider than a granule.",
+        "evidence": [
+          {
+            "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC546758/",
+            "title": "Dodge and Wackett (2005), Metabolism of Bismuth Subsalicylate and Intracellular Accumulation of Bismuth by Fusarium sp. Strain BI",
+            "claim": "EDS detects Bi in the selected intracellular regions; the source describes beam overlap and salicylate controls.",
+            "locator": "html:#sec15"
+          }
+        ]
+      }
+    ],
+    "limitations": [
+      "This is the causal measurement path for retained Bi, not an asserted cellular import or polyphosphate-binding mechanism.",
+      "TEM electron density is not Bi-specific: salicylate control granules also appear electron-dense.",
+      "Beam overlap prevents attributing every spectral component to the granule; this is not total uptake, oxidation-state or molecular-species quantification."
+    ]
+  }
 }

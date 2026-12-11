@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/bacteriochlorophyll-carotenoid-hplc-pigment-assay.yaml",
+    "slug": "bacteriochlorophyll-carotenoid-hplc-pigment-assay"
+  },
+  "session": {
+    "id": "2026-12-11T035411Z-codex-assay-causal-graphs-45b331",
+    "timestamp": "2026-12-11T03:54:11Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-assay-causal-graphs",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add source-supported pigment extraction and HPLC-DAD causal graph",
+      "details": "Inspected Chen and Hunter 2023 original JATS XML, DOI 10.1021/acssynbio.3c00237, sections 4.3 and 2.2 and Figures 3 and 5; verified METPO produces at pinned node 1522. Added extraction, separation and optical detection edges with conditions and evidence. Preserved the reviewed assay, previous history, standard-based interpretation and unresolved quantitative calibration; no biosynthetic flux or photosynthetic function is inferred."
+    }
+  ]
+}

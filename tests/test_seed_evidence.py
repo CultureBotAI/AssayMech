@@ -16,7 +16,7 @@ def seed_inputs():
 
 
 def test_actual_seed(seed_inputs):
-    assert audit(*seed_inputs) == dict(records=10, metpo_role_rows=22, sources=10, cmm_links=4)
+    assert audit(*seed_inputs) == dict(records=10, metpo_role_rows=22, sources=15, cmm_links=4)
 
 
 @pytest.mark.parametrize("term_id", ["METPO:1007083", "METPO:1000697"])
@@ -92,6 +92,22 @@ def test_noncanonical_pointer_rejected_even_if_key_retained(index):
     locator = "/graphs/0/nodes/" + index
     with pytest.raises(ValueError, match="canonical"):
         locator_value({"locators": {locator: {"id": "exists"}}}, locator)
+
+
+def test_precise_pdf_locator_is_bound_to_retained_projection():
+    locator = "pdf:page=1-2;section=Theory"
+    projection = {"locators": {locator: {"facts": ["Synthetic fixture"]}}}
+    assert locator_value(projection, locator) == projection["locators"][locator]
+    with pytest.raises(ValueError, match="not retained"):
+        locator_value(projection, "pdf:page=3;section=Theory")
+    with pytest.raises(ValueError, match="unsupported"):
+        locator_value({"locators": {"pdf:page=0;section=Theory": {}}}, "pdf:page=0;section=Theory")
+
+
+@pytest.mark.parametrize("locator", ["pdf:page=9-2;section=Theory", "pdf:page=2;section=  "])
+def test_invalid_retained_pdf_locator(locator):
+    with pytest.raises(ValueError, match="invalid PDF locator"):
+        locator_value({"locators": {locator: "section"}}, locator)
 
 
 def test_cmm_bibliography_must_match_primary_identity(seed_inputs):
@@ -206,6 +222,27 @@ def test_pigment_evidence_rejects_an_undeclared_study(seed_inputs, field):
     part["evidence"].append(deepcopy(unrelated))
     with pytest.raises(ValueError, match="cites an undeclared study"):
         audit(*seed_inputs)
+
+
+def test_operational_causal_edge_rejects_an_undeclared_study(seed_inputs):
+    records = {record["id"]: record for record in seed_inputs[0]}
+    ax17 = records["AssayMech:ax17-extracted-feii-ferrozine"]
+    unrelated = records["AssayMech:nd-bioleaching-icp-ms"]["measurement"]["evidence"][0]
+    ax17["causal_graph"]["edges"][0]["evidence"] = [deepcopy(unrelated)]
+    with pytest.raises(ValueError, match="causal edge cites an undeclared study"):
+        audit(*seed_inputs)
+
+
+def test_declared_secondary_study_can_be_used_only_by_causal_edge(seed_inputs):
+    # Binding-only fixture; declaring a source here is not scientific support.
+    records = {record["id"]: record for record in seed_inputs[0]}
+    ax17 = records["AssayMech:ax17-extracted-feii-ferrozine"]
+    secondary = records["AssayMech:nd-bioleaching-icp-ms"]["measurement"]["evidence"][0]
+    binding = next(item for item in seed_inputs[4]["operational_bindings"]
+                   if item["record_id"] == ax17["id"])
+    binding["secondary_references"] = [secondary["reference"]]
+    ax17["causal_graph"]["edges"][0]["evidence"] = [deepcopy(secondary)]
+    assert audit(*seed_inputs)["records"] == 10
 
 
 def test_pigment_gap_cannot_leave_stale_inventory_membership(seed_inputs):

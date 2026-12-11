@@ -13,6 +13,20 @@ imports:
   - mech_shared
   - history
 enums:
+  AssayCausalNodeKind:
+    permissible_values:
+      PROCESS:
+      MATERIAL:
+      STATE:
+      READOUT:
+  AssayCausalRelation:
+    permissible_values:
+      PRODUCES:
+        description: The source process generates the target material or state under the edge conditions.
+      CAUSES:
+        description: The source brings about the target under the stated conditions; not mere association.
+      DETECTED_AS:
+        description: Physical or chemical signal generation from the source yields the target readout; not reverse inference.
   AssayCategory:
     permissible_values:
       MICROBIAL_CHARACTERIZATION:
@@ -99,6 +113,10 @@ classes:
         range: AssayControl
         multivalued: true
         inlined_as_list: true
+      causal_graph:
+        description: Evidence-backed assay signal generation, scoped to the method variant; never an organism result.
+        range: AssayCausalGraph
+        inlined: true
       related_records:
         range: AssayCrossCorpusLink
         multivalued: true
@@ -127,6 +145,64 @@ classes:
         required: true
       source_license:
         description: Licence verified for the cited source; omit if not established.
+  AssayCausalGraph:
+    description: A connected, directed acyclic explanation of how an assay endpoint generates a readout. Every node must lead to a readout; every edge requires evidence and conditions.
+    attributes:
+      scope:
+        required: true
+      nodes:
+        range: AssayCausalNode
+        required: true
+        multivalued: true
+        minimum_cardinality: 2
+        inlined_as_list: true
+      edges:
+        range: AssayCausalEdge
+        required: true
+        multivalued: true
+        minimum_cardinality: 1
+        inlined_as_list: true
+      limitations:
+        required: true
+        multivalued: true
+        minimum_cardinality: 1
+  AssayCausalNode:
+    attributes:
+      node_id:
+        required: true
+        # A negative lookahead for any character enforces the absolute end, including final LF.
+        pattern: '^[a-z][a-z0-9_]*(?![\s\S])'
+      label:
+        required: true
+      kind:
+        range: AssayCausalNodeKind
+        required: true
+  AssayCausalEdge:
+    attributes:
+      edge_id:
+        required: true
+        pattern: '^[a-z][a-z0-9_]*(?![\s\S])'
+      source:
+        description: Local node_id of the cause, not a bibliographic source.
+        required: true
+      target:
+        description: Local node_id of the effect.
+        required: true
+      relation:
+        range: AssayCausalRelation
+        required: true
+      mechanism:
+        description: The supported causal claim, including the signal-generating step for detection edges.
+        required: true
+      conditions:
+        description: Conditions on this edge; no universal sufficiency is asserted.
+        required: true
+      evidence:
+        range: EvidenceItem
+        required: true
+        multivalued: true
+        minimum_cardinality: 1
+        inlined_as_list: true
   OntologyGrounding:
     description: A versioned METPO entity with an explicit relationship to the assay.
     attributes:

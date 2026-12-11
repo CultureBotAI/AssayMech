@@ -36,7 +36,8 @@
     "xml:#sec4.3": {
       "section_title": "Pigment Extraction and Analysis by HPLC",
       "facts": [
-        "HEPES-washed pellets were ground in excess 7:2 (v/v) acetone:methanol, chilled 10 min on ice, centrifuged 16,000 x g (5 min, 4 °C), and separated on an Agilent 1260 HPLC-DAD (Luna C18(2), 40 °C, 1 mL/min, 14-min linear gradient followed by a 23-min hold) monitored at 440, 665, and 770 nm against authentic standards."
+        "HEPES-washed pellets were ground in excess 7:2 (v/v) acetone:methanol, chilled 10 min on ice, centrifuged 16,000 x g (5 min, 4 °C), and separated on an Agilent 1260 HPLC-DAD (Luna C18(2), 40 °C, 1 mL/min, 14-min linear gradient followed by a 23-min hold) monitored at 440, 665, and 770 nm against authentic standards.",
+        "The retained supernatant contains extracted pigments and is analyzed immediately or vacuum-dried for storage; a fresh or reconstituted pigment solution is loaded for HPLC-DAD analysis."
       ]
     },
     "xml:#fig2": {
@@ -48,13 +49,15 @@
     "xml:#fig3": {
       "section_title": "Figure 3",
       "facts": [
-        "The control chromatogram lacks the peaks assigned to the two bacteriochlorophyll forms in the test strains."
+        "The control chromatogram lacks the peaks assigned to the two bacteriochlorophyll forms in the test strains.",
+        "GG-BChl a and BChl a share an absorbance spectrum; their assignments also use different retention times and authentic standards."
       ]
     },
     "xml:#fig5": {
       "section_title": "Figure 5",
       "facts": [
-        "In panels A–C, the empty-vector traces lack peaks matching the target chlorophyll, bacteriochlorophyll and carotenoid standards."
+        "In panels A–C, the empty-vector traces lack peaks matching the target chlorophyll, bacteriochlorophyll and carotenoid standards.",
+        "Elution is monitored at 440, 665 and 770 nm; pigment identities use retention times and absorbance spectra compared with standards."
       ]
     }
   }

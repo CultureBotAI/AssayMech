@@ -47,6 +47,10 @@ def test_complete_deterministic_catalogue_and_source_downloads(built):
         assert record["id"] in detail
         for link in record.get("related_records", []):
             assert link["source_version"] in detail and link["target_locator"] in detail
+        for edge in record.get("causal_graph", {}).get("edges", []):
+            assert f'id="causal-edge-{edge["edge_id"]}"' in detail
+            assert f'href="#causal-node-{edge["target"]}"' in detail
+            assert edge["evidence"][0]["locator"] in detail
     build(root)
     assert bytes_tree(output) == first
 

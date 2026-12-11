@@ -17,6 +17,12 @@
       "claim": "The selected class defines the named assay; its identity alone is not an organism-level positive or negative result.",
       "locator": "/graphs/0/nodes/1403",
       "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://asm.org/getmedia/40946f85-9357-4563-aa8a-994427efa825/methyl-red-and-voges-proskauer-test-protocols.pdf",
+      "title": "McDevitt (2009), Methyl Red and Voges-Proskauer Test Protocols, American Society for Microbiology",
+      "claim": "The named assay has the scoped detection mechanism represented in the graph.",
+      "locator": "pdf:page=2-6;section=Theory and MR/VP interpretation"
     }
   ],
   "ontology_groundings": [
@@ -46,19 +52,11 @@
     },
     {
       "scope": "controls",
-      "reason": "The selected METPO definition does not establish an assay-specific positive/negative control protocol."
+      "reason": "A complete variant-specific control specification has not been curated into this concept record; consult the cited method."
     },
     {
       "scope": "protocol_parameters",
-      "reason": "Reagent concentrations, incubation conditions, decision thresholds and performance characteristics require a separately sourced operational protocol."
-    },
-    {
-      "scope": "method",
-      "reason": "The selected definition identifies the biological transformation but does not specify an operational detection method."
-    },
-    {
-      "scope": "measurement",
-      "reason": "Detection chemistry, response scale and a positive/negative decision rule are not established by the selected definition."
+      "reason": "The graph supplies detection chemistry, not a complete operational protocol with all reagent, timing and performance parameters."
     }
   ],
   "curation_history": [
@@ -68,6 +66,137 @@
       "action": "CREATE",
       "summary": "Curate initial sourced assay concept or scoped operational assay",
       "history_file": "history/records/methyl-red-test/2026-11-09T023832Z-assay-stream-c-2cb5df.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T08:33:34Z",
+      "curator": "codex-assay-causal",
+      "action": "EDIT",
+      "summary": "Add evidence-backed causal measurement graph",
+      "history_file": "history/records/methyl-red-test/2026-12-10T083334Z-codex-assay-causal-4e03c7.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T08:42:19Z",
+      "curator": "codex-assay-causal",
+      "action": "EDIT",
+      "summary": "Correct protocol evidence locator coverage after independent review",
+      "history_file": "history/records/methyl-red-test/2026-12-10T084219Z-codex-assay-causal-663b8f.yaml"
     }
-  ]
+  ],
+  "causal_graph": {
+    "scope": "Methyl-red indicator response following mixed-acid glucose fermentation in buffered MR-VP medium; a concept, not an organism assignment.",
+    "nodes": [
+      {
+        "node_id": "fermentation",
+        "label": "Mixed-acid glucose fermentation",
+        "kind": "PROCESS"
+      },
+      {
+        "node_id": "acids",
+        "label": "Accumulated acidic fermentation products",
+        "kind": "MATERIAL"
+      },
+      {
+        "node_id": "low_ph",
+        "label": "Sufficiently acidic culture medium",
+        "kind": "STATE"
+      },
+      {
+        "node_id": "red",
+        "label": "Red methyl-red response",
+        "kind": "READOUT"
+      }
+    ],
+    "edges": [
+      {
+        "edge_id": "acid_generation",
+        "source": "fermentation",
+        "target": "acids",
+        "relation": "PRODUCES",
+        "mechanism": "Glucose fermentation through the mixed-acid pathway generates acidic products.",
+        "conditions": "Growth and glucose metabolism in the selected medium.",
+        "evidence": [
+          {
+            "reference": "https://asm.org/getmedia/40946f85-9357-4563-aa8a-994427efa825/methyl-red-and-voges-proskauer-test-protocols.pdf",
+            "title": "McDevitt (2009), Methyl Red and Voges-Proskauer Test Protocols, American Society for Microbiology",
+            "claim": "The MR theory describes acid generation from glucose fermentation.",
+            "locator": "pdf:page=2-6;section=Theory and MR/VP interpretation"
+          }
+        ]
+      },
+      {
+        "edge_id": "acidification",
+        "source": "acids",
+        "target": "low_ph",
+        "relation": "CAUSES",
+        "mechanism": "Accumulation of acids lowers the medium pH.",
+        "conditions": "Acid accumulation exceeds the buffering effect under the selected incubation conditions.",
+        "evidence": [
+          {
+            "reference": "https://asm.org/getmedia/40946f85-9357-4563-aa8a-994427efa825/methyl-red-and-voges-proskauer-test-protocols.pdf",
+            "title": "McDevitt (2009), Methyl Red and Voges-Proskauer Test Protocols, American Society for Microbiology",
+            "claim": "Mixed-acid products decrease the culture pH.",
+            "locator": "pdf:page=2-6;section=Theory and MR/VP interpretation"
+          }
+        ]
+      },
+      {
+        "edge_id": "indicator_response",
+        "source": "low_ph",
+        "target": "red",
+        "relation": "DETECTED_AS",
+        "mechanism": "Acidic pH causes added methyl red to display its red response.",
+        "conditions": "Indicator addition and reading as specified by the selected method.",
+        "evidence": [
+          {
+            "reference": "https://asm.org/getmedia/40946f85-9357-4563-aa8a-994427efa825/methyl-red-and-voges-proskauer-test-protocols.pdf",
+            "title": "McDevitt (2009), Methyl Red and Voges-Proskauer Test Protocols, American Society for Microbiology",
+            "claim": "The MR response is an indicator of sufficiently acidic medium.",
+            "locator": "pdf:page=2-6;section=Theory and MR/VP interpretation"
+          }
+        ]
+      }
+    ],
+    "limitations": [
+      "This endpoint does not identify individual fermentation acids or quantify their production rate.",
+      "Incubation and medium composition affect the result; MR and VP are not required to be opposite."
+    ]
+  },
+  "method": {
+    "summary": "Methyl-red indicator response following mixed-acid glucose fermentation in buffered MR-VP medium; a concept, not an organism assignment.",
+    "evidence": [
+      {
+        "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+        "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+        "claim": "The pinned node is the named assay parent, distinct from its positive and negative outcome classes.",
+        "locator": "/graphs/0/nodes/1403",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://asm.org/getmedia/40946f85-9357-4563-aa8a-994427efa825/methyl-red-and-voges-proskauer-test-protocols.pdf",
+        "title": "McDevitt (2009), Methyl Red and Voges-Proskauer Test Protocols, American Society for Microbiology",
+        "claim": "The protocol describes the biological endpoint and the selected detection chemistry.",
+        "locator": "pdf:page=2-6;section=Theory and MR/VP interpretation"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Mixed-acid glucose fermentation",
+    "readout": "Red methyl-red response",
+    "interpretation": "The cited detection variant explains the graph; complete operational parameters remain outside this concept record. No organism outcome is asserted.",
+    "evidence": [
+      {
+        "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+        "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+        "claim": "The pinned node is the named assay parent, distinct from its positive and negative outcome classes.",
+        "locator": "/graphs/0/nodes/1403",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://asm.org/getmedia/40946f85-9357-4563-aa8a-994427efa825/methyl-red-and-voges-proskauer-test-protocols.pdf",
+        "title": "McDevitt (2009), Methyl Red and Voges-Proskauer Test Protocols, American Society for Microbiology",
+        "claim": "The protocol describes the biological endpoint and the selected detection chemistry.",
+        "locator": "pdf:page=2-6;section=Theory and MR/VP interpretation"
+      }
+    ]
+  }
 }

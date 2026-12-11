@@ -91,7 +91,7 @@ Both pigment snapshots carry the same ontology groundings.
 URLs, immutable repository pins, projection hashes and rights provenance.
 `curation/sources/` contains compact selected-source projections. METPO and CMM
 objects preserve source fields; article projections are explicitly curator
-paraphrases with HTML, JATS XML section and figure, or worksheet locators. Full articles
+paraphrases with HTML, JATS XML section and figure, PDF page/section, or worksheet locators. Full articles
 and the original workbook remain in durable private research state outside this
 repository. Their digests make the reviewed input explicit; projection hashes
 check local integrity, not remote authenticity.
@@ -99,7 +99,8 @@ check local integrity, not remote authenticity.
 `just audit-seed` runs offline. It checks the reviewed initial identity set,
 source roles, per-field ontology-concept identity binding, exact target evidence
 binding, CMM bibliography-to-primary-
-study correspondence, source licences, selected study scopes and source
+study correspondence, source licences, selected study scopes (including operational
+causal-edge evidence) and source
 projection hashes. It rejects real outcome/phenotype classes used as assay
 identity, unrelated valid study citations, substituted CMM targets and
 noncanonical JSON Pointer indices. It does not prove that prose is scientifically

@@ -110,6 +110,61 @@
       "projection_sha256": "04c71e3ebe2a26f3fde9a06e7412a48cefac17efd5a525a7d6acbd96f4f9d5e1"
     },
     {
+      "source_id": "asm-catalase",
+      "reference": "https://asm.org/getContentAsset/f641969c-db2b-4cf3-8c7d-6ada429a9f79/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/Catalase-Test-Protocol.pdf?language=en-US",
+      "access_date": "2026-12-10",
+      "original_sha256": "04ba7b44253b064c1c8eac9a796940af4aafe01a464f6036dfb409a2e76e1951",
+      "original_bytes": 702364,
+      "projection": "curation/sources/asm-catalase.json",
+      "projection_kind": "Curator paraphrases with PDF page and section locators",
+      "rights_note": "Copyright American Society for Microbiology, 2016. No CC licence established; citation and factual paraphrase only.",
+      "projection_sha256": "ecde7466d90368297d0d0d0a3b5588de4d790adba1e7deaa74a9d419e8e64511"
+    },
+    {
+      "source_id": "asm-oxidase",
+      "reference": "https://asm.org/ASM/media/protocol-images/Oxidase-Test-Protocol.pdf?ext=.pdf",
+      "access_date": "2026-12-10",
+      "original_sha256": "046e88e69e99713c370e98beddd0fedce2e89a4c44de8f1241879e7e42ddd96f",
+      "original_bytes": 380894,
+      "projection": "curation/sources/asm-oxidase.json",
+      "projection_kind": "Curator paraphrases with PDF page and section locators",
+      "rights_note": "Copyright American Society for Microbiology, 2016. No CC licence established; citation and factual paraphrase only.",
+      "projection_sha256": "3ba40126ce1a1cf2a61e6c0f12147e129e622f4f80ddef128c2e1ef6fd0d1b2b"
+    },
+    {
+      "source_id": "asm-indole",
+      "reference": "https://asm.org/getContentAsset/e2c55ea1-d5c0-43e1-bfaf-66d2715c1e21/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/Indole-Test-Protocol.pdf?language=en-US",
+      "access_date": "2026-12-10",
+      "original_sha256": "277abec5a5552fcbb8bb35c6382eb5bd043ee89614f92da116e925876722b56b",
+      "original_bytes": 244142,
+      "projection": "curation/sources/asm-indole.json",
+      "projection_kind": "Curator paraphrases with PDF page and section locators",
+      "rights_note": "Copyright American Society for Microbiology, 2016. No CC licence established; citation and factual paraphrase only.",
+      "projection_sha256": "747c794c399cfb6e34e054295b1e50e6ecb9ae93d881ae450ffe7ad975672b2e"
+    },
+    {
+      "source_id": "asm-urease",
+      "reference": "https://asm.org/getcontentasset/52f3914a-878d-473b-bbdf-9d914f0cd940/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/urease-test-protocol.pdf",
+      "access_date": "2026-12-11",
+      "original_sha256": "a2df3840c8eebbc3798149599d398ba3a64d6229975f0d9be396fa2ad7cd3520",
+      "original_bytes": 281852,
+      "projection": "curation/sources/asm-urease.json",
+      "projection_kind": "Curator paraphrases with PDF page and section locators",
+      "rights_note": "Copyright American Society for Microbiology, 2016. No CC licence established; citation and factual paraphrase only.",
+      "projection_sha256": "8647daa0ca11ff8a495a0caa58dc85c5ab707661579c954c3ec67be0d956936f"
+    },
+    {
+      "source_id": "asm-mrvp",
+      "reference": "https://asm.org/getmedia/40946f85-9357-4563-aa8a-994427efa825/methyl-red-and-voges-proskauer-test-protocols.pdf",
+      "access_date": "2026-12-10",
+      "original_sha256": "da2cdb7fcabc748c944d3851382972ed028f86e8860b5e477eb2d39c243077b0",
+      "original_bytes": 304885,
+      "projection": "curation/sources/asm-mrvp.json",
+      "projection_kind": "Curator paraphrases with PDF page and section locators",
+      "rights_note": "Copyright American Society for Microbiology, 2016. No CC licence established; citation and factual paraphrase only.",
+      "projection_sha256": "2ff3151092d2f382c29f82e211c67af215ed7a608c9bfc44d9e843825ee4acc6"
+    },
+    {
       "source_id": "chen-2023-pmc10443036",
       "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10443036/",
       "pmcid": "PMC10443036",
@@ -118,7 +173,7 @@
       "original_bytes": 96937,
       "projection": "curation/sources/chen-2023-pmc10443036.json",
       "projection_kind": "curator paraphrases at JATS XML section and figure locators",
-      "projection_sha256": "3092af697d31f47b4a822d86877f9439da32ad498d075264d0eb9b3c84219b19",
+      "projection_sha256": "1650387d29ff1cb346a45a763b1a6887bd88dc4f2f0397e5698040805d6b425e",
       "source_license": "CC-BY-4.0",
       "access_date": "2026-12-10"
     }

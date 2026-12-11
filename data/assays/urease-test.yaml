@@ -17,6 +17,12 @@
       "claim": "The selected class defines the named assay; its identity alone is not an organism-level positive or negative result.",
       "locator": "/graphs/0/nodes/1442",
       "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://asm.org/getcontentasset/52f3914a-878d-473b-bbdf-9d914f0cd940/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/urease-test-protocol.pdf",
+      "title": "Brink (2010), Urease Test Protocol, American Society for Microbiology",
+      "claim": "The named assay has the scoped detection mechanism represented in the graph.",
+      "locator": "pdf:page=1-4;section=Theory and Christensen agar protocol"
     }
   ],
   "ontology_groundings": [
@@ -46,36 +52,48 @@
     },
     {
       "scope": "controls",
-      "reason": "The selected METPO definition does not establish an assay-specific positive/negative control protocol."
+      "reason": "A complete variant-specific control specification has not been curated into this concept record; consult the cited method."
     },
     {
       "scope": "protocol_parameters",
-      "reason": "Reagent concentrations, incubation conditions, decision thresholds and performance characteristics require a separately sourced operational protocol."
+      "reason": "The graph supplies detection chemistry, not a complete operational protocol with all reagent, timing and performance parameters."
     }
   ],
   "method": {
-    "summary": "Observe urea hydrolysis, typically through a pH-indicator colour change.",
+    "summary": "Urea/phenol-red detection principle, illustrated by Christensen urea agar; not an interchangeable specification for Stuart broth.",
     "evidence": [
       {
         "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
         "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
-        "claim": "The selected class defines the named assay; its identity alone is not an organism-level positive or negative result.",
+        "claim": "The pinned node is the named assay parent, distinct from its positive and negative outcome classes.",
         "locator": "/graphs/0/nodes/1442",
         "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://asm.org/getcontentasset/52f3914a-878d-473b-bbdf-9d914f0cd940/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/urease-test-protocol.pdf",
+        "title": "Brink (2010), Urease Test Protocol, American Society for Microbiology",
+        "claim": "The protocol describes the biological endpoint and the selected detection chemistry.",
+        "locator": "pdf:page=1-4;section=Theory and Christensen agar protocol"
       }
     ]
   },
   "measurement": {
-    "target": "Urea hydrolysis attributable to urease activity",
-    "readout": "Qualitative evidence of urea hydrolysis, typically an indicator colour change.",
-    "interpretation": "A response must be interpreted under a separately specified protocol and controls; this record assigns no outcome to an organism.",
+    "target": "Urease-catalyzed urea hydrolysis",
+    "readout": "Pink phenol-red response",
+    "interpretation": "The cited detection variant explains the graph; complete operational parameters remain outside this concept record. No organism outcome is asserted.",
     "evidence": [
       {
         "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
         "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
-        "claim": "The selected class defines the named assay; its identity alone is not an organism-level positive or negative result.",
+        "claim": "The pinned node is the named assay parent, distinct from its positive and negative outcome classes.",
         "locator": "/graphs/0/nodes/1442",
         "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://asm.org/getcontentasset/52f3914a-878d-473b-bbdf-9d914f0cd940/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/urease-test-protocol.pdf",
+        "title": "Brink (2010), Urease Test Protocol, American Society for Microbiology",
+        "claim": "The protocol describes the biological endpoint and the selected detection chemistry.",
+        "locator": "pdf:page=1-4;section=Theory and Christensen agar protocol"
       }
     ]
   },
@@ -86,6 +104,99 @@
       "action": "CREATE",
       "summary": "Curate initial sourced assay concept or scoped operational assay",
       "history_file": "history/records/urease-test/2026-11-09T023832Z-assay-stream-c-0fe536.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T08:34:17Z",
+      "curator": "codex-assay-causal",
+      "action": "EDIT",
+      "summary": "Add evidence-backed causal measurement graph",
+      "history_file": "history/records/urease-test/2026-12-10T083417Z-codex-assay-causal-7aa166.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T05:01:28Z",
+      "curator": "codex-pr14-review",
+      "action": "EDIT",
+      "summary": "Restore the working ASM urease citation",
+      "history_file": "history/records/urease-test/2026-12-11T050128Z-codex-pr14-review-f5abe4.yaml"
     }
-  ]
+  ],
+  "causal_graph": {
+    "scope": "Urea/phenol-red detection principle, illustrated by Christensen urea agar; not an interchangeable specification for Stuart broth.",
+    "nodes": [
+      {
+        "node_id": "hydrolysis",
+        "label": "Urease-catalyzed urea hydrolysis",
+        "kind": "PROCESS"
+      },
+      {
+        "node_id": "ammonia",
+        "label": "Ammonia generated in the medium",
+        "kind": "MATERIAL"
+      },
+      {
+        "node_id": "alkalinity",
+        "label": "Increased medium pH",
+        "kind": "STATE"
+      },
+      {
+        "node_id": "pink",
+        "label": "Pink phenol-red response",
+        "kind": "READOUT"
+      }
+    ],
+    "edges": [
+      {
+        "edge_id": "ammonia_generation",
+        "source": "hydrolysis",
+        "target": "ammonia",
+        "relation": "PRODUCES",
+        "mechanism": "Urease hydrolysis releases ammonia and carbon dioxide.",
+        "conditions": "Urea, water and active urease are present.",
+        "evidence": [
+          {
+            "reference": "https://asm.org/getcontentasset/52f3914a-878d-473b-bbdf-9d914f0cd940/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/urease-test-protocol.pdf",
+            "title": "Brink (2010), Urease Test Protocol, American Society for Microbiology",
+            "claim": "Urease hydrolysis generates ammonia.",
+            "locator": "pdf:page=1-4;section=Theory and Christensen agar protocol"
+          }
+        ]
+      },
+      {
+        "edge_id": "alkalinization",
+        "source": "ammonia",
+        "target": "alkalinity",
+        "relation": "CAUSES",
+        "mechanism": "Ammonia production raises the medium pH.",
+        "conditions": "Ammonia production is sufficient relative to medium buffering.",
+        "evidence": [
+          {
+            "reference": "https://asm.org/getcontentasset/52f3914a-878d-473b-bbdf-9d914f0cd940/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/urease-test-protocol.pdf",
+            "title": "Brink (2010), Urease Test Protocol, American Society for Microbiology",
+            "claim": "Ammonia alkalinizes the medium; buffering controls sensitivity.",
+            "locator": "pdf:page=1-4;section=Theory and Christensen agar protocol"
+          }
+        ]
+      },
+      {
+        "edge_id": "indicator_response",
+        "source": "alkalinity",
+        "target": "pink",
+        "relation": "DETECTED_AS",
+        "mechanism": "The alkaline state shifts phenol red toward its pink response.",
+        "conditions": "Phenol red is present in the specified urea medium.",
+        "evidence": [
+          {
+            "reference": "https://asm.org/getcontentasset/52f3914a-878d-473b-bbdf-9d914f0cd940/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/urease-test-protocol.pdf",
+            "title": "Brink (2010), Urease Test Protocol, American Society for Microbiology",
+            "claim": "Phenol red signals the pH increase by a pink colour.",
+            "locator": "pdf:page=1-4;section=Theory and Christensen agar protocol"
+          }
+        ]
+      }
+    ],
+    "limitations": [
+      "The signal measures alkalinization, not urease abundance or a universal reaction rate.",
+      "Buffering, growth and observation time depend on medium; no organism result follows from this graph."
+    ]
+  }
 }
