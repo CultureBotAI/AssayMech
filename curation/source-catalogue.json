@@ -173,7 +173,7 @@
       "original_bytes": 96937,
       "projection": "curation/sources/chen-2023-pmc10443036.json",
       "projection_kind": "curator paraphrases at JATS XML section and figure locators",
-      "projection_sha256": "3092af697d31f47b4a822d86877f9439da32ad498d075264d0eb9b3c84219b19",
+      "projection_sha256": "1650387d29ff1cb346a45a763b1a6887bd88dc4f2f0397e5698040805d6b425e",
       "source_license": "CC-BY-4.0",
       "access_date": "2026-12-10"
     }

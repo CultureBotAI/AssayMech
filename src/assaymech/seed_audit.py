@@ -223,6 +223,11 @@ def audit(records, catalogue, projections, roles, selection):
                         and all(e["reference"] in allowed_refs for e in control["evidence"]),
                         "operational control cites an undeclared study")
                 used_op_refs.update(e["reference"] for e in control["evidence"])
+            for edge in record.get("causal_graph", {}).get("edges", []):
+                require(bool(edge["evidence"])
+                        and all(e["reference"] in allowed_refs for e in edge["evidence"]),
+                        "operational causal edge cites an undeclared study")
+                used_op_refs.update(e["reference"] for e in edge["evidence"])
             require(secondary_refs <= used_op_refs,
                     "declared secondary study reference is unused")
             actual_targets = {(link["identifier"], link["target_locator"])

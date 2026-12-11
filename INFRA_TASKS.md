@@ -6,6 +6,11 @@ This candidate ledger does not start a goal or authorize execution.
 ```yaml
 schema_version: '1.0.0'
 tasks:
+  - task_id: operational-graph-study-binding
+    summary: Apply operational primary/secondary study bindings to causal-edge evidence
+    status: open
+    issue_url: https://github.com/CultureBotAI/AssayMech/issues/40
+    disposition: Independent merge review found graph edges omitted from main's study allowlist. A guard and regressions are implemented; full gates and independent re-review remain required.
   - task_id: assay-causal-graphs
     summary: Native evidence-backed assay causal graph representation and corpus coverage
     status: resolved

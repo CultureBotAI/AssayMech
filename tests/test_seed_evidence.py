@@ -218,6 +218,27 @@ def test_pigment_evidence_rejects_an_undeclared_study(seed_inputs, field):
         audit(*seed_inputs)
 
 
+def test_operational_causal_edge_rejects_an_undeclared_study(seed_inputs):
+    records = {record["id"]: record for record in seed_inputs[0]}
+    ax17 = records["AssayMech:ax17-extracted-feii-ferrozine"]
+    unrelated = records["AssayMech:nd-bioleaching-icp-ms"]["measurement"]["evidence"][0]
+    ax17["causal_graph"]["edges"][0]["evidence"] = [deepcopy(unrelated)]
+    with pytest.raises(ValueError, match="causal edge cites an undeclared study"):
+        audit(*seed_inputs)
+
+
+def test_declared_secondary_study_can_be_used_only_by_causal_edge(seed_inputs):
+    # Binding-only fixture; declaring a source here is not scientific support.
+    records = {record["id"]: record for record in seed_inputs[0]}
+    ax17 = records["AssayMech:ax17-extracted-feii-ferrozine"]
+    secondary = records["AssayMech:nd-bioleaching-icp-ms"]["measurement"]["evidence"][0]
+    binding = next(item for item in seed_inputs[4]["operational_bindings"]
+                   if item["record_id"] == ax17["id"])
+    binding["secondary_references"] = [secondary["reference"]]
+    ax17["causal_graph"]["edges"][0]["evidence"] = [deepcopy(secondary)]
+    assert audit(*seed_inputs)["records"] == 10
+
+
 def test_pigment_gap_cannot_leave_stale_inventory_membership(seed_inputs):
     pigment = next(record for record in seed_inputs[0]
                    if record["id"] == "AssayMech:bacteriochlorophyll-carotenoid-hplc-pigment-assay")

@@ -38,8 +38,9 @@ the record.
 
 ## December 2026 evidence coverage
 
-The full current inventory is nine records: six microbial characterization
-concepts and three microbe-based operational methods. All are in scope; none
+After merging main's reviewed pigment assay, the full current inventory is ten
+records: six microbial characterization concepts and four microbe-based
+operational methods. All are in scope; none
 was excluded because its category is bioprocessing, biotransformation or
 bioaccumulation. No new assay identities or organism outcomes are added.
 
@@ -50,7 +51,7 @@ hash identifies Tavily's PDF text extraction: the legacy PDF URL returned 404
 on direct retrieval, while the source text was accessible through Tavily. This
 is explicitly distinguished from a hash of the publisher's original PDF.
 
-The three operational graphs reuse the pinned primary studies and preserve
+The three CMM-linked operational graphs reuse the pinned primary studies and preserve
 their fraction and endpoint boundaries. The Bi graph starts at preparation of
 Bi-containing sections; it does not invent a cellular import pathway. The
 oxidase graph explicitly includes cytochrome c between oxidase turnover and
@@ -63,3 +64,12 @@ The [independent re-review](../reviews/structured/20261210T084811Z-independent-a
 assesses all nine records and 24 edges. Its predecessor preserves the initial
 minor source-locator finding; the successor records the correction and its
 resolution without rewriting the earlier review.
+
+The pigment HPLC graph added after PR 34 traces extraction to a clarified
+pigment solution, C18 chromatographic separation and diode-array absorbance
+detection. It stops at the measured optical readout: the source does not specify
+the conversion to molecules per cell. Retention times and spectra are interpreted
+together with authentic standards; GG-BChl a and BChl a share an absorbance
+spectrum. This graph does not assert biosynthetic flux or photosynthetic function.
+Its evidence is the original Chen and Hunter JATS XML identified in
+[seed provenance](seed-provenance.md).
