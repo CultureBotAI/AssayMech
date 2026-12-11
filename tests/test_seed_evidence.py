@@ -137,7 +137,8 @@ def test_invalid_worksheet_locator(locator):
 
 
 @pytest.mark.parametrize("locator", [
-    "html:#fig+2", "html:#3", "html:#table\u00a02", "xml:#_réf·2", "xml:#β-section.1",
+    "html:#fig+2", "html:#3", "html:#table\u00a02", "html:#sec:2",
+    "xml:#_réf·2", "xml:#β-section.1",
 ])
 def test_retained_section_id(locator):
     assert locator_value({"locators": {locator: "section"}}, locator) == "section"
@@ -147,7 +148,7 @@ def test_retained_section_id(locator):
 
 @pytest.mark.parametrize("locator", [
     "xml:#.", "xml:#-section", "xml:#1sec", "xml:#\u0301ref", "html:#two\tparts",
-    "html:#two\fparts",
+    "html:#two\fparts", "xml:#:section", "xml:#sec:2",
 ])
 def test_invalid_section_id(locator):
     with pytest.raises(ValueError, match="invalid (XML|HTML) section locator"):
@@ -179,6 +180,23 @@ def test_duplicate_secondary_reference(seed_inputs):
         audit(*seed_inputs)
 
 
+@pytest.mark.parametrize("as_mapping", [True, False], ids=["mapping", "non-string-member"])
+def test_secondary_references_require_list_of_strings(seed_inputs, as_mapping):
+    binding = next(item for item in seed_inputs[4]["operational_bindings"]
+                   if item.get("secondary_references"))
+    reference = binding["secondary_references"][0]
+    binding["secondary_references"] = {reference: False} if as_mapping else [reference, None]
+    with pytest.raises(ValueError, match="secondary_references must be a list of strings"):
+        audit(*seed_inputs)
+
+
+def test_empty_secondary_references_are_valid_for_single_source(seed_inputs):
+    binding = next(item for item in seed_inputs[4]["operational_bindings"]
+                   if "secondary_references" not in item)
+    binding["secondary_references"] = []
+    assert audit(*seed_inputs)["records"] == 10
+
+
 @pytest.mark.parametrize("field", ["measurement", "control"])
 def test_pigment_evidence_rejects_an_undeclared_study(seed_inputs, field):
     records = {record["id"]: record for record in seed_inputs[0]}
@@ -204,4 +222,19 @@ def test_duplicate_seeded_member_rejected(seed_inputs):
     row = next(row for row in seed_inputs[3]["rows"] if row["term_id"] == "METPO:2000202")
     row["seed_ids"].append(row["seed_ids"][0])
     with pytest.raises(ValueError, match="duplicate assay ID in METPO role inventory"):
+        audit(*seed_inputs)
+
+
+def test_seed_ids_require_list_for_seeded_member(seed_inputs):
+    row = next(row for row in seed_inputs[3]["rows"] if row["term_id"] == "METPO:2000202")
+    row["seed_ids"] = {row["seed_ids"][0]: False}
+    with pytest.raises(ValueError, match="seed_ids must be a list of strings"):
+        audit(*seed_inputs)
+
+
+@pytest.mark.parametrize("invalid", ["", [None]], ids=["empty-string", "non-string-member"])
+def test_seed_ids_require_list_of_strings_for_context_only_term(seed_inputs, invalid):
+    row = next(row for row in seed_inputs[3]["rows"] if row["disposition"] == "CONTEXT_ONLY")
+    row["seed_ids"] = invalid
+    with pytest.raises(ValueError, match="seed_ids must be a list of strings"):
         audit(*seed_inputs)

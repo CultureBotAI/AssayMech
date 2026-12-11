@@ -73,6 +73,18 @@ from chromatographic signal to molecules per cell, the replicate count and the
 dispersion statistic unspecified. The assay tests pigment
 production in the strains studied. [Primary study](https://doi.org/10.1021/acssynbio.3c00237)
 
+The catalogue's original-source checksum is for the 96,937-byte JATS XML
+returned by NCBI EFetch for PMC10443036. Its SHA-256 is
+`795cdba83950905d7f5745efa6e20fe953ab4ea72b4790704ff9476836201e3d`.
+[Retrieve the original XML](https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10443036&retmode=xml)
+
+The 14:10 UTC history entry on December 10, 2026 uses a batch-wide description.
+For the pigment assay, that edit revised the record and method evidence to
+distinguish the medium description in section 4.1 from the assay conditions in
+section 4.2. The entry's chemical-tolerance wording describes the batch.
+Both pigment snapshots carry the same ontology groundings.
+[Original pigment history entry](../history/records/bacteriochlorophyll-carotenoid-hplc-pigment-assay/2026-12-10T141030Z-assay-microbio-curation-7705df.yaml)
+
 ## Offline checks and their limits
 
 `curation/source-catalogue.json` records original-byte SHA256 values, source

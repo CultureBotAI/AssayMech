@@ -26,18 +26,24 @@ OUTCOME_IDS = {f"METPO:{n}" for n in
 PREDICATE_IDS = {"METPO:2000017", "METPO:2000202", "METPO:2000210"}
 
 
-# XML 1.0 (Fifth Edition), NameStartChar and NameChar productions.
-_XML_NAME_START = (
-    r":A-Z_a-z\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u02FF\u0370-\u037D"
+# JATS ID values are NCNames in namespace-valid XML. Use the XML 1.0
+# (Fifth Edition) NameStartChar and NameChar productions with colon excluded.
+_NCNAME_START = (
+    r"A-Z_a-z\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u02FF\u0370-\u037D"
     r"\u037F-\u1FFF\u200C-\u200D\u2070-\u218F\u2C00-\u2FEF\u3001-\uD7FF"
     r"\uF900-\uFDCF\uFDF0-\uFFFD\U00010000-\U000EFFFF"
 )
-_XML_NAME = re.compile(rf"[{_XML_NAME_START}][{_XML_NAME_START}.0-9·\u0300-\u036F\u203F-\u2040-]*")
+_NCNAME = re.compile(rf"[{_NCNAME_START}][{_NCNAME_START}.0-9·\u0300-\u036F\u203F-\u2040-]*")
 
 
 def require(condition, message):
     if not condition:
         raise ValueError(message)
+
+
+def require_string_list(value, field):
+    require(isinstance(value, list) and all(isinstance(item, str) for item in value),
+            f"{field} must be a list of strings")
 
 
 def locator_value(projection, locator):
@@ -49,7 +55,7 @@ def locator_value(projection, locator):
                 require(re.fullmatch(r"0|[1-9][0-9]*", token),
                         "source array index must be canonical and nonnegative")
     elif locator.startswith("xml:#"):
-        require(_XML_NAME.fullmatch(locator.removeprefix("xml:#")),
+        require(_NCNAME.fullmatch(locator.removeprefix("xml:#")),
                 "invalid XML section locator")
     elif locator.startswith("html:#"):
         require(re.fullmatch(r"html:#[^\x00\t\n\f\r ]+", locator),
@@ -133,6 +139,7 @@ def audit(records, catalogue, projections, roles, selection):
     for row in roles["rows"]:
         tid = row["term_id"]
         require(tid not in row_by_id, "duplicate METPO role row")
+        require_string_list(row["seed_ids"], "seed_ids")
         require(len(row["seed_ids"]) == len(set(row["seed_ids"])),
                 "duplicate assay ID in METPO role inventory")
         node = locator_value(metpo, row["source_locator"])
@@ -195,6 +202,7 @@ def audit(records, catalogue, projections, roles, selection):
             binding = bindings[rid]
             primary_ref = binding["primary_reference"]
             declared_refs = binding.get("secondary_references", [])
+            require_string_list(declared_refs, "secondary_references")
             secondary_refs = set(declared_refs)
             require(len(secondary_refs) == len(declared_refs), "duplicate secondary study reference")
             require(primary_ref in sources and secondary_refs <= sources.keys(),
