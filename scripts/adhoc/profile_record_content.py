@@ -5,14 +5,32 @@ Output: independent full-corpus counts and desktop/mobile browser acceptance.
 """
 
 import argparse
+import re
 import threading
 from collections import Counter
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import unquote, urlsplit
 
 import yaml
+
+
+def identified_article(reference):
+    try:
+        location = urlsplit(reference)
+        if location.scheme not in ("http", "https") or "@" in location.netloc:
+            return False
+        resource = (location.hostname or "") + unquote(location.path)
+    except ValueError:
+        return False
+    patterns = (
+        r"(?:dx\.)?doi\.org/10\.[0-9]{4,9}/\S+",
+        r"pubmed\.ncbi\.nlm\.nih\.gov/[1-9][0-9]*/?",
+        r"pmc\.ncbi\.nlm\.nih\.gov/articles/PMC[1-9][0-9]*/?",
+        r"(?:www\.)?ncbi\.nlm\.nih\.gov/(?:pubmed/[1-9][0-9]*|pmc/articles/PMC[1-9][0-9]*)/?",
+    )
+    return any(re.fullmatch(pattern, resource) for pattern in patterns)
 
 
 def source_features(directory):
@@ -23,18 +41,14 @@ def source_features(directory):
         if identifier in rows:
             raise ValueError(f"duplicate record identifier: {identifier}")
         evidence = record.get("evidence", [])
-        links = [urlsplit(item["reference"]) for item in evidence]
+        links = [item["reference"] for item in evidence]
         rows[identifier] = {
             "linked-records": bool(record.get("related_records")),
             "ontology": bool(record.get("ontology_groundings")),
             "gaps": bool(record.get("research_gaps")),
             "record-evidence": bool(evidence),
             "licences": any(item.get("source_license") for item in evidence),
-            "publications": any(
-                link.hostname in {"doi.org", "pubmed.ncbi.nlm.nih.gov", "pmc.ncbi.nlm.nih.gov"}
-                and link.scheme in ("http", "https") and len(link.path.rstrip("/")) > 1
-                for link in links
-            ),
+            "publications": any(identified_article(link) for link in links),
         }
     if not rows:
         raise ValueError("no source records")

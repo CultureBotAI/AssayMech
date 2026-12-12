@@ -13,6 +13,21 @@ from assaymech.content_facets import record_vector
 from assaymech.site import build, check_site, render_environment, safe_url
 
 
+@pytest.mark.parametrize(("reference", "expected"), [
+    ("https://doi.org/10.1000/example", "+"),
+    ("https://pubmed.ncbi.nlm.nih.gov/12345/", "+"),
+    ("https://pmc.ncbi.nlm.nih.gov/articles/PMC12345/", "+"),
+    ("https://doi.org/help", "-"),
+    ("https://pubmed.ncbi.nlm.nih.gov/about/", "-"),
+    ("https://pubmed.ncbi.nlm.nih.gov/?term=metadata", "-"),
+    ("https://pmc.ncbi.nlm.nih.gov/articles/overview/", "-"),
+    ("https://doi.org/10.1000/", "-"),
+    ("https://name@doi.org/10.1000/example", "-"),
+])
+def test_publication_link_requires_an_identified_resource(reference, expected):
+    assert record_vector({"evidence": [{"reference": reference}]})[2] == expected
+
+
 def test_displayed_record_content_uses_only_assessed_metadata():
     assert record_vector({"evidence": []}) == "----"
     assert record_vector({"related_records": [{"identifier": "catalogue:example"}],
