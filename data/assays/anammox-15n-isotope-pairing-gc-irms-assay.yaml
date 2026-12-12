@@ -1,0 +1,351 @@
+{
+  "id": "AssayMech:anammox-15n-isotope-pairing-gc-irms-assay",
+  "name": "15N isotope-pairing Exetainer GC/IRMS anaerobic ammonium oxidation (anammox) assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "This isotope-pairing assay follows production of mixed-isotope and doubly labeled dinitrogen in oxygen-minimum-zone seawater from Namibia and Peru. Parallel tracer incubations allow comparison of nitrogen loss attributable to anammox and denitrification in the sampled communities.",
+  "limitations": [
+    "Environmental water-column incubations measure community-level N-transformation rates in mixed marine oxygen minimum zone (OMZ) assemblages rather than axenic isolates, and reported net rates are corrected for initial substrate 15N mole fractions but not for isotope dilution from concurrent N-cycling processes (s2c).",
+    "In O2-sensitivity treatments, allylthiourea (ATU, 84 uM) specificity controls to exclude coupled nitrification-denitrification were performed only at the highest O2 level (~11.5 uM) at the two Namibian stations (St. 206 and St. 252) and omitted at all Peruvian stations, and O2 stability over 0-48 h was monitored only at St. 206 and St. 252 (s2c, s2d, s3d1).",
+    "Source-internal contradictions and discrepancies: (1) s2c and s2d name the four Peruvian stations 'St. 36, 44, 54 and 63', whereas Table 1 (s2c), s3c1, Table 2 (s3d1), and Table 3 (s4a) consistently designate the fourth station 'St. 62' (M77-62) and never St. 63; (2) Table 3 (s4a) swaps in situ O2 between the two Namibian 15NO2- rows (printing 0.0 uM for St. 206 at 100 m and 2.1 uM for St. 252 at 105 m, opposite to Table 1 and all other rows in Table 3); and (3) He-purged 'anoxic control' bottles (s2d) still contained 0.5-2.0 uM measured O2 in Table 2 (s3d1).",
+    "This record defines an operational stable-isotope gas-chromatography/isotope-ratio mass spectrometry assay and assigns no anammox or nitrogen-metabolism outcome to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+      "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+      "claim": "The study measured N2 isotope composition by GC/IRMS in a time series of OMZ seawater incubations. Nitrogen-15 tracers were supplied as ammonium, nitrite or nitrate. The co-substrate varied, and Table 1 marks incubations without added nitrogen-14. Net production rates came from significant linear increases without an initial lag, corrected for the initial substrate label fraction.",
+      "locator": "xml:#s2c",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+      "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+      "claim": "The oxygen-sensitivity experiments compared oxygen-adjusted water with helium-purged controls. Some labeled nitrite treatments received no added unlabeled ammonium. An additional inhibitor comparison was made only at the highest oxygen treatment in labeled-ammonium incubations at the two Namibian stations. Only those stations had oxygen measurements across the incubation time course.",
+      "locator": "xml:#s2d",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+      "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+      "claim": "Mixed-isotope N2 accumulated at all six Namibian depths and 22 of 24 Peruvian depths. The authors detected no increase of doubly labeled N2 in the labeled nitrite or nitrate treatments. They attributed the detectable N2 production to anammox in those samples.",
+      "locator": "xml:#s3c1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+      "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+      "claim": "Table 2 reports oxygen responses by station, depth and tracer treatment. In the two high-oxygen Namibian labeled-ammonium comparisons, adding allylthiourea had little effect on mixed-isotope N2 production. The anoxic-control treatments had small measured residual oxygen concentrations.",
+      "locator": "xml:#s3d1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+      "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+      "claim": "Table 3 reports estimated oxygen concentrations for 50% reduction of anammox rates, ranging from 1.9 to 16.0 µM in the sampled Namibian and Peruvian waters. Its two Namibian nitrite-tracer rows give in situ oxygen values transposed relative to Table 1. The discussion estimates an upper oxygen limit of about 20 µM under the study conditions.",
+      "locator": "xml:#s4a",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000016",
+      "term_name": "oxidizes",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "The pinned METPO node identifies METPO:2000016 as the object property “oxidizes”.",
+          "locator": "/graphs/0/nodes/1471",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+          "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+          "claim": "Mixed-isotope N2 production in labeled-ammonium incubations contributed evidence of ammonium oxidation by the sampled community.",
+          "locator": "xml:#s3c1",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000017",
+      "term_name": "reduces",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "The pinned METPO node identifies METPO:2000017 as the object property “reduces”.",
+          "locator": "/graphs/0/nodes/1472",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+          "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+          "claim": "The labeled-nitrite incubations supplied evidence that nitrogen from nitrite contributed to N2 formation during anammox in these assemblages.",
+          "locator": "xml:#s3c1",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "term_id": "METPO:2000202",
+      "term_name": "produces",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "The pinned METPO node identifies METPO:2000202 as the object property “produces”.",
+          "locator": "/graphs/0/nodes/1522",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+          "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+          "claim": "The GC/IRMS time series showed accumulation of 29N2 at the sampled depths with detectable anammox activity.",
+          "locator": "xml:#s3c1",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "The authors collected depth-resolved seawater and prepared parallel time-series incubations with nitrogen-15 ammonium, nitrite or nitrate. The unlabeled co-substrate varied by treatment and some nitrite-tracer incubations had no added unlabeled ammonium. In the oxygen-sensitivity experiments, oxygen-adjusted samples were compared with helium-purged controls. A replicate vial was terminated at each time point and its N2 isotope composition measured by GC/IRMS. Rates came from significant linear increases without an initial lag, corrected for the initial tracer fraction.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+        "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+        "claim": "The study measured N2 isotope composition by GC/IRMS in a time series of OMZ seawater incubations. Nitrogen-15 tracers were supplied as ammonium, nitrite or nitrate. The co-substrate varied, and Table 1 marks incubations without added nitrogen-14. Net production rates came from significant linear increases without an initial lag, corrected for the initial substrate label fraction.",
+        "locator": "xml:#s2c",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+        "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+        "claim": "The oxygen-sensitivity experiments compared oxygen-adjusted water with helium-purged controls. Some labeled nitrite treatments received no added unlabeled ammonium. An additional inhibitor comparison was made only at the highest oxygen treatment in labeled-ammonium incubations at the two Namibian stations. Only those stations had oxygen measurements across the incubation time course.",
+        "locator": "xml:#s2d",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Production of 29N2 and 30N2 during tracer incubations and its response to dissolved oxygen in the sampled marine microbial communities.",
+    "readout": "Time-dependent 29N2 and 30N2 signals measured by GC/IRMS. The authors reported anammox rates of 13–496 nmol N L⁻¹ d⁻¹ off Namibia and 2.2–108 nmol N L⁻¹ d⁻¹ off Peru. They reported no detectable increase of 30N2 in the labeled nitrite or nitrate treatments. Table 3 gives 1.9–16.0 µM oxygen for a 50% rate reduction in the investigated waters.",
+    "unit": "nmol N L^-1 d^-1",
+    "interpretation": "Accumulation of 29N2, together with no detectable increase in 30N2 in the labeled nitrite or nitrate incubations, supported the authors’ attribution of detectable production of dinitrogen to anammox at the sampled times and depths. In a separate comparison at the two Namibian stations, inhibitor treatment had little effect on 29N2 production in high-oxygen labeled-ammonium samples.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+        "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+        "claim": "The study measured N2 isotope composition by GC/IRMS in a time series of OMZ seawater incubations. Nitrogen-15 tracers were supplied as ammonium, nitrite or nitrate. The co-substrate varied, and Table 1 marks incubations without added nitrogen-14. Net production rates came from significant linear increases without an initial lag, corrected for the initial substrate label fraction.",
+        "locator": "xml:#s2c",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+        "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+        "claim": "Mixed-isotope N2 accumulated at all six Namibian depths and 22 of 24 Peruvian depths. The authors detected no increase of doubly labeled N2 in the labeled nitrite or nitrate treatments. They attributed the detectable N2 production to anammox in those samples.",
+        "locator": "xml:#s3c1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+        "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+        "claim": "Table 2 reports oxygen responses by station, depth and tracer treatment. In the two high-oxygen Namibian labeled-ammonium comparisons, adding allylthiourea had little effect on mixed-isotope N2 production. The anoxic-control treatments had small measured residual oxygen concentrations.",
+        "locator": "xml:#s3d1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+        "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+        "claim": "Table 3 reports estimated oxygen concentrations for 50% reduction of anammox rates, ranging from 1.9 to 16.0 µM in the sampled Namibian and Peruvian waters. Its two Namibian nitrite-tracer rows give in situ oxygen values transposed relative to Table 1. The discussion estimates an upper oxygen limit of about 20 µM under the study conditions.",
+        "locator": "xml:#s4a",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "He-purged anoxic control incubation (no air-saturated water added) run at every O2-sensitivity station as the baseline comparator for O2-inhibition curves (though micro-sensor readings showed 0.5-2.0 uM residual O2 in Table 2).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+          "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+          "claim": "The oxygen-sensitivity experiments compared oxygen-adjusted water with helium-purged controls. Some labeled nitrite treatments received no added unlabeled ammonium. An additional inhibitor comparison was made only at the highest oxygen treatment in labeled-ammonium incubations at the two Namibian stations. Only those stations had oxygen measurements across the incubation time course.",
+          "locator": "xml:#s2d",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+          "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+          "claim": "Table 2 reports oxygen responses by station, depth and tracer treatment. In the two high-oxygen Namibian labeled-ammonium comparisons, adding allylthiourea had little effect on mixed-isotope N2 production. The anoxic-control treatments had small measured residual oxygen concentrations.",
+          "locator": "xml:#s3d1",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "At the two Namibian stations, an additional high-oxygen labeled-ammonium incubation received 84 µM allylthiourea. The similar 29N2 production rates with and without the inhibitor supported anammox as the source in these particular treatments.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+          "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+          "claim": "The oxygen-sensitivity experiments compared oxygen-adjusted water with helium-purged controls. Some labeled nitrite treatments received no added unlabeled ammonium. An additional inhibitor comparison was made only at the highest oxygen treatment in labeled-ammonium incubations at the two Namibian stations. Only those stations had oxygen measurements across the incubation time course.",
+          "locator": "xml:#s2d",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+          "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+          "claim": "Table 2 reports oxygen responses by station, depth and tracer treatment. In the two high-oxygen Namibian labeled-ammonium comparisons, adding allylthiourea had little effect on mixed-isotope N2 production. The anoxic-control treatments had small measured residual oxygen concentrations.",
+          "locator": "xml:#s3d1",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "Parallel labeled nitrite and nitrate treatments tested for denitrification by tracking whether 30N2 increased over time.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+          "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+          "claim": "The study measured N2 isotope composition by GC/IRMS in a time series of OMZ seawater incubations. Nitrogen-15 tracers were supplied as ammonium, nitrite or nitrate. The co-substrate varied, and Table 1 marks incubations without added nitrogen-14. Net production rates came from significant linear increases without an initial lag, corrected for the initial substrate label fraction.",
+          "locator": "xml:#s2c",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+          "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+          "claim": "Mixed-isotope N2 accumulated at all six Namibian depths and 22 of 24 Peruvian depths. The authors detected no increase of doubly labeled N2 in the labeled nitrite or nitrate treatments. They attributed the detectable N2 production to anammox in those samples.",
+          "locator": "xml:#s3c1",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No time-zero HgCl2-killed abiotic incubation series over 0-48 h (to rule out abiotic 29N2 formation or septum leakage) and no axenic/enrichment anammox positive control were reported; ATU specificity controls were omitted at all Peruvian stations."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Final added concentrations of 15NH4+, 15NO2-, 15NO3-, 14NO2-, and 14NH4+ tracers, volume of saturated HgCl2 added, incubation temperature, dark/light shielding, GC/IRMS calibration standards and 29N2/30N2 limits of detection, and Exetainer headspace-generation volumes are omitted inline (delegated to cited references); O2 was tracked across 0-48 h only at St. 206 and St. 252."
+    },
+    {
+      "scope": "metpo",
+      "reason": "Pinned METPO deprecated METPO:1000812 (obsolete Anaerobic ammonium oxidation) with no active replacement phenotype class for anammox, so ontology grounding is restricted to the active transformation predicates METPO:2000016 (oxidizes), METPO:2000017 (reduces), and METPO:2000202 (produces)."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T15:57:25Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 3 sourced operational microbiology characterization assay",
+      "history_file": "history/records/anammox-15n-isotope-pairing-gc-irms-assay/2026-12-10T155725Z-assay-microbio-curation-f3044e.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T16:37:25Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate Wave 3 independent adversarial review findings",
+      "history_file": "history/records/anammox-15n-isotope-pairing-gc-irms-assay/2026-12-10T163725Z-assay-microbio-curation-4936aa.yaml"
+    },
+    {
+      "timestamp": "2026-12-12T03:39:39Z",
+      "curator": "codex-environmental-nitrogen",
+      "action": "EDIT",
+      "summary": "Scope marine isotope comparisons and their signal graph",
+      "history_file": "history/records/anammox-15n-isotope-pairing-gc-irms-assay/2026-12-12T033939Z-codex-environmental-nitrogen-a0b403.yaml"
+    },
+    {
+      "timestamp": "2026-12-12T03:42:31Z",
+      "curator": "codex-environmental-nitrogen",
+      "action": "EDIT",
+      "summary": "Correct the direction of the observed dinitrogen change",
+      "history_file": "history/records/anammox-15n-isotope-pairing-gc-irms-assay/2026-12-12T034231Z-codex-environmental-nitrogen-8ced20.yaml"
+    }
+  ],
+  "causal_graph": {
+    "scope": "Production of labeled dinitrogen in oxygen-minimum-zone seawater incubations off Namibia and Peru.",
+    "nodes": [
+      {
+        "node_id": "anammox",
+        "kind": "PROCESS",
+        "label": "Anaerobic ammonium oxidation in seawater"
+      },
+      {
+        "node_id": "mixed_n2",
+        "kind": "MATERIAL",
+        "label": "Dinitrogen containing one nitrogen-15 and one nitrogen-14 atom"
+      },
+      {
+        "node_id": "isotope_signal",
+        "kind": "READOUT",
+        "label": "Time-dependent nitrogen isotopologue signal by GC/IRMS"
+      }
+    ],
+    "edges": [
+      {
+        "edge_id": "nitrogen_pairing",
+        "source": "anammox",
+        "target": "mixed_n2",
+        "relation": "PRODUCES",
+        "mechanism": "Ammonium oxidation coupled to nitrite reduction combines nitrogen from both pools into dinitrogen.",
+        "conditions": "Ammonium and nitrite substrate pools had contrasting isotopic labeling.",
+        "evidence": [
+          {
+            "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+            "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+            "source_license": "CC-BY-4.0",
+            "locator": "xml:#s3c1",
+            "claim": "The study recovered labeled dinitrogen as 29N2 in tracer incubations and found no detectable increase in 30N2."
+          }
+        ]
+      },
+      {
+        "edge_id": "isotope_measurement",
+        "source": "mixed_n2",
+        "target": "isotope_signal",
+        "relation": "DETECTED_AS",
+        "mechanism": "GC/IRMS measures the isotopic composition of the dinitrogen produced. Changes in labeled dinitrogen over time underpin the reported net rates.",
+        "conditions": "Gas from the time-series incubation samples was analyzed for dinitrogen isotopes.",
+        "evidence": [
+          {
+            "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+            "title": "Oxygen Sensitivity of Anammox and Coupled N-Cycle Processes in Oxygen Minimum Zones",
+            "source_license": "CC-BY-4.0",
+            "locator": "xml:#s2c",
+            "claim": "The investigators measured the isotopic composition of dinitrogen by GC/IRMS and estimated rates from significant linear time courses."
+          }
+        ]
+      }
+    ],
+    "limitations": [
+      "Isotopologue production is a community-level signal. Pathway attribution uses the paired tracer comparisons and the study controls.",
+      "Rates incorporate the initial label fraction. Concurrent isotope dilution was not corrected."
+    ]
+  }
+}

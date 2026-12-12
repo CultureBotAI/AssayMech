@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/batch-ammonia-oxidation-nitrification-assay.yaml",
+    "slug": "batch-ammonia-oxidation-nitrification-assay"
+  },
+  "session": {
+    "id": "2026-12-12T033918Z-codex-environmental-nitrogen-7cd09d",
+    "timestamp": "2026-12-12T03:39:18Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-environmental-nitrogen",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Scope the soil ammonia oxidation readout and its signal graph",
+      "details": "Checked C13 study conditions, quantitative methods, microscopy and the pinned oxidation predicate. Added a graph from ammonia oxidation through nitrite to the measured response."
+    }
+  ]
+}

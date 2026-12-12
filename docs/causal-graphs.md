@@ -38,8 +38,8 @@ the record.
 
 ## December 2026 evidence coverage
 
-After merging main's reviewed pigment assay, the full current inventory is ten
-records: six microbial characterization concepts and four microbe-based
+The December 2026 graph review covered the ten records present after the
+pigment assay merged: six microbial characterization concepts and four microbe-based
 operational methods. All are in scope; none
 was excluded because its category is bioprocessing, biotransformation or
 bioaccumulation. No new assay identities or organism outcomes are added.
@@ -78,3 +78,10 @@ The [ten-record follow-up review](../reviews/structured/20261211T040032Z-indepen
 assesses the new graph and carries forward the unchanged nine-record findings
 with explicit lineage. It also resolves the operational edge-study binding
 defect found during the merge review.
+
+### Environmental nitrogen assays
+
+The soil archaeon graph follows ammonia oxidation through nitrite accumulation
+to its colorimetric readout. The seawater graph follows isotope pairing through
+the production of labeled dinitrogen to its GC/IRMS signal. Each graph carries
+the controls and interpretation limits of its own study.

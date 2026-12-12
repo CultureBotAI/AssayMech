@@ -1,5 +1,5 @@
 {
-  "scope": "Six named assay parents selected from the pinned METPO ontology, their twelve outcome children, the Gram-stain phenotype counterexample, and three process predicates. This is a bounded curation inventory, not an exhaustive assay count for all METPO.",
+  "scope": "Bounded inventory of reviewed assay identities, measured phenotypes, tested predicates and context-only terms from the pinned METPO ontology.",
   "source_reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
   "rows": [
     {
@@ -205,6 +205,19 @@
       "seed_ids": []
     },
     {
+      "term_id": "METPO:2000016",
+      "term_name": "oxidizes",
+      "source_locator": "/graphs/0/nodes/1471",
+      "source_entity_type": "PROPERTY",
+      "property_type": "OBJECT",
+      "curated_role": "TESTS_PREDICATE",
+      "disposition": "SEEDED",
+      "seed_ids": [
+        "AssayMech:anammox-15n-isotope-pairing-gc-irms-assay",
+        "AssayMech:batch-ammonia-oxidation-nitrification-assay"
+      ]
+    },
+    {
       "term_id": "METPO:2000017",
       "term_name": "reduces",
       "source_locator": "/graphs/0/nodes/1472",
@@ -213,7 +226,8 @@
       "curated_role": "TESTS_PREDICATE",
       "disposition": "SEEDED",
       "seed_ids": [
-        "AssayMech:ax17-extracted-feii-ferrozine"
+        "AssayMech:ax17-extracted-feii-ferrozine",
+        "AssayMech:anammox-15n-isotope-pairing-gc-irms-assay"
       ]
     },
     {
@@ -225,7 +239,8 @@
       "curated_role": "TESTS_PREDICATE",
       "disposition": "SEEDED",
       "seed_ids": [
-        "AssayMech:bacteriochlorophyll-carotenoid-hplc-pigment-assay"
+        "AssayMech:bacteriochlorophyll-carotenoid-hplc-pigment-assay",
+        "AssayMech:anammox-15n-isotope-pairing-gc-irms-assay"
       ]
     },
     {
