@@ -24,7 +24,8 @@ build-backend = "setuptools.build_meta"
 where = ["src"]
 
 [tool.setuptools.package-data]
-assaymech = ["schema/*.yaml", "site_templates/*.html", "site_assets/*"]
+assaymech = ["schema/*.yaml", "site_templates/*.html", "site_assets/*", "claw_facets/*.js",
+           "claw_facets/*.css", "claw_facets/release.json", "claw_facets/REVISION"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

@@ -7,7 +7,9 @@
   <title>{% block title %}{{ project }}{% endblock %}</title>
   <link rel="icon" type="image/svg+xml" href="{{ prefix }}assets/icon.svg">
   <link rel="stylesheet" href="{{ prefix }}assets/site.css">
-  {% if catalogue %}<script src="{{ prefix }}assets/catalogue.js" defer></script>{% endif %}
+  {% if catalogue %}<link rel="stylesheet" href="{{ prefix }}assets/record-facets.css">
+  <script src="{{ prefix }}assets/record-facets.js" defer></script>
+  <script src="{{ prefix }}assets/catalogue.js" defer></script>{% endif %}
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>

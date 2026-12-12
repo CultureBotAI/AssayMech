@@ -9,7 +9,17 @@ from xml.etree import ElementTree
 import pytest
 import yaml
 
+from assaymech.content_facets import record_vector
 from assaymech.site import build, check_site, render_environment, safe_url
+
+
+def test_displayed_record_content_uses_only_assessed_metadata():
+    assert record_vector({"evidence": []}) == "----"
+    assert record_vector({"related_records": [{"identifier": "catalogue:example"}],
+                          "ontology_groundings": [{"term_id": "local:example"}],
+                          "evidence": [{"reference": "https://doi.org/10.1000/example",
+                                        "source_license": "CC0"}]}) == "++++"
+    assert record_vector({"evidence": [{"reference": "https://example.org/doi.org/10.1000/example"}]}) == "----"
 
 ROOT = Path(__file__).resolve().parents[1]
 
