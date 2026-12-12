@@ -27,17 +27,17 @@
     </form>
     <p id="search-help">Matches record names, AssayMech identifiers and grounded METPO identifiers across the complete catalogue.</p>
   </div>
-  <p id="content-unavailable" class="notice" hidden>Record content filters could not load. Reload to use them. Search and category filters are available.</p>
+  <p id="content-unavailable" class="notice" hidden>Record content filters could not load. Reload to use them. Search, category and record kind filters are available.</p>
   <noscript><p class="notice">All {{ count }} records are shown below. Use your browser’s Find command to search this page; every record and source link works without JavaScript.</p></noscript>
   <p id="result-count" role="status" aria-live="polite">Showing {{ count }} of {{ count }} records.</p>
   <p id="no-results" hidden>No matching records. Change your search or reset the filters.</p>
   <details class="content-legend"><summary>Record content legend</summary>{{ facets.legend()|safe }}</details>
-  <script id="content-profile" type="application/json">{{ profile|tojson }}</script>
+  <script id="content-profile" type="application/json" data-state-labels='{{ state_labels|tojson }}'>{{ profile|tojson }}</script>
   <div class="table-scroll" role="region" aria-label="Assay catalogue table" tabindex="0">
     <table><caption>Complete AssayMech catalogue</caption><thead><tr><th scope="col">Name and record</th><th scope="col">Record kind</th><th scope="col">Categories</th><th scope="col">Ontology identifiers</th></tr></thead>
       <tbody id="records">{% for record in records %}
       <tr data-record data-content-vector="{{ record.content_vector }}" data-search="{{ record.name }} {{ record.id }} {% for term in record.ontology_groundings|default([]) %}{{ term.term_id }} {% endfor %}" data-categories="{{ record.categories|join('|') }}" data-kind="{{ record.record_kind }}">
-        <th scope="row"><a href="records/{{ record.slug }}/index.html">{{ record.name }}</a><small>{{ record.id }}</small><div>{{ facets.strip(record.content_vector)|safe }}</div></th>
+        <th scope="row" aria-labelledby="name-{{ record.slug }} identifier-{{ record.slug }}"><a id="name-{{ record.slug }}" href="records/{{ record.slug }}/index.html">{{ record.name }}</a><small id="identifier-{{ record.slug }}">{{ record.id }}</small><div>{{ facets.strip(record.content_vector)|safe }}</div></th>
         <td>{{ record.record_kind|label }}</td><td>{% for category in record.categories %}<span class="badge">{{ category|label }}</span>{% endfor %}</td>
         <td>{% for term in record.ontology_groundings|default([]) %}<code>{{ term.term_id }}</code><br>{% else %}No grounding recorded{% endfor %}</td>
       </tr>{% endfor %}</tbody>

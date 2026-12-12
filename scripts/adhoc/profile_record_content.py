@@ -21,7 +21,12 @@ def identified_article(reference):
         location = urlsplit(reference)
         if location.scheme not in ("http", "https") or "@" in location.netloc:
             return False
-        resource = (location.hostname or "") + unquote(location.path)
+        if location.port not in (None, {"http": 80, "https": 443}[location.scheme]):
+            return False
+        path = unquote(location.path)
+        resource = (location.hostname or "") + path
+        if location.hostname in {"doi.org", "dx.doi.org"} and not path.lstrip("/").partition("/")[2].strip("/"):
+            return False
     except ValueError:
         return False
     patterns = (
@@ -47,7 +52,7 @@ def source_features(directory):
             "ontology": bool(record.get("ontology_groundings")),
             "gaps": bool(record.get("research_gaps")),
             "record-evidence": bool(evidence),
-            "licences": any(item.get("source_license") for item in evidence),
+            "licences": any((item.get("source_license") or "").strip() for item in evidence),
             "publications": any(identified_article(link) for link in links),
         }
     if not rows:
@@ -62,6 +67,13 @@ def exercise(page, url, source, keys):
     panel.locator("summary").focus()
     page.keyboard.press("Enter")
     assert panel.evaluate("element => element.open")
+    legend = page.locator(".content-legend")
+    legend.locator("summary").focus()
+    page.keyboard.press("Enter")
+    assert legend.evaluate("element => element.open")
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    for summary in (panel.locator("summary"), legend.locator("summary")):
+        assert summary.bounding_box()["height"] >= 44
     initial = rows.evaluate_all("""rows => rows.map(row => ({
       id: row.querySelector('small').textContent, vector: row.dataset.contentVector,
       cells: [...row.querySelectorAll('[data-feature]')].map(cell => [cell.dataset.feature,cell.dataset.state]),
@@ -69,6 +81,13 @@ def exercise(page, url, source, keys):
     }))""")
     expected = {key: "".join("+" if flags[k] else "-" for k in keys) for key, flags in source.items()}
     assert {row["id"]: row["vector"] for row in initial} == expected
+    detail = page.context.browser.new_page()
+    for row in rows.all():
+        identifier = row.locator("small").inner_text()
+        detail.goto(row.locator("th a").evaluate("a => a.href"))
+        links = detail.locator('section[aria-labelledby="relationships"] article a[href^="https://"]')
+        assert bool(links.count()) == source[identifier]["linked-records"], identifier
+    detail.close()
     states = {"+": "present", "-": "missing"}
     for row in initial:
         assert row["cells"] == [[key, states[code]] for key, code in zip(keys, row["vector"])]
@@ -97,6 +116,19 @@ def exercise(page, url, source, keys):
     assert "context=pilot" in page.url and page.url.endswith("#catalogue-title")
     page.reload()
     verify(combined)
+    assert panel.evaluate("element => element.open")
+    categories = rows.evaluate_all("""rows => Object.fromEntries(rows.map(row =>
+      [row.querySelector('small').textContent, row.dataset.categories.split('|')]))""")
+    category = categories[combined[0]][0]
+    page.locator("#category").select_option(category)
+    verify([rid for rid in combined if category in categories[rid]])
+    kinds = rows.evaluate_all("""rows => Object.fromEntries(rows.map(row =>
+      [row.querySelector('small').textContent, row.dataset.kind]))""")
+    kind = kinds[combined[0]]
+    page.locator("#kind").select_option(kind)
+    verify([rid for rid in combined if category in categories[rid] and kinds[rid] == kind])
+    page.locator("#kind").select_option("")
+    page.locator("#category").select_option("")
     picked = combined[0]
     page.locator("#query").fill(picked)
     verify([picked])
@@ -110,17 +142,63 @@ def exercise(page, url, source, keys):
     verify(expected)
     assert page.locator("#query").evaluate("el => el === document.activeElement")
     assert "context=pilot" in page.url and "content-" not in page.url
-    # The record-linked flag is justified by the actual linked articles in both templates.
-    for state, has_links in (("present", True), ("missing", False)):
-        selections[keys.index("linked-records")].select_option(state)
-        page.locator("[data-record]:visible th a").first.click()
-        found = page.locator('section[aria-labelledby="relationships"] article a[href]').count()
-        assert bool(found) == has_links
-        page.go_back()
+    for key in keys:
+        control = selections[keys.index(key)]
+        for state in ("present", "missing"):
+            control.select_option(state)
+            page.locator("[data-record]:visible th a").first.click()
+            if key == "publications":
+                links = page.locator('section[aria-labelledby="record-evidence"] a[href]')
+                present = any(identified_article(href) for href in links.evaluate_all(
+                    "links => links.map(a => a.href)"))
+            elif key == "ontology":
+                present = bool(page.locator('section[aria-labelledby="groundings"] article a[href]').count())
+            elif key == "licences":
+                lines = page.locator('section[aria-labelledby="record-evidence"] li p').all_inner_texts()
+                present = any(text.split("Source licence:", 1)[1].strip() not in ("", "Not recorded for this source")
+                              for text in lines if "Source licence:" in text)
+            else:
+                present = bool(page.locator('section[aria-labelledby="relationships"] article a[href]').count())
+            assert present == (state == "present"), key
+            page.go_back()
+        control.select_option("")
     page.goto(url + f"?content-{keys[0]}=unassessed")
     verify([])
     assert page.locator("[data-content-filter]").first.input_value() == "unassessed"
     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+
+
+def exercise_degraded(browser, url, rows, keys):
+    first = next(iter(rows))
+    for failure in ("missing asset", "incompatible component", "history unavailable"):
+        page = browser.new_page()
+        if failure == "missing asset":
+            page.route("**/record-facets.js", lambda route: route.abort())
+        elif failure == "incompatible component":
+            page.route("**/record-facets.js", lambda route: route.fulfill(
+                content_type="application/javascript",
+                body="window.MechContentFacets={create(){throw Error('version mismatch')}};"))
+        else:
+            page.add_init_script("history.replaceState = () => { throw new DOMException('unavailable', 'SecurityError'); };")
+        page.goto(url + "?content-" + keys[0] + "=unassessed")
+        assert page.locator("#controls").is_visible()
+        disabled = failure != "history unavailable"
+        assert page.locator("#content-unavailable").is_visible() == disabled
+        assert page.locator(".content-panel").is_visible() != disabled
+        if disabled:
+            assert page.locator("[data-record]:visible").count() == len(rows)
+        else:
+            assert page.locator("[data-record]:visible").count() == 0
+            page.locator("[data-content-filter]").first.select_option("")
+        page.locator("#query").fill(first)
+        assert page.locator("[data-record]:visible small").all_text_contents() == [first]
+        page.locator("#query").fill("no-matching-record-fixture")
+        assert page.locator("#no-results").is_visible()
+        page.get_by_role("button", name="Reset filters").click()
+        assert page.locator("[data-record]:visible").count() == len(rows)
+        if disabled:
+            assert "content-" not in page.url
+        page.close()
 
 
 def browser_check(directory, rows, keys):
@@ -151,6 +229,7 @@ def browser_check(directory, rows, keys):
                 assert offline.locator("[data-record] th a[href]").count() == len(rows)
                 assert not offline.locator("#controls").is_visible()
                 offline.close()
+                exercise_degraded(browser, url, rows, keys)
                 browser.close()
         finally:
             server.shutdown()

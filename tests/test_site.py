@@ -1,6 +1,7 @@
 """Exercise real HTML output, provenance, unsafe inputs and deployment boundaries."""
 import hashlib
 import json
+import re
 import shutil
 import subprocess
 from pathlib import Path
@@ -9,12 +10,19 @@ from xml.etree import ElementTree
 import pytest
 import yaml
 
-from assaymech.content_facets import record_vector
+from assaymech.claw_facets.facets import verify
+from assaymech.content_facets import PROFILE, record_vector
 from assaymech.site import build, check_site, render_environment, safe_url
 
 
 @pytest.mark.parametrize(("reference", "expected"), [
     ("https://doi.org/10.1000/example", "+"),
+    ("https://dx.doi.org/10.1000/example", "+"),
+    ("https://www.ncbi.nlm.nih.gov/pubmed/12345/", "+"),
+    ("https://ncbi.nlm.nih.gov/pmc/articles/PMC12345/", "+"),
+    ("ftp://doi.org/10.1000/example", "-"),
+    ("https://doi.org:8810/10.1000/example", "-"),
+    ("https://doi.org/10.1000///", "-"),
     ("https://pubmed.ncbi.nlm.nih.gov/12345/", "+"),
     ("https://pmc.ncbi.nlm.nih.gov/articles/PMC12345/", "+"),
     ("https://doi.org/help", "-"),
@@ -37,6 +45,23 @@ def test_displayed_record_content_uses_only_assessed_metadata():
     assert record_vector({"evidence": [{"reference": "https://example.org/doi.org/10.1000/example"}]}) == "----"
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+def test_built_catalogue_keeps_profile_and_component_assets(built, tmp_path):
+    root, output = built
+    html = (output / "index.html").read_text()
+    profile = re.search(r'<script id="content-profile"[^>]*>(.*?)</script>', html)
+    assert profile and json.loads(profile.group(1)) == PROFILE
+    assert all(name in html for name in ("content-panel", "content-unavailable", "content-legend"))
+    assert html.count("data-content-vector=") == len(list((root / "data/assays").glob("*.yaml")))
+    source = ROOT / "src/assaymech/claw_facets"
+    for name in ("record-facets.js", "record-facets.css"):
+        assert (source / name).read_bytes() == (output / "assets" / name).read_bytes()
+    altered = tmp_path / "component"
+    shutil.copytree(source, altered)
+    (altered / "record-facets.js").write_text("different bytes")
+    with pytest.raises(ValueError, match="differ from the pinned release"):
+        verify(altered)
 
 
 @pytest.fixture(scope="module")
