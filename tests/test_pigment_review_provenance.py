@@ -58,8 +58,16 @@ def test_pigment_review_inputs_match_first_publication():
     verify_pigment_review(ROOT)
 
 
+def archived_input(root, relative):
+    stored = regular_blob(root, "HEAD", relative)
+    path = root / relative
+    assert not path.is_symlink(), f"Historical pigment input is a symlink: {relative}"
+    assert path.read_bytes() == stored, f"Historical pigment checkout differs: {relative}"
+    return stored
+
+
 def test_pr15_pigment_versions_match_review_and_correction():
-    archive = ROOT / "reviews/evidence/pr15-pigment"
+    archive = "reviews/evidence/pr15-pigment"
     versions = [
         ("reviewed-input.json", "21fcd3de9596ee245e57e2e66e7c67ee5bad4c2dce6fe2ed80c26a1e74fca804"),
         ("corrected-output.json", "ba22a708fe991654696bdd52ce72416ed888d646374fb17ed6f84d48fc5f5cc8"),
@@ -70,12 +78,30 @@ def test_pr15_pigment_versions_match_review_and_correction():
     record_path = "data/assays/bacteriochlorophyll-carotenoid-hplc-pigment-assay.yaml"
     published = json.loads(regular_blob(ROOT, landed, record_path))
     for filename, expected in versions:
-        raw = (archive / filename).read_bytes()
+        relative = f"{archive}/{filename}"
+        raw = archived_input(ROOT, relative)
         assert hashlib.sha256(raw).hexdigest() == expected, f"Historical pigment input differs: {filename}"
+        crlf_checkout = git(ROOT, "-c", "core.autocrlf=true", "cat-file",
+                            "--filters", f"--path={relative}", f"HEAD:{relative}")
+        assert crlf_checkout == raw, f"Git checkout changes the historical bytes: {filename}"
         record = json.loads(raw)
         assert record["id"] == published["id"]
         history = record["curation_history"]
         assert history == published["curation_history"][:len(history)]
+
+
+def test_archived_input_rejects_a_committed_symlink(tmp_path):
+    repo = tmp_path / "repo"
+    repo.mkdir()
+    git(repo, "init", "-q")
+    external = tmp_path / "external"
+    external.write_bytes(b"historical input\n")
+    (repo / "record.json").symlink_to(external)
+    git(repo, "add", "record.json")
+    git(repo, "-c", "user.name=Test reviewer", "-c", "user.email=reviewer@example.invalid",
+        "commit", "-qm", "Archive symlink fixture")
+    with pytest.raises(AssertionError, match="Missing regular file: record.json"):
+        archived_input(repo, "record.json")
 
 
 @pytest.fixture
