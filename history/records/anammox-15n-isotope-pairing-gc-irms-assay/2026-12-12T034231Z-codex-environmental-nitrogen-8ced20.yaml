@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/anammox-15n-isotope-pairing-gc-irms-assay.yaml",
+    "slug": "anammox-15n-isotope-pairing-gc-irms-assay"
+  },
+  "session": {
+    "id": "2026-12-12T034231Z-codex-environmental-nitrogen-8ced20",
+    "timestamp": "2026-12-12T03:42:31Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-environmental-nitrogen",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Correct the direction of the observed dinitrogen change",
+      "details": "Results section 3c1 reports labeled dinitrogen production, corresponding to loss of fixed nitrogen in these water samples."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "source_id": "kalvelage-2011-pmc3247244",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#s2c": {
+      "section_title": "15N labeling experiments",
+      "facts": [
+        "The study measured N2 isotope composition by GC/IRMS in a time series of OMZ seawater incubations. Nitrogen-15 tracers were supplied as ammonium, nitrite or nitrate. The co-substrate varied, and Table 1 marks incubations without added nitrogen-14. Net production rates came from significant linear increases without an initial lag, corrected for the initial substrate label fraction."
+      ]
+    },
+    "xml:#s2d": {
+      "section_title": "Oxygen sensitivity experiments",
+      "facts": [
+        "The oxygen-sensitivity experiments compared oxygen-adjusted water with helium-purged controls. Some labeled nitrite treatments received no added unlabeled ammonium. An additional inhibitor comparison was made only at the highest oxygen treatment in labeled-ammonium incubations at the two Namibian stations. Only those stations had oxygen measurements across the incubation time course."
+      ]
+    },
+    "xml:#s3c1": {
+      "section_title": "Distribution of anammox activity",
+      "facts": [
+        "Mixed-isotope N2 accumulated at all six Namibian depths and 22 of 24 Peruvian depths. The authors detected no increase of doubly labeled N2 in the labeled nitrite or nitrate treatments. They attributed the detectable N2 production to anammox in those samples."
+      ]
+    },
+    "xml:#s3d1": {
+      "section_title": "Oxygen sensitivity of anammox",
+      "facts": [
+        "Table 2 reports oxygen responses by station, depth and tracer treatment. In the two high-oxygen Namibian labeled-ammonium comparisons, adding allylthiourea had little effect on mixed-isotope N2 production. The anoxic-control treatments had small measured residual oxygen concentrations."
+      ]
+    },
+    "xml:#s4a": {
+      "section_title": "Oxygen sensitivity of anammox in OMZ waters",
+      "facts": [
+        "Table 3 reports estimated oxygen concentrations for 50% reduction of anammox rates, ranging from 1.9 to 16.0 µM in the sampled Namibian and Peruvian waters. Its two Namibian nitrite-tracer rows give in situ oxygen values transposed relative to Table 1. The discussion estimates an upper oxygen limit of about 20 µM under the study conditions."
+      ]
+    }
+  }
+}

@@ -731,6 +731,28 @@
       "sub": "https://w3id.org/metpo/1007088",
       "pred": "is_a",
       "obj": "https://w3id.org/metpo/1007082"
+    },
+    "/graphs/0/nodes/1471": {
+      "id": "https://w3id.org/metpo/2000016",
+      "lbl": "oxidizes",
+      "type": "PROPERTY",
+      "propertyType": "OBJECT",
+      "meta": {
+        "synonyms": [
+          {
+            "pred": "hasRelatedSynonym",
+            "val": "oxidation",
+            "meta": {
+              "basicPropertyValues": [
+                {
+                  "pred": "http://purl.obolibrary.org/obo/IAO_0000119",
+                  "val": "https://bacdive.dsmz.de/"
+                }
+              ]
+            }
+          }
+        ]
+      }
     }
   }
 }

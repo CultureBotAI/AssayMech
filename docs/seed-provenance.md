@@ -1,7 +1,7 @@
 # Assay scope and provenance
 
 The corpus contains six named METPO assay concepts, three CMM-linked operational
-assays and one assay for microbial pigments. Four links identify mechanisms in
+assays, a pigment assay and two environmental nitrogen assays. Four links identify mechanisms in
 four CMM records. The iron and ferrihydrite links describe the same Ax17 experiment.
 
 | Records | Grounding | What the record establishes |
@@ -11,13 +11,15 @@ four CMM records. The iron and ferrihydrite links describe the same Ax17 experim
 | Ax17 extracted Fe(II) ferrozine | METPO reduces object property; CMM iron and ferrihydrite mechanisms | Extraction-defined Fe(II), with abiotic controls; no mineral identity |
 | Fusarium intracellular Bi TEM-EDS | METPO accumulates object property; CMM bismuth mechanism | Intracellular elemental localization; no bulk uptake capacity or molecular-phase assignment |
 | Pigment HPLC with diode-array detection | METPO `produces` object property | Chromatographic identity and reported amounts of extracted pigments in the strains studied |
+| Soil archaeal ammonia oxidation | METPO `oxidizes` | Nitrite accumulation during the first step of nitrification in strain C13 |
+| Marine anaerobic ammonium oxidation | METPO `oxidizes`, `reduces` and `produces` | Labeled dinitrogen production in marine community tracer studies |
 
 `ASSAY_IDENTITY` is reserved for the six selected assay classes. Positive and
 negative outcome classes are distinct entities. The Gram-stain node is a
-phenotype. The terms `reduces`, `produces` and `accumulates` are object properties. A process
+phenotype. The terms `oxidizes`, `reduces`, `produces` and `accumulates` are object properties. A process
 predicate can be tested by an assay; it is not that assay's identity.
-The 22-row METPO inventory retains all six selected parents, their twelve
-outcome classes, the Gram-stain phenotype and the three process predicates. It
+The 23-row METPO inventory retains all six selected parents, their twelve
+outcome classes, the Gram-stain phenotype and the four process predicates. It
 is a bounded selection and does not claim to catalogue every assay in METPO.
 
 ## Immutable repository sources
@@ -84,6 +86,22 @@ distinguish the medium description in section 4.1 from the assay conditions in
 section 4.2. The entry's chemical-tolerance wording describes the batch.
 Both pigment snapshots carry the same ontology groundings.
 [Original pigment history entry](../history/records/bacteriochlorophyll-carotenoid-hplc-pigment-assay/2026-12-10T141030Z-assay-microbio-curation-7705df.yaml)
+
+## Environmental nitrogen studies
+
+Lehtovirta-Morley et al. followed nitrite formation in the soil archaeon C13.
+The record distinguishes the chemical readout from the cell and gene counts.
+[Study](https://doi.org/10.1093/femsec/fiw057) · [Original XML](https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4830249&retmode=xml)
+
+Kalvelage et al. measured labeled dinitrogen in oxygen-minimum-zone water from
+off Namibia and Peru. The interpretation depends on the tracers and controls
+used for each incubation. [Study](https://doi.org/10.1371/journal.pone.0029299) · [Original XML](https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=3247244&retmode=xml)
+
+Two historical edit entries use batch-wide descriptions. The December 10 C13
+edit revised the measurement readout and supporting evidence. The marine edit
+revised the oxygen-control limitation and supporting evidence. In each case,
+the earlier and later record versions carry the same ontology groundings.
+[C13 event](../history/records/batch-ammonia-oxidation-nitrification-assay/2026-12-10T141045Z-assay-microbio-curation-2ed916.yaml) · [Marine event](../history/records/anammox-15n-isotope-pairing-gc-irms-assay/2026-12-10T163725Z-assay-microbio-curation-4936aa.yaml)
 
 ## Offline checks and their limits
 

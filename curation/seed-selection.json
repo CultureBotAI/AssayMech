@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "scope": "Six named METPO assay concepts, three CMM-linked operational assays and one chromatographic assay for microbial pigments.",
+  "scope": "Named METPO assay concepts and operational assays selected for their documented measurement evidence, including environmental nitrogen transformations.",
   "record_ids": [
     "AssayMech:indole-test",
     "AssayMech:methyl-red-test",
@@ -11,7 +11,9 @@
     "AssayMech:nd-bioleaching-icp-ms",
     "AssayMech:ax17-extracted-feii-ferrozine",
     "AssayMech:fusarium-intracellular-bi-tem-eds",
-    "AssayMech:bacteriochlorophyll-carotenoid-hplc-pigment-assay"
+    "AssayMech:bacteriochlorophyll-carotenoid-hplc-pigment-assay",
+    "AssayMech:anammox-15n-isotope-pairing-gc-irms-assay",
+    "AssayMech:batch-ammonia-oxidation-nitrification-assay"
   ],
   "operational_bindings": [
     {
@@ -54,6 +56,16 @@
     {
       "record_id": "AssayMech:bacteriochlorophyll-carotenoid-hplc-pigment-assay",
       "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10443036/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:anammox-15n-isotope-pairing-gc-irms-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+      "cmm_targets": []
+    },
+    {
+      "record_id": "AssayMech:batch-ammonia-oxidation-nitrification-assay",
+      "primary_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
       "cmm_targets": []
     }
   ],

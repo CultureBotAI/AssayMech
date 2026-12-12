@@ -1,0 +1,55 @@
+{
+  "source_id": "lehtovirta-morley-2016-pmc4830249",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+  "projection_notice": "Curator paraphrases of selected primary-source facts; not a verbatim article or an independent scientific validation. Exact sections must be checked against the cited source during review.",
+  "locators": {
+    "xml:#sec2-1": {
+      "section_title": "Culture enrichment and isolation",
+      "facts": [
+        "The study measured nitrite with Griess reagent and ammonium with the indophenol method in a 96-well absorbance reader. The authors assessed contamination by plating and by bacterial and fungal SSU rRNA gene PCR."
+      ]
+    },
+    "xml:#sec2-3": {
+      "section_title": "Physiological characterisation",
+      "facts": [
+        "The authors tested ammonium and nitrite concentrations in separate triplicate batch experiments. They also tested urea as the sole added ammonia source. A separate pH study used unbuffered medium or MES at pH 5.5–7 and HEPES at pH 7–8.5."
+      ]
+    },
+    "xml:#sec2-4": {
+      "section_title": "Cell counts and microscopy",
+      "facts": [
+        "The researchers enumerated DAPI-stained cells by epifluorescence microscopy. Scanning electron microscopy supplied separate images of cell morphology."
+      ]
+    },
+    "xml:#sec2-5": {
+      "section_title": "Abundance of amoA genes",
+      "facts": [
+        "The study estimated archaeal amoA abundance by qPCR against a DNA standard."
+      ]
+    },
+    "xml:#sec2-8": {
+      "section_title": "Statistical analysis",
+      "facts": [
+        "The specific growth rate was the slope of log concentration versus time during exponential growth. For each replicate, Excel Solver fitted specific cell activity to the nitrite time course using the observed growth rate and initial cell or amoA abundance."
+      ]
+    },
+    "xml:#sec3-1": {
+      "section_title": "Strain isolation",
+      "facts": [
+        "Confirmed axenic purity of Candidatus Nitrosocosmicus franklandus C13."
+      ]
+    },
+    "xml:#sec3-2": {
+      "section_title": "Physiological characteristics",
+      "facts": [
+        "Table 3 gives triplicate means and standard errors for batch cultures at 40 °C, pH 7.5, with HEPES and 2 mM initial ammonia. The nitrite-based growth rate was 0.0237 ± 0.0001 per hour. Specific activity was 2.02 ± 0.19 fmol nitrite per cell per hour using cell counts and 0.58 ± 0.17 using amoA-based abundance. Cell-count-based yield was 7.60 × 10³ cells per µM ammonia."
+      ]
+    },
+    "xml:#sec4": {
+      "section_title": "DISCUSSION",
+      "facts": [
+        "The authors discuss incomplete dispersal of aggregates and extracellular DNA as possible explanations for differing cell and amoA counts. They also describe growth at up to 20 mM nitrite, whereas the Results describe inhibition at that concentration."
+      ]
+    }
+  }
+}

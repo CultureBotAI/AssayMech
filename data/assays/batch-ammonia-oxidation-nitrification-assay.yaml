@@ -1,0 +1,319 @@
+{
+  "id": "AssayMech:batch-ammonia-oxidation-nitrification-assay",
+  "name": "Batch freshwater-medium Griess/indophenol ammonia-oxidation (nitrification) kinetic assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "The assay follows ammonia oxidation to nitrite in batch cultures of the soil archaeon C13. Colorimetric ammonium and nitrite measurements are paired with DAPI cell counts and amoA gene counts to estimate growth and specific activity.",
+  "limitations": [
+    "Assays first-step nitrification (ammonia oxidation NH3/NH4+ -> NO2-) in a single pure soil ammonia-oxidizing archaeon (Candidatus Nitrosocosmicus franklandus C13) and does not measure nitrite oxidation to nitrate (NO2- -> NO3-).",
+    "Colorimetric Griess and indophenol reagent recipes and absorbance filter wavelengths on the Tecan Infinite F50 reader are externalized to Lehtovirta-Morley et al. (2014), and no uninoculated abiotic control or nitrification-inhibitor control was reported.",
+    "Source-internal contradictions: (1) sec3-2 reports complete inhibition at 20 mM NO2- whereas sec4 Discussion claims growth up to 20 mM NO2-; (2) sec3-2 prints 'statistically significant (t-test, p > 0.05)'; (3) multiple 'um' typos for 'uM' and Fig. 3a/3b panel swap in sec3-2.",
+    "This record defines an operational batch ammonia-oxidation assay and assigns no nitrification kinetic parameter to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+      "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+      "claim": "The study measured nitrite with Griess reagent and ammonium with the indophenol method in a 96-well absorbance reader. The authors assessed contamination by plating and by bacterial and fungal SSU rRNA gene PCR.",
+      "locator": "xml:#sec2-1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+      "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+      "claim": "The authors tested ammonium and nitrite concentrations in separate triplicate batch experiments. They also tested urea as the sole added ammonia source. A separate pH study used unbuffered medium or MES at pH 5.5–7 and HEPES at pH 7–8.5.",
+      "locator": "xml:#sec2-3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+      "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+      "claim": "The researchers enumerated DAPI-stained cells by epifluorescence microscopy. Scanning electron microscopy supplied separate images of cell morphology.",
+      "locator": "xml:#sec2-4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+      "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+      "claim": "Confirmed axenic purity of Candidatus Nitrosocosmicus franklandus C13.",
+      "locator": "xml:#sec3-1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+      "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+      "claim": "Table 3 gives triplicate means and standard errors for batch cultures at 40 °C, pH 7.5, with HEPES and 2 mM initial ammonia. The nitrite-based growth rate was 0.0237 ± 0.0001 per hour. Specific activity was 2.02 ± 0.19 fmol nitrite per cell per hour using cell counts and 0.58 ± 0.17 using amoA-based abundance. Cell-count-based yield was 7.60 × 10³ cells per µM ammonia.",
+      "locator": "xml:#sec3-2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+      "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+      "claim": "The study estimated archaeal amoA abundance by qPCR against a DNA standard.",
+      "locator": "xml:#sec2-5",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+      "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+      "claim": "The specific growth rate was the slope of log concentration versus time during exponential growth. For each replicate, Excel Solver fitted specific cell activity to the nitrite time course using the observed growth rate and initial cell or amoA abundance.",
+      "locator": "xml:#sec2-8",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+      "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+      "claim": "The authors discuss incomplete dispersal of aggregates and extracellular DNA as possible explanations for differing cell and amoA counts. They also describe growth at up to 20 mM nitrite, whereas the Results describe inhibition at that concentration.",
+      "locator": "xml:#sec4",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000016",
+      "term_name": "oxidizes",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "The pinned METPO node identifies METPO:2000016 as the object property “oxidizes”.",
+          "locator": "/graphs/0/nodes/1471",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+          "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+          "claim": "C13 cultures oxidized ammonia to nitrite in the study. The measured endpoint is the ammonia-to-nitrite step.",
+          "locator": "xml:#sec3-2",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "C13 was incubated in triplicate static freshwater-medium cultures in the dark. For the kinetic measurements in Table 3, HEPES-buffered medium at pH 7.5 contained 2 mM initial ammonia and was incubated at 40 °C. The ammonium, nitrite, urea and pH series were separate experiments. Nitrite and ammonium concentrations were followed by Griess and indophenol colorimetry, respectively. DAPI microscopy enumerated cells and qPCR estimated amoA abundance.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+        "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+        "claim": "The authors tested ammonium and nitrite concentrations in separate triplicate batch experiments. They also tested urea as the sole added ammonia source. A separate pH study used unbuffered medium or MES at pH 5.5–7 and HEPES at pH 7–8.5.",
+        "locator": "xml:#sec2-3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+        "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+        "claim": "The study measured nitrite with Griess reagent and ammonium with the indophenol method in a 96-well absorbance reader. The authors assessed contamination by plating and by bacterial and fungal SSU rRNA gene PCR.",
+        "locator": "xml:#sec2-1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+        "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+        "claim": "The researchers enumerated DAPI-stained cells by epifluorescence microscopy. Scanning electron microscopy supplied separate images of cell morphology.",
+        "locator": "xml:#sec2-4",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+        "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+        "claim": "The study estimated archaeal amoA abundance by qPCR against a DNA standard.",
+        "locator": "xml:#sec2-5",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+        "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+        "claim": "The specific growth rate was the slope of log concentration versus time during exponential growth. For each replicate, Excel Solver fitted specific cell activity to the nitrite time course using the observed growth rate and initial cell or amoA abundance.",
+        "locator": "xml:#sec2-8",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+        "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+        "claim": "Table 3 specifies HEPES-buffered medium, pH 7.5, 40 °C and 2 mM initial ammonia for the reported growth characteristics.",
+        "locator": "xml:#sec3-2",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Oxidation of ammonia to nitrite in C13 batch cultures and the accompanying changes in cell and amoA abundance.",
+    "readout": "Specific nitrite-accumulation/growth rate mu_max (triplicate mean +/- SE in Table 3: 0.0237 +/- 0.0001 h^-1 by nitrite, 0.0248 +/- 0.0011 h^-1 by DAPI cells), specific cell activity in fmol NO2- cell^-1 h^-1 (2.02 +/- 0.19 SE cell-based; 0.58 +/- 0.17 SE amoA-based), and cell yield (7.60 x 10^3 cells uM^-1 NH3).",
+    "unit": "fmol NO2- cell-1 h-1",
+    "interpretation": "Nitrite accumulation accompanies ammonia depletion and growth in this isolate. The nitrite, DAPI cell count and amoA time series each supplied a growth-rate estimate. Initial cell counts or amoA copies gave different estimates of specific activity. The authors proposed incomplete dispersion of aggregates and extracellular DNA as possible explanations for the roughly tenfold difference in abundance.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+        "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+        "claim": "The study measured nitrite with Griess reagent and ammonium with the indophenol method in a 96-well absorbance reader. The authors assessed contamination by plating and by bacterial and fungal SSU rRNA gene PCR.",
+        "locator": "xml:#sec2-1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+        "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+        "claim": "The authors tested ammonium and nitrite concentrations in separate triplicate batch experiments. They also tested urea as the sole added ammonia source. A separate pH study used unbuffered medium or MES at pH 5.5–7 and HEPES at pH 7–8.5.",
+        "locator": "xml:#sec2-3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+        "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+        "claim": "Table 3 gives triplicate means and standard errors for batch cultures at 40 °C, pH 7.5, with HEPES and 2 mM initial ammonia. The nitrite-based growth rate was 0.0237 ± 0.0001 per hour. Specific activity was 2.02 ± 0.19 fmol nitrite per cell per hour using cell counts and 0.58 ± 0.17 using amoA-based abundance. Cell-count-based yield was 7.60 × 10³ cells per µM ammonia.",
+        "locator": "xml:#sec3-2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+        "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+        "claim": "The specific growth rate was the slope of log concentration versus time during exponential growth. For each replicate, Excel Solver fitted specific cell activity to the nitrite time course using the observed growth rate and initial cell or amoA abundance.",
+        "locator": "xml:#sec2-8",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+        "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+        "claim": "The authors discuss incomplete dispersal of aggregates and extracellular DNA as possible explanations for differing cell and amoA counts. They also describe growth at up to 20 mM nitrite, whereas the Results describe inhibition at that concentration.",
+        "locator": "xml:#sec4",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "The ammonium concentration series included a zero-ammonium-addition treatment, and the separate nitrite inhibition series included a zero-nitrite-addition treatment. Culture purity was assessed by plating, rRNA gene PCR and DOPE-FISH.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+          "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+          "claim": "The authors tested ammonium and nitrite concentrations in separate triplicate batch experiments. They also tested urea as the sole added ammonia source. A separate pH study used unbuffered medium or MES at pH 5.5–7 and HEPES at pH 7–8.5.",
+          "locator": "xml:#sec2-3",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+          "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+          "claim": "The study measured nitrite with Griess reagent and ammonium with the indophenol method in a 96-well absorbance reader. The authors assessed contamination by plating and by bacterial and fungal SSU rRNA gene PCR.",
+          "locator": "xml:#sec2-1",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+          "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+          "claim": "Confirmed axenic purity of Candidatus Nitrosocosmicus franklandus C13.",
+          "locator": "xml:#sec3-1",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "controls",
+      "reason": "No uninoculated abiotic FWM bottle control or selective nitrification-inhibitor control (e.g., allylthiourea/PTIO) was reported for batch incubations."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "Inline Griess and indophenol colorimetric reagent concentrations, reaction volumes, and Tecan Infinite F50 absorbance wavelengths are delegated to Lehtovirta-Morley et al. (2014)."
+    },
+    {
+      "scope": "metpo",
+      "reason": "The retained oxidizes object property describes the measured conversion. The study did not measure the nitrite-to-nitrate step in the pinned two-step nitrification class, a complete trophic profile, electron flux or energy yield."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:33:58Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/batch-ammonia-oxidation-nitrification-assay/2026-12-10T133358Z-assay-microbio-curation-f94260.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:10:45Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/batch-ammonia-oxidation-nitrification-assay/2026-12-10T141045Z-assay-microbio-curation-2ed916.yaml"
+    },
+    {
+      "timestamp": "2026-12-12T03:39:18Z",
+      "curator": "codex-environmental-nitrogen",
+      "action": "EDIT",
+      "summary": "Scope the soil ammonia oxidation readout and its signal graph",
+      "history_file": "history/records/batch-ammonia-oxidation-nitrification-assay/2026-12-12T033918Z-codex-environmental-nitrogen-7cd09d.yaml"
+    }
+  ],
+  "causal_graph": {
+    "scope": "Ammonia oxidation and extracellular nitrite accumulation in batch cultures of the soil archaeon strain C13.",
+    "nodes": [
+      {
+        "node_id": "ammonia_oxidation",
+        "kind": "PROCESS",
+        "label": "Ammonia oxidation by strain C13"
+      },
+      {
+        "node_id": "nitrite",
+        "kind": "MATERIAL",
+        "label": "Nitrite accumulated in the culture medium"
+      },
+      {
+        "node_id": "colorimetry",
+        "kind": "READOUT",
+        "label": "Microplate absorbance in the Griess nitrite assay"
+      }
+    ],
+    "edges": [
+      {
+        "edge_id": "nitrite_formation",
+        "source": "ammonia_oxidation",
+        "target": "nitrite",
+        "relation": "PRODUCES",
+        "mechanism": "Oxidation of ammonia forms nitrite, which accumulated in the culture medium.",
+        "conditions": "Ammonium-supplemented freshwater mineral medium in the isolate study.",
+        "evidence": [
+          {
+            "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+            "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+            "source_license": "CC-BY-4.0",
+            "locator": "xml:#sec3-2",
+            "claim": "The authors followed nitrite accumulation during growth on ammonium."
+          }
+        ]
+      },
+      {
+        "edge_id": "nitrite_response",
+        "source": "nitrite",
+        "target": "colorimetry",
+        "relation": "DETECTED_AS",
+        "mechanism": "The Griess reaction generates a colorimetric response to nitrite that was measured by absorbance.",
+        "conditions": "Nitrite and ammonium were measured separately.",
+        "evidence": [
+          {
+            "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+            "title": "Isolation of ‘Candidatus Nitrosocosmicus franklandus’, a novel ureolytic soil archaeal ammonia oxidiser with tolerance to high ammonia concentration",
+            "source_license": "CC-BY-4.0",
+            "locator": "xml:#sec2-1",
+            "claim": "The authors used the Griess reagent for nitrite and measured absorbance with a microplate reader."
+          }
+        ]
+      }
+    ],
+    "limitations": [
+      "This endpoint covers the ammonia-to-nitrite step. It does not measure oxidation of nitrite to nitrate.",
+      "Nitrite accumulation, cell abundance and gene abundance are distinct readouts. The calibration and reagent details are delegated to the cited analytical method."
+    ]
+  }
+}

@@ -12,7 +12,7 @@
       "original_bytes": 1047983,
       "projection": "curation/sources/metpo.json",
       "projection_kind": "verbatim selected JSON objects at original JSON Pointers",
-      "projection_sha256": "f93fff8fe0ae89f12d3fc37136883e866307e16d5e103221178bd14a4a4a0ab9"
+      "projection_sha256": "8fb7ef64f02b412c9dfe7fed64d009d0f2f625588d203ac6e8bd9b2e2df93433"
     },
     {
       "source_id": "cmm-neodymium",
@@ -176,6 +176,30 @@
       "projection_sha256": "1650387d29ff1cb346a45a763b1a6887bd88dc4f2f0397e5698040805d6b425e",
       "source_license": "CC-BY-4.0",
       "access_date": "2026-12-10"
+    },
+    {
+      "source_id": "kalvelage-2011-pmc3247244",
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3247244/",
+      "pmcid": "PMC3247244",
+      "doi": "10.1371/journal.pone.0029299",
+      "original_sha256": "fc04b281b79464735ee58850cb21eed091eaae6119399d78aaeb8be65b9bd0ef",
+      "original_bytes": 182020,
+      "projection": "curation/sources/kalvelage-2011-pmc3247244.json",
+      "projection_kind": "curator paraphrases and precise JATS XML section locators",
+      "projection_sha256": "7a3f7a8957b630de1740d25b33de89b64efd3e27b20ed07283c85dc2642ffae9",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "source_id": "lehtovirta-morley-2016-pmc4830249",
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830249/",
+      "pmcid": "PMC4830249",
+      "doi": "10.1093/femsec/fiw057",
+      "original_sha256": "a2ecd14200f315dd0b4b2001013c675faf5947ba55a0090a23b6bcde39fd51ba",
+      "original_bytes": 103987,
+      "projection": "curation/sources/lehtovirta-morley-2016-pmc4830249.json",
+      "projection_kind": "curator paraphrases and precise JATS XML section locators",
+      "projection_sha256": "628f046ca3ec7084c85a1476ecc2f6c4e8d900f052c722dac15203e4bcf9916f",
+      "source_license": "CC-BY-4.0"
     }
   ]
 }

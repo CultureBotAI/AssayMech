@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/assays/anammox-15n-isotope-pairing-gc-irms-assay.yaml",
+    "slug": "anammox-15n-isotope-pairing-gc-irms-assay"
+  },
+  "session": {
+    "id": "2026-12-12T033939Z-codex-environmental-nitrogen-a0b403",
+    "timestamp": "2026-12-12T03:39:39Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-environmental-nitrogen",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Scope marine isotope comparisons and their signal graph",
+      "details": "Checked the tracer combinations, station-specific controls, primary evidence and ontology properties. Added the graph from community nitrogen transformation to the isotopologue readout."
+    }
+  ]
+}
