@@ -1,6 +1,7 @@
-"""Verify the pigment review against each Git tree that first recorded it."""
+"""Verify the historical pigment inputs and the later published review."""
 
 import hashlib
+import json
 import subprocess
 from pathlib import Path
 
@@ -55,6 +56,26 @@ def verify_pigment_review(root):
 
 def test_pigment_review_inputs_match_first_publication():
     verify_pigment_review(ROOT)
+
+
+def test_pr15_pigment_versions_match_review_and_correction():
+    archive = ROOT / "reviews/evidence/pr15-pigment"
+    versions = [
+        ("reviewed-input.json", "21fcd3de9596ee245e57e2e66e7c67ee5bad4c2dce6fe2ed80c26a1e74fca804"),
+        ("corrected-output.json", "ba22a708fe991654696bdd52ce72416ed888d646374fb17ed6f84d48fc5f5cc8"),
+    ]
+    # The first digest comes from the original review, the second from its correction commit.
+    # PR #34 published a subsequent revision of this same record and its native history.
+    landed = "1ae135bb23f488d782409e38dc9ec564a8e1c620"
+    record_path = "data/assays/bacteriochlorophyll-carotenoid-hplc-pigment-assay.yaml"
+    published = json.loads(regular_blob(ROOT, landed, record_path))
+    for filename, expected in versions:
+        raw = (archive / filename).read_bytes()
+        assert hashlib.sha256(raw).hexdigest() == expected, f"Historical pigment input differs: {filename}"
+        record = json.loads(raw)
+        assert record["id"] == published["id"]
+        history = record["curation_history"]
+        assert history == published["curation_history"][:len(history)]
 
 
 @pytest.fixture
