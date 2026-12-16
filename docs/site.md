@@ -136,5 +136,5 @@ The normal site build writes `tree.html` from the same record inventory as the
 catalogue. Each assay appears under its recorded kind and every assigned
 category. The viewer links to the existing record page. The JavaScript,
 stylesheet and portable adapter are vendored from
-[the shared ProteinTraitsMech viewer](https://github.com/CultureBotAI/proteintraitsmech/tree/837b033a5b4e941263944fc7a6e529e8969546ca/.claude/skills/mech-tree/assets).
+[the shared ProteinTraitsMech viewer](https://github.com/CultureBotAI/proteintraitsmech/tree/9352c9602571c3e74a8eecfc0b5a45dbd8f11bc5/.claude/skills/mech-tree/assets).
 Their upstream BSD licence is distributed in `assets/mech-tree-LICENSE.txt`.
