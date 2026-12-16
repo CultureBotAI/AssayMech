@@ -4,6 +4,7 @@ Purpose: verify the generated catalogue at a nested route on desktop/mobile and
 without JavaScript. Inputs: --site, --evidence (durable empty output directory),
 optional --executable browser binary. Outputs: screenshots and browser.json.
 Tracking: AssayMech #7 (icon/console); reuses CofactorMech #13 and #15 fixes.
+2026-12-16, #80: verify the tree route, keyboard selection and native record identity.
 Requires Playwright 1.65.1; the site itself has no browser-library dependency.
 """
 from __future__ import annotations
@@ -16,7 +17,7 @@ import threading
 from datetime import datetime, timezone
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, urljoin
 
 from playwright.sync_api import sync_playwright
 
@@ -98,6 +99,20 @@ def main():
             page.on("requestfailed", lambda r: failures.append(r.url))
             page.goto(url, wait_until="networkidle")
             assert page.locator("[data-record]:visible").count() == total
+            page.get_by_role("link", name="Assay tree", exact=True).click()
+            page.locator(".mt-chart-link").first.press("Enter")
+            item = page.locator(".mt-record").first
+            tree_id = item.locator(".mt-id").inner_text()
+            item.press("Enter")
+            assert page.locator(".mt-primary-id").inner_text() == tree_id
+            selected = next(row for row in page.locator("#tree-records").evaluate(
+                "node => JSON.parse(node.textContent)") if row["id"] == tree_id)
+            link = page.get_by_role("link", name="Open full record")
+            assert link.get_attribute("href") == urljoin(url, selected["url"])
+            link.click()
+            assert tree_id in page.locator("main").inner_text()
+            result["tree_record"] = tree_id
+            page.goto(url, wait_until="networkidle")
             result["contrast_probes"] = []
             for selector in ("body", ".hero h1", "#search-help", ".brand", "table a", "button", "small", ".badge"):
                 pair = page.locator(selector).first.evaluate("""el => {

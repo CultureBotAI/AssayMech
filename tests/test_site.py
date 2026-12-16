@@ -141,6 +141,39 @@ def test_complete_deterministic_catalogue_and_source_downloads(built):
     assert bytes_tree(output) == first
 
 
+def test_tree_covers_each_native_record_and_its_categories(built):
+    root, output = built
+    tree = (output / "tree.html").read_text()
+    payload = re.search(r'<script id="tree-records" type="application/json">(.*?)</script>', tree, re.S)
+    assert payload and 'href="tree.html"' in (output / "index.html").read_text()
+    assert 'href="tree.html" aria-current="page"' in tree
+    assert 'href="tree.html" aria-current="page"' not in (output / "index.html").read_text()
+    assert 'Original AssayMech code and schemas use CC0.' in tree
+    assert 'href="assets/mech-tree-LICENSE.txt"' in tree
+    expected = {}
+    for source in (root / "data/assays").glob("*.yaml"):
+        record = json.loads(source.read_text())
+        expected[record["id"]] = (
+            record["name"], record["record_kind"].replace("_", " ").capitalize(),
+            {c.replace("_", " ").capitalize() for c in record["categories"]},
+            f"records/{source.stem}/index.html",
+        )
+    rows = json.loads(payload[1])
+    assert len(rows) == len(expected)
+    assert {row["id"] for row in rows} == expected.keys()
+    for row in rows:
+        assert len(row["categories"]) == len(set(row["categories"]))
+        assert (row["label"], row["group"], set(row["categories"]), row["url"]) == expected[row["id"]]
+        assert (output / row["url"]).is_file()
+
+
+def test_site_requires_the_tree_even_if_page_count_matches(built, tmp_path):
+    site = shutil.copytree(built[1], tmp_path / "site")
+    (site / "tree.html").rename(site / "unrelated.html")
+    with pytest.raises(ValueError, match="complete, nonempty catalogue"):
+        check_site(site)
+
+
 def test_dirty_corpus_cannot_claim_committed_source(built):
     root, _ = built
     source = next((root / "data/assays").glob("*.yaml"))

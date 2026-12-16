@@ -130,3 +130,12 @@ changes; do not revert curated scientific records to repair presentation. After
 separate approval, merge, rebuild and verify the corrected main, re-enable the
 variable and repeat the manual deployment procedure. Disabling/unpublishing Pages
 or cancelling an in-flight deployment requires the operator's explicit decision.
+
+## Assay catalogue tree
+
+The normal site build writes `tree.html` from the same record inventory as the
+catalogue. Each assay appears under its recorded kind and every assigned
+category. The viewer links to the existing record page. The JavaScript,
+stylesheet and portable adapter are vendored from
+[the shared ProteinTraitsMech viewer](https://github.com/CultureBotAI/proteintraitsmech/tree/9352c9602571c3e74a8eecfc0b5a45dbd8f11bc5/.claude/skills/mech-tree/assets).
+Their upstream BSD licence is distributed in `assets/mech-tree-LICENSE.txt`.
