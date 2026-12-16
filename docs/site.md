@@ -130,6 +130,7 @@ changes; do not revert curated scientific records to repair presentation. After
 separate approval, merge, rebuild and verify the corrected main, re-enable the
 variable and repeat the manual deployment procedure. Disabling/unpublishing Pages
 or cancelling an in-flight deployment requires the operator's explicit decision.
+
 ## Assay catalogue tree
 
 The normal site build writes `tree.html` from the same record inventory as the
