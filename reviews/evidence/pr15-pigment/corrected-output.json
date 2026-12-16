@@ -1,0 +1,235 @@
+{
+  "id": "AssayMech:bacteriochlorophyll-carotenoid-hplc-pigment-assay",
+  "name": "Acetone-methanol extraction reversed-phase HPLC-DAD bacteriochlorophyll and carotenoid assay",
+  "record_kind": "OPERATIONAL_ASSAY",
+  "categories": [
+    "MICROBIAL_CHARACTERIZATION"
+  ],
+  "description": "Extract and quantify microbial photopigments (bacteriochlorophyll a, chlorophyll a, neurosporene, beta-carotene) by homogenizing HEPES-washed cells in excess 7:2 (v/v) acetone:methanol on ice, clarifying at 16,000 x g, and separating on a C18 HPLC column (40 °C, 37-min methanol/acetone/water gradient) with multi-wavelength DAD monitoring at 440, 665, and 770 nm.",
+  "limitations": [
+    "Demonstrated in engineered Escherichia coli C43(DE3) strains expressing heterologous phototroph pathways (using authentic pigment standards extracted from Synechocystis sp. PCC 6803 and Rhodobacter sphaeroides strains plus commercial beta-carotene).",
+    "The cited article omits the injection volume, the calibration used to convert signal to molecules per cell, and the biological replicate count. It reports pigment amounts with ± values and leaves the dispersion statistic unspecified.",
+    "The study grew cultures in the dark and analyzed extracts immediately or stored them vacuum-dried at −20 °C. It did not evaluate the effect of light exposure during extraction.",
+    "This record defines an operational chromatographic photopigment assay and assigns no pigment phenotype to any organism."
+  ],
+  "evidence": [
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10443036/",
+      "title": "Engineering Chlorophyll, Bacteriochlorophyll, and Carotenoid Biosynthetic Pathways in Escherichia coli",
+      "claim": "Cultures were grown in 10 mL TB medium with antibiotics (+0.5 mM IPTG, 10 mM ALA, 10 mM Mg2+) for 24 h at 30 °C in the dark at 175 rpm prior to pigment harvest.",
+      "locator": "xml:#sec4.2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10443036/",
+      "title": "Engineering Chlorophyll, Bacteriochlorophyll, and Carotenoid Biosynthetic Pathways in Escherichia coli",
+      "claim": "HEPES-washed pellets were ground in excess 7:2 (v/v) acetone:methanol, chilled 10 min on ice, centrifuged 16,000 x g (5 min, 4 °C), and separated on an Agilent 1260 HPLC-DAD (Luna C18(2), 40 °C, 1 mL/min, 37-min methanol/acetone/water gradient) monitored at 440, 665, and 770 nm against authentic standards.",
+      "locator": "xml:#sec4.3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10443036/",
+      "title": "Engineering Chlorophyll, Bacteriochlorophyll, and Carotenoid Biosynthetic Pathways in Escherichia coli",
+      "claim": "Chl a eluted at 22.3 min matching the Synechocystis PCC 6803 standard (839 +/- 118 molecules per cell; absent in empty-vector control).",
+      "locator": "xml:#sec2.1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10443036/",
+      "title": "Engineering Chlorophyll, Bacteriochlorophyll, and Carotenoid Biosynthetic Pathways in Escherichia coli",
+      "claim": "GG-BChl a (15.5 min) and BChl a (18.7 min; 3204 +/- 463 molecules per cell) matched Rba. sphaeroides standards with 365 nm Soret and 770 nm Qy bands.",
+      "locator": "xml:#sec2.2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10443036/",
+      "title": "Engineering Chlorophyll, Bacteriochlorophyll, and Carotenoid Biosynthetic Pathways in Escherichia coli",
+      "claim": "Co-synthesizing strains yielded 8887 +/- 1074 BChl a + 6547 +/- 407 neurosporene (29.2 min) and 2773 +/- 154 BChl a + 82795 +/- 5166 beta-carotene (33.2 min) molecules per cell.",
+      "locator": "xml:#sec2.3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10443036/",
+      "title": "Engineering Chlorophyll, Bacteriochlorophyll, and Carotenoid Biosynthetic Pathways in Escherichia coli",
+      "claim": "Defines modified Terrific Broth medium supplemented with 0.8% (v/v) glycerol for E. coli C43(DE3) propagation.",
+      "locator": "xml:#sec4.1",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "ontology_groundings": [
+    {
+      "term_id": "METPO:2000202",
+      "term_name": "produces",
+      "entity_type": "OBJECT_PROPERTY",
+      "relation": "TESTS_PREDICATE",
+      "source_version": "800c9d27913158efdf466edf2cd710dbf1ce893f",
+      "source_path": "metpo.json",
+      "source_url": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+      "evidence": [
+        {
+          "reference": "https://github.com/berkeleybop/metpo/blob/800c9d27913158efdf466edf2cd710dbf1ce893f/metpo.json",
+          "title": "METPO ontology at commit 800c9d27913158efdf466edf2cd710dbf1ce893f",
+          "claim": "METPO produces captures cellular synthesis of bacteriochlorophyll a, chlorophyll a, neurosporene, and beta-carotene quantified in molecules per cell.",
+          "locator": "/graphs/0/nodes/1522",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "summary": "Wash harvested cells once in 25 mM HEPES-NaOH (pH 7.4), homogenize in excess 7:2 (v/v) acetone:methanol using a tissue grinder, incubate 10 min on ice, centrifuge 16,000 x g for 5 min at 4 °C, and inject supernatant onto an Agilent 1260 HPLC-DAD with a Phenomenex Luna C18(2) column (5 um, 250 x 4.6 mm) at 40 °C, 1 mL/min, linear gradient 50%-100% Solvent B (80:20 methanol:acetone) against Solvent A (64:16:20 methanol:acetone:H2O) over 14 min then 23 min at 100% B, monitoring 440 nm (carotenoids), 665 nm (Chl a), and 770 nm (BChl a).",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10443036/",
+        "title": "Engineering Chlorophyll, Bacteriochlorophyll, and Carotenoid Biosynthetic Pathways in Escherichia coli",
+        "claim": "HEPES-washed pellets were ground in excess 7:2 (v/v) acetone:methanol, chilled 10 min on ice, centrifuged 16,000 x g (5 min, 4 °C), and separated on an Agilent 1260 HPLC-DAD (Luna C18(2), 40 °C, 1 mL/min, 37-min methanol/acetone/water gradient) monitored at 440, 665, and 770 nm against authentic standards.",
+        "locator": "xml:#sec4.3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10443036/",
+        "title": "Engineering Chlorophyll, Bacteriochlorophyll, and Carotenoid Biosynthetic Pathways in Escherichia coli",
+        "claim": "Cultures were grown in 10 mL TB medium with antibiotics (+0.5 mM IPTG, 10 mM ALA, 10 mM Mg2+) for 24 h at 30 °C in the dark at 175 rpm prior to pigment harvest.",
+        "locator": "xml:#sec4.2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10443036/",
+        "title": "Engineering Chlorophyll, Bacteriochlorophyll, and Carotenoid Biosynthetic Pathways in Escherichia coli",
+        "claim": "Defines modified Terrific Broth medium supplemented with 0.8% (v/v) glycerol for E. coli C43(DE3) propagation.",
+        "locator": "xml:#sec4.1",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "measurement": {
+    "target": "Solvent-extractable microbial tetrapyrrole (Chl a, GG-BChl a, BChl a) and carotenoid (neurosporene, beta-carotene) photopigments.",
+    "readout": "HPLC retention time (min: GG-BChl a 15.5, BChl a 18.7, Chl a 22.3, neurosporene 29.2, beta-carotene 33.2), full DAD UV-Vis spectra (e.g., 365 nm Soret / 770 nm Qy), and cellular yield in molecules per cell (e.g., 3204 +/- 463 BChl a; 8887 +/- 1074 BChl a + 6547 +/- 407 neurosporene; 82795 +/- 5166 beta-carotene).",
+    "unit": "molecules per cell",
+    "interpretation": "Co-elution with authentic phototroph/commercial standards and diagnostic Qy/Soret or carotenoid DAD absorbance spectra confirm pigment identity; normalized peak integration yields per-cell pigment accumulation.",
+    "evidence": [
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10443036/",
+        "title": "Engineering Chlorophyll, Bacteriochlorophyll, and Carotenoid Biosynthetic Pathways in Escherichia coli",
+        "claim": "HEPES-washed pellets were ground in excess 7:2 (v/v) acetone:methanol, chilled 10 min on ice, centrifuged 16,000 x g (5 min, 4 °C), and separated on an Agilent 1260 HPLC-DAD (Luna C18(2), 40 °C, 1 mL/min, 37-min methanol/acetone/water gradient) monitored at 440, 665, and 770 nm against authentic standards.",
+        "locator": "xml:#sec4.3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10443036/",
+        "title": "Engineering Chlorophyll, Bacteriochlorophyll, and Carotenoid Biosynthetic Pathways in Escherichia coli",
+        "claim": "Chl a eluted at 22.3 min matching the Synechocystis PCC 6803 standard (839 +/- 118 molecules per cell; absent in empty-vector control).",
+        "locator": "xml:#sec2.1",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10443036/",
+        "title": "Engineering Chlorophyll, Bacteriochlorophyll, and Carotenoid Biosynthetic Pathways in Escherichia coli",
+        "claim": "GG-BChl a (15.5 min) and BChl a (18.7 min; 3204 +/- 463 molecules per cell) matched Rba. sphaeroides standards with 365 nm Soret and 770 nm Qy bands.",
+        "locator": "xml:#sec2.2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10443036/",
+        "title": "Engineering Chlorophyll, Bacteriochlorophyll, and Carotenoid Biosynthetic Pathways in Escherichia coli",
+        "claim": "Co-synthesizing strains yielded 8887 +/- 1074 BChl a + 6547 +/- 407 neurosporene (29.2 min) and 2773 +/- 154 BChl a + 82795 +/- 5166 beta-carotene (33.2 min) molecules per cell.",
+        "locator": "xml:#sec2.3",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "description": "Empty-vector negative control strain (E. coli C43(DE3) carrying pET3a, pCDFDuet1, and pCOLADuet1) showing no pigment peaks at 440, 665, or 770 nm.",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10443036/",
+          "title": "Engineering Chlorophyll, Bacteriochlorophyll, and Carotenoid Biosynthetic Pathways in Escherichia coli",
+          "claim": "Chl a eluted at 22.3 min matching the Synechocystis PCC 6803 standard (839 +/- 118 molecules per cell; absent in empty-vector control).",
+          "locator": "xml:#sec2.1",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10443036/",
+          "title": "Engineering Chlorophyll, Bacteriochlorophyll, and Carotenoid Biosynthetic Pathways in Escherichia coli",
+          "claim": "GG-BChl a (15.5 min) and BChl a (18.7 min; 3204 +/- 463 molecules per cell) matched Rba. sphaeroides standards with 365 nm Soret and 770 nm Qy bands.",
+          "locator": "xml:#sec2.2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10443036/",
+          "title": "Engineering Chlorophyll, Bacteriochlorophyll, and Carotenoid Biosynthetic Pathways in Escherichia coli",
+          "claim": "Co-synthesizing strains yielded 8887 +/- 1074 BChl a + 6547 +/- 407 neurosporene (29.2 min) and 2773 +/- 154 BChl a + 82795 +/- 5166 beta-carotene (33.2 min) molecules per cell.",
+          "locator": "xml:#sec2.3",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "description": "Authentic positive pigment standards from Synechocystis sp. PCC 6803 WT (Chl a), Rhodobacter sphaeroides WT (BChl a), Delta-bchP (GG-BChl a), Delta-crtC (neurosporene), and Sigma-Aldrich C4582 (beta-carotene).",
+      "evidence": [
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10443036/",
+          "title": "Engineering Chlorophyll, Bacteriochlorophyll, and Carotenoid Biosynthetic Pathways in Escherichia coli",
+          "claim": "HEPES-washed pellets were ground in excess 7:2 (v/v) acetone:methanol, chilled 10 min on ice, centrifuged 16,000 x g (5 min, 4 °C), and separated on an Agilent 1260 HPLC-DAD (Luna C18(2), 40 °C, 1 mL/min, 37-min methanol/acetone/water gradient) monitored at 440, 665, and 770 nm against authentic standards.",
+          "locator": "xml:#sec4.3",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10443036/",
+          "title": "Engineering Chlorophyll, Bacteriochlorophyll, and Carotenoid Biosynthetic Pathways in Escherichia coli",
+          "claim": "Chl a eluted at 22.3 min matching the Synechocystis PCC 6803 standard (839 +/- 118 molecules per cell; absent in empty-vector control).",
+          "locator": "xml:#sec2.1",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10443036/",
+          "title": "Engineering Chlorophyll, Bacteriochlorophyll, and Carotenoid Biosynthetic Pathways in Escherichia coli",
+          "claim": "GG-BChl a (15.5 min) and BChl a (18.7 min; 3204 +/- 463 molecules per cell) matched Rba. sphaeroides standards with 365 nm Soret and 770 nm Qy bands.",
+          "locator": "xml:#sec2.2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10443036/",
+          "title": "Engineering Chlorophyll, Bacteriochlorophyll, and Carotenoid Biosynthetic Pathways in Escherichia coli",
+          "claim": "Co-synthesizing strains yielded 8887 +/- 1074 BChl a + 6547 +/- 407 neurosporene (29.2 min) and 2773 +/- 154 BChl a + 82795 +/- 5166 beta-carotene (33.2 min) molecules per cell.",
+          "locator": "xml:#sec2.3",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "cmmmech",
+      "reason": "No source-backed correspondence between this microbial characterization assay and a specific CMMMech mechanism was established."
+    },
+    {
+      "scope": "protocol_parameters",
+      "reason": "The main article leaves the HPLC injection volume, signal-to-yield calibration, biological replicate count and meaning of the reported ± values unspecified."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T13:33:34Z",
+      "curator": "assay-microbio-curation",
+      "action": "CREATE",
+      "summary": "Curate Wave 2 sourced operational microbiology characterization assay",
+      "history_file": "history/records/bacteriochlorophyll-carotenoid-hplc-pigment-assay/2026-12-10T133334Z-assay-microbio-curation-265ae0.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T14:10:30Z",
+      "curator": "assay-microbio-curation",
+      "action": "EDIT",
+      "summary": "Remediate independent adversarial review findings on Wave 2 assay record",
+      "history_file": "history/records/bacteriochlorophyll-carotenoid-hplc-pigment-assay/2026-12-10T141030Z-assay-microbio-curation-7705df.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T22:22:57Z",
+      "curator": "codex-pr15-review",
+      "action": "EDIT",
+      "summary": "Align pigment assay grounding and limitations with the cited study",
+      "history_file": "history/records/bacteriochlorophyll-carotenoid-hplc-pigment-assay/2026-12-10T222257Z-codex-pr15-review-27947a.yaml"
+    }
+  ]
+}
