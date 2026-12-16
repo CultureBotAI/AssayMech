@@ -7,13 +7,14 @@
   <title>{% block title %}{{ project }}{% endblock %}</title>
   <link rel="icon" type="image/svg+xml" href="{{ prefix }}assets/icon.svg">
   <link rel="stylesheet" href="{{ prefix }}assets/site.css">
+  {% block extra_head %}{% endblock %}
   {% if catalogue %}<link rel="stylesheet" href="{{ prefix }}assets/record-facets.css">
   <script src="{{ prefix }}assets/record-facets.js" defer></script>
   <script src="{{ prefix }}assets/catalogue.js" defer></script>{% endif %}
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="shell"><nav aria-label="Main navigation"><a class="brand" href="{{ prefix }}index.html">{{ project }}</a><a href="https://culturebotai.github.io/mechs/">All Mech projects</a><a href="{{ github }}">Repository</a></nav></header>
+<header class="shell"><nav aria-label="Main navigation"><a class="brand" href="{{ prefix }}index.html">{{ project }}</a><a href="{{ prefix }}tree.html">Assay tree</a><a href="https://culturebotai.github.io/mechs/">All Mech projects</a><a href="{{ github }}">Repository</a></nav></header>
 <main id="main" class="shell" tabindex="-1">{% block content %}{% endblock %}</main>
 <footer class="shell">
   <p>Curated records: CC-BY-4.0, with upstream attribution. Code and schemas: CC0. <a href="{{ prefix }}LICENSE.txt">Licence and notices</a> · <a href="{{ prefix }}LICENSE-DATA.txt">Data attribution and source rights</a>.</p>
