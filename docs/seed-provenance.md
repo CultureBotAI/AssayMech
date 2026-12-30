@@ -87,6 +87,19 @@ section 4.2. The entry's chemical-tolerance wording describes the batch.
 Both pigment snapshots carry the same ontology groundings.
 [Original pigment history entry](../history/records/bacteriochlorophyll-carotenoid-hplc-pigment-assay/2026-12-10T141030Z-assay-microbio-curation-7705df.yaml)
 
+### Historical pigment review inputs
+
+The original reviewer assessed `data/assays/bacteriochlorophyll-carotenoid-hplc-pigment-assay.yaml` at the head of PR #15. The two files below preserve the exact bytes before and after that reviewer's corrections. Both are historical evidence. The maintained [pigment assay](../data/assays/bacteriochlorophyll-carotenoid-hplc-pigment-assay.yaml) incorporates later review. [Original review comment](https://github.com/CultureBotAI/AssayMech/pull/15#issuecomment-7602624397)
+
+| Historical version | Source commit | SHA-256 of record bytes |
+| --- | --- | --- |
+| [Input assessed by the reviewer](../reviews/evidence/pr15-pigment/reviewed-input.json) | `ea926ce1853ce47eb708171408e1db6f2e99a25f` | `21fcd3de9596ee245e57e2e66e7c67ee5bad4c2dce6fe2ed80c26a1e74fca804` |
+| [Output of the reviewer's corrections](../reviews/evidence/pr15-pigment/corrected-output.json) | `243d2197cbb6c88bbc5615090b4225766d0cad48` | `ba22a708fe991654696bdd52ce72416ed888d646374fb17ed6f84d48fc5f5cc8` |
+
+The input checksum is the pigment target's entry in `source.inputs` of review `20261210T222424Z-pr15-evidence-and-release-review`. The output checksum comes from the corrected Git blob. The correction removed a pigment-color mapping, recorded that the paper leaves the dispersion statistic unspecified, and placed the reported dark conditions at cultivation. [Grounding finding](https://github.com/CultureBotAI/AssayMech/issues/24) · [Dispersion finding](https://github.com/CultureBotAI/AssayMech/issues/25) · [Light-exposure finding](https://github.com/CultureBotAI/AssayMech/issues/26)
+
+PR #34 subsequently published a further revision in `1ae135bb23f488d782409e38dc9ec564a8e1c620`. Run `uv run --locked pytest -q tests/test_pigment_review_provenance.py` from a full-history clone to verify both archived digests, the sequence of native edit events through #34, and every input declared by #34's independent review. The historical source commit IDs above identify the versions inspected. The check reads the archived bytes and permanent main history. The three full-catalogue reviews on PR #15 have a separate history dependency. [Independent pigment review](../reviews/structured/20261211T010709Z-pigment-hplc-record/review.md) · [PR #15 provenance finding](https://github.com/CultureBotAI/AssayMech/issues/16)
+
 ## Environmental nitrogen studies
 
 Lehtovirta-Morley et al. followed nitrite formation in the soil archaeon C13.
