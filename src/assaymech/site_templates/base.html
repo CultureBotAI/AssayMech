@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Evidence-backed microbial assay concepts and scoped measurement methods.">
   <title>{% block title %}{{ project }}{% endblock %}</title>
-  <link rel="icon" type="image/svg+xml" href="{{ prefix }}assets/icon.svg">
+{% block landing_metadata %}{% endblock %}  <link rel="icon" type="image/svg+xml" href="{{ prefix }}assets/icon.svg">
   <link rel="stylesheet" href="{{ prefix }}assets/site.css">
   {% block extra_head %}{% endblock %}
   {% if catalogue %}<link rel="stylesheet" href="{{ prefix }}assets/record-facets.css">
