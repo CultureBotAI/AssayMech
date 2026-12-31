@@ -1,21 +1,22 @@
 {% extends "base.html" %}
-{% block title %}Assay catalogue | {{ project }}{% endblock %}
+{% set landing_title = "Assay catalogue | " ~ project %}
+{% block title %}{{ landing_title }}{% endblock %}
 {% block landing_metadata %}
 <link rel="canonical" href="https://culturebotai.github.io/AssayMech/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://culturebotai.github.io/AssayMech/">
-<meta property="og:title" content="Assay catalogue | AssayMech">
+<meta property="og:title" content="{{ landing_title | e }}">
 <meta property="og:description" content="Evidence-backed microbial assay concepts and scoped measurement methods.">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
-  "name": "Assay catalogue | AssayMech",
+  "name": {{ landing_title | tojson }},
   "url": "https://culturebotai.github.io/AssayMech/",
   "description": "Evidence-backed microbial assay concepts and scoped measurement methods.",
   "isPartOf": {
     "@type": "WebSite",
-    "name": "AssayMech",
+    "name": {{ project | tojson }},
     "url": "https://culturebotai.github.io/AssayMech/"
   }
 }
