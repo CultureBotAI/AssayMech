@@ -36,6 +36,18 @@ def contrast(foreground, background):
     return (b + 0.05) / (a + 0.05)
 
 
+def check_contrast(page, selector):
+    pair = page.locator(selector).first.evaluate("""el => {
+        let node = el, background;
+        do { background = getComputedStyle(node).backgroundColor; node = node.parentElement; }
+        while (node && background === 'rgba(0, 0, 0, 0)');
+        return {foreground: getComputedStyle(el).color, background};
+    }""")
+    ratio = contrast(pair["foreground"], pair["background"])
+    assert ratio >= 4.5, (selector, pair, ratio)
+    return dict(selector=selector, ratio=ratio, **pair)
+
+
 def verify_diagram(page, graph):
     diagram = page.locator(".measurement-diagram")
     assert diagram.count() == int(bool(graph))
@@ -100,30 +112,41 @@ def main():
             page.goto(url, wait_until="networkidle")
             assert page.locator("[data-record]:visible").count() == total
             page.get_by_role("link", name="Assay tree", exact=True).click()
+            result["tree_contrast"] = {}
+            for theme in ("light", "dark"):
+                page.locator("html").evaluate("(root, value) => root.dataset.theme = value", theme)
+                result["tree_contrast"][theme] = check_contrast(page, ".mt-lookup label")
             page.locator(".mt-chart-link").first.press("Enter")
             item = page.locator(".mt-record").first
             tree_id = item.locator(".mt-id").inner_text()
+            category_url = page.url
             item.press("Enter")
             assert page.locator(".mt-primary-id").inner_text() == tree_id
             selected = next(row for row in page.locator("#tree-records").evaluate(
                 "node => JSON.parse(node.textContent)") if row["id"] == tree_id)
             link = page.get_by_role("link", name="Open full record")
-            assert link.get_attribute("href") == urljoin(url, selected["url"])
+            detail_url = page.url
+            native_url = urljoin(url, selected["url"])
+            assert link.get_attribute("href") == native_url
             link.click()
+            page.wait_for_url(native_url, timeout=5000)
             assert tree_id in page.locator("main").inner_text()
+            page.go_back()
+            link.wait_for()
+            assert page.url == detail_url
+            assert page.locator(".mt-primary-id").inner_text() == tree_id
+            page.go_back()
+            item.wait_for()
+            assert page.url == category_url
+            page.goto("about:blank")
+            page.goto(detail_url)
+            assert page.locator(".mt-primary-id").inner_text() == tree_id
+            assert link.get_attribute("href") == native_url
             result["tree_record"] = tree_id
             page.goto(url, wait_until="networkidle")
             result["contrast_probes"] = []
             for selector in ("body", ".hero h1", "#search-help", ".brand", "table a", "button", "small", ".badge"):
-                pair = page.locator(selector).first.evaluate("""el => {
-                    let node = el, background;
-                    do { background = getComputedStyle(node).backgroundColor; node = node.parentElement; }
-                    while (node && background === 'rgba(0, 0, 0, 0)');
-                    return {foreground: getComputedStyle(el).color, background};
-                }""")
-                ratio = contrast(pair["foreground"], pair["background"])
-                result["contrast_probes"].append(dict(selector=selector, ratio=ratio, **pair))
-                assert ratio >= 4.5, (selector, pair, ratio)
+                result["contrast_probes"].append(check_contrast(page, selector))
             page.screenshot(path=str(args.evidence / "catalogue-desktop.png"), full_page=True)
             page.keyboard.press("Tab")
             assert page.locator(".skip").evaluate("el => el === document.activeElement")
