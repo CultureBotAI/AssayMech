@@ -1,6 +1,9 @@
 """Closed assay schemas and native provenance/history boundaries; all fixtures are synthetic."""
 
+import json
+import os
 import subprocess
+import sys
 from argparse import Namespace
 from copy import deepcopy
 from pathlib import Path
@@ -349,3 +352,28 @@ def test_history_writer_rejects_all_symlink_directories_before_staging(repo, rec
     assert not list(alternate.rglob("*.yaml"))
     assert not list((repo / "history").rglob("*.yaml"))
     assert not (repo / "workspace").exists()
+
+
+def test_new_history_recipe_preserves_arguments(tmp_path):
+    # Exercise the real recipe and shell, capturing argv before any history write.
+    root = Path(__file__).resolve().parents[1]
+    (tmp_path / "justfile").write_bytes((root / "justfile").read_bytes())
+    stub = tmp_path / "uv"
+    stub.write_text(
+        f"#!{sys.executable}\nimport json, sys\nprint(json.dumps(sys.argv[1:]))\n",
+        encoding="utf-8",
+    )
+    stub.chmod(0o755)
+    args = [
+        "--record", "data/assays/example.yaml",
+        "--input", "workspace/example.yaml",
+        "--summary", "Describe the change",
+        "--details", "Sources inspected and what changed: $HOME * $(printf expanded)",
+        "--actor", "Example Curator",
+    ]
+    result = subprocess.run(
+        ["just", "new-history", *args], cwd=tmp_path,
+        env={**os.environ, "PATH": str(tmp_path) + os.pathsep + os.environ["PATH"]},
+        text=True, capture_output=True, check=True,
+    )
+    assert json.loads(result.stdout) == ["run", "--locked", "assaymech", "new-history", *args]

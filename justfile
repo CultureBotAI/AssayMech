@@ -24,8 +24,9 @@ test:
 check-vendored:
     bash scripts/check_vendored_sync.sh
 
+[positional-arguments]
 new-history *args:
-    uv run --locked assaymech new-history {{args}}
+    uv run --locked assaymech new-history "$@"
 
 validate-history:
     uv run --locked assaymech validate
