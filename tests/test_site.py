@@ -245,6 +245,7 @@ def test_pages_pr_jobs_have_no_deployment_authority():
     assert deploy["environment"]["name"] == "github-pages"
     # Both publication-capable paths use exactly the same explicit gate.
     package = next(s for s in build_job["steps"] if "upload-pages-artifact" in s.get("uses", ""))
+    assert package["with"]["path"] == "build/site"
     assert package["if"] == deploy["if"]
     for condition in (package["if"], deploy["if"]):
         assert "vars.PAGES_DEPLOYMENT_ENABLED == 'true'" in condition

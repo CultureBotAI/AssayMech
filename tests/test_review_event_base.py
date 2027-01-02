@@ -189,3 +189,38 @@ def test_fetch_success_without_exact_commit_is_not_accepted(monkeypatch, tmp_pat
     monkeypatch.setattr(module, "git", fake_git)
     with pytest.raises(ValueError, match="exact requested commit"):
         module.verify_commit(tmp_path, "a" * 40, fetch=True)
+
+
+def test_slow_review_replay_checks_every_base(committed_review, monkeypatch, tmp_path):
+    root, initial, reviewed = committed_review
+    spec = importlib.util.spec_from_file_location("slow_review_event", HELPER)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    run = subprocess.run
+    checked = []
+
+    def slow_replay(command, **kwargs):
+        if "--base" in command:
+            # Simulate the expanded corpus without sleeping in CI.
+            if kwargs.get("timeout") is not None and kwargs["timeout"] < 121:
+                raise subprocess.TimeoutExpired(command, kwargs["timeout"])
+            checked.append(command[command.index("--base") + 1])
+        return run(command, **kwargs)
+
+    monkeypatch.setattr(subprocess, "run", slow_replay)
+    env_file = tmp_path / "github-env"
+    module.check_event(root, "push", event("push", initial, reviewed), env_file, fetch=False)
+    assert checked == [initial, reviewed]
+    assert env_file.read_text() == f"RECORD_REVIEW_BASE={initial}\n"
+
+
+def test_review_with_wrong_historical_digest_fails_before_export(committed_review, reviews):
+    root, initial, reviewed = committed_review
+    path = next((root / "reviews").rglob("review.yaml"))
+    review = reviews.load_document(path.read_bytes())
+    digest = review["source"]["inputs"][0]["sha256"]
+    for file in (path, path.with_suffix(".md")):
+        file.write_text(file.read_text().replace(digest, "a" * 64))
+    result, env_file = invoke(root, "push", event("push", initial, reviewed))
+    assert "committed input hash disagrees" in result.stderr
+    assert not env_file.exists()

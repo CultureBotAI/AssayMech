@@ -87,9 +87,11 @@ def check_event(root: Path, event_name: str, payload: dict, env_file: Path,
     checker = Path(__file__).resolve().with_name("record_review.py")
     for base in bases:
         verify_commit(root, base, fetch=False)
+        # A full replay grows with the number of historical inputs. Bound
+        # individual Git operations and let CI enforce the overall job limit.
         result = subprocess.run([sys.executable, str(checker), "--repo-root", str(root),
                                  "check", "--base", base], capture_output=True,
-                                text=True, timeout=120)
+                                text=True)
         if result.returncode:
             raise ValueError(f"canonical review check failed at {base}: {result.stderr.strip()}")
     # Publish the boundary only after all checks succeed. The later canonical pytest
