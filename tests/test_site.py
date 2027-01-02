@@ -167,6 +167,16 @@ def test_tree_covers_each_native_record_and_its_categories(built):
         assert (output / row["url"]).is_file()
 
 
+def test_wrong_address_offers_a_catalogue_link_from_any_depth(built):
+    from urllib.parse import urljoin
+
+    error = (built[1] / "404.html").read_text()
+    target = re.search(r'<a href="([^"]+)">Browse the assay catalogue</a>', error)
+    assert target and urljoin("https://culturebotai.github.io/AssayMech/lost/deep/", target[1]) == (
+        "https://culturebotai.github.io/AssayMech/"
+    )
+
+
 def test_site_requires_the_tree_even_if_page_count_matches(built, tmp_path):
     site = shutil.copytree(built[1], tmp_path / "site")
     (site / "tree.html").rename(site / "unrelated.html")
